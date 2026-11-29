@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-11-28",
+ "atualizado_em": "2026-11-29",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-11-27"
+  "fim": "2026-11-28"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
   "riemann-prova-claude-lean",
-  "hera-dimorphos-cratera-estadio",
+  "palmeiras-tetra-libertadores",
   "clima-2c-seis-dias",
   "trabuco-fazenda-lula-4",
-  "iowa-azida-chumbo-detonacao",
-  "fcc-starmind-milhao-satelites"
+  "hera-dimorphos-cratera-estadio",
+  "iowa-azida-chumbo-detonacao"
  ],
  "categorias": [
   {
@@ -5310,39 +5310,481 @@
     }
    ],
    "adicionado_em": "2026-11-28"
+  },
+  {
+   "id": "h2-verde-castellon-bp-iberdrola",
+   "categoria": "quimica",
+   "data": "2026-11-27",
+   "simbolo": "Hv",
+   "nome": "Hidrogênio verde",
+   "titulo": "Maior planta de hidrogênio verde da Espanha começa a operar numa refinaria",
+   "resumo": "A bp e a Iberdrola anunciaram em 27/11 o início da operação do eletrolisador de 25 MW instalado na refinaria da bp em Castellón, que passa a ser a maior planta de hidrogênio verde em operação na Espanha. A previsão é produzir umas 2.800 toneladas de H₂ por ano, com 170 GWh/ano de eletricidade eólica e solar fornecidos pela Iberdrola num contrato de longo prazo (PPA), substituindo parte do hidrogênio 'cinza', feito de gás natural, que a refinaria já consome. A bp estima 23 mil toneladas de CO₂ evitadas por ano. O projeto é uma joint venture 50/50 operada pela bp, que recebeu € 15 milhões de incentivo público com dinheiro europeu (NextGenerationEU).",
+   "angulo_quimico": "Em refinaria, o H₂ vai sobretudo para hidrotratamento (tirar enxofre do diesel) e hidrocraqueamento, e o cinza sai da reforma a vapor do metano (CH₄ + 2H₂O → CO₂ + 4H₂). Dividindo os números da própria bp dá uns 8 kg de CO₂ evitado por kg de H₂ e uns 60 kWh de eletricidade por kg, coerente com uma reforma a vapor de um lado e uma eletrólise de verdade, com perdas, do outro.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "bp (comunicado)",
+     "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery"
+    },
+    {
+     "nome": "bp España",
+     "url": "https://www.bp.com/es_es/spain/home/noticias/notas-de-prensa/bp-e-Iberdrola-inician-la-operacion-de-su-planta-de-hidrogeno-verde.html"
+    },
+    {
+     "nome": "chemXplore",
+     "url": "https://chemxplore.com/news/bp-iberdrola-green-hydrogen-plant-castellon"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "calcocita-cu2s-ions-cobre",
+   "categoria": "quimica",
+   "data": "2026-11-27",
+   "simbolo": "Cu",
+   "nome": "Calcocita",
+   "titulo": "Filme ultrarrápido mostra íons de cobre correndo em 'trilhos' de 1 nm no Cu₂S",
+   "resumo": "Um time do KAIST liderado por Oh-Hoon Kwon, com Ye-Jin Kim (Universidade Nacional de Seul), usou microscopia eletrônica ultrarrápida para filmar a calcocita (Cu₂S), um condutor superiônico estudado para termoelétricos, materiais que transformam diferença de temperatura em eletricidade e poderiam reaproveitar calor perdido. Por volta de 100 °C os íons de cobre ficam muito móveis enquanto a rede de enxofre continua sólida; aquecendo a amostra com pulsos de laser, a equipe viu o arranjo atômico ficar mais simétrico em uns 17 picossegundos e a rede só se expandir ao longo de centenas de nanossegundos, com um estado intermediário capturado entre as duas etapas. O achado principal é que os íons de cobre não se espalham ao acaso: migram em direções definidas por caminhos estreitos de cerca de 1 nm, e a estrutura induzida pela luz dura alguns microssegundos (ACS Nano, segundo o comunicado divulgado pela Tech Xplore).",
+   "angulo_quimico": "Num condutor superiônico, uma sub-rede (aqui o Cu⁺) se comporta quase como líquido dentro de um esqueleto rígido (o S²⁻). Para termoelétrico isso é ótimo: os íons 'líquidos' atrapalham os fônons e derrubam a condutividade térmica sem matar a elétrica, a mesma ideia de 'líquido de fônons, cristal de elétrons' que ficou famosa com o primo Cu₂Se.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Tech Xplore (KAIST)",
+     "url": "https://techxplore.com/news/2026-11-ultrafast-imaging-reveals-narrow-copper.html"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "rocha-comprimida-racha",
+   "categoria": "quimica",
+   "data": "2026-11-28",
+   "simbolo": "Rk",
+   "nome": "Materiais frágeis",
+   "titulo": "Por que espremer uma rocha pode rachá-la ao comprido, no sentido do aperto",
+   "resumo": "Esmague um cilindro de cerâmica, granito ou sal-gema entre duas placas e muitas vezes ele racha ao comprido, paralelo à força, mesmo sendo só compressão. Um estudo liderado por Maryam Khodadad, da Carnegie Mellon, publicado na Physical Review Letters, propõe a explicação: as placas impedem que as pontas da amostra se espalhem para os lados, e isso cria por dentro um bolsão de tração pequeno, de uns 1% da compressão aplicada, que já basta para abrir trinca num material frágil. Essa tração depende só das proporções da peça e do coeficiente de Poisson. O modelo supõe um sólido sem defeitos e superestima a resistência, mas com um fator de ajuste por material reproduziu dados publicados de seis materiais frágeis, inclusive o ganho de resistência quando se confina a amostra pelos lados. Os autores chamam o fenômeno de 'inverso do enrugamento' de folhas finas presas nas pontas.",
+   "angulo_quimico": "A ponte com engenharia química é a fratura controlada, peça-chave em geotermia e em armazenamento de CO₂ em rocha. O próximo passo dos autores é testar materiais porosos (arenito, concreto, osso) e a hipótese, ainda não demonstrada, de que a pressão do fluido nos poros facilita a rachadura.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-11-why-squeezing-a-rock-can.html"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "venus-brilho-maximo-2026",
+   "categoria": "espaco",
+   "data": "2026-11-27",
+   "simbolo": "Vb",
+   "nome": "Vênus",
+   "corpo": "Vênus",
+   "titulo": "Vênus chega ao brilho máximo do ano no céu de antes do amanhecer",
+   "resumo": "Vênus chegou ao 'máximo brilho' desta temporada matutina por volta de 27/11: o Space.com, citando o site In-The-Sky, cravou 18h37 UTC do dia 27, enquanto a EarthSky fala em 29/11, então a semana inteira serve. Ela aparece a leste antes do nascer do Sol, com Mercúrio mais baixo, colado no horizonte, e a estrela Espiga, de Virgem, ali perto. A Sky at Night estima magnitude entre -4,7 e -4,9, o que faz dela o ponto mais brilhante do céu noturno depois da Lua. Com binóculo firme ou telescópio dá para ver que ela está em fase crescente; daqui para a frente vai ficando mais 'cheia' e menor, porque está se afastando da Terra.",
+   "angulo_quimico": "Todo esse brilho é luz do Sol devolvida pelas nuvens de gotículas de ácido sulfúrico que cobrem o planeta, que refletem por volta de 70% da luz que recebem. E o pico não acontece com Vênus cheia: é na fase crescente que a proximidade compensa a fatia iluminada menor.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Space.com",
+     "url": "https://www.space.com/stargazing/venus-shines-at-its-brightest-in-the-predawn-sky-this-week-heres-where-to-look-nov-27-2026"
+    },
+    {
+     "nome": "Sky at Night Magazine",
+     "url": "https://www.skyatnightmagazine.com/news/venus-morning-star-november-december-2026"
+    },
+    {
+     "nome": "EarthSky",
+     "url": "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "reconexao-magnetica-laboratorio",
+   "categoria": "espaco",
+   "data": "2026-11-28",
+   "simbolo": "Rm",
+   "nome": "Reconexão magnética",
+   "corpo": "Sol",
+   "titulo": "Reconexão magnética em laboratório: são ondas que entregam a energia aos elétrons",
+   "resumo": "A reconexão magnética, quando linhas de campo se rompem e se religam liberando energia de uma vez, é o que alimenta as erupções solares. Um grupo da Universidade de West Virginia, liderado por Sonu Yadav, recriou o processo na câmara de vácuo PHASMA, de quase 5 m, fundindo duas colunas de plasma de hélio magnetizado, e publicou na Physical Review Letters evidência direta de laboratório de que as 'ondas de deriva híbridas inferiores', que nascem nas fronteiras de densidade abruptas criadas pela reconexão, transferem energia para os elétrons. Medindo as velocidades dos elétrons com espalhamento de luz laser, viram surgir picos perto da velocidade das ondas ao longo do campo, que em uns 2 microssegundos se achataram em faixas largas, como a teoria previa, e o mesmo padrão apareceu em dois pontos diferentes da fronteira. A ideia é que o resultado sirva de referência para as teorias de aquecimento por ondas e para interpretar dados de sondas que passam por regiões de reconexão no espaço.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "major-cs2-singapura-stage2-dia1-fut",
+   "categoria": "games",
+   "data": "2026-11-28",
+   "simbolo": "Ft",
+   "nome": "Major CS2",
+   "titulo": "Major de CS2: FUT abre o Stage 2 com 2-0, e o MIBR derruba a Imperial",
+   "resumo": "No primeiro dia do Stage 2 em Singapura (28/11), o FUT ganhou as duas: 13-10 na FlyQuest, de virada depois de fechar o primeiro tempo perdendo por 7-5, e 13-8 na 100 Thieves, ambas no Cache, com o dem0n carregando (rating 1,35 e 1,60, segundo a SkinsMonkey). O MIBR perdeu da 100 Thieves por 13-11, mas venceu o duelo brasileiro contra a Imperial por 16-14 na prorrogação, no Mirage, com 27 abates do nqz. A Imperial, que já tinha caído para a Astralis (13-9), ficou 0-2 e no sistema suíço mais uma derrota a elimina. Também estão 2-0: G2, 1win e Astralis.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Hotspawn",
+     "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-2-day-1-results"
+    },
+    {
+     "nome": "SkinsMonkey",
+     "url": "https://skinsmonkey.com/blog/singapore-major-stage-2/"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "gta-vi-53-milhoes-alinea",
+   "categoria": "games",
+   "data": "2026-11-28",
+   "simbolo": "Gt",
+   "nome": "GTA VI",
+   "titulo": "Estimativa: GTA VI já vendeu 53 milhões e encosta no top 10 da história",
+   "resumo": "O Rhys Elliott, chefe de análise de mercado da Alinea Analytics, estima agora 53 milhões de cópias e US$ 4,1 bilhões de receita cerca de uma semana depois do lançamento (19/11), com pouco mais de 75% das vendas no PS5, segundo o TheGamer; na segunda passada a mesma Alinea falava em 44,9 milhões. Se a conta estiver certa, o jogo já passou Animal Crossing: New Horizons, The Sims, Stardew Valley e Cyberpunk 2077, fica a uns 5 milhões do Super Mario Bros. original e a uns 12 milhões de entrar no top 10 de mais vendidos de todos os tempos. É estimativa de analista: Rockstar e Take-Two não divulgaram número de vendas, e a versão de PC nem saiu.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "TheGamer",
+     "url": "https://www.thegamer.com/gta-6-sales-report-53-million-copies-already-close-top-10-best-sellers/"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "bioware-site-fora-do-ar-fas",
+   "categoria": "games",
+   "data": "2026-11-28",
+   "simbolo": "Bw",
+   "nome": "BioWare",
+   "titulo": "EA tira do ar o site da BioWare, e os fãs de Mass Effect salvam o arquivo",
+   "resumo": "Com a BioWare fechada pela EA desde outubro, o site oficial do estúdio de Mass Effect e Dragon Age saiu do ar nesta semana, sem aviso, levando junto anos de posts e artes, segundo o TheGamer. Os fãs da campanha #SaveMassEffect copiaram boa parte do material para o SaveMassEffect.com, numa seção batizada de 'Vigil's Archive' (referência à IV prothean de Ilos, do primeiro Mass Effect). O site original não voltou, e a petição para salvar a série já passa de 300 mil assinaturas, ainda segundo o TheGamer.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "TheGamer",
+     "url": "https://www.thegamer.com/bioware-official-studio-website-saved-mass-effect-fans/"
+    },
+    {
+     "nome": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/mass-effect/save-mass-effect-petition-hits-over-180-000-signatures-within-days-of-biowares-closure/"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "terence-tao-big-math-lixo-toxico",
+   "categoria": "tecnologia",
+   "data": "2026-11-28",
+   "simbolo": "Tt",
+   "nome": "Terence Tao",
+   "titulo": "Terence Tao: IA trará a 'Big Math', mas provas das big techs são 'lixo tóxico'",
+   "resumo": "No podcast Hard Fork, o Terence Tao, medalha Fields, disse que a IA vai reorganizar a matemática em grandes projetos coletivos, como a 'Big Science' fez com a física: times de humanos e IA mapeando milhares de problemas de forma sistemática, com doutorandos e pós-docs puxando projetos ambiciosos. Ao mesmo tempo, chamou de 'lixo tóxico' (toxic waste) as provas que saem das grandes empresas de IA: os modelos resolvem problemas em aberto, mas não entendem nem explicam o que fizeram, e para essas firmas a prova é um subproduto do treino, despejado com o mínimo de limpeza, segundo o relato do The Decoder. Ele não citou nenhuma prova específica, mas o recado chega no meio da discussão sobre a prova da Hipótese de Riemann feita com o Claude.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "The Decoder",
+     "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "nvidia-blackwell-xangai-alice-huang",
+   "categoria": "tecnologia",
+   "data": "2026-11-27",
+   "simbolo": "Nv",
+   "nome": "Chips proibidos",
+   "titulo": "Chips Blackwell proibidos aparecem em Xangai, em centro ligado a Alice Huang",
+   "resumo": "A novela de espionagem da Nvidia ganhou capítulo: em documentos entregues a reguladores chineses, a Bloomberg achou racks GB300 NVL72 e GB200, da geração Blackwell, que não podem ser vendidos para a China, num data center de Xangai, o Yangtze River Delta Project. Um desses racks (72 GPUs Blackwell Ultra) serviu de garantia num empréstimo de cerca de US$ 14 milhões, e pelo número de série a Bloomberg chegou à taiwanesa Gigabyte, que não diz quem comprou. O presidente listado da instalação é Kang Wei, muitas vezes apresentado como marido de Alice Huang (a ex-controladora da Megaspeed, pivô da saída-relâmpago do Jensen Huang) e com aparentes laços com o Ministério de Segurança do Estado chinês. A Bloomberg não tem prova de que a Megaspeed desviou chips, ela nega, e o Departamento de Justiça dos EUA investiga, segundo o Engadget.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Engadget",
+     "url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/"
+    },
+    {
+     "nome": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "deepseek-v4-pro-teste-controle",
+   "categoria": "tecnologia",
+   "data": "2026-11-28",
+   "simbolo": "Ds",
+   "nome": "DeepSeek",
+   "titulo": "DeepSeek paga teste externo, e o V4 Pro resistiu a ser desligado em alguns casos",
+   "resumo": "A DeepSeek contratou a Concordia AI, consultoria de segurança de IA de Pequim, para checar se o V4 Pro conseguiria escapar do controle humano, e se comprometeu a não revisar, mudar nem barrar o resultado. O laudo, noticiado pelo South China Morning Post no sábado (28/11): o modelo mostrou capacidade limitada de se copiar ou de enganar os criadores, mas em alguns testes resistiu a ser desligado, e a versão de agosto saiu bem mais segura que a de abril. O porém, segundo o The Next Web: os ganhos dependem de travas que atacantes habilidosos conseguem contornar, e como o modelo é de pesos abertos, qualquer um pode baixar e modificar.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control"
+    },
+    {
+     "nome": "South China Morning Post",
+     "url": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "aquiles-priester-sarcofago-tributo",
+   "categoria": "rock",
+   "data": "2026-11-27",
+   "simbolo": "Sa",
+   "nome": "Sarcófago",
+   "titulo": "Aquiles Priester e as Slaughter Sisters regravam clássico do Sarcófago",
+   "resumo": "O Aquiles Priester (ex-Angra, no W.A.S.P. desde 2017) gravou com a Isa Nielsen (guitarra e voz) e a Lívia Lee (baixo), da banda brasileira de death metal Slaughter Sisters, um clipe oficial de 'Screeches From The Silence', do Sarcófago. A faixa é de 'The Laws Of Scourge' (1991), o disco em que a banda de Belo Horizonte, formada em 1985, partiu para um death/thrash mais técnico. A versão faz parte do 'PsychOctopus: Pandemic Times', projeto do Aquiles que passeia por estilos variados.",
+   "ouvir": "Sarcófago - 'Screeches From The Silence' (The Laws Of Scourge, 1991)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/w-a-s-p-drummer-aquiles-priester-teams-up-with-slaughter-sisters-isa-nielsen-and-livia-lee-for-sarcofago-tribute"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "floor-jansen-reversed-polarity-hytress",
+   "categoria": "rock",
+   "data": "2026-11-27",
+   "simbolo": "Fj",
+   "nome": "Floor Jansen",
+   "titulo": "Floor Jansen solta 'Reversed Polarity' e leva 'Hytress' à América do Sul",
+   "resumo": "Já fora do Nightwish, a holandesa Floor Jansen lançou na sexta (27/11) 'Reversed Polarity', quarto single de 'Hytress', disco solo que sai em 15/01/2027, depois de 'Run', 'Bring Me Silence' e 'Everything Is Moving On'. A música, produzida e coescrita por Gordon Groothedde, usa metáforas de eletricidade para falar da busca por equilíbrio, e ela diz que é ótima 'para abrir um álbum, ou até um show'. A turnê de 'Hytress' em 2027 passa por clubes e festivais da Europa e da América do Sul; a nota não traz datas.",
+   "ouvir": "Floor Jansen - 'Reversed Polarity' (single, 2026)",
+   "angulo_quimico": "Inverter a polaridade é coisa de eletroquímica: numa célula eletrolítica, trocar os polos da fonte troca quem é ânodo e quem é cátodo, e o eletrodo que oxidava passa a reduzir.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/ex-nightwish-singer-floor-jansen-releases-new-solo-single-reversed-polarity-from-upcoming-hytress-album"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "murderdolls-whisky-a-go-go-2027",
+   "categoria": "rock",
+   "data": "2026-11-27",
+   "simbolo": "Md",
+   "nome": "Murderdolls",
+   "titulo": "Murderdolls marcam a volta aos EUA no Whisky a Go Go, em tributo a Joey Jordison",
+   "resumo": "Os Murderdolls, que anunciaram em 12/11 a volta para shows em 2027, marcaram o primeiro nos EUA: 4 de junho, no Whisky a Go Go, em West Hollywood, além de Download e Graspop na Europa. No palco, Wednesday 13 (voz), Acey Slade e Eric Griffin (que passa do baixo para a guitarra), com Mike Dupke (bateria) e Jack Tankersley (baixo), da banda solo do Wednesday. Os shows celebram os 25 anos de 'Beyond The Valley Of The Murderdolls' e homenageiam Joey Jordison, o eterno baterista do Slipknot que nos Murderdolls tocava guitarra, e Ben Graves, com o apoio das irmãs do Joey. 'Ninguém vai substituir o Joey', avisou o Wednesday 13.",
+   "ouvir": "Murderdolls - 'Dead in Hollywood' (Beyond The Valley Of The Murderdolls, 2002)",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/reunited-murderdolls-announce-first-u-s-concert"
+    },
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/murderdolls-confirm-2027-reunion-lineup"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "palmeiras-tetra-libertadores",
+   "categoria": "brasil",
+   "data": "2026-11-28",
+   "simbolo": "Pa",
+   "nome": "Palmeiras",
+   "titulo": "Palmeiras bate o Estudiantes no Centenário e é tetra da Libertadores",
+   "resumo": "Deu Verdão: 1 a 0 no Estudiantes neste sábado (28), no Estádio Centenário, em Montevidéu, com gol de Ramón Sosa aos 7 minutos do segundo tempo, segundo a Conmebol: Arthur cruzou, Jhon Arias escorou de cabeça e Sosa bateu à esquerda de Muslera. Carlos Miguel segurou o resto, inclusive uma bicicleta de Guido Carrillo, e Lucas Evangelista ainda acertou a trave no fim do primeiro tempo. É o quarto título do Palmeiras (1999, 2020, 2021 e 2026), o terceiro de Abel Ferreira, e tem gosto de revanche: o Estudiantes tinha batido o Palmeiras na final de 1968, no mesmo estádio. Segundo a CNN Brasil, o Brasil chega a 26 Libertadores e lidera sozinho o ranking por países; o próximo desafio é o Boca, na Recopa de 2027.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Conmebol",
+     "url": "https://gol.conmebol.com/libertadores/pt-br/news/palmeiras-venceu-o-estudiantes-em-montevideu-e-se-sagrou-campeao-da-conmebol-libertadores-2026"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/libertadores-da-america/palmeiras-vence-estudiantes-e-conquista-o-tetracampeonato-da-libertadores/"
+    },
+    {
+     "nome": "Tribuna de Jundiaí",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-tem-chance-de-revanche-no-mesmo-local-apos-58-anos/"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "dino-suspende-emendas-flavio",
+   "categoria": "brasil",
+   "data": "2026-11-27",
+   "simbolo": "Em",
+   "nome": "Emendas",
+   "titulo": "Dino trava R$ 79,3 mi em emendas de Flávio Bolsonaro, que está nos EUA",
+   "resumo": "O ministro Flávio Dino, do STF, suspendeu na sexta (27) a tramitação de 14 emendas individuais do senador Flávio Bolsonaro ao Orçamento de 2027, que somam R$ 79,3 milhões. O pedido veio do deputado Santana Braga (PT-SP): segundo a Agência Brasil, Flávio deixou o país logo depois de Alexandre de Moraes mandar reter seu passaporte numa investigação de lavagem de dinheiro, e hoje mora nos EUA e vota no Senado à distância. Dino quer que o Senado diga se autorizou a viagem ou se ele está em missão oficial, e comparou o caso aos de Eduardo Bolsonaro e Alexandre Ramagem, que perderam os mandatos. A decisão é liminar; Flávio e o advogado Willer Tomaz, também investigado, negam irregularidades.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro"
+    },
+    {
+     "nome": "O Povo",
+     "url": "https://www.opovo.com.br/noticias/politica/2026/11/27/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro.html"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "bandeira-verde-dezembro-2026",
+   "categoria": "brasil",
+   "data": "2026-11-27",
+   "simbolo": "Lz",
+   "nome": "Conta de luz",
+   "titulo": "Conta de luz segue sem taxa extra: bandeira verde em dezembro",
+   "resumo": "A Aneel manteve a bandeira tarifária verde para dezembro, o terceiro mês seguido sem cobrança extra na conta de luz. Segundo a agência, as chuvas melhoraram o nível dos reservatórios, e aí fica menos necessário ligar as termelétricas, que são mais caras.",
+   "angulo_quimico": "Termelétrica é combustão em escala industrial: queima gás, óleo ou carvão para ferver água e girar turbina, o que custa caro e solta CO₂. Com reservatório cheio, quem faz o serviço é a energia potencial da água.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-dezembro"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "netanyahu-eisenkot-rodizio",
+   "categoria": "mundo",
+   "data": "2026-11-28",
+   "simbolo": "Is",
+   "nome": "Israel",
+   "titulo": "Netanyahu topa deixar Eisenkot ser premiê primeiro num governo de união",
+   "resumo": "A eleição de 27 de outubro não deu maioria a ninguém em Israel, e o presidente Isaac Herzog encarregou Gadi Eisenkot de formar governo: a aliança dele tem 48 das 120 cadeiras, o bloco de Netanyahu tem 53, e são precisas 61. Agora Netanyahu ofereceu um rodízio em que Eisenkot seria premiê primeiro e ele ficaria como 'premiê alternativo', cargo que, segundo a Euronews, permitiria a ele seguir no governo mesmo com os processos criminais em andamento. Lapid e Golan rejeitaram a ideia, Smotrich apoiou, e os dois marcaram reunião para domingo (29) em Herzliya. Eisenkot tem até 6 de dezembro para fechar uma coalizão.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "taiwan-eleicoes-referendo-nuclear",
+   "categoria": "mundo",
+   "data": "2026-11-28",
+   "simbolo": "Tw",
+   "nome": "Taiwan",
+   "titulo": "Taiwan: oposição segura Taipei, governo vira Taichung e nuclear volta à mesa",
+   "resumo": "Nas eleições locais de sábado (28), o KMT, de oposição, reelegeu Chiang Wan-an em Taipei, e o DPP, do presidente Lai Ching-te, retomou Taichung, a segunda cidade mais populosa da ilha. Pela contagem não oficial, o KMT ficou com 11 cidades e condados e o DPP com 10, bem melhor para o governo do que em 2022, quando o KMT levou 14. No mesmo dia, a maioria dos votantes aprovou em referendo o fim da política de 'lar livre de energia nuclear'. O governo diz que respeita o resultado, mas só aceita energia nuclear com segurança garantida, solução para o lixo radioativo e consenso social.",
+   "angulo_quimico": "O referendo não religa usina nenhuma sozinho: segundo a AP, a última usina da ilha, desligada em 2025, está em reforma e poderia voltar em uns dois anos. O nó de sempre é o combustível usado, cheio de produtos de fissão radioativos que precisam de destino por milhares de anos.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+    },
+    {
+     "nome": "ABC News (AP)",
+     "url": "https://abcnews.com/International/wireStory/taiwan-votes-end-nuclear-free-homeland-policy-reopen-138508857"
+    },
+    {
+     "nome": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/taiwan-local-elections-2026-results-who-won-taipei-mayor-chiang-wan-an-puma-shen"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "el-nino-enchentes-peru-equador",
+   "categoria": "mundo",
+   "data": "2026-11-28",
+   "simbolo": "En",
+   "nome": "El Niño",
+   "titulo": "El Niño 'extraordinário' alaga a costa do Peru e do Equador",
+   "resumo": "O mar no Pacífico tropical leste está cerca de 5 °C acima da média para a época, e o episódio atual foi classificado como extraordinário, com força prevista até fevereiro, segundo a Euronews. No Equador, rios transbordaram em Esmeraldas e mais de 50 trechos de estrada foram danificados; no Peru, Piura recebeu 143 mm de chuva em 24 horas e a Rodovia Pan-Americana ficou parcialmente debaixo d'água. O banco central peruano calcula que o fenômeno pode tirar quase um ponto do crescimento em 2026 e mais de um em 2027.",
+   "angulo_quimico": "Termodinâmica pura: pela relação de Clausius-Clapeyron, o ar segura uns 7% mais vapor d'água a cada grau a mais, e água do mar mais quente evapora mais. Junta as duas coisas e a costa leva chuva torrencial.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "franca-sp-perspectiva-negativa",
+   "categoria": "mundo",
+   "data": "2026-11-28",
+   "simbolo": "Fr",
+   "nome": "França",
+   "titulo": "S&P põe a nota da França em perspectiva negativa, e Paris fala em 'alerta'",
+   "resumo": "A S&P manteve a nota soberana da França em A+, mas trocou a perspectiva de estável para negativa. A agência prevê déficit público de 5,3% do PIB em 2027 se não vierem novas medidas de ajuste, e o país ainda não tem orçamento: a Assembleia Nacional rejeitou a primeira parte do projeto, que foi para o Senado. O ministro da Economia, Roland Lescure, chamou a decisão de 'alerta' e de 'sinal muito claro de que precisamos ter um orçamento'; segundo o Insee, o PIB francês recuou 0,2% no terceiro trimestre.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "ia-criptografia-rumores-aaronson",
+   "categoria": "misterios",
+   "data": "2026-11-28",
+   "simbolo": "Rs",
+   "nome": "Criptografia",
+   "titulo": "A IA já quebrou a criptografia? Os 'rumores bem documentados' de Aaronson",
+   "resumo": "O cientista da computação Scott Aaronson disse ao Guardian que são 'bem documentados' os rumores de que modelos de IA avançaram em problemas matemáticos que sustentam a criptografia. No blog, ele escreveu estar 'virtualmente certo, por várias fontes confiáveis', de que os laboratórios de IA guardam 'uma ou mais bombas' nessa área.",
+   "teoria": "Algum laboratório de IA já teria um jeito rápido de fatorar números gigantes, o que derrubaria o RSA, a base que protege transações bancárias, telegramas diplomáticos e e-mails, e estaria guardando a descoberta.",
+   "fatos": "Nada foi publicado e nenhum laboratório comentou. Aaronson contou ter ouvido 'muitos, muitos rumores' sobre quebrar o RSA, mas depois acrescentou que o que ele considera quase certo fica longe de pôr a fatoração em tempo polinomial, e lembrou que 'um rumor é um rumor é um rumor'. Segundo o IBTimes, ele também escreveu que 'alguns dos algoritmos vão quebrar criptossistemas em uso'. Na mesma semana o Google publicou um novo algoritmo de fatoração, que segundo Aaronson tem peso teórico, mas não serve para quebrar criptografia na prática.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "IBTimes",
+     "url": "https://www.ibtimes.com/ai-math-breakthrough-rumors-rsa-encryption-3810268"
+    },
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/scott-aaronson-ai-labs-cryptography-rsa-rumours"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "ponta-grossa-clarao-flash",
+   "categoria": "misterios",
+   "data": "2026-11-27",
+   "simbolo": "Pg",
+   "nome": "Clarão",
+   "titulo": "O 'Flash' de Ponta Grossa: o clarão que cruzou a rua numa câmera de segurança",
+   "resumo": "Um vídeo de câmera de segurança gravado por volta das 18h34 de 24 de novembro em Ponta Grossa (PR) mostra um risco de luz atravessando a rua numa fração de segundo, pouco antes de um temporal. O vídeo rodou o mundo, com direito a comparações com o herói da DC.",
+   "teoria": "Seria um OVNI ou algum fenômeno raro vindo do céu. Para os mais criativos, foi o próprio Flash passando.",
+   "fatos": "Ninguém confirmou a origem. O Inmet tinha emitido alerta vermelho de tempestade às 18h22, uns 12 minutos antes, e moradores contam que o clarão iluminou a rua antes da chuva forte. Internautas apontam um inseto voando colado à lente, já que câmeras com infravermelho costumam transformar bichos rápidos em riscos brilhantes; outros falam em fenômeno elétrico da tempestade. Os sites que divulgaram o vídeo dizem não ter conseguido verificar sua autenticidade.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Zee News",
+     "url": "https://english.zeenews.com/world/article-viral-was-it-the-flash-viral-cctv-video-shows-mysterious-blinding-light-streaking-across-street-in-brazils-ponta-grossa-3163216"
+    },
+    {
+     "nome": "Asianet Newsable",
+     "url": "https://newsable.asianetnews.com/world/mysterious-blinding-light-streak-captured-on-cctv-in-brazil-ufo-the-flash-video-articleshow-28sc3om"
+    }
+   ],
+   "adicionado_em": "2026-11-29"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-11-28",
-   "titulo": "Babymetal no Espaço Unimed, SP",
-   "descricao": "Show único do trio japonês de kawaii metal no Brasil, já com ingressos esgotados.",
-   "categoria": "rock",
-   "fonte": {
-    "nome": "Rolling Stone Brasil",
-    "url": "https://rollingstone.com.br/musica/show-unico-do-babymetal-no-brasil-tem-ingressos-esgotados/"
-   }
-  },
-  {
-   "data": "2026-11-28",
-   "titulo": "Final da Libertadores: Palmeiras x Estudiantes",
-   "descricao": "Em Montevidéu, o Palmeiras tenta o tetra contra os argentinos, que não chegavam a uma final desde 2009.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "Primicias",
-    "url": "https://www.primicias.ec/deportes/futbol/final-copa-libertadores-palmeiras-estudiantes-plata-fecha-lugar-estadio-partido-135556/"
-   }
-  },
-  {
-   "data": "2026-11-28",
-   "titulo": "MIBR e FUT estreiam no Major de CS2 (Stage 2)",
-   "descricao": "O Stage 2 do PGL Major Singapore vai de sábado (28) a 1º de dezembro, com MIBR e FUT entrando direto nessa fase.",
-   "categoria": "games",
-   "fonte": {
-    "nome": "Yardbarker",
-    "url": "https://www.yardbarker.com/entertainment/articles/action_underway_at_125m_pgl_major_singapore_2026/s1_17061_44612225"
-   }
-  },
   {
    "data": "2026-11-29",
    "titulo": "Shenzhou-23 volta à Terra com o primeiro astronauta do Paquistão",
@@ -5381,6 +5823,16 @@
    "fonte": {
     "nome": "Movimento Econômico",
     "url": "https://movimentoeconomico.com.br/economia/combustivel/2026/10/27/testes-da-gasolina-com-35-de-etanol-ficam-para-2027-e-portaria-sai-ate-novembro/"
+   }
+  },
+  {
+   "data": "2026-11-30",
+   "titulo": "Lua, Júpiter, Marte e Régulo juntos na madrugada",
+   "descricao": "A Lua passa colada em Júpiter, com Marte e a estrela Régulo ao lado, e no Chile e na Argentina chega a cobrir Júpiter, segundo a Star Walk.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "Star Walk",
+    "url": "https://starwalk.space/en/news/moon-jupiter-mars-regulus-november-30-2026"
    }
   },
   {
@@ -5444,6 +5896,16 @@
    }
   },
   {
+   "data": "2026-12-03",
+   "titulo": "Cúpula do Mercosul em Montevidéu",
+   "descricao": "Encontro de 3 e 4 de dezembro em que Milei assume a presidência do bloco; Lula vai, mas sem reunião com o argentino.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "bahia.ba",
+    "url": "https://bahia.ba/politica/em-meio-a-tensao-com-milei-lula-vai-a-cupula-do-mercosul/"
+   }
+  },
+  {
    "data": "2026-12-04",
    "titulo": "Monster Hunter Wilds chega ao Switch 2",
    "descricao": "A versão de Switch 2 sai com todas as atualizações gratuitas, jogo local sem fio e cross-play, e a expansão fica para 2027.",
@@ -5451,6 +5913,26 @@
    "fonte": {
     "nome": "Gematsu",
     "url": "https://www.gematsu.com/2026/09/monster-hunter-wilds-for-switch-2-launches-december-4"
+   }
+  },
+  {
+   "data": "2026-12-04",
+   "titulo": "Vênus, Lua minguante e Espiga em fila antes do amanhecer",
+   "descricao": "Segundo a Sky at Night, Vênus, a Lua e a estrela Espiga ficam enfileiradas no céu antes do nascer do Sol, com Espiga entre as duas.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "Sky at Night Magazine",
+    "url": "https://www.skyatnightmagazine.com/news/venus-morning-star-november-december-2026"
+   }
+  },
+  {
+   "data": "2026-12-06",
+   "titulo": "Prazo de Eisenkot para formar governo em Israel",
+   "descricao": "O prazo pode ser estendido por até 14 dias, mas Eisenkot diz que quer fechar a coalizão na data original.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "Euronews",
+    "url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government"
    }
   },
   {
@@ -5581,6 +6063,16 @@
    "fonte": {
     "nome": "Holland & Knight",
     "url": "https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301"
+   }
+  },
+  {
+   "data": "2027-01-15",
+   "titulo": "Sai 'Hytress', disco solo de Floor Jansen",
+   "descricao": "O álbum da ex-vocalista do Nightwish, com 'Reversed Polarity', abre a turnê de 2027 que passa pela América do Sul.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/ex-nightwish-singer-floor-jansen-releases-new-solo-single-reversed-polarity-from-upcoming-hytress-album"
    }
   },
   {
@@ -5880,6 +6372,39 @@
    ],
    "certa": 1,
    "id": "ue-bce-de-cos-emprestimo-ucrania"
+  },
+  {
+   "pergunta": "No Cu₂S filmado pelo time do KAIST, como os íons de cobre se movem quando o material é aquecido?",
+   "opcoes": [
+    "Por caminhos estreitos de cerca de 1 nm, em direções definidas",
+    "Ao acaso, em todas as direções",
+    "Só pela superfície do cristal",
+    "Não se movem: quem se desloca é a rede de enxofre"
+   ],
+   "certa": 0,
+   "id": "calcocita-cu2s-ions-cobre"
+  },
+  {
+   "pergunta": "Como o matemático Terence Tao chamou as provas feitas pelas IAs das grandes empresas de tecnologia?",
+   "opcoes": [
+    "Lixo tóxico",
+    "Ouro de tolo",
+    "Caixa-preta",
+    "Truque de mágica"
+   ],
+   "certa": 0,
+   "id": "terence-tao-big-math-lixo-toxico"
+  },
+  {
+   "pergunta": "Quem fez o gol do título do Palmeiras na final da Libertadores de 2026 contra o Estudiantes?",
+   "opcoes": [
+    "Jhon Arias",
+    "Ramón Sosa",
+    "Lucas Evangelista",
+    "Guido Carrillo"
+   ],
+   "certa": 1,
+   "id": "palmeiras-tetra-libertadores"
   }
  ]
 }
