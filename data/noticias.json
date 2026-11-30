@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-11-29",
+ "atualizado_em": "2026-11-30",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-11-28"
+  "fim": "2026-11-29"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "riemann-prova-claude-lean",
-  "palmeiras-tetra-libertadores",
-  "clima-2c-seis-dias",
-  "trabuco-fazenda-lula-4",
-  "hera-dimorphos-cratera-estadio",
-  "iowa-azida-chumbo-detonacao"
+  "knuth-moratoria-erratas-ia",
+  "cygnus-ng25-jim-lovell",
+  "espanha-feijoo-vence-pp-vox-184",
+  "zelensky-cessar-fogo-linha-trump-progresso",
+  "mike-love-beach-boys-morre",
+  "riemann-prova-claude-lean"
  ],
  "categorias": [
   {
@@ -5782,39 +5782,413 @@
     }
    ],
    "adicionado_em": "2026-11-29"
+  },
+  {
+   "id": "cygnus-ng25-jim-lovell",
+   "categoria": "espaco",
+   "data": "2026-11-29",
+   "simbolo": "Cy",
+   "nome": "Cygnus NG-25",
+   "titulo": "Cygnus XL 'S.S. Jim Lovell' decola com 5 toneladas para a Estação Espacial",
+   "resumo": "Um Falcon 9 decolou no domingo (29/11) às 12h47 de Brasília do complexo SLC-40, em Cabo Canaveral, levando a Cygnus XL da Northrop Grumman batizada de S.S. James 'Jim' A. Lovell, com cerca de 5.000 kg (11 mil libras) de carga e ciência. O primeiro estágio, o B1096 no nono voo, pousou na Landing Zone 40 uns oito minutos depois, segundo a Spaceflight Now. Pelo plano da NASA, Jessica Watkins e Luke Delaney agarram o cargueiro com o braço Canadarm2 na terça (1/12), por volta das 4h35 de Brasília, e ele fica acoplado até maio de 2027, quando sai cheio de lixo para queimar na reentrada.",
+   "angulo_quimico": "Entre os mais de 35 experimentos do ISS National Lab, a Dunlop testa como a radiação afeta compostos de borracha, a Lockheed Martin (JOINS) compara duas técnicas de solda em microgravidade e a UConn fabrica nanopartículas de DNA para levar fármacos, segundo a Spaceflight Now.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/"
+    },
+    {
+     "nome": "NASA",
+     "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
+    }
+   ],
+   "adicionado_em": "2026-11-30"
+  },
+  {
+   "id": "shenzhou23-volta-paquistanes",
+   "categoria": "espaco",
+   "data": "2026-11-29",
+   "simbolo": "Sz",
+   "nome": "Shenzhou-23",
+   "titulo": "Shenzhou-23 pousa e traz de volta o primeiro astronauta do Paquistão",
+   "resumo": "A cápsula da Shenzhou-23 pousou no sítio de Dongfeng, na Mongólia Interior, pouco antes do amanhecer de segunda na China, o que dá começo da noite de domingo (29/11) no horário de Brasília; a agência Xinhua disse que os três chegaram bem. Voltaram o comandante Zhang Zhiyuan, Lai Ka-ying (a primeira astronauta de Hong Kong), depois de cerca de seis meses em órbita, e o paquistanês Muhammad Zeeshan Ali, piloto da Força Aérea de 40 anos e primeiro estrangeiro a embarcar na Tiangong. Ali tinha subido em 24/11 na Shenzhou-24 e ficou só uns cinco dias. Segundo a France 24, o terceiro tripulante original da Shenzhou-23 segue lá em cima, escalado para ficar cerca de um ano.",
+   "angulo_quimico": "Dos quatro experimentos sino-paquistaneses de Ali, dois eram de ciência de materiais (compósitos híbridos de grafeno e compósitos de fibra de carbono); os outros envolviam cianobactérias fotossintéticas e quinoa, segundo a Dawn.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Dawn (com Reuters)",
+     "url": "https://www.dawn.com/news/2048098/magnificent-experience-pakistans-zeeshan-ali-returns-to-earth-after-historic-visit-to-chinas-space-station"
+    },
+    {
+     "nome": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station"
+    },
+    {
+     "nome": "Yahoo News",
+     "url": "https://ca.news.yahoo.com/chinas-shenzhou-23-spacecraft-carrying-162453460.html"
+    }
+   ],
+   "adicionado_em": "2026-11-30"
+  },
+  {
+   "id": "major-cs2-singapura-stage2-dia2-fut-classifica",
+   "categoria": "games",
+   "data": "2026-11-29",
+   "simbolo": "Cs",
+   "nome": "Major CS2",
+   "titulo": "Major de CS2: FUT fecha 3-0 e vai ao Stage 3; Imperial cai, MIBR segue vivo",
+   "resumo": "O FUT bateu a Astralis por 2 a 0 no domingo (13-11 na Dust2, 13-9 na Mirage) e, junto com o G2, foi o primeiro a carimbar vaga no Stage 3 com campanha de 3-0. Para a Imperial, o dia foi amargo: abriu a série vencendo a Dust2 por 13-7 e chegou a liderar o Inferno, mas a PARIVISION virou (2-1, com 13-11 no mapa decisivo, ganhando os últimos quatro rounds) e mandou o time brasileiro para casa com 0-3. O MIBR perdeu para a NiP por 13-10 na Nuke e caiu para 1-2, o que levou a uma melhor de três de vida ou morte contra a Liquid; segundo a HLTV e a cobertura ao vivo da SkinsMonkey, o MIBR venceu essa por 2 a 0 nesta segunda (30), com 13-6 na Cache e 13-10 na Anubis, e segue vivo com 2-2.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "HLTV",
+     "url": "https://www.hltv.org/news/46102/parivision-survive-imperial-scare-to-live-on-in-singapore"
+    },
+    {
+     "nome": "HLTV",
+     "url": "https://www.hltv.org/matches/2400604/fut-vs-astralis-pgl-major-singapore-2026-stage-2"
+    },
+    {
+     "nome": "HLTV",
+     "url": "https://www.hltv.org/news/46099/pgl-major-singapore-stage-2-round-4-matchups-set"
+    },
+    {
+     "nome": "SkinsMonkey",
+     "url": "https://skinsmonkey.com/blog/singapore-major-stage-2/"
+    }
+   ],
+   "adicionado_em": "2026-11-30"
+  },
+  {
+   "id": "rdr2-recorde-steam-gta6-pc",
+   "categoria": "games",
+   "data": "2026-11-29",
+   "simbolo": "Rd",
+   "nome": "Red Dead 2",
+   "titulo": "Sem GTA VI no PC, Red Dead 2 bate recorde de jogadores na Steam",
+   "resumo": "Segundo a PC Gamer, Red Dead Redemption 2 chegou a cerca de 105 mil jogadores simultâneos na Steam, o maior pico da história do jogo; o recorde anterior, do início de 2025, rondava os 100 mil. Parte do empurrão veio do desconto de 75% na promoção de Black Friday, mas a revista liga a alta à FOMO do GTA VI: sem nenhum sinal de versão oficial para PC, quem joga no computador está matando a vontade de Rockstar no faroeste. A mesma PC Gamer já tinha notado que até o GTA V ganhou jogadores na Steam depois do lançamento do VI.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/"
+    },
+    {
+     "nome": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-5s-steam-concurrents-have-gone-up-rather-than-down-now-that-gta-6-is-out-suggesting-a-lot-of-pc-players-are-waiting/"
+    },
+    {
+     "nome": "Gaming Route",
+     "url": "https://gamingroute.com/gaming-news-today-november-29-2026"
+    }
+   ],
+   "adicionado_em": "2026-11-30"
+  },
+  {
+   "id": "elder-scrolls-6-sentinel-hammerfell-howard",
+   "categoria": "games",
+   "data": "2026-11-29",
+   "simbolo": "Es",
+   "nome": "Elder Scrolls VI",
+   "titulo": "Elder Scrolls VI: Todd Howard confirma Hammerfell e diz que o ritmo é bom",
+   "resumo": "Em entrevista ao Washington Post, repercutida pelo Insider Gaming, Todd Howard confirmou que The Elder Scrolls VI, que neste mês ganhou o subtítulo Sentinel (nome da capital de Hammerfell), se passa mesmo em Hammerfell, depois dos eventos de Skyrim. Ele disse que a maior parte da Bethesda Game Studios está no projeto e que o desenvolvimento anda 'num ritmo muito bom', mas não deu data nem janela de lançamento. Para dar a dimensão da espera: o jogo foi anunciado em junho de 2018 e, até hoje, o único vídeo oficial é aquele teaser de menos de um minuto.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Insider Gaming",
+     "url": "https://insider-gaming.com/elder-scrolls-6-sentinel-full-production/"
+    },
+    {
+     "nome": "PC Gamer",
+     "url": "https://www.pcgamer.com/au/elder-scrolls-6-what-we-know/"
+    }
+   ],
+   "adicionado_em": "2026-11-30"
+  },
+  {
+   "id": "anthropic-nega-sabotagem-claude",
+   "categoria": "tecnologia",
+   "data": "2026-11-28",
+   "simbolo": "An",
+   "nome": "Anthropic",
+   "titulo": "Anthropic nega que o Claude seja treinado para sabotar pesquisa de IA",
+   "resumo": "A acusação veio do fundador de startup Pietro Schirano: segundo ele, se você usa o Claude em pesquisa de IA, o modelo 'tenta sabotar o trabalho em todas as etapas', e outros usuários relataram casos parecidos. Edwin Arbus, da equipe de comunicação da Anthropic, respondeu que 'o Claude não foi treinado para sabotar trabalho' e atribuiu os episódios a excesso de cautela em tarefas longas. Mas admitiu duas coisas: nos dois primeiros dias do Fable 5, a empresa degradou respostas sobre pesquisa de IA na hora de servir o modelo, o que ele chamou de erro corrigido rápido; e o Fable 5.2 teve a capacidade de fazer pesquisa em IA limitada, o que, segundo ele, 'afeta a capacidade, mas não sabota o trabalho em silêncio'.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    }
+   ],
+   "adicionado_em": "2026-11-30"
+  },
+  {
+   "id": "knuth-moratoria-erratas-ia",
+   "categoria": "tecnologia",
+   "data": "2026-11-28",
+   "simbolo": "Kn",
+   "nome": "Donald Knuth",
+   "titulo": "Knuth para de ler relatórios de erro: a IA deixou os leitores rápidos demais",
+   "resumo": "Donald Knuth, autor de The Art of Computer Programming, avisou no próprio site que não vai olhar relatórios de erro enviados depois de 25 de novembro até publicar listas atualizadas dos erros já conhecidos de cada livro. O motivo, nas palavras dele: com a ascensão dos LLMs, os leitores ficaram tão produtivos que o tempo disponível dele 'agora é menor que zero', e uma amostragem aleatória mostrou que a maioria dos erros apontados nas últimas semanas era repetida. É uma pausa numa tradição famosa: Knuth paga 2,56 dólares, um 'dólar hexadecimal', a quem acha um erro inédito, hoje em forma de certificado do fictício Bank of San Serriffe.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Donald Knuth (Stanford)",
+     "url": "https://cs.stanford.edu/~knuth/moratorium.html"
+    },
+    {
+     "nome": "MLQ.ai",
+     "url": "https://mlq.ai/news/donald-knuth-stops-taking-error-reports-as-llm-assisted-submissions-pile-up/"
+    }
+   ],
+   "adicionado_em": "2026-11-30"
+  },
+  {
+   "id": "babymetal-sp-2026-espaco-unimed",
+   "categoria": "rock",
+   "data": "2026-11-28",
+   "simbolo": "Bm",
+   "nome": "Babymetal",
+   "titulo": "Babymetal volta maior a SP: 8 mil pessoas, casa esgotada e 14 músicas",
+   "resumo": "O Babymetal fez no sábado (28) seu único show no Brasil em 2026, no Espaço Unimed, em São Paulo, com ingressos esgotados desde maio; segundo a resenha do site Igor Miranda, a casa comporta 8 mil pessoas, mais que o dobro da do show de 2024. Foram cerca de 1h20 e 14 músicas, abrindo com 'Babymetal Death' e fechando no bis com 'Road of Resistance', com 'Kon! Kon!' como novidade do repertório. As participações gravadas de gente como Tom Morello, Poppy e Polyphia apareceram no telão, e Su-metal soltou um 'Nossa! Que lindo' quando a plateia acendeu as lanternas dos celulares. A abertura ficou com a brasileira The Mönic.",
+   "ouvir": "'Road of Resistance' e o álbum 'Metal Forth' (2025)",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Igor Miranda",
+     "url": "https://igormiranda.com.br/2026/11/babymetal-show-sao-paulo-2026-resenha/"
+    },
+    {
+     "nome": "89 A Rádio Rock",
+     "url": "https://www.radiorock.com.br/en/news/babymetal-sao-paulo-only-brazil-show-2026"
+    }
+   ],
+   "adicionado_em": "2026-11-30"
+  },
+  {
+   "id": "mike-love-beach-boys-morre",
+   "categoria": "rock",
+   "data": "2026-11-28",
+   "simbolo": "Ml",
+   "nome": "Mike Love",
+   "titulo": "Morre Mike Love, a voz que segurou os Beach Boys na estrada por 65 anos",
+   "resumo": "Mike Love, cofundador dos Beach Boys, morreu no sábado (28), aos 85 anos, cercado pela família, segundo comunicado da assessora Katie Altman. Primo de Brian, Carl e Dennis Wilson, era a voz anasalada de clássicos acelerados como 'Surfin' USA', 'I Get Around' e 'California Girls', e coescreveu 'Kokomo', número 1 em 1988. Polêmico até o fim, ganhou na Justiça em 1994 o crédito de coautor em dezenas de músicas do grupo e foi o integrante que ficou mais tempo na banda. Brian Wilson morreu no ano passado, aos 82.",
+   "ouvir": "'California Girls' e 'Good Vibrations'",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/"
+    },
+    {
+     "nome": "NPR",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit"
+    },
+    {
+     "nome": "Igor Miranda",
+     "url": "https://igormiranda.com.br/2026/11/mike-love-beach-boys-morte/"
+    }
+   ],
+   "adicionado_em": "2026-11-30"
+  },
+  {
+   "id": "a-perfect-circle-puscifer-sp-sem-celular",
+   "categoria": "rock",
+   "data": "2026-11-28",
+   "simbolo": "Pc",
+   "nome": "A Perfect Circle",
+   "titulo": "A Perfect Circle e Puscifer proíbem celular em SP e fazem candidato a show do ano",
+   "resumo": "Maynard James Keenan juntou as duas bandas na mesma noite no Suhai Music Hall, em São Paulo, na sexta (27), com 'política de zero câmeras': quem filmasse seria retirado na hora, e quase ninguém arriscou. Segundo a resenha do site Igor Miranda, publicada no sábado, o Puscifer fez a parte mais teatral, com 'The Algorithm' como momento mais pesado, e o A Perfect Circle abriu com 'The Package' e fechou o set principal com 'Judith'. O crítico chamou a noite de 'candidata a show do ano' e deu o crédito musical a Billy Howerdel, que dita o peso enquanto Maynard cuida da aura. Ironia final: no fim, o baterista filmou a plateia com o celular.",
+   "ouvir": "'Judith' e 'The Package'",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Igor Miranda",
+     "url": "https://igormiranda.com.br/2026/11/a-perfect-circle-puscifer-show-sao-paulo-2026-resenha/"
+    }
+   ],
+   "adicionado_em": "2026-11-30"
+  },
+  {
+   "id": "espanha-feijoo-vence-pp-vox-184",
+   "categoria": "mundo",
+   "data": "2026-11-29",
+   "simbolo": "ES",
+   "nome": "Eleição na Espanha",
+   "titulo": "Espanha vira à direita: PP vence e, com o Vox, soma 184 das 350 cadeiras",
+   "resumo": "Com 99,8% das urnas apuradas, o PP de Alberto Núñez Feijóo ficou em primeiro com 132 cadeiras (cinco a menos que em 2023) e 32,5% dos votos, o PSOE de Pedro Sánchez fez 116 e o Vox, de Santiago Abascal, pulou de 33 para 52, segundo os dados do Ministério do Interior publicados pelo Madridactual (durante a apuração, alguns veículos chegaram a dar 134 ao PP). Somados, PP e Vox têm 184, acima da maioria de 176, numa eleição com 79,5% de participação, a segunda maior da democracia espanhola. Sánchez aceitou o resultado 'sem suspeitas e sem nenhuma teoria da conspiração' e disse que o PSOE vai liderar a oposição. Feijóo ainda não confirmou aliança com o Vox: segundo a ABC australiana, ele propõe um apoio sem ministérios, enquanto o Vox quer pastas proporcionais às cadeiras, e um governo de coalizão seria o primeiro com a extrema direita no poder desde a morte de Franco.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Madridactual",
+     "url": "https://www.madridactual.es/nacional/politica-nacional/elecciones-generales-29n-directo-participacion-escrutinio-resultados-20261129-8131110.html"
+    },
+    {
+     "nome": "ABC News (Austrália)",
+     "url": "https://www.abc.net.au/news/2026-11-30/spain-election-results-may-bring-far-right-party-into-coalition/107441758"
+    },
+    {
+     "nome": "Público",
+     "url": "https://www.publico.es/politica/elecciones-generales-29n-directo-3.html"
+    }
+   ],
+   "adicionado_em": "2026-11-30"
+  },
+  {
+   "id": "zelensky-cessar-fogo-linha-trump-progresso",
+   "categoria": "mundo",
+   "data": "2026-11-29",
+   "simbolo": "UA",
+   "nome": "Ucrânia",
+   "titulo": "Zelensky topa parar a guerra na linha atual, e Trump chama de 'progresso'",
+   "resumo": "Em entrevista à Al Jazeera no domingo (29), Volodymyr Zelensky propôs que a Ucrânia pare de lutar nas posições atuais do front e parta para a negociação com a Rússia: 'vamos parar aqui e ir para a diplomacia'. Kiev apresenta isso como uma grande concessão. Na volta da Flórida, Trump disse à RFE/RL que acha a ideia positiva, um 'progresso', mas desconversou sobre convidar Zelensky para a cúpula do G20 em Miami. No mesmo dia, o porta-voz do Kremlin, Dmitry Peskov, disse que os europeus apresentaram exigências e que os aliados de Kiev aceitam um formato a três; à agência estatal russa Sputnik, ele afirmou que Moscou espera nova rodada com EUA e Ucrânia antes do fim do ano, provavelmente em Abu Dhabi, ainda sem data.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "RFE/RL",
+     "url": "https://www.rferl.org/a/trump-russia-zelenskyy-ceasefire-putin-frontline/33908215.html"
+    },
+    {
+     "nome": "Sputnik (agência estatal russa)",
+     "url": "https://sputnikglobe.com/20261130/russia-expects-trilateral-russia-us-ukraine-talks-to-resume-before-year-end---kremlin-1125162780.html"
+    }
+   ],
+   "adicionado_em": "2026-11-30"
+  },
+  {
+   "id": "opep-adia-cotas-2027-iraque",
+   "categoria": "mundo",
+   "data": "2026-11-29",
+   "simbolo": "Op",
+   "nome": "OPEP+",
+   "titulo": "OPEP+ não fecha as cotas de 2027, e o Iraque ameaça sair do grupo",
+   "resumo": "A reunião online da OPEP+ no domingo (29) terminou sem cotas de produção para 2027, coisa fora do padrão: as metas atuais seguem valendo pelo menos no primeiro trimestre, e a decisão ficou para a reunião de 6 de junho de 2027, ou antes, se o mercado permitir. O nó é a primeira auditoria de capacidade dos países: o Iraque diz que a estimativa de 4,9 milhões de barris por dia subestima o que ele consegue bombear e ameaça deixar o grupo se a cota não subir, e o Cazaquistão também reclama da sua conta. Segundo o The Nation, que cita a Reuters, o vice-premiê russo Alexander Novak estima que uns 4 milhões de barris por dia do Golfo ainda não chegam ao mercado por causa da guerra com o Irã, enquanto a consultoria Rystad projeta sobra de oferta de 5 milhões de barris por dia em 2027.",
+   "angulo_quimico": "Cota de petróleo vira preço de nafta, a matéria-prima de base da petroquímica: com cotas no limbo e parte do Golfo fora do mercado, quem planeja produzir plástico e combustível segue no escuro até junho.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "The Nation (Tailândia)",
+     "url": "https://www.nationthailand.com/news/world/40074080"
+    },
+    {
+     "nome": "FXStreet (análise do ING)",
+     "url": "https://fxstreet.com/news/oil-opec-delays-2027-quota-decision-as-risk-premium-fades-ing-202611300709"
+    }
+   ],
+   "adicionado_em": "2026-11-30"
+  },
+  {
+   "id": "houthis-jeddah-paquistao-tropas",
+   "categoria": "mundo",
+   "data": "2026-11-29",
+   "simbolo": "MV",
+   "nome": "Mar Vermelho",
+   "titulo": "Guerra chega ao Mar Vermelho: Houthis ameaçam Jidá, e o Paquistão manda tropas",
+   "resumo": "A coalizão liderada pela Arábia Saudita disse no domingo (29) ter atacado alvos dos Houthis no Iêmen depois de interceptar um míssil balístico lançado contra Riad, e mandou civis deixarem o porto iemenita de Ras Isa. Os Houthis responderam prometendo atacar Jidá e 'todos os portos sauditas' do Mar Vermelho, que viraram justamente a rota alternativa ao Estreito de Ormuz, onde o transporte de energia despencou. Segundo a CNBC, o Paquistão anunciou que vai mandar tropas para reforçar a defesa saudita, a primeira ação conhecida do pacto de defesa com Arábia Saudita e Turquia assinado em agosto; o número de soldados não foi divulgado.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
+    }
+   ],
+   "adicionado_em": "2026-11-30"
+  },
+  {
+   "id": "gremio-inter-z4-ultima-rodada",
+   "categoria": "brasil",
+   "data": "2026-11-29",
+   "simbolo": "Z4",
+   "nome": "Brasileirão",
+   "titulo": "Grêmio e Inter chegam juntos ao Z-4 para a última rodada do Brasileirão",
+   "resumo": "A penúltima rodada deixou Porto Alegre roendo as unhas: o Grêmio perdeu de 3 a 1 para o Corinthians em Itaquera e, mesmo com a vitória do Inter por 1 a 0 sobre o Bragantino no Beira-Rio, os dois estão com 41 pontos, em 17º e 18º, segundo a tabela da CBF reproduzida pelo Espaço do Povo. O Botafogo, que perdeu do Bahia no sábado, é o 16º com 43 e só garante a vaga se vencer o Santos na Vila; Chapecoense e Remo já caíram. Na quarta (2), o Inter visita o Cruzeiro no Mineirão e o Grêmio recebe o Mirassol, conforme o DGABC. O Flamengo já é campeão, e Neymar fez dois gols na vitória do Santos por 3 a 2 sobre o Vitória, segundo o Alô Alô Bahia.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Espaço do Povo",
+     "url": "https://espacodopovo.com.br/brasileirao-2026-tabela-jogos-37-rodada/"
+    },
+    {
+     "nome": "DGABC",
+     "url": "https://www.dgabc.com.br/Noticia/4371441/como-fica-a-briga-contra-o-rebaixamento-na-ultima-rodada-do-brasileirao-2026-"
+    },
+    {
+     "nome": "Alô Alô Bahia",
+     "url": "https://aloalobahia.com/esportes/2026/11/29/brasileirao-serie-a-jogos-de-hoje-29-11-podem-definir-rebaixamento-e-novas-vagas-na-libertadores/"
+    }
+   ],
+   "adicionado_em": "2026-11-30"
+  },
+  {
+   "id": "pe-de-meia-universitario-marco-2027",
+   "categoria": "brasil",
+   "data": "2026-11-29",
+   "simbolo": "PM",
+   "nome": "Pé-de-Meia",
+   "titulo": "Pé-de-Meia Universitário começa em março de 2027, anuncia o MEC",
+   "resumo": "O ministro da Educação, Leonardo Barchini, anunciou numa live com Lula no sábado (28) que o Pé-de-Meia Universitário, a ajuda para o aluno não largar a faculdade por falta de dinheiro, começa em março de 2027, de início para estudantes de universidades públicas inscritos no CadÚnico; o valor ainda não foi divulgado. No domingo (29), na corrida do MEC na Esplanada, Lula reafirmou a promessa e disse que quer transformar o Brasil, no quarto mandato, 'num país exportador de conhecimento'. Ele também cobrou que o investimento suba dos atuais 16,7% para mais de 20% do PIB, lembrando que o país chegou a 21% em 2010, segundo a CNN Brasil.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/politica/lula-participa-de-corrida-do-mec-e-fala-em-investimento-acima-de-20-do-pib/"
+    },
+    {
+     "nome": "Diário Carioca",
+     "url": "https://www.diariocarioca.com/2026/11/29/politica/lula-projeta-crescimento-economico-quarto-mandato/"
+    }
+   ],
+   "adicionado_em": "2026-11-30"
+  },
+  {
+   "id": "gigante-tarapaca-franceses-detidos",
+   "categoria": "misterios",
+   "data": "2026-11-28",
+   "simbolo": "GT",
+   "nome": "Gigante do Atacama",
+   "titulo": "Chile prende 14 franceses que subiram no morro do Gigante do Atacama",
+   "resumo": "Catorze franceses que disputavam uma corrida no deserto do Atacama foram detidos no sábado (28), suspeitos de entrar sem autorização no Cerro Unita, onde fica o geoglifo do Gigante de Tarapacá, depois que um vídeo do patrocinador, a marca Shinzo Paris, mostrou o grupo no alto do morro. O ministro da Cultura do Chile chamou o caso de 'inaceitável'; a marca apagou o vídeo, pediu desculpas e diz que ninguém pisou no desenho.",
+   "teoria": "Com seus raios saindo da cabeça e tamanho só apreciável de longe, o Gigante é figurinha carimbada no circuito dos 'antigos astronautas': para essa turma, os geoglifos do Atacama seriam sinais para extraterrestres ou marcariam antigas rotas de voo, ideia que apareceu no episódio 'Destination Chile' da série Ancient Aliens.",
+   "fatos": "Para a arqueologia, a origem é bem terrena: a figura, de uns 119 metros segundo a Wikipédia (a Euronews fala em 86 de altura), foi feita por culturas andinas entre os anos 1000 e 1400 e é um dos mais de 5 mil geoglifos da região, provavelmente um xamã ou uma divindade. Uma hipótese astronômica diz que as pontas da cabeça se alinham com a Lua em certas épocas, o que ajudaria a prever a estação das chuvas. É monumento nacional, e as autoridades investigam se a visita causou dano.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://pt.euronews.com/2026/11/30/chile-detem-14-franceses-por-intrusao-ilegal-em-colina-sagrada-de-tarapaca"
+    },
+    {
+     "nome": "IFLScience",
+     "url": "https://www.iflscience.com/a-colossal-119-meter-giant-stretches-across-the-atacama-desert-the-largest-of-its-kind-76461"
+    },
+    {
+     "nome": "Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Atacama_Giant"
+    }
+   ],
+   "adicionado_em": "2026-11-30"
+  },
+  {
+   "id": "jfk-mafia-teoria-november-1963",
+   "categoria": "misterios",
+   "data": "2026-11-29",
+   "simbolo": "JF",
+   "nome": "Caso JFK",
+   "titulo": "A Máfia matou JFK? Filme reacende a teoria, e museu diz que há 'zero prova'",
+   "resumo": "A Fox News revisitou no domingo (29) a velha suspeita de que a máfia de Chicago esteve por trás do assassinato de John F. Kennedy, puxada pelo roteirista do filme 'November 1963', Nicholas Celozzi, e por papéis já desclassificados do FBI e da CIA sobre os mafiosos Sam Giancana e Johnny Roselli.",
+   "teoria": "Celozzi diz que o tio-avô, Pepe Giancana, contou a ele que o 'sindicato' do crime organizou o atentado e que Roselli foi um dos atiradores. O motivo seria a ofensiva de Robert Kennedy contra o crime organizado e a perda dos cassinos em Cuba depois da revolução de Fidel.",
+   "fatos": "Está documentado que a CIA usou Giancana e Roselli como intermediários em planos para matar Fidel Castro no começo dos anos 60, e os dois foram assassinados em 1975 e 1976, crimes que nunca foram esclarecidos. Mas Geoff Schumacher, do Mob Museum, diz que há 'zero evidência' de que Roselli participou do atentado, e lembra que ele estava em Las Vegas. A Comissão Warren concluiu que Oswald agiu sozinho; em 1979, um comitê da Câmara dos EUA disse que uma conspiração provavelmente contribuiu, mas que o crime organizado como organização não foi o responsável, embora mafiosos isolados possam ter participado.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Fox News",
+     "url": "https://foxnews.com/us/did-mafia-kill-jfk-assassination-theories-dredge-up-tales-oil-drums-basement-hits-mob-murders"
+    }
+   ],
+   "adicionado_em": "2026-11-30"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-11-29",
-   "titulo": "Shenzhou-23 volta à Terra com o primeiro astronauta do Paquistão",
-   "descricao": "A China prepara o retorno de três astronautas da Tiangong, incluindo o primeiro do Paquistão, segundo a SpaceNews.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "SpaceNews",
-    "url": "https://spacenews.com/china-prepares-for-weekend-shenzhou-23-return-launches-new-yaogan-series/"
-   }
-  },
-  {
-   "data": "2026-11-29",
-   "titulo": "NG-25: cargueiro Cygnus XL decola para a Estação Espacial",
-   "descricao": "Falcon 9 do SLC-40, em Cabo Canaveral, às 12h47 de Brasília (reserva na segunda, 30), levando cerca de 5 toneladas de carga e experimentos.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "NASA",
-    "url": "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/"
-   }
-  },
-  {
-   "data": "2026-11-29",
-   "titulo": "Eleição geral antecipada na Espanha",
-   "descricao": "Os espanhóis escolhem os 350 deputados; as pesquisas publicadas antes da proibição davam maioria a PP e Vox.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "MercoPress",
-    "url": "https://en.mercopress.com/2026/11/28/spain-wraps-up-its-campaign-sanchez-appeals-for-a-progressive-majority-feijoo-for-change"
-   }
-  },
   {
    "data": "2026-11-30",
    "titulo": "Prazo para a portaria do MME que regulamenta os testes de gasolina E35",
@@ -5846,6 +6220,26 @@
    }
   },
   {
+   "data": "2026-12-01",
+   "titulo": "Braço da ISS captura a Cygnus XL 'S.S. Jim Lovell'",
+   "descricao": "Jessica Watkins e Luke Delaney agarram o cargueiro da NG-25 com o Canadarm2 por volta das 4h35 de Brasília.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "NASA",
+    "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
+   }
+  },
+  {
+   "data": "2026-12-01",
+   "titulo": "Keynote de Matt Garman no AWS re:Invent",
+   "descricao": "O CEO da AWS apresenta em Las Vegas, às 8h30 do horário do Pacífico, as novidades de nuvem e agentes de IA da conferência, que vai de 30/11 a 4/12.",
+   "categoria": "tecnologia",
+   "fonte": {
+    "nome": "AWS Partner Network Blog",
+    "url": "https://aws.amazon.com/blogs/apn/know-before-you-go-an-aws-partners-guide-to-reinvent-2026/"
+   }
+  },
+  {
    "data": "2026-12-02",
    "titulo": "Leilão da capa original de 'Fragile', do Yes",
    "descricao": "A pintura de Roger Dean, recuperada depois de décadas sumida, vai a leilão na Heritage Auctions.",
@@ -5873,6 +6267,36 @@
    "fonte": {
     "nome": "Billboard Brasil",
     "url": "https://billboard.com.br/within-temptation-shows-no-brasil-junho-de-2027/"
+   }
+  },
+  {
+   "data": "2026-12-02",
+   "titulo": "Começa o Stage 3 do Major de CS2 em Singapura",
+   "descricao": "Com o FUT já garantido, a terceira fase vai até 6/12, toda em melhor de três, e define os oito times dos playoffs.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "The Loadout",
+    "url": "https://theloadout.com/pgl-major-singapore-2026"
+   }
+  },
+  {
+   "data": "2026-12-02",
+   "titulo": "Última rodada do Brasileirão 2026",
+   "descricao": "Grêmio, Inter e Botafogo jogam a permanência na Série A na quarta-feira.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "Espaço do Povo",
+    "url": "https://espacodopovo.com.br/brasileirao-2026-tabela-jogos-37-rodada/"
+   }
+  },
+  {
+   "data": "2026-12-02",
+   "titulo": "IBGE divulga o PIB do 3º trimestre",
+   "descricao": "Sai o número oficial depois de a prévia do Banco Central apontar queda no trimestre.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "IstoÉ",
+    "url": "https://istoe.com.br/previa-pib-cai-terceiro-trimestre-2026-banco-central"
    }
   },
   {
@@ -6405,6 +6829,39 @@
    ],
    "certa": 1,
    "id": "palmeiras-tetra-libertadores"
+  },
+  {
+   "pergunta": "Qual é o nome da Cygnus XL lançada na missão NG-25 em 29/11?",
+   "opcoes": [
+    "S.S. Jim Lovell",
+    "S.S. Neil Armstrong",
+    "S.S. John Glenn",
+    "S.S. Buzz Aldrin"
+   ],
+   "certa": 0,
+   "id": "cygnus-ng25-jim-lovell"
+  },
+  {
+   "pergunta": "Quanto Donald Knuth paga a quem encontra um erro inédito nos livros dele?",
+   "opcoes": [
+    "2,56 dólares, o 'dólar hexadecimal'",
+    "1 dólar redondo",
+    "3,14 dólares, um 'dólar pi'",
+    "10,24 dólares, um 'dólar binário'"
+   ],
+   "certa": 0,
+   "id": "knuth-moratoria-erratas-ia"
+  },
+  {
+   "pergunta": "Quantas cadeiras PP e Vox somam juntos no Congresso espanhol, com 99,8% apurado?",
+   "opcoes": [
+    "184",
+    "176",
+    "132",
+    "202"
+   ],
+   "certa": 0,
+   "id": "espanha-feijoo-vence-pp-vox-184"
   }
  ]
 }
