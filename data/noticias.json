@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-11-30",
+ "atualizado_em": "2026-12-01",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-11-29"
+  "fim": "2026-11-30"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "knuth-moratoria-erratas-ia",
-  "cygnus-ng25-jim-lovell",
-  "espanha-feijoo-vence-pp-vox-184",
-  "zelensky-cessar-fogo-linha-trump-progresso",
-  "mike-love-beach-boys-morre",
-  "riemann-prova-claude-lean"
+  "urano-aneis-luas-kbo",
+  "sanchez-renuncia-psoe-gestora",
+  "hcn-minerais-fonte-hidrotermal",
+  "alckmin-ministerio-seguranca-publica",
+  "seti-25-sinais-ponto-antissolar",
+  "knuth-moratoria-erratas-ia"
  ],
  "categorias": [
   {
@@ -6186,29 +6186,566 @@
     }
    ],
    "adicionado_em": "2026-11-30"
+  },
+  {
+   "id": "urano-aneis-luas-kbo",
+   "categoria": "espaco",
+   "data": "2026-11-30",
+   "simbolo": "Ur",
+   "nome": "Urano",
+   "corpo": "Urano",
+   "titulo": "Webb vê 'cara de Cinturão de Kuiper' nos anéis e nas luas pequenas de Urano",
+   "resumo": "Uma equipe liderada por Matthew Belyakov, do Caltech, apontou o espectrógrafo NIRSpec do James Webb para os anéis de Urano e para quatro luas pequenas internas (Puck, Perdita, Portia e Juliet). O resultado: espectros muito parecidos com os de objetos do Cinturão de Kuiper ricos em água, com uma banda funda de gelo de água em 3,0 µm (mais forte nas luas que nos anéis) e sinal de CO₂ preso no gelo em 4,27 µm. No Astrophysical Journal Letters, os autores propõem duas origens: anéis e luinhas seriam restos de um objeto do Cinturão de Kuiper de algumas centenas de km despedaçado pela maré de Urano, ou teriam nascido de um disco desse tipo de material criado pela pancada que, segundo uma hipótese de 2018, deitou o planeta (o eixo é inclinado 82°).",
+   "angulo_quimico": "A química está nos detalhes do espectro: um 'pico de Fresnel' indica grãos de gelo de água pura, e os anéis (uns 77 K) não têm a feição de 2,0 µm nem boa parte da de 4,5 µm que aparecem nas luas (uns 90 K), o que pode significar menos gelo ou grãos menores.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-11-uranus-small-moons-early-collision.html"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "arbosat-madeira-orbita",
+   "categoria": "espaco",
+   "data": "2026-11-30",
+   "simbolo": "Ab",
+   "nome": "ArboSat",
+   "titulo": "Madeira comprimida vai passar seis meses do lado de fora da ISS",
+   "resumo": "A Cygnus XL que decolou no domingo (29/11) levou o ArboSat, experimento da ETH Zurique que testa se madeira densificada pode substituir alumínio em peças estruturais de satélites. Uma placa do tamanho de um prato de sobremesa, com quatro amostras feitas pela Swiss Wood Solutions (spin-off da ETH), vai ficar montada do lado de fora da Estação Espacial por seis meses, encarando vácuo, radiação, variações extremas de temperatura e oxigênio atômico. Na volta, prevista para o verão europeu de 2027, Empa e Anaxam medem perda de massa, danos na superfície, liberação de gases e mudanças de rigidez e resistência. Segundo o fabricante, a madeira tem cerca de metade da densidade do alumínio com a mesma rigidez por quilo, e uma peça com a mesma resistência à flexão pesaria de 30% a 40% menos.",
+   "angulo_quimico": "O motivo é químico: satélites são cerca de um terço alumínio e, ao queimar na reentrada, liberam óxido de alumínio, que está sendo estudado por possíveis efeitos na camada de ozônio. A madeira foi tratada para não liberar gases no vácuo, e o resumo do projeto descreve um tratamento termo-hidromecânico, sem aditivos químicos.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (ETH Zurique)",
+     "url": "https://phys.org/news/2026-11-months-orbit-wood-aluminum-satellites.html"
+    },
+    {
+     "nome": "Small Satellites Europe 2026",
+     "url": "https://2026.smallsateurope.com/paper/arbosat-enhanced-wood-for-sustainable-space/"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "isar-spectrum-super-heavy",
+   "categoria": "espaco",
+   "data": "2026-11-30",
+   "simbolo": "Is",
+   "nome": "Isar Aerospace",
+   "titulo": "Alemã Isar Aerospace quer foguete reutilizável de 101 m para 50 toneladas",
+   "resumo": "A Isar Aerospace anunciou nesta segunda (30/11), em Munique, o Spectrum Super Heavy: um foguete de 101 m de altura e 7 m de diâmetro, com primeiro estágio reutilizável e capacidade de 50 toneladas para órbita baixa nessa configuração. A meta é fazer o primeiro voo de teste em até cinco anos. O anúncio veio na inauguração da nova sede e fábrica perto de Munique, com 40 mil m² e capacidade para produzir até 40 foguetes Spectrum por ano. O Spectrum atual leva até 1,2 tonelada e chegou à órbita pela primeira vez em setembro, segundo a SpaceNews.",
+   "angulo_quimico": "A receita: tanques de aço, oxigênio e metano líquidos e motores de combustão em estágios de fluxo total (full-flow staged combustion), o mesmo tipo de ciclo do Raptor da SpaceX, em que os dois propelentes passam inteiros pelas turbinas antes da câmara.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Isar Aerospace",
+     "url": "https://isaraerospace.com/press/isar-aerospace-inaugurates-series-production-and-unveils-reusable-super-heavy-launcher"
+    },
+    {
+     "nome": "SpaceNews",
+     "url": "https://spacenews.com/isar-aerospace-announces-plans-for-reusable-heavy-lift-launch-vehicle/"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "clariant-compra-ashland",
+   "categoria": "quimica",
+   "data": "2026-11-30",
+   "simbolo": "Cl",
+   "nome": "Clariant x Ashland",
+   "titulo": "Clariant vai comprar a americana Ashland por US$ 4,7 bilhões",
+   "resumo": "A suíça Clariant fechou acordo para comprar a Ashland por US$ 74 por ação, tudo em dinheiro, num negócio de cerca de US$ 4,7 bi em valor da empresa, anunciado nesta segunda (30/11). O preço tem prêmio de uns 29% sobre a cotação de 8 de junho (US$ 57,46), último pregão antes de surgirem notícias de que um acionista tinha investido na Ashland e pedia a venda. O conselho da Ashland aprovou por unanimidade; faltam as assembleias de acionistas das duas empresas e o aval dos reguladores, e a conclusão é esperada para o fim de 2027. Segundo a CHEManager, a Clariant também vai vender sua divisão de adsorventes para a Minerals Technologies, e a empresa combinada teria vendas de cerca de CHF 4,9 bi.",
+   "angulo_quimico": "É uma aposta em química de especialidades menos cíclica: a Ashland atua em farmacêutica, cuidados pessoais e revestimentos, e a CHEManager destaca a experiência dela em derivados de celulose e biopolímeros, que reforçaria as plataformas de química sustentável da Clariant.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Ashland (comunicado na SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001674862/000119312526481015/d181196dex991.htm"
+    },
+    {
+     "nome": "CHEManager",
+     "url": "https://chemanager-online.com/en/news/clariant-to-acquire-ashland-for-4-7-billion"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "hcn-minerais-fonte-hidrotermal",
+   "categoria": "quimica",
+   "data": "2026-11-30",
+   "simbolo": "CN",
+   "nome": "HCN pré-biótico",
+   "titulo": "Cobre de chaminé do fundo do mar transforma glicina em cianeto",
+   "resumo": "Um grupo do Instituto de Ciência de Tóquio, liderado por Ryuhei Nakamura, moeu minerais de uma chaminé hidrotermal do campo Iheya North, na Fossa de Okinawa, e deixou reagindo com glicina em água alcalina sem oxigênio. Saiu cianeto livre: cerca de 451 nanomolar em 24 horas a 25 °C, e uns 1,57 micromolar (3,4 vezes mais) a 10 °C. Com glicina marcada com carbono-13, a espectrometria de massas mostrou que o carbono do cianeto veio do aminoácido, não do mineral. O trabalho saiu na Communications Chemistry.",
+   "angulo_quimico": "Mecanismo proposto: a glicina ajuda a arrancar cobre dos sulfetos metálicos e o Cu(II) age como oxidante, convertendo glicina em HCN (compostos sintéticos de cobre também deram cianeto). O HCN é ponto de partida para aminoácidos e nucleobases, e uma fonte local nas fontes hidrotermais contornaria a atmosfera primitiva rica em CO₂ e o ferro dissolvido que prende cianeto como ferrocianeto. Os autores citam até Encélado, que tem um sistema hidrotermal alcalino.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org (Instituto de Ciência de Tóquio)",
+     "url": "https://phys.org/news/2026-11-hydrothermal-vent-minerals-source-cyanide.html"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "membrana-cof-inverte-seletividade",
+   "categoria": "quimica",
+   "data": "2026-11-30",
+   "simbolo": "Li",
+   "nome": "Membranas COF",
+   "titulo": "Canal positivo que deixa passar cátion: íons confinados viram a regra do avesso",
+   "resumo": "Pela teoria clássica (modelo Donnan-Manning), canal com carga positiva conduz ânions e canal negativo conduz cátions. Uma equipe da Universidade de Ciência e Tecnologia da China (USTC), com Fangmeng Sheng como primeiro autor, mostrou na Science que em canais subnanométricos isso pode se inverter: em membranas catiônicas de COF (redes orgânicas covalentes), os contraíons confinados dentro do canal invertem a polaridade efetiva da carga, e o canal positivo passa a favorecer cátions. A equipe comparou duas membranas de química de poro parecida, uma com poros abaixo de 2 nm e outra abaixo de 1 nm. Em misturas de sais, o efeito cria uma segunda região de confinamento que reduz a competição entre íons, e a separação ficou melhor do que com um sal só.",
+   "angulo_quimico": "Para eng. química: o alvo declarado é tratamento de água muito salina e extração de lítio de salmouras complexas. A reportagem não traz números de seletividade nem de fluxo; o paper é o DOI 10.1126/science.aef1323.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (USTC)",
+     "url": "https://phys.org/news/2026-11-confined-ions-flip-effective-subnanometer.html"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "solvente-zwitterionico-dmso",
+   "categoria": "quimica",
+   "data": "2026-11-30",
+   "simbolo": "Zw",
+   "nome": "Líquido zwitteriônico",
+   "titulo": "Solvente 'zwitteriônico' japonês quer ocupar o lugar do DMSO",
+   "resumo": "O grupo de Kosuke Kuroda, da Universidade de Kanazawa, publicou na Science Advances um solvente da família dos líquidos zwitteriônicos (moléculas com carga positiva e negativa ao mesmo tempo), o OE₂imC₃C. Eles descobriram que a toxicidade desses solventes para células vem principalmente da pressão osmótica em alta concentração, não de dano à membrana, e usaram isso para desenhar uma molécula maior e menos tóxica. Em camundongos, a DL₅₀ oral passou de 8.000 mg/kg, e uma solução aquosa a 80% dissolveu sozinha o paclitaxel, um fármaco quase insolúvel que hoje vai numa mistura de três componentes com DMSO, mantendo o efeito. Os autores estimam que a abordagem pode resgatar de 1.000 a 5.000 candidatos a fármaco abandonados só por insolubilidade.",
+   "angulo_quimico": "Faz sentido físico-químico: pressão osmótica depende do número de partículas dissolvidas, e a estrutura ajustável deixa adaptar o solvente a cada molécula. Outro ponto a favor: o DMSO ativa o marcador neural c-fos no cérebro e pode bagunçar experimentos de neurociência, e o OE₂imC₃C não ativou.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (Universidade de Kanazawa)",
+     "url": "https://phys.org/news/2026-11-dmso-synthetic-solvents-thousands-previously.html"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "major-cs2-singapura-mibr-eliminado-nemiga",
+   "categoria": "games",
+   "data": "2026-11-30",
+   "simbolo": "Cs",
+   "nome": "Major CS2",
+   "titulo": "Major de CS2: Nemiga vira no Ancient e encerra a campanha do MIBR",
+   "resumo": "A segunda (30) do Stage 2 em Singapura mandou NiP, Astralis e 1win (que joga como THE ONE por causa das leis de apostas de Singapura) para o Stage 3 com 3-1; a NiP tomou 13-2 no Inferno e mesmo assim virou a NAVI por 2 a 1, enquanto Liquid, PARIVISION e Eternal Fire caíram. O MIBR, que tinha despachado a Liquid, jogou a melhor de três decisiva contra a Nemiga na madrugada desta terça (1º/12, horário de Brasília) e perdeu por 2 a 0, na Anubis e no Ancient, onde abriu 7-0 e viu a Nemiga virar e fechar na prorrogação. Com MIBR e Imperial fora, a torcida brasileira fica com FURIA e Legacy, convidadas direto para o Stage 3; as duas últimas vagas ficaram para esta terça (1º/12), em 100 Thieves x FlyQuest e MongolZ x NAVI.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "HLTV",
+     "url": "https://www.hltv.org/news/46120/nemiga-come-back-from-0-7-to-secure-stage-3-spot-over-mibr"
+    },
+    {
+     "nome": "Strafe",
+     "url": "https://www.strafe.com/news/read/pgl-singapore-major-2026-stage-2-day-3-liquid-eliminated-as-nip-stun-navi/"
+    },
+    {
+     "nome": "SkinsMonkey",
+     "url": "https://skinsmonkey.com/blog/singapore-major-stage-2/"
+    },
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/PGL_Major_Singapore_2026"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "gta-vi-patch-1-003-116-correcoes",
+   "categoria": "games",
+   "data": "2026-11-30",
+   "simbolo": "Gt",
+   "nome": "Patch do GTA VI",
+   "titulo": "GTA VI ganha o patch 1.003, que destrava missões e conserta o Xbox",
+   "resumo": "A Rockstar começou a liberar na segunda (30) a atualização 1.003 do GTA VI: 1,178 GB no PS5 e 2,34 GB no Xbox Series. Pelas notas reproduzidas pela GameRant, o foco é uma pilha de bugs que travavam o progresso em todos os capítulos (inclusive um no capítulo 3 que impedia trocar de personagem depois de 'Missing Tourists'), além de crashes, telas pretas, áudio sumindo ou fora de sincronia e o clima que empacava ou mudava rápido demais. No Xbox, sai o bug da taxa de quadros errada ao retomar o jogo; o site Gaming Route contou 116 correções e uma melhoria na lista.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/new-gta-6-update-patch-notes-november-30-2026"
+    },
+    {
+     "nome": "Gaming Route",
+     "url": "https://gamingroute.com/gaming-news-today-november-30-2026"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "phantom-blade-zero-um-mes-830-mil",
+   "categoria": "games",
+   "data": "2026-11-30",
+   "simbolo": "Pb",
+   "nome": "Phantom Blade Zero",
+   "titulo": "Phantom Blade Zero faz um mês com pico de 830 mil na Steam e promete mais",
+   "resumo": "Um mês depois do lançamento (29/10, no PS5 e no PC), a chinesa S-GAME abriu os números do seu jogo de ação: mais de 4 milhões de cópias em 72 horas, pico de 830 mil jogadores simultâneos na Steam e avaliações positivas que subiram de 79% para 95%. Quase metade dos jogadores já zerou uma campanha de mais de 30 horas, e o CEO Soulframe Liang avisou que 'novo conteúdo de gameplay já está em desenvolvimento', ainda sem data nem formato. O jogo concorre a Jogo do Ano no Game Awards e está entre os 30 da primeira fase do Players' Voice, o prêmio 100% votado pelo público, ao lado de GTA VI.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Gematsu",
+     "url": "https://www.gematsu.com/2026/11/phantom-blade-zero-new-gameplay-content-in-development"
+    },
+    {
+     "nome": "Insider Gaming",
+     "url": "https://insider-gaming.com/gta-6-game-awards-players-voice/"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "amazon-vende-trainium-fora-aws",
+   "categoria": "tecnologia",
+   "data": "2026-11-30",
+   "simbolo": "Tr",
+   "nome": "Trainium",
+   "titulo": "Amazon vai vender chips Trainium fora da AWS e encarar a Nvidia de frente",
+   "resumo": "Segundo a Bloomberg, citada pela TrendForce, a Amazon se prepara para vender sistemas prontos com seus chips de IA Trainium a clientes de fora, com as primeiras entregas no fim de 2027; até hoje, só dava para alugá-los dentro da AWS. A empresa já testa o Trainium em data centers que não são dela, fechou com Pinterest, Uber e Nasdaq e pode depois vender também a CPU Graviton. Andy Jassy já disse que o negócio de chips, contando o que vai para a própria AWS, deve virar algo de US$ 50 bilhões por ano, e o desafio apontado pelo chefe de chips Peter DeSantis é garantir capacidade suficiente na TSMC. A notícia saiu no dia em que começou o re:Invent, em Las Vegas, e em que a Nvidia abriu o seu GTC DC.",
+   "angulo_quimico": "Quase todos os chips de IA da Amazon saem do processo de 3 nm da TSMC, que depende de litografia com ultravioleta extremo (luz de 13,5 nm) e de filmes depositados praticamente camada atômica por camada atômica; é por isso que a capacidade de fábrica vira gargalo.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "TrendForce",
+     "url": "https://www.trendforce.com/news/2026/11/30/news-amazon-reportedly-pushes-direct-ai-chip-sales-to-rival-nvidia-tsmc-3nm-capacity-could-pose-a-challenge/"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "japao-ciberataques-passa-eua",
+   "categoria": "tecnologia",
+   "data": "2026-11-30",
+   "simbolo": "Jp",
+   "nome": "Japão sob ataque",
+   "titulo": "Japão passa os EUA em ciberataques por habitante, e a suspeita recai na IA",
+   "resumo": "Uma análise do Financial Times, repercutida pelo heise, mostra que o Japão, que até setembro tinha metade dos ciberataques por habitante dos EUA, chegou a novembro com quase 50% a mais. O instituto MM Research contou 193 incidentes em outubro, alta de 138% sobre setembro, e autoridades falam em 'estado de emergência no ciberespaço'; entre as vítimas recentes estão Mitsui Fudosan, Peach Aviation e Rakuten Securities, e a manchete do FT fala em mais de 600 milhões de registros pessoais possivelmente expostos neste ano. A ligação com criminosos usando IA é plausível, mas não está provada; o FT também culpa a TI terceirizada, empresas que adiam patches para não incomodar clientes e a falta de executivos responsáveis por segurança.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "heise online",
+     "url": "https://www.heise.de/en/news/AI-likely-behind-wave-of-successful-cyberattacks-hitting-Japan-11542967.html"
+    },
+    {
+     "nome": "Techmeme (manchete do FT)",
+     "url": "https://www.techmeme.com/261130/p4"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "riverlane-140-milhoes-correcao-erros-quanticos",
+   "categoria": "tecnologia",
+   "data": "2026-11-30",
+   "simbolo": "Qe",
+   "nome": "Riverlane",
+   "titulo": "Riverlane capta US$ 140 mi com Nvidia e AMD para corrigir erros de qubits",
+   "resumo": "A britânica Riverlane, nascida na Universidade de Cambridge em 2016, anunciou na segunda (30) uma rodada de US$ 140 milhões liderada pela Planet First Partners, com Nvidia, AMD Ventures e Rigetti entrando como sócias, e passou a valer mais de US$ 1,2 bilhão. Ela faz a camada de correção de erros em tempo real que fica entre os qubits e o software, com o hardware Deltaflow e o kit aberto Deltakit, e diz decodificar cada rodada em menos de 1 microssegundo. A promessa, segundo a própria empresa, é tirar até 10 mil vezes mais operações sem erro dos mesmos qubits e encurtar em 3 a 5 anos o caminho até as máquinas tolerantes a falhas, que os principais roteiros miram para 2028 ou 2029.",
+   "angulo_quimico": "A Riverlane trabalha com quase todo tipo de qubit, inclusive íons aprisionados e átomos neutros, em que o qubit é literalmente um átomo (de elementos como itérbio, cálcio ou rubídio) preso por campos elétricos ou por lasers.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "The Quantum Insider",
+     "url": "https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/"
+    },
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/riverlane-series-d-140m"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "qotsa-curitiba-pedreira-2027",
+   "categoria": "rock",
+   "data": "2026-11-30",
+   "simbolo": "Qs",
+   "nome": "Queens of the Stone Age",
+   "titulo": "Queens of the Stone Age marca show solo na Pedreira, em Curitiba, em março",
+   "resumo": "Além do Lollapalooza em São Paulo, em 20 de março de 2027, o Queens of the Stone Age fará um show só seu no dia seguinte, domingo (21/3), na Pedreira Paulo Leminski, em Curitiba, com abertura da Ema Stoned; é a primeira volta da banda à cidade desde 2018. A pré-venda da Live Nation é nesta quarta (2/12) e a venda geral começa na sexta (4/12), às 10h, pela Ticketmaster, com preços de R$ 245 (meia na pista) a R$ 920 (camarote inteira). A turnê divulga 'Perfecth', nono disco de Josh Homme e cia., lançado em 30 de outubro pela Matador, e o repertório deve misturar clássicos como 'No One Knows' e 'Go With the Flow'.",
+   "ouvir": "'Perfecth' (2026), começando por 'Insignificant Other'; e 'No One Knows'",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Tenho Mais Discos Que Amigos!",
+     "url": "https://www.tenhomaisdiscosqueamigos.com/2026/11/30/queens-of-the-stone-age-show-solo-brasil-2027/"
+    },
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/queens-of-the-stone-age-announces-perfecth-album-shares-insignificant-other-single"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "smashing-pumpkins-mellon-collie-europa-2027",
+   "categoria": "rock",
+   "data": "2026-11-30",
+   "simbolo": "Sm",
+   "nome": "Smashing Pumpkins",
+   "titulo": "Smashing Pumpkins levam o show de 'Mellon Collie' para a Europa em 2027",
+   "resumo": "Depois de esgotar 27 arenas na América do Norte, a 'The Rats In A Cage Tour' ganhou uma perna europeia de 17 shows entre 26 de maio e 25 de junho de 2027, do Reino Unido (com a O2, em Londres) à Itália, passando pelo festival Nova Rock, na Áustria. São três horas em dois atos: o primeiro dedicado a 'Mellon Collie and the Infinite Sadness', que fez 30 anos, e o segundo com músicas de 'Gish' a 'Aghori Mhori Mei', variando a cada noite. Billy Corgan diz que a ideia de um show temático de 'Mellon Collie' é discutida há mais de uma década; os ingressos abrem na sexta (4/12), e por enquanto não há datas na América do Sul.",
+   "ouvir": "'Bullet with Butterfly Wings', de onde vem o 'rat in a cage' do nome da turnê, e 'Tonight, Tonight'",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/the-smashing-pumpkins-announce-european-leg-of-the-rats-in-a-cage-tour-for-may-june-2027"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "napalm-death-barney-ia-novo-disco",
+   "categoria": "rock",
+   "data": "2026-11-30",
+   "simbolo": "Nd",
+   "nome": "Napalm Death",
+   "titulo": "Barney, do Napalm Death, detona a IA, e a banda já faz demos do 17º disco",
+   "resumo": "Em entrevista à The Doomed Youth Media antes do show de sábado (28) em Sófia, o primeiro da banda na Bulgária em 15 anos, Mark 'Barney' Greenway disse que, pelo que conhece até agora, a inteligência artificial 'não soa bem': 'Não gosto do que ela está fazendo, sugerindo, propondo'. Para ele, o Napalm Death tenta 'libertar os seres humanos, não deixá-los de lado', e substituir gente em funções do dia a dia virou possibilidade real. Na parte boa, a banda já está fazendo demos do 17º álbum, o primeiro desde 'Throes of Joy in the Jaws of Defeatism' (2020), com previsão provisória para o fim de 2027.",
+   "ouvir": "'Throes of Joy in the Jaws of Defeatism' (2020) e 'Savage Imperial Death March', a parceria com os Melvins lançada em abril",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/napalm-death-frontman-mark-barney-greenway-slams-artificial-intelligence-and-shares-advice-for-young-hardcore-and-grindcore-bands"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "sanchez-renuncia-psoe-gestora",
+   "categoria": "mundo",
+   "data": "2026-11-30",
+   "simbolo": "PS",
+   "nome": "PSOE",
+   "titulo": "Sánchez larga o comando do PSOE e nem vai assumir a cadeira de deputado",
+   "resumo": "Um dia depois da derrota, Pedro Sánchez renunciou na segunda (30) ao cargo de secretário-geral do PSOE e à presidência da Internacional Socialista, numa fala sem perguntas na sede de Ferraz: 'Desde hoje sou um a mais, um militante a mais'. Ele também abriu mão da cadeira de deputado por Madri e fica só como premiê interino até a posse do sucessor; uma gestora vai tocar o partido, com composição a ser aprovada no fim de semana, segundo o El Debate. Agora começam as conversas entre PP e Vox: segundo a UPI, o Vox quer coalizão completa e o PP prefere um apoio sem o Vox no governo.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "El Debate",
+     "url": "https://www.eldebate.com/espana/20261130/pedro-sanchez-dimite-como-lider-psoe-perder-elecciones-convoca-gestora_486734.html"
+    },
+    {
+     "nome": "La Prensa (Nicarágua)",
+     "url": "https://www.laprensani.com/2026/11/30/ultima-hora/3818476-pedro-sanchez-dimite-psoe-espana"
+    },
+    {
+     "nome": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/11/30/Spain-election-right-wing-parties-coalition-talks/5601796035478/"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "kiev-garantias-kushner-kremlin-rodada",
+   "categoria": "mundo",
+   "data": "2026-11-30",
+   "simbolo": "UA",
+   "nome": "Ucrânia",
+   "titulo": "Kushner diz que EUA e Ucrânia estão mais perto de um plano para o pós-guerra",
+   "resumo": "As equipes dos EUA e da Ucrânia discutiram na segunda (30), em Kiev, as garantias de segurança para depois da guerra, e o enviado de Trump Jared Kushner falou numa troca de ideias 'intensa e séria' que deixa os dois lados 'mais perto de uma visão comum', mas com muito trabalho pela frente. Zelensky, que no mesmo dia recebeu o comandante supremo da OTAN na Europa, Alexus Grynkewich, disse que agora há opções concretas de garantias, combinadas entre americanos e europeus, e que as equipes vão revisar os pontos pendentes nas próximas semanas para preparar um encontro entre os presidentes. Do lado russo, o porta-voz Dmitri Peskov disse esperar uma nova rodada a três (EUA, Ucrânia e Rússia) antes do fim do ano, mas sem data nem local fechados; Abu Dhabi, onde foi a última, em 10 e 11 de novembro, segue como opção.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/01/trump-envoy-jared-kushner-says-the-u-s-and-ukraine-are-moving-closer-to-a-shared-vision-for-postwar-security"
+    },
+    {
+     "nome": "h.ua",
+     "url": "https://en.h.ua/2026/12/01/us-ukraine-security-talks-kyiv-kushner-post-war-guarantees"
+    },
+    {
+     "nome": "h.ua (Kremlin)",
+     "url": "https://en.h.ua/2026/11/30/kremlin-expects-new-ukraine-us-russia-talks"
+    },
+    {
+     "nome": "Ukrainska Pravda",
+     "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065281/"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "duterte-julgamento-tpi-inocente",
+   "categoria": "mundo",
+   "data": "2026-11-30",
+   "simbolo": "PH",
+   "nome": "Caso Duterte",
+   "titulo": "Duterte, 81 anos, se declara inocente no 1º dia do julgamento em Haia",
+   "resumo": "Começou na segunda (30), no Tribunal Penal Internacional, o julgamento do ex-presidente filipino Rodrigo Duterte, acusado de três crimes contra a humanidade ligados à 'guerra às drogas' de 2011 a 2019, primeiro como prefeito de Davao e depois como presidente. Presente no tribunal, ele respondeu 'eu me declaro inocente' a todas as acusações, segundo a GMA. A promotoria o aponta como coautor de 56 episódios de mortes de supostos criminosos e diz que vai mostrar um 'plano comum' que saiu de Davao e chegou ao palácio presidencial. O TPI quer ouvir as cinco primeiras testemunhas antes do recesso de 18 de dezembro, e o processo pode levar anos.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "GMA News",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1011161/live-updates-rodrigo-duterte-trial-at-icc-day-1-nov-30-2026/story/"
+    },
+    {
+     "nome": "Tribunal Penal Internacional",
+     "url": "https://www.icc-cpi.int/news/duterte-trial-opens-international-criminal-court"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "alckmin-ministerio-seguranca-publica",
+   "categoria": "brasil",
+   "data": "2026-11-30",
+   "simbolo": "SE",
+   "nome": "Segurança Pública",
+   "titulo": "Alckmin vai comandar o novo Ministério da Segurança Pública de Lula",
+   "resumo": "Lula formalizou na segunda (30), numa audiência no Planalto, o convite para o vice Geraldo Alckmin chefiar o Ministério da Segurança Pública, que vai ser separado da Justiça. A pasta só nasce depois da promulgação da PEC da Segurança, já aprovada pelo Congresso e esperada 'nos próximos dias', diz a nota da Presidência citada pelo Terra, e a ideia é reforçar a ação coordenada contra o crime organizado. Segundo o Terra, a área vai ter R$ 2,3 bilhões a mais a partir de 2027, valor que especialistas ouvidos pelo site acham pouco.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Terra",
+     "url": "https://www.terra.com.br/noticias/brasil/politica/lula-confirma-alckmin-para-ministro-da-seguranca-publica,4976eda96eb8f9fb0a9ee4a815e7c8762c08axnk.html"
+    },
+    {
+     "nome": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/11/30/lula-anuncia-a-su-vicepresidente-como-titular-del-nuevo-ministerio-de-seguridad/"
+    },
+    {
+     "nome": "Botujuru Online (g1)",
+     "url": "https://www.botujuruonline.com.br/post-unico/pol%C3%ADtica-lula-anuncia-geraldo-alckmin-como-ministro-da-seguran%C3%A7a-p%C3%BAblica"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "ibovespa-novembro-caged-outubro",
+   "categoria": "brasil",
+   "data": "2026-11-30",
+   "simbolo": "B3",
+   "nome": "Mercado",
+   "titulo": "Bolsa tem o melhor mês desde janeiro, mas outubro gera só 3,3 mil empregos",
+   "resumo": "O Ibovespa subiu 1,01% na segunda (30), fechou aos 178.348 pontos e terminou novembro com alta de 6,21%, o melhor mês desde janeiro, ainda embalado pela escolha de Luiz Carlos Trabuco para a Fazenda, segundo A Crítica. O dólar, por outro lado, subiu cerca de 1% no dia, para R$ 5,57, e fechou o mês com alta de quase 2,3%, num movimento que analistas atribuíram ao exterior. No mesmo dia, o Caged mostrou que o país criou só 3.271 vagas com carteira em outubro, o pior outubro da série atual, iniciada em 2020, e o ministro Luiz Marinho culpou os juros altos. No Boletim Focus, o mercado subiu a projeção de inflação de 2026 para 5,17% e segue esperando Selic de 13,75% no fim do ano.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "A Crítica de Campo Grande",
+     "url": "https://acritica.net/noticias/ibovespa-sobe-621-em-novembro-e-registra-melhor-desempenho-mensal-desde-janeiro/"
+    },
+    {
+     "nome": "O Reporter",
+     "url": "https://oreporter.com/economia/fechamento-dolar-ibovespa-30-novembro-2026"
+    },
+    {
+     "nome": "Space Money",
+     "url": "https://www.spacemoney.com.br/economia/indicadores-economicos/caged-vagas-formais-outubro-2026"
+    },
+    {
+     "nome": "IstoÉ Dinheiro",
+     "url": "https://istoedinheiro.com.br/boletim-focus-30-11-2026-inflacao-selic-pib-dolar"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "bortoleto-catar-ponto-audi",
+   "categoria": "brasil",
+   "data": "2026-11-29",
+   "simbolo": "F1",
+   "nome": "Fórmula 1",
+   "titulo": "Bortoleto pontua no Catar e passa Hülkenberg; Antonelli vence com folga",
+   "resumo": "No GP do Catar, no domingo (29), Gabriel Bortoleto terminou em 10º, venceu o duelo com Oliver Bearman e somou o ponto que o levou a 15 no campeonato, um a mais que o companheiro de Audi, Nico Hülkenberg. Foi a quinta corrida dele na zona de pontos em 2026, igualando o total de 2025, e a Audi (29 pontos) chega à última etapa, em Abu Dhabi, dois atrás da Haas na briga pelo 7º lugar entre as equipes. Kimi Antonelli, já campeão, venceu com 31,5 segundos de vantagem sobre George Russell, numa dobradinha da Mercedes; Oscar Piastri completou o pódio, e Max Verstappen, em 4º, garantiu o vice. O outro brasileiro, Rafael Câmara, da Haas, foi 16º.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Terra",
+     "url": "https://www.terra.com.br/esportes/automobilismo/formula1/f1-bortoleto-vence-duelo-com-bearman-e-pontua-no-gp-do-catar,6c2749733b5248bb90f6b4d719a57c1f0vj9ilr5.html"
+    },
+    {
+     "nome": "Terra (resultado)",
+     "url": "https://www.terra.com.br/esportes/automobilismo/formula1/f1-antonelli-vence-o-grande-premio-do-catar-2026-bortoleto-e-decimo-e-camara-16,b162ae7dce02e7456079426aacdd7ea6lc0p755d.html"
+    },
+    {
+     "nome": "Lance!",
+     "url": "https://www.lance.com.br/formula-1/com-pontos-de-bortoleto-na-f1-antonelli-vence-gp-do-catar-com-vantagem-de-30-segundos.html"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "congresso-dia-triangulos-arquivos-sovieticos",
+   "categoria": "misterios",
+   "data": "2026-11-30",
+   "simbolo": "OV",
+   "nome": "Arquivos OVNI",
+   "titulo": "Congresso dá prazo até 4/12 para o Pentágono soltar 6 arquivos de OVNI",
+   "resumo": "Cinco deputados americanos (os republicanos Eric Burlison, Anna Paulina Luna, Tim Burchett e Eli Crane e o democrata Suhas Subramanyam) cobraram da DIA, a inteligência militar do Pentágono, seis arquivos de OVNI até 4 de dezembro; no ano passado a agência negou o mesmo pedido, dizendo que não entrega 'inteligência inacabada' ao Congresso.",
+   "teoria": "Para quem acompanha o assunto, esses papéis podem mostrar o que o governo sabe sobre os 'triângulos negros', um dos formatos mais citados em relatos de OVNI, e o que os soviéticos sabiam dos programas americanos. Os deputados também querem saber como a DIA escolhe o que libera no programa PURSUE, cujos oito lotes, segundo a reportagem, trouxeram pouca coisa relevante.",
+   "fatos": "Dois arquivos são relatórios de inteligência sobre um vídeo de 2023 que mostraria 'triângulos negros de 100 pés' (uns 30 metros) passando sobre montanhas e se escondendo nas nuvens; o Pentágono disse que não achou a gravação, e a própria carta admite que 'o vídeo pode nem existir'. Os outros quatro têm a ver com pesquisas soviéticas sobre OVNIs, incluindo análises dos programas americanos que o jornalista George Knapp trouxe da URSS em 1991, e os deputados pedem ainda a avaliação que o centro de inteligência aérea NASIC fez desse material. As cartas são de 20 de novembro e foram reveladas pelo New York Post; a Disclosure Foundation, de Christopher Mellon, pediu os mesmos arquivos pela Lei de Acesso à Informação. Por enquanto é um pedido de documentos, não uma prova de nada.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Yahoo News (GEEKSPIN)",
+     "url": "https://yahoo.com/news/politics/articles/congress-demands-pentagon-release-six-150038171.html"
+    },
+    {
+     "nome": "New York Post",
+     "url": "https://nypost.com/2026/11/28/us-news/congress-demands-pentagon-stop-stonewalling-on-release-of-ufo-files-including-mysterious-flying-triangles/"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "papiros-apofis-maldicao-tebas",
+   "categoria": "misterios",
+   "data": "2026-11-30",
+   "simbolo": "AP",
+   "nome": "Apófis",
+   "titulo": "Papiros queimados e furados revelam maldição egípcia mil anos mais antiga",
+   "resumo": "No lixão de um templo da antiga Tebas, a equipe de Fredrik Hagen, da Universidade de Copenhague, identificou 40 fragmentos de papiro carbonizados e perfurados, de uns 3.400 anos, com cópias do 'ritual de Apófis', uma maldição contra a serpente que, no mito egípcio, ameaçava o Sol.",
+   "teoria": "O ritual servia para 'derrotar' Apófis, a serpente gigante que, na mitologia egípcia, atacava o deus-sol Rá na travessia noturna pelo submundo; depois a fórmula passou a ser usada para amaldiçoar outros inimigos. Destruir o papiro fazia parte da magia: segundo Hagen, ele era pisoteado, cuspido, furado com faca e queimado enquanto se recitavam os feitiços.",
+   "fatos": "A única cópia conhecida do texto era do século 4 a.C.; os fragmentos, cada um menor que meio selo postal, empurram a prática uns mil anos para trás e, por serem cópias feitas em série, sugerem que essas maldições eram bem mais comuns do que se pensava. O nome de Apófis era escrito em tinta vermelha, o templo é o templo funerário de Tutmés III, segundo a universidade, e o estudo saiu na revista Zeitschrift für Ägyptische Sprache und Altertumskunde. Hagen lembra que pouca gente dava atenção a esses 'lixões pouco glamourosos'.",
+   "angulo_quimico": "A tinta vermelha egípcia costumava ser feita de ocre, pigmento de óxido de ferro (Fe₂O₃, a hematita), enquanto a preta era de carbono; o estudo não diz qual pigmento foi usado nesses fragmentos.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Archaeology Magazine",
+     "url": "https://archaeology.org/news/2026/11/30/charred-papyrus-fragments-offer-clues-to-egyptian-curse-ritual/"
+    },
+    {
+     "nome": "EurekAlert! (Universidade de Copenhague)",
+     "url": "https://www.eurekalert.org/news-releases/1152895"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "seti-25-sinais-ponto-antissolar",
+   "categoria": "misterios",
+   "data": "2026-11-29",
+   "simbolo": "ST",
+   "nome": "SETI",
+   "titulo": "SETI separa 25 sinais de rádio sem explicação no ponto de onde ETs veriam a Terra",
+   "resumo": "Um levantamento do SETI Institute e do Breakthrough Listen com o Allen Telescope Array, na Califórnia, viralizou no fim de semana por ter separado 25 sinais de rádio 'de interesse' que ainda não têm explicação.",
+   "teoria": "A busca mira o 'ponto antissolar', o lado do céu oposto ao Sol: uma civilização que estivesse naquela direção veria a Terra passar na frente do Sol e saberia que há um planeta aqui, o que faria dali um lugar lógico para mandar um 'oi'. Daí a manchete do Daily Mail falando em sinais de quem 'pode já estar observando a Terra'.",
+   "fatos": "O software registrou uns 168 milhões de detecções; filtros contra interferência humana e um teste com dois feixes reduziram isso a cerca de 11 mil casos para análise visual, e só 25 passaram em tudo, vindos de 10 pontos do céu, em 7 noites (14 deles de um mesmo ponto, numa única sessão). Ninguém está dizendo que é ET: o estudo de Isabel Gerrard (Oxford/Breakthrough Listen) e Sofia Sheikh (SETI Institute) é um preprint de outubro, ainda sem revisão por pares, e o teste de verdade vai ser voltar aos 10 pontos, já reservados para nova observação, porque um sinal real se repete no mesmo lugar e interferência não.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Daily Mail",
+     "url": "https://www.dailymail.com/sciencetech/article-16318031/scientists-detect-radio-signals-seti-california.html"
+    },
+    {
+     "nome": "Wisevoter",
+     "url": "https://wisevoter.com/world/us/ca/2026/11/28/seti-detects-25-radio-signals-allen-telescope-array"
+    },
+    {
+     "nome": "Above The Norm News",
+     "url": "https://www.abovethenormnews.com/2026/11/16/seti-radio-signals/"
+    }
+   ],
+   "adicionado_em": "2026-12-01"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-11-30",
-   "titulo": "Prazo para a portaria do MME que regulamenta os testes de gasolina E35",
-   "descricao": "O MME previa publicar até o fim de novembro a portaria dos testes com 35% de etanol na gasolina, que devem começar em janeiro de 2027 e acabar em meados do ano.",
-   "categoria": "quimica",
-   "fonte": {
-    "nome": "Movimento Econômico",
-    "url": "https://movimentoeconomico.com.br/economia/combustivel/2026/10/27/testes-da-gasolina-com-35-de-etanol-ficam-para-2027-e-portaria-sai-ate-novembro/"
-   }
-  },
-  {
-   "data": "2026-11-30",
-   "titulo": "Lua, Júpiter, Marte e Régulo juntos na madrugada",
-   "descricao": "A Lua passa colada em Júpiter, com Marte e a estrela Régulo ao lado, e no Chile e na Argentina chega a cobrir Júpiter, segundo a Star Walk.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "Star Walk",
-    "url": "https://starwalk.space/en/news/moon-jupiter-mars-regulus-november-30-2026"
-   }
-  },
   {
    "data": "2026-12-01",
    "titulo": "Câmara dos EUA quer ouvir Jensen Huang",
@@ -6237,6 +6774,16 @@
    "fonte": {
     "nome": "AWS Partner Network Blog",
     "url": "https://aws.amazon.com/blogs/apn/know-before-you-go-an-aws-partners-guide-to-reinvent-2026/"
+   }
+  },
+  {
+   "data": "2026-12-01",
+   "titulo": "Players' Voice do Game Awards corta de 30 para 10 jogos",
+   "descricao": "A primeira fase da votação popular, com GTA VI e Phantom Blade Zero na lista, fecha às 18h GMT (15h de Brasília); depois uma nova votação define os 5 finalistas.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "Insider Gaming",
+    "url": "https://insider-gaming.com/gta-6-game-awards-players-voice/"
    }
   },
   {
@@ -6350,6 +6897,16 @@
    }
   },
   {
+   "data": "2026-12-04",
+   "titulo": "Prazo para a DIA entregar seis arquivos de OVNI ao Congresso",
+   "descricao": "Deputados dos EUA deram até esta data para a agência liberar os relatórios sobre 'triângulos negros' e os papéis soviéticos.",
+   "categoria": "misterios",
+   "fonte": {
+    "nome": "Yahoo News (GEEKSPIN)",
+    "url": "https://yahoo.com/news/politics/articles/congress-demands-pentagon-release-six-150038171.html"
+   }
+  },
+  {
    "data": "2026-12-06",
    "titulo": "Prazo de Eisenkot para formar governo em Israel",
    "descricao": "O prazo pode ser estendido por até 14 dias, mas Eisenkot diz que quer fechar a coalizão na data original.",
@@ -6367,6 +6924,16 @@
    "fonte": {
     "nome": "Eos",
     "url": "https://eos.org/research-and-developments/bepicolombo-arrives-at-mercury"
+   }
+  },
+  {
+   "data": "2026-12-09",
+   "titulo": "Copom decide a Selic pela última vez em 2026",
+   "descricao": "Fim da reunião de 8 e 9 de dezembro, com a decisão a partir das 18h30; em novembro, o Copom manteve a Selic em 13,75%.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "Valor Final",
+    "url": "https://valorfinal.com.br/copom"
    }
   },
   {
@@ -6507,6 +7074,16 @@
    "fonte": {
     "nome": "Igor Miranda",
     "url": "https://igormiranda.com.br/2026/11/foo-fighters-dara-um-tempo-apos-turne-de-2027-segundo-dave-grohl/"
+   }
+  },
+  {
+   "data": "2027-03-21",
+   "titulo": "Queens of the Stone Age na Pedreira Paulo Leminski, em Curitiba",
+   "descricao": "Show solo da banda de Josh Homme um dia depois do Lollapalooza, com abertura da Ema Stoned.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Tenho Mais Discos Que Amigos!",
+    "url": "https://www.tenhomaisdiscosqueamigos.com/2026/11/30/queens-of-the-stone-age-show-solo-brasil-2027/"
    }
   }
  ],
@@ -6862,6 +7439,39 @@
    ],
    "certa": 0,
    "id": "espanha-feijoo-vence-pp-vox-184"
+  },
+  {
+   "pergunta": "Segundo o estudo com o James Webb, os anéis e as luas pequenas de Urano se parecem com o quê?",
+   "opcoes": [
+    "Objetos do Cinturão de Kuiper ricos em água",
+    "Asteroides metálicos",
+    "Os anéis de Saturno",
+    "Cometas da Nuvem de Oort"
+   ],
+   "certa": 0,
+   "id": "urano-aneis-luas-kbo"
+  },
+  {
+   "pergunta": "Que time eliminou o MIBR do Major de CS2 em Singapura, virando o mapa Ancient depois de estar perdendo por 7 a 0?",
+   "opcoes": [
+    "Liquid",
+    "Nemiga",
+    "NAVI",
+    "Astralis"
+   ],
+   "certa": 1,
+   "id": "major-cs2-singapura-mibr-eliminado-nemiga"
+  },
+  {
+   "pergunta": "Quantos fragmentos de papiro com a maldição contra a serpente Apófis foram identificados em Tebas?",
+   "opcoes": [
+    "40",
+    "4",
+    "400",
+    "14"
+   ],
+   "certa": 0,
+   "id": "papiros-apofis-maldicao-tebas"
   }
  ]
 }
