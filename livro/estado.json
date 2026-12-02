@@ -432,7 +432,7 @@
    "n": 2,
    "data": "2026-12-02",
    "pag_ini": 187,
-   "pag_fim": 336,
+   "pag_fim": 362,
    "itens": [
     "samsung-sdi-sodio-sem-anodo",
     "clariant-compra-ashland",
@@ -671,8 +671,8 @@
     "en-a1": 16,
     "en-b1": 8,
     "en-c1": 2,
-    "de-a1": 14,
-    "de-b1": 5,
+    "de-a1": 16,
+    "de-b1": 8,
     "de-c1": 2
    },
    "quiz": [
