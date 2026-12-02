@@ -97,6 +97,15 @@ def licoes_do_proximo(estado):
     return out
 
 
+def licoes_no_git():
+    """Nomes das lições em curso/ que já estão no git (None se o git não estiver disponível)."""
+    try:
+        out = subprocess.run(["git", "ls-files", "curso"], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    except (OSError, subprocess.CalledProcessError):
+        return None
+    return {pathlib.Path(l).name for l in out.splitlines()}
+
+
 def selecionar(d, estado, max_familia):
     vistos = {i for f in estado["fasciculos"] for i in f.get("considerados", f["itens"])}
     impressos = {i for f in estado["fasciculos"] for i in f["itens"]}
@@ -112,11 +121,13 @@ def selecionar(d, estado, max_familia):
     for it in itens:
         anexar_imagem(it)
     ultima = ultimas_licoes(estado)
+    rastreadas = licoes_no_git()
     licoes = []
     for t in TRILHAS:
         for k in range(ultima[t] + 1, ultima[t] + RITMO[t.split("-")[1]] + 1):
             arq = CURSO / f"{t}-{k:02d}.html"
-            if not arq.exists():
+            # só entram lições já commitadas: arquivo ainda sem commit pode estar em edição
+            if not arq.exists() or (rastreadas is not None and arq.name not in rastreadas):
                 break
             licoes.append((t, k, arq.read_text(encoding="utf-8")))
     ids_ok = impressos | {it["id"] for it in itens}
