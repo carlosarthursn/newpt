@@ -40,6 +40,7 @@ MAX_FAMILIA = 10                              # notícias por família a partir 
 NIVEL = {"a1": "Iniciante (A1→A2)", "b1": "Intermediário (B1)", "c1": "Avançado (C1)"}
 NIVEL_CURTO = {"a1": "Iniciante", "b1": "Intermediário", "c1": "Avançado"}
 IDIOMA = {"en": "Inglês", "de": "Alemão"}
+NIVEIS_PADRAO = ["a1", "b1", "c1"]             # níveis impressos; ajuste com: livro.py niveis a1 [b1 c1]
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
 FONTS = ("https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Mono:wght@400;500"
@@ -87,11 +88,16 @@ def ultimas_licoes(estado):
     return ultima
 
 
+def trilhas_ativas(estado):
+    niv = estado.get("niveis", NIVEIS_PADRAO)
+    return [t for t in TRILHAS if t.split("-")[1] in niv]
+
+
 def licoes_do_proximo(estado):
     """(trilha, número, arquivo) esperados no próximo fascículo, existam ou não."""
     ultima = ultimas_licoes(estado)
     out = []
-    for t in TRILHAS:
+    for t in trilhas_ativas(estado):
         for k in range(ultima[t] + 1, ultima[t] + RITMO[t.split("-")[1]] + 1):
             out.append((t, k, CURSO / f"{t}-{k:02d}.html"))
     return out
@@ -106,7 +112,7 @@ def licoes_no_git():
     return {pathlib.Path(l).name for l in out.splitlines()}
 
 
-def selecionar(d, estado, max_familia):
+def selecionar(d, estado, max_familia, fixo=None):
     vistos = {i for f in estado["fasciculos"] for i in f.get("considerados", f["itens"])}
     impressos = {i for f in estado["fasciculos"] for i in f["itens"]}
     perg_impressas = {q for f in estado["fasciculos"] for q in f.get("quiz", [])}
@@ -117,13 +123,16 @@ def selecionar(d, estado, max_familia):
         doc = [it for it in cand if it["categoria"] == c]
         doc.sort(key=lambda it: it["data"], reverse=True)
         doc.sort(key=lambda it: it.get("relevancia") or 0, reverse=True)
-        itens.extend(doc[:max_familia] if max_familia else doc)
+        if fixo is not None:
+            itens.extend(it for it in doc if it["id"] in set(fixo["itens"]))
+        else:
+            itens.extend(doc[:max_familia] if max_familia else doc)
     for it in itens:
         anexar_imagem(it)
     ultima = ultimas_licoes(estado)
     rastreadas = licoes_no_git()
     licoes = []
-    for t in TRILHAS:
+    for t in trilhas_ativas(estado):
         for k in range(ultima[t] + 1, ultima[t] + RITMO[t.split("-")[1]] + 1):
             arq = CURSO / f"{t}-{k:02d}.html"
             # só entram lições já commitadas: arquivo ainda sem commit pode estar em edição
@@ -132,7 +141,11 @@ def selecionar(d, estado, max_familia):
             licoes.append((t, k, arq.read_text(encoding="utf-8")))
     ids_ok = impressos | {it["id"] for it in itens}
     quiz = [q for q in d.get("quiz", []) if q["pergunta"] not in perg_impressas and q.get("id") in ids_ok]
-    return itens, [it["id"] for it in cand], licoes, quiz
+    considerados = [it["id"] for it in cand]
+    if fixo is not None:  # refazer: mesmas notícias e perguntas do registro anterior
+        considerados = fixo["considerados"]
+        quiz = [q for q in d.get("quiz", []) if q["pergunta"] in set(fixo.get("quiz", []))]
+    return itens, considerados, licoes, quiz
 
 
 # ---------- HTML ----------
@@ -207,7 +220,7 @@ def faixas(nums):
     return f"lição {nums[0]}" if len(nums) == 1 else f"lições {nums[0]} a {nums[-1]}"
 
 
-def montar_html(d, n, inicio, data_iso, itens, licoes, quiz, pg=None, extra_notas=False):
+def montar_html(d, n, inicio, data_iso, itens, licoes, quiz, pg=None, extra_notas=False, ativas=None, anteriores=None):
     cats = {c["id"]: c for c in d["categorias"]}
     ordem = [c["id"] for c in d["categorias"]]
     porcat = {c: [it for it in itens if it["categoria"] == c] for c in ordem}
@@ -346,9 +359,9 @@ def montar_html(d, n, inicio, data_iso, itens, licoes, quiz, pg=None, extra_nota
 
     prox = []
     ult = {t: (por_trilha[t][-1][1] if por_trilha[t] else None) for t in TRILHAS}
-    for t in TRILHAS:
+    for t in (ativas or TRILHAS):
         tit = prog.get(t, {}).get("licoes", [])
-        base = ult[t] if ult[t] is not None else 0
+        base = ult[t] if ult[t] is not None else (anteriores or {}).get(t, 0)
         k0, k1 = base + 1, min(base + RITMO[t.split("-")[1]], len(tit))
         if k0 <= k1:
             lang, nivel = t.split("-")
@@ -370,18 +383,19 @@ def render(html_path, pdf_path, modo=""):
     return json.loads(r.stdout)
 
 
-def construir(n, inicio, data_iso, destino_base, registrar, max_familia):
+def construir(n, inicio, data_iso, destino_base, registrar, max_familia, fixo=None):
     d = json.loads(DATA.read_text(encoding="utf-8"))
     estado = carregar_estado()
-    itens, considerados, licoes, quiz = selecionar(d, estado, max_familia)
+    itens, considerados, licoes, quiz = selecionar(d, estado, max_familia, fixo)
+    extra_args = {"ativas": trilhas_ativas(estado), "anteriores": ultimas_licoes(estado)}
     BUILD.mkdir(parents=True, exist_ok=True)
     hp = BUILD / f"fasciculo-{n:02d}.html"
     tmp = BUILD / "passo1.pdf"
-    hp.write_text(montar_html(d, n, inicio, data_iso, itens, licoes, quiz), encoding="utf-8")
+    hp.write_text(montar_html(d, n, inicio, data_iso, itens, licoes, quiz, **extra_args), encoding="utf-8")
     r1 = render(hp, tmp)
     pag = {m: inicio + i - 1 for m, i in r1["marks"].items()}
     extra = r1["pages"] % 2 == 1  # fecha em número par de páginas (frente e verso)
-    hp.write_text(montar_html(d, n, inicio, data_iso, itens, licoes, quiz, pag, extra), encoding="utf-8")
+    hp.write_text(montar_html(d, n, inicio, data_iso, itens, licoes, quiz, pag, extra, **extra_args), encoding="utf-8")
     cor = destino_base.with_suffix(".pdf")
     pb = destino_base.parent / (destino_base.name + "-pb.pdf")
     r2 = render(hp, cor)
@@ -419,6 +433,10 @@ def main():
     sp.add_parser("status")
     sp.add_parser("faltando")
     sp.add_parser("desfazer")
+    nv = sp.add_parser("niveis", help="níveis impressos a partir de agora, ex.: niveis a1   |   niveis a1 b1 c1")
+    nv.add_argument("lista", nargs="+", choices=NIVEIS_PADRAO)
+    rf = sp.add_parser("refazer", help="gera de novo os fascículos a partir do N, com as mesmas notícias e as lições dos níveis atuais")
+    rf.add_argument("n", type=int)
     a = ap.parse_args()
     estado = carregar_estado()
     ult = estado["fasciculos"][-1] if estado["fasciculos"] else None
@@ -436,6 +454,20 @@ def main():
             print("nenhum fascículo registrado ainda")
         for f in estado["fasciculos"]:
             print(f"fascículo {f['n']:02d} ({f['data']}): páginas {f['pag_ini']}–{f['pag_fim']}, {len(f['itens'])} notícias, lições até {f['licoes']}")
+    elif a.cmd == "niveis":
+        estado["niveis"] = [x for x in NIVEIS_PADRAO if x in a.lista]
+        ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print("níveis impressos a partir de agora:", ", ".join(NIVEL_CURTO[x] for x in estado["niveis"]))
+    elif a.cmd == "refazer":
+        antigos = [f for f in estado["fasciculos"] if f["n"] >= a.n]
+        if not antigos:
+            sys.exit(f"não há fascículo {a.n:02d} registrado")
+        estado["fasciculos"] = [f for f in estado["fasciculos"] if f["n"] < a.n]
+        ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        for f in antigos:
+            est = carregar_estado()
+            ini = est["fasciculos"][-1]["pag_fim"] + 1 if est["fasciculos"] else 1
+            construir(f["n"], ini, f["data"], LIVRO / f"fasciculo-{f['n']:02d}", True, 0, fixo=f)
     elif a.cmd == "desfazer":
         if not ult:
             sys.exit("nada para desfazer")

@@ -4,7 +4,7 @@
    "n": 1,
    "data": "2026-11-26",
    "pag_ini": 1,
-   "pag_fim": 186,
+   "pag_fim": 140,
    "itens": [
     "luz-visivel-quebra-co2",
     "grafite-flash-coque",
@@ -399,11 +399,7 @@
    ],
    "licoes": {
     "en-a1": 8,
-    "en-b1": 4,
-    "en-c1": 1,
-    "de-a1": 8,
-    "de-b1": 4,
-    "de-c1": 1
+    "de-a1": 8
    },
    "quiz": [
     "Qual sonda entrou em órbita de Mercúrio em 21/11?",
@@ -431,8 +427,8 @@
   {
    "n": 2,
    "data": "2026-12-02",
-   "pag_ini": 187,
-   "pag_fim": 362,
+   "pag_ini": 141,
+   "pag_fim": 266,
    "itens": [
     "samsung-sdi-sodio-sem-anodo",
     "clariant-compra-ashland",
@@ -669,11 +665,7 @@
    ],
    "licoes": {
     "en-a1": 16,
-    "en-b1": 8,
-    "en-c1": 2,
-    "de-a1": 16,
-    "de-b1": 8,
-    "de-c1": 2
+    "de-a1": 16
    },
    "quiz": [
     "No estudo com 30 gaiolas moleculares de paládio, quanto a melhor foi mais ativa que a pior?",
@@ -692,5 +684,8 @@
     "Antes de Kim Jong Un, quem fez a última visita de Estado de um líder norte-coreano à China?"
    ]
   }
+ ],
+ "niveis": [
+  "a1"
  ]
 }

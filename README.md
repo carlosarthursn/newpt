@@ -68,6 +68,10 @@ Comandos:
 - `python3 livro.py gerar` — gera e registra o próximo fascículo (antes de cada visita).
 - `python3 livro.py status` — lista os fascículos já impressos e as páginas.
 - `python3 livro.py desfazer` — remove o último fascículo do registro (para gerar de novo).
+- `python3 livro.py niveis a1` — imprime só o Iniciante (atual); `niveis a1 b1 c1` volta a incluir Intermediário e Avançado.
+- `python3 livro.py refazer N` — gera de novo os fascículos a partir do N com as mesmas notícias (útil se ainda não foram impressos).
+
+Só entram no livro lições já commitadas (arquivo sem commit pode estar em edição).
 
 Antes de gerar um fascículo novo, crie a próxima lição de cada trilha em `curso/<trilha>-NN.html`
 seguindo o formato das lições existentes (vocabulário com pronúncia aproximada, gramática, leitura
