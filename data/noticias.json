@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-01",
+ "atualizado_em": "2026-12-02",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-11-30"
+  "fim": "2026-12-01"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "urano-aneis-luas-kbo",
-  "sanchez-renuncia-psoe-gestora",
-  "hcn-minerais-fonte-hidrotermal",
-  "alckmin-ministerio-seguranca-publica",
-  "seti-25-sinais-ponto-antissolar",
-  "knuth-moratoria-erratas-ia"
+  "lua-calor-blue-ghost-urkreep",
+  "kim-jong-un-pequim-visita-estado",
+  "anthropic-claude-reticulados-pos-quantica",
+  "gta6-dmca-7800-ports-github",
+  "coliseu-inscricao-fantasma-domiciano",
+  "urano-aneis-luas-kbo"
  ],
  "categorias": [
   {
@@ -6743,49 +6743,633 @@
     }
    ],
    "adicionado_em": "2026-12-01"
+  },
+  {
+   "id": "cygnus-xl-capturada-iss",
+   "categoria": "espaco",
+   "data": "2026-12-01",
+   "simbolo": "Cx",
+   "nome": "Cygnus XL",
+   "titulo": "Braço da ISS agarra a Cygnus XL 'Jim Lovell', e ela já está acoplada",
+   "resumo": "Às 2h54 da madrugada de terça (1/12) no horário da costa leste dos EUA (4h54 em Brasília), a astronauta Jessica Watkins capturou a Cygnus XL S.S. James 'Jim' A. Lovell com o braço robótico Canadarm2, com ajuda de Luke Delaney. Depois o controle em Houston usou o próprio braço para encaixar o cargueiro na porta do módulo Unity virada para a Terra, às 5h37 (7h37 em Brasília), fechando a viagem de dois dias desde o lançamento de domingo. Com isso a estação ficou com seis naves estacionadas: a Cygnus, a Dragon da Crew-13, a Soyuz MS-29 e os cargueiros Progress 95, 96 e 97. A Cygnus levou cerca de 5 toneladas (11 mil libras) de carga e ciência e fica lá até maio de 2027, segundo a NASA.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "NASA (blog da Estação Espacial)",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/"
+    },
+    {
+     "nome": "NASA (blog da Estação Espacial)",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "parker-30a-passagem-sol",
+   "categoria": "espaco",
+   "data": "2026-12-01",
+   "simbolo": "Pk",
+   "nome": "Parker",
+   "corpo": "Sol",
+   "titulo": "Parker faz a 30ª passagem rente ao Sol, a uns 690 mil km/h",
+   "resumo": "A Parker Solar Probe tinha a sua 30ª passagem mais próxima do Sol marcada para a noite de terça (1/12), por volta das 20h em Nova York, 22h em Brasília, segundo a EarthSky. Ela passa a cerca de 6,2 milhões de km da superfície solar, a uns 690 mil km/h (430 mil mph), igualando o recorde de distância e velocidade que bateu em 24 de dezembro de 2024. Durante o mergulho a sonda voa no automático e sem contato com a Terra; segundo a Tech Times, o sinal de que está tudo bem deve chegar até o fim da semana (em setembro ele veio três dias depois da passagem). A missão foi estendida até 2029, e pelo ciclo de 88 dias a próxima passagem cai por volta de 27 ou 28 de fevereiro de 2027, calcula a Tech Times.",
+   "angulo_quimico": "Teste de materiais no limite: o escudo térmico é feito para aguentar quase 1.377 °C (2.500 °F), enquanto os instrumentos atrás dele ficam perto de 29 °C, segundo a Tech Times.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "EarthSky",
+     "url": "https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/"
+    },
+    {
+     "nome": "Tech Times",
+     "url": "https://www.techtimes.com/articles/331938/20261201/nasas-parker-solar-probe-matches-record-sun-distance-tonight-then-spends-days-out-contact.htm"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "lua-calor-blue-ghost-urkreep",
+   "categoria": "espaco",
+   "data": "2026-12-01",
+   "simbolo": "Lu",
+   "nome": "Lua",
+   "corpo": "Lua",
+   "titulo": "Calor medido pela Blue Ghost sugere camada radioativa sob a crosta da Lua",
+   "resumo": "Um estudo na Science Advances, liderado por Seiichi Nagihara, analisou a primeira medição robótica do calor que sai do interior da Lua, feita em março de 2025 pela sonda LISTER, a bordo da Blue Ghost da Firefly, no Mare Crisium (a broca chegou a 0,98 m dos 3 m planejados, por causa das rochas). O fluxo de calor deu 14 ± 2 mW/m², quase igual aos 16 mW/m² da Apollo 17; a Apollo 15, dentro da região rica em tório chamada Procellarum KREEP Terrane, tinha medido 21 mW/m². Como a crosta do Mare Crisium só gera uma pequena fração desse calor, a fonte deve estar mais embaixo: a equipe propõe uma camada de urKREEP, rica em radionuclídeos, espremida entre a crosta e o manto em boa parte do lado visível. Segundo o Phys.org, isso ajudaria a explicar por que os vulcões dali ficaram ativos por mais de um bilhão de anos e por que o lado oculto tem bem menos sinais de vulcanismo antigo.",
+   "angulo_quimico": "KREEP é a sigla de potássio (K), terras raras (REE) e fósforo (P). O calor vem do decaimento de urânio-238 e tório-232 (meias-vidas de 4,4 e 14 bilhões de anos), e a região quente foi mapeada pelo tório visto em órbita por espectrometria de raios gama, com limiar de ~3,5 ppm.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-side-moon-vast-layer-radioactive.html"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "manchas-solares-colisao-flares",
+   "categoria": "espaco",
+   "data": "2026-12-01",
+   "simbolo": "Ms",
+   "nome": "Manchas solares",
+   "corpo": "Sol",
+   "titulo": "Simulação faz manchas solares trombarem e sai 11 flares e 4 ejeções de massa",
+   "resumo": "Matthias Rempel, do NSF NCAR, e Georgios Chintzoglou, do laboratório solar da Lockheed Martin, rodaram uma simulação 3D em grande escala de manchas solares de polaridades magnéticas opostas colidindo, com o modelo MURaM em versão para GPU. Os movimentos imitaram as colisões que o observatório SDO viu na região ativa AR 11158, de fevereiro de 2011. O cisalhamento acumulou muita energia livre na coroa, e a simulação produziu 11 flares, um deles classe X, e quatro ejeções de massa coronal; sozinho, o flare X liberou cerca de metade da energia guardada. O estudo saiu no Astrophysical Journal, e o próximo passo, diz Rempel, é alimentar o modelo com a evolução real do campo magnético observado, em vez de só se inspirar nela.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (NSF NCAR)",
+     "url": "https://phys.org/news/2026-12-sunspots-collide-simulation-captures-massive.html"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "terra-satelite-encerra-ciencia",
+   "categoria": "espaco",
+   "data": "2026-12-01",
+   "simbolo": "Te",
+   "nome": "Satélite Terra",
+   "corpo": "Terra",
+   "titulo": "Satélite Terra, da NASA, para de coletar dados depois de quase 27 anos",
+   "resumo": "O Terra, carro-chefe do Sistema de Observação da Terra da NASA, parou de coletar dados científicos nesta terça (1/12), como a agência tinha anunciado em 17 de novembro. Lançado em dezembro de 1999 para durar seis anos, ele funcionou mais de quatro vezes isso; segundo a NASA, os sistemas estão envelhecendo e a órbita está derivando. Agora a equipe vai gastar o combustível que sobrou para baixar a órbita e desligar tudo em janeiro de 2027, e os 27 anos de dados continuam livres e abertos ao público.",
+   "angulo_quimico": "Entre outras coisas, o Terra acompanhou a composição da atmosfera e o transporte de poeira e fumaça com seus cinco instrumentos (ASTER, CERES, MISR, MOPITT e MODIS); o MOPITT e partes do CERES e do ASTER já tinham sido desligados para poupar energia.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "NASA",
+     "url": "https://science.nasa.gov/blogs/science-news/2026/11/17/nasas-terra-mission-to-end/"
+    },
+    {
+     "nome": "Technology.org",
+     "url": "https://www.technology.org/2026/12/01/nasa-terra-satellite-ends-science-operations-modis-27-years/"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "samsung-sdi-sodio-sem-anodo",
+   "categoria": "quimica",
+   "data": "2026-12-01",
+   "simbolo": "Na",
+   "nome": "Sódio sem ânodo",
+   "titulo": "Samsung SDI faz bateria de sódio sem ânodo durar mais com 'verniz' molecular",
+   "resumo": "A Samsung SDI anunciou na terça (1/12) um avanço em baterias de sódio metálico sem ânodo: nelas não há material ativo no ânodo, e o sódio se deposita direto no coletor de corrente de cobre durante a carga e sai na descarga. O truque foi cobrir o cobre com uma monocamada automontada (SAM) de silano fluorado, o trietoxi(pentafluorofenil)silano (TEFPS), aplicada por via úmida em condições ambientes; segundo a ESS News, uma célula empilhada de 2,3 Ah manteve 95,02% da capacidade após 500 ciclos a 0,5 C. A empresa fala em vida útil cerca de 18 vezes maior que com coletores convencionais. O artigo, o primeiro da Samsung SDI sobre sódio feito só com pesquisa interna, saiu na EES Batteries, da Royal Society of Chemistry, e não há data para produto.",
+   "angulo_quimico": "Segundo a ESS News, a camada fluorada baixa o ângulo de contato do sódio de 135,25° para 102,12° e o sobrepotencial de nucleação de 39,0 mV para 25,1 mV, o que deixa o depósito uniforme e segura dendritos e consumo de eletrólito; células de 2 Ah aguentaram 137 °C sem disparo térmico.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Samsung SDI",
+     "url": "https://www.samsungsdi.com/sdi-now/sdi-news/5142.html"
+    },
+    {
+     "nome": "ESS News",
+     "url": "https://www.ess-news.com/2026/12/01/samsung-sdi-announces-breakthrough-in-extending-sodium-ion-battery-lifespan/"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "bateria-cloreto-polimero-umass",
+   "categoria": "quimica",
+   "data": "2026-12-01",
+   "simbolo": "Cl",
+   "nome": "Bateria de cloreto",
+   "titulo": "Eletrodo de polímeros faz bateria de íon cloreto durar 5 vezes mais",
+   "resumo": "O grupo de Trisha Andrew, química da UMass Amherst, publicou na ACS Applied Polymer Materials um eletrodo para baterias de íon cloreto feito de dois polímeros condutores: o PEDOT:Cl, que conduz eletricidade (a universidade compara a um fio de cobre), e a PANI:Cl, a polianilina que serve de reservatório de íons cloreto. O PEDOT:Cl foi integrado à PANI:Cl por deposição química oxidativa a vapor (oCVD). O problema atacado é que baterias de haleto se autodestroem: a cada ciclo um pouco do eletrodo metálico se dissolve, e hoje elas duram uns 10 ciclos. O protótipo com o eletrodo novo aguentou cerca de cinco vezes mais ciclos que os anteriores, segundo a UMass.",
+   "angulo_quimico": "A divisão de tarefas é o pulo do gato: um polímero dopado com cloreto faz o papel de fio (PEDOT) e o outro o de tanque de Cl⁻ (PANI), e o ajuste está na microestrutura, como diz o título do artigo ('Microstructural Engineering of Conducting Polymer Electrodes for Chloride Ion Batteries').",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Tech Xplore (UMass Amherst)",
+     "url": "https://techxplore.com/news/2026-12-batteries-future-closer-polymer-electrodes.html"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "matinvent-ia-cristais-epfl",
+   "categoria": "quimica",
+   "data": "2026-12-01",
+   "simbolo": "Mi",
+   "nome": "MatInvent",
+   "titulo": "IA da EPFL acha quase 4 vezes mais cristais promissores pelo mesmo custo",
+   "resumo": "Pesquisadores da EPFL, do laboratório de Philippe Schwaller, apresentaram na Nature Machine Intelligence o MatInvent, ferramenta de código aberto que ensina modelos generativos a desenhar materiais com propriedades-alvo sem precisar de grandes bancos de dados rotulados. Um modelo de difusão propõe estruturas cristalinas, o aprendizado por reforço premia as que chegam perto do alvo e uma memória guarda as boas e desestimula quase-cópias. Com orçamento de 250 cálculos de propriedade, ele achou 43 estruturas estáveis, únicas e inéditas com band gap perto de 3 eV (útil para LEDs e eletrônica de potência), contra 11 do MatterGen, da Microsoft. Nada foi sintetizado ainda: as estruturas ainda precisam de validação experimental.",
+   "angulo_quimico": "Também testaram ímãs permanentes sem terras raras (14 estruturas em 200 cálculos, contra 11 do MatterGen) e isolantes que respondem forte a campo elétrico sem deixar a corrente passar (17 estruturas atendendo três critérios ao mesmo tempo).",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-ai-quadruples-crystal-electronics.html"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "luz-quantica-solvente-corante",
+   "categoria": "quimica",
+   "data": "2026-12-01",
+   "simbolo": "Hm",
+   "nome": "Luz quântica",
+   "titulo": "Fótons gêmeos medem em femtossegundos como o solvente mexe com um corante",
+   "resumo": "Um grupo da Texas A&M publicou na Physical Review A um jeito de medir a coerência ultrarrápida de moléculas sem os pulsos de laser intensos que podem alterar ou danificar a amostra. Eles geram pares de fótons quanticamente correlacionados num cristal, mandam só um deles pela amostra e recombinam os dois num divisor de feixe; o padrão de interferência Hong-Ou-Mandel mostra quão rápido a molécula perde a coerência. Com o corante IR-797 em cinco solventes (metanol, etanol, 1-butanol, THF e benzeno), o tempo de defasagem eletrônica foi de uns 25 femtossegundos no benzeno a uns 60 no etanol.",
+   "angulo_quimico": "É espectroscopia de solvatação com luz fraca: o IR-797 muda a absorção conforme o ambiente, e a técnica (interferometria HOM com laser contínuo) separou o efeito de cada solvente, o que a torna candidata para amostras delicadas em química, materiais e biologia.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-quantum-technique-reveals-molecule-affect.html"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "sensor-piezocromico-esportes",
+   "categoria": "quimica",
+   "data": "2026-12-01",
+   "simbolo": "Pz",
+   "nome": "Sensor piezocrômico",
+   "titulo": "Filme que muda de cor com a pressão quer acabar com a briga do 'foi fora'",
+   "resumo": "O Instituto Fraunhofer de Pesquisa Aplicada em Polímeros (IAP), em Potsdam, desenvolveu para a americana Omega Sports Technology um sensor em filme que muda de cor quando é apertado. Ele usa polímeros piezocrômicos: blocos de cristal líquido presos numa rede polimérica que funciona como uma 'esponja'; a compressão muda o arranjo dos cristais líquidos e, com ele, a cor, que volta ao normal quando a pressão some (algumas formulações mudam de vez acima de um limite). O filme reage a poucos bar, quando muitos materiais precisam de bem mais de 100 bar, e a toques de milissegundos, então dá para colar como fita na quadra para mostrar onde a bola quicou ou na raquete para ver onde e com que força ela bateu.",
+   "angulo_quimico": "A versão que muda de cor de vez é pensada como alarme de esforço excessivo ou dano em capacetes, quadros de bicicleta de fibra de carbono, raquetes e esquis, segundo o Fraunhofer.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (Fraunhofer)",
+     "url": "https://phys.org/news/2026-12-sensor-popular-sports-response-pressure.html"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "major-cs2-stage3-furia-nip-legacy-navi",
+   "categoria": "games",
+   "data": "2026-12-01",
+   "simbolo": "Cs",
+   "nome": "Major CS2",
+   "titulo": "Major de CS2: NAVI pega a última vaga, e o Stage 3 abre com FURIA x NiP",
+   "resumo": "A última rodada do Stage 2 em Singapura, na terça (1º/12), fechou a lista com três times em 3-2: a Nemiga (a que eliminou o MIBR), a 100 Thieves do veterano rain, que bateu a FlyQuest por 2 a 1 (com direito a 13-1 no Ancient, onde a FlyQuest fez só 15 abates, recorde negativo em Majors segundo a Strafe), e a NAVI, que despachou a The MongolZ por 2 a 1 depois de uma Nuke com prorrogação dupla (19-17) e 60 abates do b1t. Agora vem o Stage 3, de quarta (2/12) a domingo (6/12), com 16 times e tudo em melhor de três: três vitórias levam aos playoffs, três derrotas mandam para casa. Na estreia, a FURIA, convidada direto, pega a NiP, e a Legacy encara justamente a NAVI. Os oito que passarem jogam os playoffs de 10 a 13 de dezembro, no Singapore Indoor Stadium.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Strafe",
+     "url": "https://www.strafe.com/news/read/pgl-singapore-major-2026-stage-2-day-4-final-three-teams-advance-to-stage-3/"
+    },
+    {
+     "nome": "HLTV",
+     "url": "https://www.hltv.org/news/46128/pgl-major-singapore-stage-3-opening-round-matchups-set"
+    },
+    {
+     "nome": "Yardbarker",
+     "url": "https://www.yardbarker.com/entertainment/articles/nemiga_100_thieves_navi_grab_final_stage_3_spots_at_pgl_major_singapore/s1_17061_44646732"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "gta6-dmca-7800-ports-github",
+   "categoria": "games",
+   "data": "2026-12-01",
+   "simbolo": "Gt",
+   "nome": "GTA VI no PC",
+   "titulo": "Take-Two derruba 7.800 ports não oficiais de GTA VI para PC no GitHub",
+   "resumo": "Segundo a XDA, que deu a notícia na terça (1º/12), a Take-Two mandou 11 notificações DMCA e cerca de 7.800 repositórios de ports não oficiais do GTA VI para PC saíram do GitHub, entre eles o VIctory, um dos primeiros a fazer o jogo dar boot, e o fork VIctory-Nvidia, que chegava a 25-30 fps com geração de quadros; pela conta da XDA, o Leonida já tinha levado junto 3.007 repositórios no fim de novembro. O GitHub disse que não achou base suficiente para a acusação de burlar proteção anticópia, mas que a notificação trazia outras queixas de direito autoral válidas, e alguns grupos contestam, dizendo que não há código da Rockstar no que publicaram. Esses ports nunca incluíram o jogo: dependiam da build vazada de Xbox, e versão oficial para PC continua sem anúncio.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "XDA Developers",
+     "url": "https://www.xda-developers.com/rockstars-biggest-gta-6-dmca-takedown-yet-wipes-7800-pc-ports-off-github/"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "gta6-44-milhoes-ps5-tracker",
+   "categoria": "games",
+   "data": "2026-12-01",
+   "simbolo": "Ps",
+   "nome": "GTA VI no PS5",
+   "titulo": "Tracker: GTA VI teve quase 44 milhões de jogadores no PS5 numa semana",
+   "resumo": "Um site independente que lê os dados do widget de Atividade da Comunidade do PS5 aponta que o GTA VI chegou perto de 44 milhões de jogadores na semana encerrada em 29 de novembro, contra 38,5 milhões na leitura de 22/11, perto dos 39 milhões divulgados pela Sony, segundo reportagem da Push Square publicada na terça (1º/12). O Fortnite, em segundo, ficou perto de 20 milhões, abaixo dos cerca de 25 milhões da semana de 14/11, e o GTA V, que tinha quase 7 milhões, também caiu depois da chegada do sucessor. São estimativas com margem de erro e a lista tem buracos (faltam Roblox e EA FC 26, por exemplo), então vale como termômetro, não como número oficial.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Push Square",
+     "url": "https://www.pushsquare.com/news/2026/12/fascinating-ps5-data-reveals-consoles-most-played-games"
+    },
+    {
+     "nome": "Gaming Route",
+     "url": "https://gamingroute.com/gaming-news-today-december-1-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "huang-depoimento-camara-11-horas",
+   "categoria": "tecnologia",
+   "data": "2026-12-01",
+   "simbolo": "Nv",
+   "nome": "Huang no Congresso",
+   "titulo": "Huang encara mais de 11 horas de perguntas a portas fechadas no Congresso",
+   "resumo": "Na terça (1º/12), Jensen Huang passou mais de 11 horas respondendo, a portas fechadas, aos líderes das comissões de Relações Exteriores e da China na Câmara dos EUA. Ele disse que nunca passou informação sensível a Alice Huang, executiva ligada à Megaspeed (empresa de Singapura acusada de desviar chips para a China), que não achava que ela fosse espiã e admitiu 'erros graves' na vida pessoal; segundo a NBC, também respondeu muito 'não me lembro'. O republicano Brian Mast saiu falando em 'cegueira deliberada', e John Moolenaar chamou o CEO de 'ingênuo' sobre o risco chinês, enquanto democratas reclamaram do formato fechado e da exclusão da comissão de Inteligência. Na quarta (2/12) depõe o advogado-geral da Nvidia, Tim Teter, e na quinta (3/12) Huang vai à Comissão Bancária do Senado, desta vez em sessão pública e televisionada.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NBC News",
+     "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
+    },
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
+    },
+    {
+     "nome": "NPR",
+     "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "reinvent-2026-ergo-trainium4",
+   "categoria": "tecnologia",
+   "data": "2026-12-01",
+   "simbolo": "Aw",
+   "nome": "re:Invent",
+   "titulo": "AWS lança o Ergo, modelo aberto, e promete Trainium 4 com 10x mais poder",
+   "resumo": "No keynote de Matt Garman no re:Invent, em Las Vegas, na terça (1º/12), a Amazon lançou o Ergo, seu primeiro modelo de IA de pesos abertos feito em casa, voltado para programação e agentes: dá para baixar no Hugging Face e, no Bedrock, custa US$ 1 por milhão de tokens de entrada e US$ 3 por milhão de saída. Pelos números da própria Amazon, ele lidera entre os modelos abertos americanos em testes de código, mas fica bem atrás dos melhores fechados (65,4 contra 85,3 do modelo mais novo da Anthropic, num teste interno). Nos chips, o Trainium 4 ficou para o segundo semestre de 2027 com a meta subindo para 10 vezes o poder do Trainium 3, e a AWS ainda prometeu instalar mais 2 milhões de GPUs da Nvidia em 2027 e 2028. Teve também o Greenlight, que transforma regras escritas em linguagem comum em travas que o agente de IA não consegue furar, e Sam Altman no palco para levar modelos de cibersegurança da OpenAI ao Bedrock.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "ITPro",
+     "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
+    },
+    {
+     "nome": "Tbreak",
+     "url": "https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "anthropic-claude-reticulados-pos-quantica",
+   "categoria": "tecnologia",
+   "data": "2026-11-30",
+   "simbolo": "Lt",
+   "nome": "Pós-quântica",
+   "titulo": "Claude ajuda a achar ataque quântico teórico contra a criptografia pós-quântica",
+   "resumo": "Na segunda (30/11), a Anthropic disse que versões ainda não lançadas do Claude ajudaram a descobrir fraquezas teóricas na criptografia pós-quântica: um novo ataque quântico contra a matemática de reticulados que sustenta o ML-KEM e o ML-DSA, padrões adotados pelos EUA. Antes de publicar os quatro artigos teóricos e as provas, a empresa mostrou os resultados a criptógrafos de fora e ao governo americano. Calma: segundo Ben Mudie, da Tenable, o método ainda é caro demais em computação para ameaçar esses padrões nas configurações atuais, e o grupo de criptógrafos externos CIRG recomendou continuar a migração, lembrando que os sistemas de hoje caem com muito menos recursos quânticos do que esse ataque exige. E computador quântico capaz de quebrar criptografia de verdade ainda nem existe.",
+   "angulo_quimico": "Reticulado aqui é a mesma ideia da rede cristalina da cristalografia: pontos repetidos numa grade regular, só que em centenas de dimensões. O problema difícil em que a criptografia se apoia é achar o ponto da grade mais próximo de um ponto qualquer.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+    },
+    {
+     "nome": "Tenable",
+     "url": "https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "nvidia-spacex-kyber-galaxy-orbita",
+   "categoria": "tecnologia",
+   "data": "2026-12-01",
+   "simbolo": "Kg",
+   "nome": "Kyber Galaxy",
+   "titulo": "Nvidia e SpaceX vão mandar um sistema de IA com 72 GPUs para a órbita em 2027",
+   "resumo": "A Nvidia apresentou na terça (1º/12) o Kyber Galaxy, um sistema de IA feito para operar em órbita, com 72 GPUs Rubin e 32 CPUs Vera, que deve ser lançado em 2027 com a SpaceX. Para caber como carga num lançamento comercial, a caixa ficou com cerca de um terço do tamanho do rack Kyber equivalente usado em terra, com os sistemas térmico, mecânico e elétrico redesenhados. O argumento de Ian Buck, vice-presidente da Nvidia, é que no espaço há 'energia solar ilimitada' e lugar para crescer, e que data centers orbitais vão somar capacidade de inferência para a demanda aqui embaixo. Detalhe de bastidor, segundo a CNBC: a SpaceX é grande cliente da Nvidia, e a Nvidia é uma das grandes acionistas da SpaceX.",
+   "angulo_quimico": "No vácuo não há ar para levar o calor embora por convecção; sobra só irradiar, e a potência irradiada cresce com a quarta potência da temperatura (lei de Stefan-Boltzmann). Por isso resfriar GPU em órbita exige radiadores grandes e superfícies de alta emissividade.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "bon-jovi-the-town-2027",
+   "categoria": "rock",
+   "data": "2026-12-01",
+   "simbolo": "Bj",
+   "nome": "The Town 2027",
+   "titulo": "Bon Jovi fará show único no Brasil no The Town 2027; Slipknot toca na véspera",
+   "resumo": "O The Town anunciou na terça (1º/12) o Bon Jovi como atração principal do Palco Skyline em 5 de setembro de 2027, em Interlagos, no único show da banda no Brasil na turnê Forever e a primeira vinda desde o Rock in Rio de 2019. Para quem é mais do peso, o festival já tinha confirmado Slipknot e Marilyn Manson no dia anterior, 4 de setembro. O ingresso é o The Town Card, em que você escolhe o dia depois que o line-up completo sai: a pré-venda para o The Town Club começa em 10/12 e a venda geral em 15/12, ao meio-dia, pela Ticketmaster Brasil. A banda já veio sete vezes ao país, com 17 shows, a primeira delas em 1990, no Hollywood Rock, no Morumbi.",
+   "ouvir": "'Livin' on a Prayer' (Slippery When Wet, 1986) ou o disco mais recente, Forever (2024)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Rolling Stone Brasil",
+     "url": "https://rollingstone.com.br/musica/the-town-2027-anuncia-bon-jovi-como-headliner-em-show-unico-no-brasil/"
+    },
+    {
+     "nome": "Igor Miranda",
+     "url": "https://igormiranda.com.br/2026/12/bon-jovi-the-town-2027/"
+    },
+    {
+     "nome": "Bon Jovi (site oficial)",
+     "url": "https://www.bonjovi.com/updates"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "power-trip-turne-disco-2027",
+   "categoria": "rock",
+   "data": "2026-12-01",
+   "simbolo": "Pt",
+   "nome": "Power Trip",
+   "titulo": "Power Trip, do metal do GTA VI, marca turnê e disco novo para 2027",
+   "resumo": "O Power Trip, cuja faixa 'Mutual Death Warrant' estreou dentro do GTA VI, na rádio The Chamber 106.6, e chegou aos streamings em 23/11 na edição deluxe do álbum do jogo, anunciou na terça (1º/12) a turnê 'Disrupting the Order' pela América do Norte, de 20 de março a 24 de abril de 2027, com NAILS e 200 Stab Wounds abrindo e o Converge como convidado em Baltimore. A turnê antecede o primeiro disco de estúdio desde Nightmare Logic (2017), previsto para a primavera do hemisfério norte de 2027 pela Blue Grape Music. Vai ser o primeiro álbum com Seth Gilmore, que assumiu o vocal no fim de 2023, depois da morte de Riley Gale em 2020. Na faixa nova, os sintetizadores são de Morris Kolontyrsky, do Blood Incantation.",
+   "ouvir": "'Mutual Death Warrant' (2026) e, para relembrar a fase com Riley Gale, 'Executioner's Tax (Swing of the Axe)', do Nightmare Logic",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Consequence",
+     "url": "https://consequence.net/2026/12/power-trip-spring-2027-american-tour/"
+    },
+    {
+     "nome": "Theprp",
+     "url": "https://www.theprp.com/2026/12/01/news/power-trip-reveal-north-american-headlining-tour-with-nails-200-stab-wounds-more/"
+    },
+    {
+     "nome": "Sonic Perspectives",
+     "url": "https://www.sonicperspectives.com/news/power-trip-slips-new-song-mutual-death-warrant-into-grand-theft-auto-vi-ahead-of-spring-2027-album/"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "pp-vox-abrem-negociacao-ministerios",
+   "categoria": "mundo",
+   "data": "2026-12-01",
+   "simbolo": "VX",
+   "nome": "PP e Vox",
+   "titulo": "PP e Vox abrem a negociação, e o PP estuda dar quatro ministérios ao Vox",
+   "resumo": "Uns dois dias depois da eleição de domingo (29/11), Feijóo e Abascal fizeram o primeiro contato e escalaram os negociadores: Miguel Tellado e Marta Varela pelo PP, Montserrat Lluis e Kiko Méndez Monasterio pelo Vox. Segundo o Estrella Digital, o PP avalia entregar quatro pastas ao Vox num governo de cerca de 15, ficando com Defesa, Interior, Relações Exteriores e Fazenda, e mira a posse de Feijóo já na primeira votação, na primeira quinzena de janeiro. Abascal fala em 'prioridade nacional, desregulação e remigração', e imigração e orçamento são os pontos de atrito. Um barão do PP lembrou ao The Objective que os 'pactos de guardanapo' com o Vox nunca deram certo, por isso a ideia é um acordo 'muito detalhado'.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Estrella Digital",
+     "url": "https://www.estrelladigital.es/espana/negociacion-pp-vox-feijoo-abascal-cuatro-ministerios-investidura-enero/20261201193523454457.html"
+    },
+    {
+     "nome": "The Objective",
+     "url": "https://theobjective.com/espana/politica/2026-12-01/feijoo-investidura-vox-negociacion/"
+    },
+    {
+     "nome": "Periodista Digital",
+     "url": "https://www.periodistadigital.com/politica/20261202/abascal-entrara-gobierno-feijoo-cumplen-tres-ejes-programaticos-prioridad-nacional-desregulacion-remigracion-noticia-689405273208/"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "eisenkot-acordo-bennett-lapid",
+   "categoria": "mundo",
+   "data": "2026-12-01",
+   "simbolo": "EK",
+   "nome": "Eisenkot",
+   "titulo": "Eisenkot fecha acordo com Bennett e Lapid, mas ainda está longe das 61 cadeiras",
+   "resumo": "Gadi Eisenkot, encarregado pelo presidente Isaac Herzog de formar o governo de Israel, anunciou na terça (1º/12) que fechou os termos de coalizão com Naftali Bennett e Yair Lapid e que o bloco 'Mudança e Renovação' está unido. O governo de união com Netanyahu, aquele do rodízio de premiê, foi para a gaveta: Eisenkot suspendeu as conversas. A conta ainda não fecha: o bloco dele tem 48 das 120 cadeiras, contra 53 do de Netanyahu, e são precisos 61 até 6/12 (prazo que pode ganhar mais duas semanas); os partidos árabes, com 19 cadeiras, já ofereceram apoio, e há negociação com o Ra'am. Trump ligou para Eisenkot pela primeira vez e chamou a conversa de 'muito construtiva'.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
+    },
+    {
+     "nome": "Democracy Now!",
+     "url": "https://www.democracynow.org/2026/12/1/headlines"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "kim-jong-un-pequim-visita-estado",
+   "categoria": "mundo",
+   "data": "2026-12-01",
+   "simbolo": "KJ",
+   "nome": "Kim em Pequim",
+   "titulo": "Kim Jong Un chega de trem blindado a Pequim para 1ª visita de Estado em 44 anos",
+   "resumo": "Kim saiu de Pyongyang na noite de segunda (30/11) e chegou a Pequim na terça no seu lento trem blindado, com a mulher, Ri Sol Ju, e a chanceler Choe Son Hui; Xi Jinping o recebeu com guarda de honra e banda militar no Grande Salão do Povo, e os dois conversaram por cerca de duas horas. É a sétima ida de Kim à China desde 2018, mas a primeira com status de visita de Estado de um líder norte-coreano desde a do avô, Kim Il Sung, em 1982. Xi falou em destravar a 'cooperação prática', com infraestrutura na fronteira, e Kim chamou a aproximação com a China de sua escolha estratégica mais firme. Para analistas ouvidos pela ABC e pela RFA, Kim busca cacife antes de uma eventual retomada da conversa com Trump, que Xi deve encontrar no G20 de Miami, em meados de dezembro.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "ABC News (Austrália)",
+     "url": "https://www.abc.net.au/news/2026-12-01/kim-jong-un-visits-china-for-first-state-visit/107449288"
+    },
+    {
+     "nome": "South China Morning Post",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3376362/north-koreas-kim-jong-un-takes-overnight-train-china-first-state-visit"
+    },
+    {
+     "nome": "Radio Free Asia",
+     "url": "https://www.rfa.org/english/korea/2026/12/02/north-korea-china-xi-kim-jong-un-state-visit/"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "estonia-fecha-fronteira-russia-sabotagem",
+   "categoria": "mundo",
+   "data": "2026-12-01",
+   "simbolo": "EE",
+   "nome": "Estônia",
+   "titulo": "Estônia fecha a fronteira com a Rússia por 6 meses e culpa Moscou por sabotagens",
+   "resumo": "Na terça (1º/12), a Estônia suspendeu as travessias rodoviárias nos cinco postos da fronteira com a Rússia por no mínimo seis meses: 'A fronteira está fechada. Até a ameaça passar', escreveu o chanceler Margus Tsahkna. O governo atribui à inteligência russa um incêndio criminoso em agosto numa empresa de Tallinn que faz veículos militares para a Ucrânia e uma tentativa, em novembro, contra a fabricante de drones Threod Systems, caso em que oito letões foram detidos. Moscou nega envolvimento. O frete ferroviário continua, e as fontes divergem no número de postos (a CBC fala em três travessias terrestres).",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/01/estonia-closes-road-border-crossings-Russia/3421796111869/"
+    },
+    {
+     "nome": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376346/estonia-prepares-shut-russia-border-amid-ukraine-war-tensions"
+    },
+    {
+     "nome": "CBC News",
+     "url": "https://www.cbc.ca/news/world/russia-border-crossings-9.7441435"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "trabuco-febraban-ibovespa-cai-2",
+   "categoria": "brasil",
+   "data": "2026-12-01",
+   "simbolo": "TB",
+   "nome": "Trabuco",
+   "titulo": "Trabuco faz a 1ª fala como futuro ministro, e a Bolsa devolve 2% no mesmo dia",
+   "resumo": "No almoço de fim de ano da Febraban, na terça (1º/12), Luiz Carlos Trabuco discursou pela primeira vez como futuro ministro da Fazenda: prometeu cumprir as metas fiscais, conter o crescimento dos gastos e estabilizar a dívida, 'preservando, sim, as políticas sociais', e disse que 'responsabilidade fiscal não é uma escolha de ocasião'. Também chamou o Banco Central de 'núcleo de excelência da República' e prometeu diálogo permanente com Gabriel Galípolo, que estava na plateia, para baixar o custo do capital. No pregão, o Ibovespa caiu 2,08%, a 174.631 pontos, com os bancos puxando a queda e investidores embolsando a alta de mais de 6% de novembro. O dólar subiu 0,29%, a R$ 5,586, segundo O Imparcial (a Bom Dia Mercado registra alta de 0,33%).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "ND Mais",
+     "url": "https://ndmais.com.br/politica/trabuco-ministro-fazenda-ajuste-fiscal-economia/"
+    },
+    {
+     "nome": "O Imparcial",
+     "url": "https://oimparcial.com.br/economia/2026/12/dolar-fecha-em-alta-e-ibovespa-registra-queda-de-mais-de-2/"
+    },
+    {
+     "nome": "Bom Dia Mercado",
+     "url": "https://www.bomdiamercado.com.br/mercado-financeiro/giro-dos-mercados/fechamento-ibovespa-cai-2-com-realizacao-de-lucros-em-meio-a-ruido-fiscal-bb-sobe-28-2/"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "basquete-brasil-mundial-2027-mexico",
+   "categoria": "brasil",
+   "data": "2026-11-30",
+   "simbolo": "BQ",
+   "nome": "Basquete",
+   "titulo": "Basquete: Brasil bate o México no Ibirapuera e garante vaga na Copa de 2027",
+   "resumo": "A seleção masculina venceu o México por 85 a 71 na noite de segunda (30/11), no Ginásio do Ibirapuera, e garantiu com uma rodada de antecedência a vaga na Copa do Mundo do Catar, de 27 de agosto a 12 de setembro de 2027. Lucas Dias foi o cestinha, com 20 pontos, seguido de Gabriel Jaú, com 16. Na sexta (27/11), no mesmo ginásio, o time de Aleksandar Petrovic já tinha derrubado os Estados Unidos por 92 a 88. Será a 20ª Copa do Mundo do Brasil.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-derrota-mexico-e-assegura-vaga-no-mundial-de-basquete-de-2027"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "stf-vaga-barroso-salomao-favorito",
+   "categoria": "brasil",
+   "data": "2026-12-01",
+   "simbolo": "SF",
+   "nome": "Vaga no STF",
+   "titulo": "Vaga de Barroso no STF: Salomão, presidente do STJ, vira favorito, diz imprensa",
+   "resumo": "Luís Felipe Salomão, presidente do STJ, ganhou força na terça (1º/12) como nome de consenso para a cadeira de Luís Roberto Barroso no Supremo, segundo a TV Sim Brasil e o Canal MyNews: seria a 'terceira via' entre Jorge Messias, o preferido de Lula, e Rodrigo Pacheco, defendido pela cúpula do Senado. Aliados relatam que Lula sinalizou que não vai indicar Pacheco, mas as reportagens divergem sobre se ele está mesmo fora do páreo. Nada é oficial: aliados querem o anúncio antes da viagem de Lula ao Uruguai, na quinta (3/12), para dar tempo de o Senado sabatinar o escolhido antes do recesso.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/01/salomao-ganha-forca-stf-lula-afasta-pacheco"
+    },
+    {
+     "nome": "Canal MyNews",
+     "url": "https://canalmynews.com.br/politica/luis-felipe-salomao-ganha-forca-como-opcao-de-consenso-para-vaga-no-stf/"
+    },
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/senadores-querem-que-lula-acelere-indicacao-ao-stf-para-votar-ainda-em-2026"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "jfk-relatorio-luna-cia-oswald",
+   "categoria": "misterios",
+   "data": "2026-11-30",
+   "simbolo": "JK",
+   "nome": "Arquivos JFK",
+   "titulo": "Relatório da Câmara dos EUA: CIA vigiava Oswald e enganou as investigações",
+   "resumo": "A força-tarefa de desclassificação da deputada Anna Paulina Luna divulgou na segunda (30/11) um relatório de 73 páginas, 'What We Know Now', fruto de quase 20 meses lendo os arquivos de JFK liberados desde 2025. Ele diz que a CIA acompanhava Lee Harvey Oswald havia anos e pede que o Congresso repreenda formalmente a agência.",
+   "teoria": "Para quem aposta que a CIA esteve por trás do assassinato de Kennedy, o relatório soa quase como confissão: a agência sabia muito mais sobre Oswald do que contou à Comissão Warren, que, segundo o texto, 'só ouviu parte da história'. Luna chegou a sugerir, em entrevista ao TMZ, que JFK poderia estar vivo se a CIA tivesse compartilhado o que sabia.",
+   "fatos": "Segundo o relatório, mais de 20 funcionários da CIA escreveram ou assinaram papéis sobre Oswald entre 1959 e 1963, James Angleton lia a correspondência dele, e Angleton, Richard Helms e George Joannides deram versões falsas ou enganosas às investigações; Joannides virou o elo da CIA com a comissão da Câmara em 1978 sem contar que tinha atuado com anticastristas financiados pela própria agência. Mas o próprio texto diz que os documentos não mostram que a CIA soubesse de antemão de um plano para matar o presidente, nem que tenha participado do crime: o que está documentado é encobrimento, não autoria. Os três já morreram.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Toronto Sun (via Yahoo)",
+     "url": "https://ca.news.yahoo.com/cia-accused-decades-long-coverup-162018525.html"
+    },
+    {
+     "nome": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/anna-paulina-luna-jfk-cia-oswald-intelligence-report-1836056"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "coliseu-inscricao-fantasma-domiciano",
+   "categoria": "misterios",
+   "data": "2026-12-01",
+   "simbolo": "CO",
+   "nome": "Coliseu",
+   "titulo": "Laser lê a 'inscrição fantasma' do Coliseu, e a pista aponta para Domiciano",
+   "resumo": "Pesquisadores da Universidade de Warwick passaram um scanner de laser azul, com resolução de 35 micrômetros, pelos furos onde ficavam as letras de metal de uma inscrição do Coliseu, arrancadas há uns 2.000 anos. A nova leitura, no Journal of Roman Archaeology, sugere um texto que credita a Domiciano o término da arena.",
+   "teoria": "A história que todo guia de Roma conta: o Coliseu foi pago com o butim da campanha de Jerusalém, em 70 d.C. A base dela é uma reconstrução de 1995, de Géza Alföldy, que leu nos furos a expressão 'ex manubiis' ('dos espólios de guerra') e o nome de Vespasiano.",
+   "fatos": "Os furos medidos (de 1 a 12 mm de fundo, em cinco padrões) não batem com a leitura de Alföldy. A equipe propõe 'IMP CAESAR DIVI VESPASIANI FILIVS / DOMITIANVS AVGVSTVS / HARENAM PERFECIT', mas avisa que é hipótese e não descarta o dinheiro da guerra: só mostra que a inscrição-chave pode dizer outra coisa. As letras talvez tenham sido arrancadas depois do assassinato de Domiciano, em 96 d.C., quando o nome dele foi apagado de monumentos, mas não há prova disso.",
+   "angulo_quimico": "As letras eram, provavelmente, de bronze dourado presas no mármore; quando o metal sumiu, sobrou só a geometria dos furos, e é ela que o scanner mede.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Arkeonews",
+     "url": "https://arkeonews.net/laser-scans-bring-the-colosseums-2000-year-old-ghost-inscription-back-to-life/"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "ramla-tigelas-magicas-abassidas",
+   "categoria": "misterios",
+   "data": "2026-12-01",
+   "simbolo": "RM",
+   "nome": "Tigelas mágicas",
+   "titulo": "Duas 'tigelas mágicas' de mil anos aparecem numa escavação em Ramla, Israel",
+   "resumo": "Arqueólogos da Universidade Hebraica acharam, lado a lado num prédio do período abássida (séculos 8 a 10) em Ramla, duas tigelas de cerâmica quase inteiras com a palavra árabe 'hawt' ('proteção') no centro, cercada por espirais de letras e símbolos. São as primeiras desse tipo achadas numa escavação científica em Israel.",
+   "teoria": "Eram amuletos domésticos: acreditava-se que a tigela, escrita só por dentro, protegia a casa contra doença, azar e mau-olhado, como as tigelas de encantamento da Mesopotâmia.",
+   "fatos": "Boa parte da escrita repete um punhado de letras e, para os estudiosos, é 'pseudoescrita', sem mensagem coerente: o que valia era a crença no poder protetor da escrita, não o texto. Como quase todas as tigelas conhecidas vieram do mercado de antiguidades, sem contexto, estas preenchem um buraco: fazem a ponte entre as de cerâmica do Iraque e do Irã (séculos 4 a 8) e as de metal do Egito e do Levante (a partir do século 12).",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Universidade Hebraica (via GlobeNewswire/Manila Times)",
+     "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/globenewswire/rare-1000-year-old-magic-bowls-unearthed-in-ramla-in-central-israel/2481519"
+    }
+   ],
+   "adicionado_em": "2026-12-02"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-01",
-   "titulo": "Câmara dos EUA quer ouvir Jensen Huang",
-   "descricao": "Presidentes republicanos de comitês da Câmara pediram uma entrevista a portas fechadas com o CEO da Nvidia (reconduzido em 23/11) nessa data, sob ameaça de intimação; o Comitê Bancário do Senado quer ouvi-lo em 3/12.",
-   "categoria": "tecnologia",
-   "fonte": {
-    "nome": "The Next Web",
-    "url": "https://thenextweb.com/news/jensen-huang-nvidia-investigation-senate-lutnick-testify"
-   }
-  },
-  {
-   "data": "2026-12-01",
-   "titulo": "Braço da ISS captura a Cygnus XL 'S.S. Jim Lovell'",
-   "descricao": "Jessica Watkins e Luke Delaney agarram o cargueiro da NG-25 com o Canadarm2 por volta das 4h35 de Brasília.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "NASA",
-    "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
-   }
-  },
-  {
-   "data": "2026-12-01",
-   "titulo": "Keynote de Matt Garman no AWS re:Invent",
-   "descricao": "O CEO da AWS apresenta em Las Vegas, às 8h30 do horário do Pacífico, as novidades de nuvem e agentes de IA da conferência, que vai de 30/11 a 4/12.",
-   "categoria": "tecnologia",
-   "fonte": {
-    "nome": "AWS Partner Network Blog",
-    "url": "https://aws.amazon.com/blogs/apn/know-before-you-go-an-aws-partners-guide-to-reinvent-2026/"
-   }
-  },
-  {
-   "data": "2026-12-01",
-   "titulo": "Players' Voice do Game Awards corta de 30 para 10 jogos",
-   "descricao": "A primeira fase da votação popular, com GTA VI e Phantom Blade Zero na lista, fecha às 18h GMT (15h de Brasília); depois uma nova votação define os 5 finalistas.",
-   "categoria": "games",
-   "fonte": {
-    "nome": "Insider Gaming",
-    "url": "https://insider-gaming.com/gta-6-game-awards-players-voice/"
-   }
-  },
   {
    "data": "2026-12-02",
    "titulo": "Leilão da capa original de 'Fragile', do Yes",
@@ -6874,6 +7458,36 @@
    "fonte": {
     "nome": "bahia.ba",
     "url": "https://bahia.ba/politica/em-meio-a-tensao-com-milei-lula-vai-a-cupula-do-mercosul/"
+   }
+  },
+  {
+   "data": "2026-12-03",
+   "titulo": "Abiquim apresenta o balanço da indústria química (com Victor Glover)",
+   "descricao": "No QMeet 2026, na Sala São Paulo, a Abiquim mostra os números do setor em 2026 com Alckmin presente, e o astronauta Victor Glover fala sobre exploração espacial e o papel da química.",
+   "categoria": "quimica",
+   "fonte": {
+    "nome": "Brasil 247",
+    "url": "https://www.brasil247.com/industria/abiquim-apresenta-balanco-anual-com-alckmin-e-mucio-na-sala-sao-paulo/"
+   }
+  },
+  {
+   "data": "2026-12-03",
+   "titulo": "Jensen Huang depõe em público no Senado dos EUA",
+   "descricao": "Depois de mais de 11 horas a portas fechadas na Câmara, o CEO da Nvidia vai à Comissão Bancária do Senado em sessão televisionada.",
+   "categoria": "tecnologia",
+   "fonte": {
+    "nome": "NBC News",
+    "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
+   }
+  },
+  {
+   "data": "2026-12-03",
+   "titulo": "Congresso promulga a PEC da Segurança Pública",
+   "descricao": "Sessão solene às 10h no plenário do Senado, comandada por Davi Alcolumbre, põe o Sistema Único de Segurança Pública na Constituição.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "Agência Senado",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/01/congresso-nacional-vai-promulgar-pec-da-seguranca-publica-nesta-quinta-feira"
    }
   },
   {
@@ -6997,6 +7611,16 @@
    }
   },
   {
+   "data": "2026-12-15",
+   "titulo": "Venda geral do The Town Card 2027",
+   "descricao": "Começa ao meio-dia, pela Ticketmaster Brasil, a venda do passe do festival que terá Bon Jovi, Slipknot e Marilyn Manson.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Rolling Stone Brasil",
+    "url": "https://rollingstone.com.br/musica/the-town-2027-anuncia-bon-jovi-como-headliner-em-show-unico-no-brasil/"
+   }
+  },
+  {
    "data": "2026-12-17",
    "titulo": "Começa a Steam Winter Sale",
    "descricao": "A próxima grande promoção da Steam começa em 17/12, já que a de outono rolou em outubro.",
@@ -7014,6 +7638,16 @@
    "fonte": {
     "nome": "bne IntelliNews (via Yahoo)",
     "url": "https://www.yahoo.com/news/politics/articles/eu-summit-breaks-without-budget-103628690.html"
+   }
+  },
+  {
+   "data": "2026-12-17",
+   "titulo": "Tigelas mágicas de Ramla vão a público",
+   "descricao": "As duas tigelas abássidas são mostradas pela primeira vez num congresso do Instituto de Arqueologia da Universidade Hebraica, em Jerusalém.",
+   "categoria": "misterios",
+   "fonte": {
+    "nome": "Universidade Hebraica (via GlobeNewswire/Manila Times)",
+    "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/globenewswire/rare-1000-year-old-magic-bowls-unearthed-in-ramla-in-central-israel/2481519"
    }
   },
   {
@@ -7472,6 +8106,39 @@
    ],
    "certa": 0,
    "id": "papiros-apofis-maldicao-tebas"
+  },
+  {
+   "pergunta": "Segundo o estudo com os dados da Blue Ghost, o que pode estar aquecendo o lado visível da Lua por baixo?",
+   "opcoes": [
+    "Uma camada de urKREEP, rica em radionuclídeos, entre a crosta e o manto",
+    "Um oceano de magma ativo logo abaixo da superfície",
+    "Gelo de água derretendo nos polos",
+    "Impactos recentes de meteoritos"
+   ],
+   "certa": 0,
+   "id": "lua-calor-blue-ghost-urkreep"
+  },
+  {
+   "pergunta": "Quantas GPUs Rubin a Nvidia vai pôr no Kyber Galaxy, o sistema de IA que vai para a órbita com a SpaceX?",
+   "opcoes": [
+    "8",
+    "72",
+    "1.024",
+    "2 milhões"
+   ],
+   "certa": 1,
+   "id": "nvidia-spacex-kyber-galaxy-orbita"
+  },
+  {
+   "pergunta": "Antes de Kim Jong Un, quem fez a última visita de Estado de um líder norte-coreano à China?",
+   "opcoes": [
+    "Kim Il Sung, em 1982",
+    "Kim Jong Il, em 2011",
+    "Kim Jong Un, em 2018",
+    "Ninguém: é a primeira da história"
+   ],
+   "certa": 0,
+   "id": "kim-jong-un-pequim-visita-estado"
   }
  ]
 }
