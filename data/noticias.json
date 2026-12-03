@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-02",
+ "atualizado_em": "2026-12-03",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-01"
+  "fim": "2026-12-02"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "lua-calor-blue-ghost-urkreep",
-  "kim-jong-un-pequim-visita-estado",
-  "anthropic-claude-reticulados-pos-quantica",
-  "gta6-dmca-7800-ports-github",
-  "coliseu-inscricao-fantasma-domiciano",
-  "urano-aneis-luas-kbo"
+  "bennu-fosfoesteres-nature",
+  "pib-3tri-2026-queda-04",
+  "big-techs-carta-criptografia-pos-quantica",
+  "major-cs2-stage3-furia-vence-nip-fallen-fica",
+  "alexandre-tumba-sema-alexandria",
+  "gaia-dr4-catalogo"
  ],
  "categorias": [
   {
@@ -7367,69 +7367,657 @@
     }
    ],
    "adicionado_em": "2026-12-02"
+  },
+  {
+   "id": "bennu-fosfoesteres-nature",
+   "categoria": "espaco",
+   "data": "2026-12-02",
+   "simbolo": "Bn",
+   "nome": "Bennu",
+   "corpo": "Bennu",
+   "titulo": "Grãos do asteroide Bennu têm fosfoésteres, e sem nenhuma vida envolvida",
+   "resumo": "Um estudo publicado na Nature nesta quarta (2/12), liderado por Yuta Hirakawa, encontrou fosfoésteres (compostos orgânicos com fósforo) nas amostras do asteroide Bennu trazidas pela OSIRIS-REx, da NASA. Segundo o Phys.org, compostos de fósforo desse tipo quase nunca são detectados fora da Terra, e eles são componentes dos nucleotídeos, os tijolos do DNA. No laboratório, a equipe aqueceu soluções de fosfato inorgânico com metanol e obteve fosfato de metila, mostrando que a ligação se forma sem biologia. A proposta é que os compostos nasceram quando fluidos aquosos reagiram com minerais no corpo-mãe do Bennu, com a evaporação ajudando a preservá-los, e que algo parecido pode ter acontecido na Terra primitiva.",
+   "angulo_quimico": "O título do artigo fala em 'fosforilação abiótica': prender um fosfato a uma molécula orgânica por uma ligação P–O–C, um éster de fosfato, coisa que na célula é feita por enzimas. O teste do metanol mostra a versão mais simples possível, o fosfato de metila (CH₃OPO₃H₂), saindo só de fosfato inorgânico, álcool e calor.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Phys.org (Nature)",
+     "url": "https://phys.org/news/2026-12-phosphorus-compounds-bennu-samples-hint.html"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "gaia-dr4-catalogo",
+   "categoria": "espaco",
+   "data": "2026-12-02",
+   "simbolo": "Ga",
+   "nome": "Gaia DR4",
+   "titulo": "Gaia solta o DR4: 2,8 bilhões de objetos e 1,5 trilhão de observações",
+   "resumo": "A ESA liberou nesta quarta (2/12) o quarto pacote de dados da Gaia, o DR4, com 66 meses de observação (julho de 2014 a janeiro de 2020). Segundo a AP e o Space.com, são cerca de 2,8 bilhões de objetos (quase 2 bilhões de estrelas) e mais de 1,5 trilhão de observações; o Space.com fala em uns 400 TB de dados. Os destaques variam conforme a fonte: a Universidade de Genebra conta 23 novos candidatos a buraco negro em sistemas binários, 290 milhões de estrelas variáveis e um planeta gigante novo, o PDS 70 e, enquanto a AP cita 26 buracos negros, cerca de 8.200 candidatos a exoplaneta (quase todos maiores que Júpiter) e centenas de milhares de asteroides. A Gaia foi desligada em março de 2025, e a segunda metade da missão deve virar o catálogo final até 2030, segundo a AP.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org (AP)",
+     "url": "https://phys.org/news/2026-12-billions-stars-revealed-latest-milky.html"
+    },
+    {
+     "nome": "Phys.org (Universidade de Genebra)",
+     "url": "https://phys.org/news/2026-12-gaia-stars-exoplanets-black-holes.html"
+    },
+    {
+     "nome": "Space.com",
+     "url": "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "tardigrados-marte-mil-anos",
+   "categoria": "espaco",
+   "data": "2026-12-02",
+   "simbolo": "Td",
+   "nome": "Tardígrados",
+   "corpo": "Marte",
+   "titulo": "Tardígrados secos durariam mais de mil anos em Marte, se longe do UV",
+   "resumo": "Um time liderado por Corien Bakermans (Penn State Altoona), com o Centro Aeroespacial Alemão, publicou na Astrobiology um teste com quase 6.000 tardígrados Ramazzottius cf. varieornatus desidratados, no estado de 'barril' (tun). Por 28 dias eles enfrentaram UV, uma atmosfera marciana simulada (quase só CO₂) ou os dois, em caixas com o simulante de regolito MGS-1 ou com solo da Terra. A atmosfera não fez diferença na sobrevivência; a radiação, sim: só alguns aguentaram a dose máxima de 6.000 grays, e Marte levaria uns 39 mil anos para acumular metade disso. O modelo estatístico diz que, protegidos do UV, eles sobreviveriam mais de mil anos, mas o regolito simulado sem lavar é tóxico e ainda os deixa mais sensíveis à radiação.",
+   "angulo_quimico": "A equipe atribui a tolerância à atmosfera ao oxigênio baixíssimo, que ajuda a conservar os barris. E algo no MGS-1 faz mal: lavar o simulante com água reduz o dano, mas os autores lembram que a mineralogia dele pode não bater com a do solo marciano real.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (Penn State)",
+     "url": "https://phys.org/news/2026-12-dehydrated-survive-millennium-mars.html"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "enceladus-jatos-laboratorio-delft",
+   "categoria": "espaco",
+   "data": "2026-12-01",
+   "simbolo": "En",
+   "nome": "Encélado",
+   "corpo": "Encélado",
+   "titulo": "Delft recria os jatos de Encélado em canais gelados impressos em 3D",
+   "resumo": "Pesquisadores da Universidade Técnica de Delft, com Yaël Bourgeois como primeira autora, publicaram no Journal of Geophysical Research: Planets uma simulação de bancada das plumas de Encélado, a lua de Saturno. Eles empurraram vapor d'água por canais impressos em 3D de 6, 7,5 e 9 mm de diâmetro, resfriados a 230–260 K (−43 °C a −13 °C), para imitar as fendas do polo sul. Paredes mais frias deram jatos mais rápidos, e o gelo que se acumula muda quanto material passa pela fenda. Aplicando um modelo simples de trocador de calor à lua, a equipe sugere que jatos estreitos, rápidos e carregados de partículas de gelo podem conviver com fluxos mais largos e menos densos.",
+   "angulo_quimico": "É fenômeno de transporte com mudança de fase: o vapor troca calor com a parede gelada e parte dele vira gelo ali mesmo, mexendo na vazão. A Cassini já tinha achado nas plumas metano, hidrogênio molecular e sais de sódio e potássio, então entender o 'bico' ajuda a ler o que sai do oceano lá embaixo.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Universe Today",
+     "url": "https://www.universetoday.com/articles/enceladus-icy-plumes-reveal-secrets-beneath-its-surface"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-enceladus-icy-plumes-reveal-secrets.html"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "nylon6-superbase-northwestern",
+   "categoria": "quimica",
+   "data": "2026-12-02",
+   "simbolo": "Ny",
+   "nome": "Náilon-6",
+   "titulo": "Catalisador de sódio e lítio desmonta náilon-6 e recupera 99% da caprolactama",
+   "resumo": "O grupo de Tobin Marks e Linda Broadbelt, da Northwestern, publicou na Angewandte Chemie a despolimerização do náilon-6 de volta ao monômero, a ε-caprolactama, com superbases de metais alcalinos (sódio e lítio), algumas abaixo de US$ 10 o quilo e já produzidas em escala. Sem solvente e a partir de 220 °C (perto da fusão do náilon-6; a reciclagem química comum pede uns 300 °C por horas), o rendimento chegou a 99% em 10 minutos nas melhores condições. Com lixo de verdade, em 35 a 90 minutos: 81% com tecido vermelho com 8% de elastano, até 92% com redes de pesca coloridas e até 86% com carpete. Com 1 kg de náilon deu 99% em pouco mais de 90 minutos, num processo contínuo com quase 600 g deu 96%, e numa mistura o catalisador deixou polietileno, polipropileno e outros náilons praticamente intactos.",
+   "angulo_quimico": "O náilon-6 nasce da abertura do anel da caprolactama, e aqui a superbase faz o caminho inverso, regenerando a lactama de sete membros. Um estudo de 2023 na Chem tinha usado um catalisador de lantanídeo feito sob medida, rápido mas talvez caro demais para a indústria; hoje menos de 2% do náilon do mundo é reciclado.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org (Northwestern)",
+     "url": "https://phys.org/news/2026-12-cheaper-cleaner-path-recycling-stubborn.html"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "catalisador-co2-auto-reforco",
+   "categoria": "quimica",
+   "data": "2026-12-02",
+   "simbolo": "Co",
+   "nome": "Captura de CO₂",
+   "titulo": "Catalisador perde metade do cobalto, fica mais forte e passa de 1.000 h",
+   "resumo": "Um time da Universidade Nacional Yang Ming Chiao Tung (NYCU), de Taiwan, com parceiros no Japão, publicou na Nature Energy um catalisador para 'captura reativa' de CO₂, que captura e converte o gás no mesmo processo, sem a etapa cara de separar o CO₂ da solução de captura. São moléculas de ftalocianina de cobalto ligadas covalentemente entre si sobre nanotubos de carbono, que transformam o CO₂ capturado em monóxido de carbono com cerca de 80% de eficiência faradaica por mais de 1.000 horas; um catalisador convencional degradou bastante depois de umas 100 horas. O curioso é que o material perde cerca de metade dos átomos de cobalto no começo, e os sítios que sobram se reorganizam com ligações mais curtas e fortes, que resistem a novas perdas. Variantes com níquel e ferro também ficaram mais estáveis, mas por enquanto é tudo escala de laboratório.",
+   "angulo_quimico": "A rede covalente segura a estrutura quando o cobalto sai, e a prova veio de síncrotron: espalhamento total de raios X com função de distribuição de pares no SPring-8, no Japão, e absorção de raios X nos sítios restantes. Os autores chamam o efeito de autorreforço.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org (NYCU)",
+     "url": "https://phys.org/news/2026-12-atoms-catalysts-longer-scientists.html"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "ester-lacos-polimeros-mit",
+   "categoria": "quimica",
+   "data": "2026-12-02",
+   "simbolo": "Es",
+   "nome": "Laços de éster",
+   "titulo": "Enzimas cortam primeiro os ésteres que formam 'laços' no polímero, diz o MIT",
+   "resumo": "Anna Davis e Jeremiah Johnson, do MIT, mostraram na Nature que agentes que quebram ésteres, incluindo esterases (enzimas presentes de bactérias a humanos), cortam primeiro as ligações éster que formam laços na rede do polímero e só depois as das fitas que conectam a rede. As ligações são quimicamente idênticas: a diferença é só a topologia, e a equipe diz que é a primeira vez que essa seletividade aparece nessas reações. Como cortar laços não quebra a conectividade, a elasticidade do material fica igual no começo. O tamanho dos poros pesa: em redes de poros grandes, o pequeno hidróxido não distingue laço de não laço, mas as enzimas sim; em poros pequenos, até reagentes pequenos mostram a preferência.",
+   "angulo_quimico": "A explicação proposta é de acesso: o éster do laço fica mais exposto que o embutido no miolo denso da rede. Johnson diz que isso pode um dia ajudar na reciclagem com PETase, mas avisa que o artigo não ensina diretamente a reciclar melhor.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (MIT)",
+     "url": "https://phys.org/news/2026-12-chemists-bond-reactions-loops.html"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "velogy-sabic-europa-aequita",
+   "categoria": "quimica",
+   "data": "2026-12-02",
+   "simbolo": "Ve",
+   "nome": "Velogy",
+   "titulo": "Petroquímica da SABIC na Europa passa à alemã AEQUITA e entra na Velogy",
+   "resumo": "O grupo alemão AEQUITA concluiu nesta quarta (2/12) a compra do negócio de petroquímicos da SABIC na Europa, com cerca de 1.900 funcionários e fábricas em Geleen (Holanda), Gelsenkirchen (Alemanha), Genk (Bélgica) e Teesside (Reino Unido). Ele passa a fazer parte da Velogy, lançada em maio com os ativos de olefinas e poliolefinas comprados da LyondellBasell; juntas, segundo a Hydrocarbon Processing, são oito fábricas em seis países, cerca de € 8 bilhões de receita anual e mais de 3.200 pessoas. A Velogy também vira distribuidora exclusiva dos polímeros e químicos da SABIC na Europa. Quando o negócio foi anunciado, em janeiro, a SCI informou um valor de US$ 500 milhões.",
+   "angulo_quimico": "É a segunda aquisição de ativos químicos europeus concluída pela AEQUITA em sete meses; os que vieram da LyondellBasell são de olefinas e poliolefinas, a cadeia que vai do eteno e do propeno ao polietileno e ao polipropileno. O fundador, Axel Geuer, diz que com a integração a Velogy vira a maior produtora de polímeros da Europa.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Hydrocarbon Processing",
+     "url": "https://hydrocarbonprocessing.com/news/2026/12/aequita-completes-acquisition-of-sabic-s-european-petrochemicals-business/"
+    },
+    {
+     "nome": "SCI",
+     "url": "https://soci.org/news/2026/1/sabic-to-sell-european-petrochemicals-and-engineering-thermoplastics-businesses"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "res-pirolise-italia",
+   "categoria": "quimica",
+   "data": "2026-12-02",
+   "simbolo": "Pi",
+   "nome": "Pirólise",
+   "titulo": "Itália inaugura sua maior usina de reciclagem química de plástico por pirólise",
+   "resumo": "A RES (Recupero Etico Sostenibile) abriu em Pettoranello del Molise a maior instalação da Itália de reciclagem química de plástico por pirólise, segundo a Hydrocarbon Processing. A planta recebe até 20 mil t/ano de resíduo, sobretudo poliolefinas que não dá para reciclar mecanicamente e que iriam para incineração, fornos de cimento ou aterro, e deve produzir 15 mil t/ano de óleo de pirólise em plena carga. A tecnologia é da holandesa BlueAlp, e a Shell Chemicals Europe tem contrato de compra de vários anos, com primeiros embarques previstos para março de 2027. A usina custou cerca de € 35 milhões (o complexo todo, € 47 milhões, com € 9,6 milhões do PNRR, o plano de recuperação italiano).",
+   "angulo_quimico": "Pirólise é craqueamento térmico sem oxigênio: as cadeias de polietileno e polipropileno quebram em hidrocarbonetos menores, um óleo que petroquímicas usam como matéria-prima para fazer polímero novo. Pelos números da empresa, o rendimento esperado é de 75% em massa (15 mil t de óleo para 20 mil t de plástico).",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Hydrocarbon Processing",
+     "url": "https://hydrocarbonprocessing.com/news/2026/12/res-opens-italy-s-largest-facility-for-chemical-recycling-plastics-using-industrial-scale-pyrolysis/"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "major-cs2-stage3-furia-vence-nip-fallen-fica",
+   "categoria": "games",
+   "data": "2026-12-02",
+   "simbolo": "Fu",
+   "nome": "FURIA",
+   "titulo": "Major de CS2: FURIA estreia com 2-0 na NiP, e FalleN desiste de se aposentar",
+   "resumo": "O Stage 3 do Major de Singapura abriu na quarta (2/12) com zebra para todo lado: o G2 virou contra a Vitality (2-1), o FUT passou fácil pela MOUZ (2-0) e o Nemiga bateu a BetBoom (2-1). A FURIA fez 2-0 na NiP com dois 13-11, em Ancient e Inferno, fechando com um ace do YEKINDAR, e o molodoy foi o melhor do jogo, com rating 1,61 segundo a HLTV. E o FalleN, que ia se despedir neste Major, voltou atrás: contou à HLTV que ficou 'com um pouco de medo' de se arrepender depois e vai seguir jogando no ano que vem. Nesta quinta (3/12), a FURIA pega a NAVI, que também venceu na estreia.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "HLTV",
+     "url": "https://www.hltv.org/news/46148/furia-start-major-run-with-2-0-victory-over-nip"
+    },
+    {
+     "nome": "HLTV",
+     "url": "https://www.hltv.org/news/46149/fallen-on-not-retiring-it-doesnt-change-much-because-everything-we-were-doing-was-pretending-that-i-wouldnt-retire"
+    },
+    {
+     "nome": "HLTV",
+     "url": "https://www.hltv.org/news/46147/furia-to-face-navi-as-round-2-matches-are-set"
+    },
+    {
+     "nome": "GosuGamers",
+     "url": "https://www.gosugamers.net/counterstrike/news/79558-upsets-abound-in-opening-day-of-cs2-singapore-major-stage-3"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "gta-vi-circana-maior-lancamento-fisico-eua",
+   "categoria": "games",
+   "data": "2026-12-02",
+   "simbolo": "Gt",
+   "nome": "GTA VI",
+   "titulo": "GTA VI faz o maior lançamento físico dos EUA desde Zelda, e sem disco na caixa",
+   "resumo": "Segundo Mat Piscatella, da Circana, GTA VI teve o maior lançamento em mídia física dos EUA desde Zelda: Tears of the Kingdom (2023), tanto em unidades quanto em dólares, e já virou o jogo físico mais vendido de 2026 no país depois de uma única semana, a que terminou em 21/11. O curioso é que a caixa americana não tem disco, só um código para baixar o jogo. A Circana não abriu números; as estimativas que circulam são de terceiros, como a do PS Store DB, citada pelo GTA6Track, que fala em cerca de 60 milhões de cópias no PS5 e no Xbox até 30/11, algo que a Take-Two não confirma.",
+   "angulo_quimico": "Um disco de jogo é basicamente policarbonato com uma camada refletora finíssima; a caixa 'só com código' elimina essa parte, e o próprio Piscatella diz que o formato é mais barato de produzir.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/gta-6-marks-biggest-us-physical-game-launch-since-2023-says-mat-piscatella/cN5Tq9LR9px"
+    },
+    {
+     "nome": "GameSpot",
+     "url": "https://www.gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games/"
+    },
+    {
+     "nome": "GamesRadar+",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-didnt-need-a-disc-to-be-the-best-selling-physical-game-of-the-year-and-the-biggest-us-release-since-zelda-tears-of-the-kingdom/"
+    },
+    {
+     "nome": "GTA6Track",
+     "url": "https://www.gta6track.com/news/gta-6-60-million-sold-estimate-biggest-us-physical-launch"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "dan-houser-absurd-smilegate-mundo-aberto",
+   "categoria": "games",
+   "data": "2026-12-02",
+   "simbolo": "Dh",
+   "nome": "Dan Houser",
+   "titulo": "Dan Houser, cocriador de GTA, prepara outro mundo aberto, agora satírico",
+   "resumo": "Na semana em que o GTA VI quebra recordes, a sul-coreana Smilegate anunciou na quarta (2/12) que vai distribuir mais um jogo AAA da Absurd Ventures, empresa de Dan Houser: um mundo aberto de ação e aventura satírico, passado no 'Absurdaverse', universo de comédia que também ganha curtas e uma série animada. Houser é diretor criativo e roteirista principal, com os parceiros de longa data Michael Unsworth e Lazlow, e o jogo já está em produção plena no estúdio Absurd Marin, comandado por Bret Robbins. É o segundo acordo entre as duas: a Smilegate já publica o A Better Paradise, de ficção científica. Os primeiros detalhes dos jogos só aparecem em 2027.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/smilegate-to-publish-absurd-ventures-untitled-aaa-open-world-satirical-action-adventure-game"
+    },
+    {
+     "nome": "Noisy Pixel",
+     "url": "https://noisypixel.net/dan-houser-open-world-game-smilegate-absurdaverse/"
+    },
+    {
+     "nome": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/business/2026/12/03/smilegate-signs-second-publishing-deal-with-gtas-dan-houser"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "marvels-iron-man-ea-motive-anunciado",
+   "categoria": "games",
+   "data": "2026-12-02",
+   "simbolo": "Im",
+   "nome": "Iron Man",
+   "titulo": "EA confirma Marvel's Iron Man, e o trailer de revelação sai nesta quinta",
+   "resumo": "A EA e o estúdio Motive anunciaram oficialmente na quarta (2/12) o Marvel's Iron Man para PS5, Xbox Series e PC: um jogo single-player de ação e aventura em terceira pessoa. O projeto tinha sido confirmado lá em setembro de 2022 e, desde então, quase nada. Saiu um teaser, e o trailer completo estreia nesta quinta (3/12), às 11h da costa leste dos EUA, 13h de Brasília. Data de lançamento, ainda nenhuma.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "big-techs-carta-criptografia-pos-quantica",
+   "categoria": "tecnologia",
+   "data": "2026-12-02",
+   "simbolo": "Pq",
+   "nome": "Pós-quântica",
+   "titulo": "Oito big techs pedem migração 'o quanto antes' à criptografia pós-quântica",
+   "resumo": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle assinaram na quarta (2/12) uma rara declaração conjunta apoiando a orientação do governo americano de adotar os algoritmos do padrão de criptografia pós-quântica do NIST e 'acelerar a migração o quanto antes'. No mesmo dia, segundo a Fortune, NSA, CISA e o Escritório do Diretor Nacional de Cibersegurança soltaram um alerta: os avanços recentes da IA não são uma ameaça imediata e generalizada à criptografia de hoje, mas empresas de IA relataram descobertas que afetam a segurança de parte dela. A carta vem dias depois de a Anthropic contar que o Claude ajudou a achar um ataque teórico contra reticulados. Matthew Prince, CEO da Cloudflare, foi direto: considere em risco 'qualquer coisa que use RSA ou curvas elípticas'.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Anthropic",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    {
+     "nome": "OpenAI",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+    },
+    {
+     "nome": "Fortune",
+     "url": "https://fortune.com/2026/12/03/amazon-apple-openai-anthropic-and-other-top-ai-and-tech-companies-urge-moving-to-stronger-encryption-as-soon-as-possible-in-rare-joint-statement/"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "discovery-loop-jeff-dean-seed-1-2-bi",
+   "categoria": "tecnologia",
+   "data": "2026-12-02",
+   "simbolo": "Dl",
+   "nome": "Discovery Loop",
+   "titulo": "Jeff Dean, que saiu do Google, levanta US$ 1,2 bi para IA que faz pesquisa",
+   "resumo": "A Discovery Loop, startup que Jeff Dean fundou depois de deixar o Google em agosto, anunciou na quarta (2/12) uma rodada semente gigante, de US$ 1,2 bilhão, liderada pela Radical Ventures e pela Khosla, com Lightspeed, Kleiner Perkins e a própria Alphabet, além de mais de 200 anjos como Geoffrey Hinton, Yann LeCun e Jennifer Doudna. Os cofundadores são Sanjay Ghemawat, Quoc Le e Oriol Vinyals, todos de Google e DeepMind. A empresa, de 43 pessoas, quer usar IA para tocar pesquisa e já usa agentes para melhorar sozinhos as próprias ferramentas internas; segundo Dean, por várias métricas, o time é pelo menos 10 vezes mais produtivo por pessoa do que o que ele viu em outros lugares.",
+   "angulo_quimico": "A meta declarada é automatizar experimentos de 'aprendizado de máquina, ciência e engenharia'; por enquanto a cobaia é a própria empresa, mas é o mesmo ciclo experimento, observação e ajuste de qualquer bancada de laboratório.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "meta-tpus-google-crux-ai-375-mw",
+   "categoria": "tecnologia",
+   "data": "2026-12-02",
+   "simbolo": "Tp",
+   "nome": "TPU",
+   "titulo": "Meta está perto de alugar dezenas de bilhões em chips do Google, diz Bloomberg",
+   "resumo": "Segundo a Bloomberg, a Meta está perto de fechar um aluguel de cinco anos de cerca de 375 megawatts em TPUs, os chips de IA do Google, com a Crux AI, empresa bancada pela Blackstone e pela Alphabet, num acordo que pode valer dezenas de bilhões de dólares. Isso equivale a 75% dos 500 MW que a Crux quer alugar no ano que vem. Um segundo acordo, de valor parecido, estaria quase pronto direto com o Google Cloud. Nada foi assinado e os termos ainda podem mudar; Meta, Google e Blackstone não comentaram. Com demanda acima do esperado, a Crux pediu aos bancos para subir seu empréstimo de US$ 22 bi para US$ 29 bi.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg"
+    },
+    {
+     "nome": "Investing.com",
+     "url": "https://ca.investing.com/news/stock-market-news/meta-nears-ai-chip-deals-worth-tens-of-billions-with-crux-ai-google--report-4991383"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "slipknot-novo-disco-jim-root-afinacao-padrao",
+   "categoria": "rock",
+   "data": "2026-12-02",
+   "simbolo": "Sk",
+   "nome": "Slipknot",
+   "titulo": "Jim Root: Slipknot escreveu músicas até em afinação padrão para o disco novo",
+   "resumo": "Num post mostrando o equipamento das gravações, o guitarrista Jim Root respondeu fãs e contou que o Slipknot foi 'contra' a lógica de afinar o mais grave possível com guitarras de oito cordas: algumas músicas do oitavo disco foram feitas em E padrão e drop D, com lá em 440 Hz, 'só para ver o que dava'. Segundo a Louder, ele disse que a banda 'nunca tinha feito isso nessa medida'. Root também diz que o percussionista Michael Pfaff o forçou a 'pensar fora da caixa' como guitarrista, mas tranquiliza: 'não vamos fazer um disco de jazz'. A bateria é do brasileiro Eloy Casagrande e a produção, de Matt Wallace; data de lançamento ainda não há.",
+   "ouvir": "'Arsenal' (2026), o single que, segundo o Root, não entra no disco",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Loudwire",
+     "url": "https://loudwire.com/jim-root-slipknot-sound-changed/"
+    },
+    {
+     "nome": "Louder",
+     "url": "https://www.loudersound.com/news/jim-root-reveals-biggest-change-new-slipknot-album-2026"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "children-of-bodom-sem-musicas-novas-bangers-2027",
+   "categoria": "rock",
+   "data": "2026-12-02",
+   "simbolo": "Cb",
+   "nome": "Children of Bodom",
+   "titulo": "Children of Bodom não gravará nada novo sem Alexi Laiho; a volta é só ao vivo",
+   "resumo": "O tecladista Janne Wirman disse à Metal Hammer que não acha que a banda vá compor, gravar ou lançar material inédito sem Alexi Laiho, morto em 2020: a volta é uma homenagem ao vivo ao legado dele. Depois de uns sete anos parado, o grupo voltou em fevereiro com dois shows esgotados no Tavastia, em Helsinque, com Samy Elbanna, do Lost Society, no vocal e nas guitarras do Alexi. Para 2027 são mais de doze festivais na Europa e na América do Sul, incluindo o posto de atração principal do Bangers Open Air, em São Paulo, em 24 de abril.",
+   "ouvir": "'Downfall', do Hatebreeder (1999), e 'Hate Crew Deathroll' (2003)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Wikimetal",
+     "url": "https://www.wikimetal.com.br/children-of-bodom-nao-gravara-musicas-ineditas-sem-alexi-laiho/"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "angra-rebirth-25-anos-rio-2027",
+   "categoria": "rock",
+   "data": "2026-12-02",
+   "simbolo": "An",
+   "nome": "Angra",
+   "titulo": "Angra leva a turnê de 25 anos do 'Rebirth' ao Vivo Rio em abril de 2027",
+   "resumo": "O Angra anunciou a data carioca da turnê que comemora os 25 anos do Rebirth, o disco de 2001 que Edu Falaschi gravou originalmente: sexta, 30 de abril de 2027, no Vivo Rio. No palco vai a formação atual, com Alírio Netto no vocal, Rafael Bittencourt e Marcelo Barbosa nas guitarras, Felipe Andreoli no baixo e Bruno Valverde na bateria. A pré-venda para clientes Vivo Valoriza começou na quarta (2/12) e a venda geral abre nesta sexta (4/12), ao meio-dia, pela Ticket360.",
+   "ouvir": "'Nova Era', a faixa que abre o Rebirth (2001)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Wikimetal",
+     "url": "https://www.wikimetal.com.br/angra-show-turne-rebirth-rio-de-janeiro/"
+    },
+    {
+     "nome": "Rolling Stone Brasil",
+     "url": "https://rollingstone.com.br/musica/angra-anuncia-turne-em-comemoracao-aos-25-anos-de-rebirth/"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "ressa-depoe-duterte-tpi",
+   "categoria": "mundo",
+   "data": "2026-12-02",
+   "simbolo": "MR",
+   "nome": "Maria Ressa",
+   "titulo": "Maria Ressa, Nobel da Paz, é a 1ª testemunha contra Duterte em Haia",
+   "resumo": "A jornalista filipina Maria Ressa, cofundadora do site Rappler e Nobel da Paz, abriu na quarta (2) a lista de testemunhas da acusação no julgamento de Rodrigo Duterte no Tribunal Penal Internacional. Ela contou que as mortes da 'guerra às drogas' começaram poucas horas depois da posse dele, em 2016, que as vítimas, quase sempre homens pobres, eram tratadas pelo governo 'como animais' e que ela chegou a receber até 90 mensagens de ódio por hora; chorou algumas vezes, e parte do público na galeria vaiou, segundo a France 24. Na vez da defesa, admitiu que o Rappler nunca investigou a frase de Duterte, numa entrevista a ela em 2016, de que ele mesmo tinha matado três pessoas. Ressa deve ficar no banco até quinta ou sexta; a acusação prevê cerca de cem testemunhas, cinco delas antes do recesso de 18/12, e o veredito não deve sair antes de 2028.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261202-tearful-nobel-winner-ressa-recounts-duterte-killings-to-icc"
+    },
+    {
+     "nome": "GSM Global News",
+     "url": "https://gsmglobalnews.com/article/d20261202-ressaicc1.html"
+    },
+    {
+     "nome": "Rappler",
+     "url": "https://www.rappler.com/philippines/video-recap-maria-ressa-witness-rodrigo-duterte-icc-trial-december-2-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "trump-sem-acordo-ira-brent-96",
+   "categoria": "mundo",
+   "data": "2026-12-02",
+   "simbolo": "OR",
+   "nome": "Ormuz",
+   "titulo": "Trump diz que não precisa mais de acordo com o Irã, e o Brent passa de US$ 96",
+   "resumo": "Na terça (1º), Trump disse que o governo dele não está mais atrás de um acordo para encerrar a guerra com o Irã ('achamos que não precisamos mais de um acordo') e que o bloqueio naval aos portos iranianos fica pelo tempo que for preciso. Na quarta (2), o chefe do Estado-Maior iraniano, Ali Abdollahi, ameaçou destruir os terminais de petróleo da região se as refinarias do Irã forem atacadas, o que, segundo ele, tornaria desnecessário fechar o estreito; no mesmo dia, a agência britânica UKMTO relatou um navio de gás natural liquefeito atingido por um projétil desconhecido em Ormuz, com a tripulação a salvo. A Guarda Revolucionária diz que quatro petroleiros bateram em minas em 24 horas, sem confirmação independente, e um funcionário americano disse à ABC que as alegações iranianas são falsas. O Brent passou de US$ 96 o barril na quarta, alta de mais de 1,5%, segundo a CBS.",
+   "angulo_quimico": "O GNL é basicamente metano resfriado a cerca de −162 °C, o que encolhe o volume do gás umas 600 vezes; é por isso que ele cruza oceanos em navios com tanques criogênicos, e um ataque a esse tipo de navio mexe também com o preço do gás.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+    },
+    {
+     "nome": "The New Arab",
+     "url": "https://www.newarab.com/news/tankers-attacked-gulf-us-iran-talks-uncertain"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "bennett-veta-governo-lista-arabe",
+   "categoria": "mundo",
+   "data": "2026-12-02",
+   "simbolo": "NB",
+   "nome": "Bennett",
+   "titulo": "Bennett veta governo apoiado pela Lista Conjunta e aperta a conta de Eisenkot",
+   "resumo": "Naftali Bennett, cujo partido Juntos tem 12 das 48 cadeiras do bloco de Gadi Eisenkot, descartou na quarta (2) um governo de minoria que dependa da Lista Conjunta, a aliança de três partidos árabes com 11 cadeiras: 'um governo que se apoia na Lista Conjunta vai cair em pouco tempo', disse, segundo a Reuters. Com isso, sai da mesa a ideia de ganhar o voto de confiança por 48 a 46, com a abstenção dos partidos árabes e dos ultraortodoxos. A saída mais citada agora é somar o Ra'am (8 cadeiras), que Bennett não vetou, e o Judaísmo Unido da Torá (7), chegando a 63 das 120; só que os ultraortodoxos querem uma lei que isente estudantes de seminários religiosos do serviço militar, coisa que Bennett rejeita. O prazo de Eisenkot vence no domingo (6), e, segundo o Ynet, ele já pensa em pedir ao presidente Isaac Herzog a prorrogação de até duas semanas.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Reuters (via Yahoo)",
+     "url": "https://www.yahoo.com/news/articles/eisenkots-path-ousting-netanyahu-narrows-214628299.html"
+    },
+    {
+     "nome": "Ynet",
+     "url": "https://www.ynetnews.com/article/bk11ylc0jmg"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "vox-programa-primeiro-dezembro",
+   "categoria": "mundo",
+   "data": "2026-12-02",
+   "simbolo": "VX",
+   "nome": "Vox",
+   "titulo": "Vox quer pacto com o PP até o fim do ano: 'primeiro o programa, depois o governo'",
+   "resumo": "O secretário-geral do Vox, Ignacio Garriga, disse na quarta (2) que o partido quer fechar o acordo com o PP ainda em dezembro, mas na ordem dele: 'Primeiro, o programa. Depois, o Governo', ou seja, ministérios só entram na conversa depois de acertadas as políticas, segundo a EFE. Os eixos são desregulação, 'prioridade nacional' (preferência a espanhóis em ajudas sociais e moradia) e 'remigração', e Garriga diz ter 'centenas de documentos' prontos. Pelo PP, Miguel Tellado acha que o acerto será 'relativamente simples', mas pede discrição e 'lealdade' nas conversas; o Vox segue sem dizer se quer ministros. Pedro Sánchez ofereceu uma equipe para a transição e deve telefonar para Feijóo nos próximos dias, diz o El Plural.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Infobae (EFE)",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/02/vox-quiere-un-acuerdo-con-el-pp-sobre-el-nuevo-gobierno-antes-de-final-de-ano/"
+    },
+    {
+     "nome": "El Plural",
+     "url": "https://www.elplural.com/politica/espana/vox-situa-diciembre-fecha-limite-alcanzar-pacto-gobierno-pp-muestra-optimista-negociaciones_806082102"
+    },
+    {
+     "nome": "Mundiario",
+     "url": "https://www.mundiario.com/politica/ordago-abascal-feijoo-vox-exige-visibilidad-autonomia-entrar-gobierno/20261203091558456381.html"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "pib-3tri-2026-queda-04",
+   "categoria": "brasil",
+   "data": "2026-12-02",
+   "simbolo": "PI",
+   "nome": "PIB",
+   "titulo": "PIB cai 0,4% no 3º trimestre, a primeira queda desde 2021",
+   "resumo": "O IBGE informou na quarta (2) que a economia encolheu 0,4% de julho a setembro frente ao trimestre anterior, a primeira retração desde o 2º trimestre de 2021 e pior do que o mercado esperava (as projeções iam de −0,1% a −0,3%, segundo o InfoMoney); contra o mesmo período de 2025 ainda houve alta de 1,1%, e o acumulado do ano está em 1,9%. Puxaram para baixo os serviços (−0,4%), com comércio e informação e comunicação no vermelho, o consumo das famílias (−0,1%, segunda queda seguida) e o investimento (−0,7%); a indústria subiu 1,0% e o agro, 0,6%. Analistas culpam os juros, com a Selic em 13,75%, e o endividamento recorde das famílias, e falam em risco de recessão técnica se o 4º trimestre também cair. No dia, a Bolsa caiu perto de 1% (os números variam um pouco entre as fontes), e o dólar ficou parado em R$ 5,59.",
+   "angulo_quimico": "A indústria extrativa cresceu 11,6% em um ano, puxada por petróleo e gás, enquanto a de transformação, onde mora a indústria química, caiu pelo quarto trimestre seguido (−0,2%).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "IBGE Agência de Notícias",
+     "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026"
+    },
+    {
+     "nome": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/pib-terceiro-trimestre-2026-ibge-021226/"
+    },
+    {
+     "nome": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/02/ibovespa-cai-105-apos-pib-recuar-04-dolar-fecha-a-r-5587/"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "inter-botafogo-rebaixados-2026",
+   "categoria": "brasil",
+   "data": "2026-12-02",
+   "simbolo": "SB",
+   "nome": "Série B",
+   "titulo": "Inter e Botafogo caem para a Série B; o Grêmio escapa na última rodada",
+   "resumo": "Na última rodada do Brasileirão, na quarta (2), o Internacional perdeu de 3 a 2 para o Cruzeiro no Mineirão e foi rebaixado pela segunda vez na história, dez anos depois da primeira, em 2016. O Botafogo, que dois anos atrás ganhou Brasileirão e Libertadores, levou 4 a 0 do Santos na Vila Belmiro e cai pela quarta vez; Remo e Chapecoense já estavam rebaixados. O Grêmio bateu o Mirassol por 1 a 0 na Arena, terminou em 15º, com 44 pontos, e de quebra salvou a vaga na Libertadores de 2027 que já tem por ser finalista da Copa do Brasil: se caísse, perderia, porque a Conmebol exige que o clube esteja na primeira divisão. O Flamengo empatou sem gols com a Chapecoense e fecha como campeão, com 82 pontos, à frente do Palmeiras.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/inter-e-rebaixado-e-botafogo-cai-pela-4-vez"
+    },
+    {
+     "nome": "Capital News",
+     "url": "https://www.capitalnews.com.br/esporte/inter-e-botafogo-sao-rebaixados-gremio-escapa-na-ultima-rodada/451005"
+    },
+    {
+     "nome": "Mix Vale",
+     "url": "https://www.mixvale.com.br/2026/12/03/flamengo-e-campeao-do-brasileirao-2026-com-82-pontos-a-frente-do-palmeiras/"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "lula-pedro-lucas-integracao-turismo",
+   "categoria": "brasil",
+   "data": "2026-12-02",
+   "simbolo": "MI",
+   "nome": "Ministérios",
+   "titulo": "Lula põe Pedro Lucas na Integração e quer fechar o ministério na semana que vem",
+   "resumo": "Lula escolheu na quarta (2) o deputado Pedro Lucas Fernandes (União Brasil-MA), líder do partido na Câmara, para o Ministério da Integração e do Desenvolvimento Regional, no lugar de Waldez Góes, depois de uma reunião com a cúpula do União, segundo o portal Movimento Econômico e o UOL; a indicação ainda precisa ser formalizada. Ainda segundo o UOL, o Turismo fica com Moses Rodrigues (União-CE), e a Folha diz que o PP quer Aguinaldo Ribeiro no Desenvolvimento, Indústria e Comércio e Claudio Cajado no Esporte. Pelo Valor, Lula quer anunciar a Esplanada completa até a semana que vem, antes de viajar aos EUA em 13/12 para o G20, mas MDB, PSD e União ainda brigam pelas pastas com mais orçamento e contato com prefeitos.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Movimento Econômico",
+     "url": "https://movimentoeconomico.com.br/politica/2026/12/02/lula-escolhe-pedro-lucas-para-ministerio-da-integracao-e-desenvolvimento-regional/"
+    },
+    {
+     "nome": "Transmissão Política",
+     "url": "https://transmissaopolitica.com.br/politica-nacional/2026/12/02/ministros-governo-lula-4/"
+    },
+    {
+     "nome": "Paraíba Online",
+     "url": "https://paraibaonline.com.br/politica/2026/12/02/lula-devera-anunciar-o-seu-novo-ministerio-na-proxima-semana/"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "stf-vaga-barroso-2027",
+   "categoria": "brasil",
+   "data": "2026-12-02",
+   "simbolo": "ST",
+   "nome": "STF",
+   "titulo": "Lula deixa para 2027 a indicação para a vaga de Barroso no STF, diz Jovem Pan",
+   "resumo": "Depois de se reunir com o presidente do Senado, Davi Alcolumbre, Lula decidiu mandar só em 2027 a indicação para a cadeira de Luís Roberto Barroso no Supremo, informou a Jovem Pan na noite de quarta (2). Jorge Messias, da AGU, segue o favorito de Lula, enquanto Alcolumbre prefere Luis Felipe Salomão, presidente do STJ; Rodrigo Pacheco e nomes de mulheres não foram descartados. A vaga está aberta desde outubro de 2025, e o Senado já rejeitou Messias uma vez, por 42 a 34, a primeira recusa de um indicado ao STF desde 1894. Não há anúncio oficial.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Jovem Pan",
+     "url": "https://jovempan.com.br/politica/por-que-esta-dificil-substituir-barroso-no-stf/"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "alexandre-tumba-sema-alexandria",
+   "categoria": "misterios",
+   "data": "2026-12-02",
+   "simbolo": "AL",
+   "nome": "Alexandre",
+   "titulo": "Arqueóloga diz ter achado a tumba de Alexandre, o Grande; o Egito vai com calma",
+   "resumo": "A arqueóloga grega Calliope Limneos-Papakosta, que escava os Jardins Shallalat, em Alexandria, desde 2007, afirma num artigo ainda sem revisão por pares que achou parte do Sema, o complexo funerário onde os Ptolomeus teriam guardado o corpo de Alexandre. O caso explodiu no noticiário entre 1º e 2/12, depois de o Ministério de Turismo e Antiguidades do Egito ter falado, em 24/11, de um possível monumento funerário real, sem citar Alexandre.",
+   "teoria": "Para ela, uma fundação de calcário de 41 por 37 m, a 10 m de profundidade e com paredes de até 6 m de espessura, datada por moedas e cerâmica do reinado de Ptolomeu IV, seria o mausoléu que, segundo o escritor antigo Zenóbio, esse rei ergueu para reunir os ancestrais e Alexandre. O vão central seria a câmara funerária, e uma estátua de mármore achada ali em 2009 lembraria o conquistador. O estudioso Robert Bianchi, que visitou o sítio várias vezes, vê um 'caso muito forte'.",
+   "fatos": "Não apareceram restos humanos, inscrição nem sarcófago, e a tal câmara é por enquanto um espaço vazio. A comissão egípcia chamou a leitura funerária de 'preliminar' e não ligou o prédio a Alexandre, e Andrew Chugg, que procura a tumba há anos, acha as fundações modestas para um mausoléu real, que esperaria com câmara subterrânea. O paradeiro do corpo de Alexandre, morto em 323 a.C., segue um dos grandes mistérios da arqueologia.",
+   "angulo_quimico": "A data veio das moedas e da cerâmica presas nas fundações; se um dia aparecer material orgânico, como ossos ou madeira, o carbono-14 poderia conferir a cronologia.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "ZME Science",
+     "url": "https://www.zmescience.com/science/archaeology/alexander-the-great-tomb-alexandria/"
+    },
+    {
+     "nome": "Live Science",
+     "url": "https://www.livescience.com/archaeology/ancient-egyptians/alexander-the-greats-tomb-complex-has-been-found-in-alexandria-archaeologist-claims"
+    },
+    {
+     "nome": "Greek Reporter",
+     "url": "https://greekreporter.com/2026/12/03/alexander-the-great-tomb-greek-archaeologist-alexandria/"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "swat-massaga-alexandre-kushana",
+   "categoria": "misterios",
+   "data": "2026-12-01",
+   "simbolo": "MS",
+   "nome": "Massaga",
+   "titulo": "Cidade 'sitiada por Alexandre' surge sob estádio no Paquistão, mas é bem mais nova",
+   "resumo": "Operários que construíam um estádio no Grassy Ground de Mingora, no vale do Swat, no Paquistão, bateram em alvenaria antiga, e uma escavação de uns 50 m² liderada pelo italiano Luca Maria Olivieri já achou fundações, ruas, muralhas, cerâmica, moedas e pulseiras. As manchetes correram o mundo como 'cidade de 2.500 anos sitiada por Alexandre, o Grande'.",
+   "teoria": "Estudiosos acham que Mingora fica em cima de Massaga, a capital dos assacenos que Alexandre cercou e tomou por volta de 327–326 a.C., segundo Arriano e Quinto Cúrcio. O monge chinês Xuanzang descreveu ali, no século 7, uma capital chamada Mengjieli, e uma foto aérea dos anos 1950 guardada pela missão italiana mostra contornos do que podem ser muralhas.",
+   "fatos": "O que saiu do chão até agora é do período kushana tardio, séculos 3 e 4 d.C., uns seis séculos depois de Alexandre; os '2.500 anos' vêm da história que se propõe para o lugar, não do material escavado. Nenhuma inscrição ou objeto com o nome de Massaga apareceu, a localização da cidade é debatida há muito tempo, e a equipe tem licença de só dois meses.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Arkeonews",
+     "url": "https://arkeonews.net/2500-year-old-city-possibly-besieged-by-alexander-the-great-discovered-in-pakistan/"
+    },
+    {
+     "nome": "Ancient Origins",
+     "url": "https://www.ancient-origins.net/news-history-archaeology/mingora-swat-grassy-ground-ancient-city-massaga-alexander-00128494"
+    },
+    {
+     "nome": "ProPakistani",
+     "url": "https://propakistani.pk/2026/12/01/2500-year-old-city-with-possible-links-to-alexander-the-great-discovered-in-swat/"
+    }
+   ],
+   "adicionado_em": "2026-12-03"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-02",
-   "titulo": "Leilão da capa original de 'Fragile', do Yes",
-   "descricao": "A pintura de Roger Dean, recuperada depois de décadas sumida, vai a leilão na Heritage Auctions.",
-   "categoria": "rock",
-   "fonte": {
-    "nome": "Louder",
-    "url": "https://www.loudersound.com/bands-artists/roger-dean-yes-stolen-fragile-artwork-returned"
-   }
-  },
-  {
-   "data": "2026-12-02",
-   "titulo": "Gaia DR4: o maior pacote de dados da missão Gaia",
-   "descricao": "A ESA revela ao vivo, das 10h45 às 12h30 de Brasília, o 4º catálogo do Gaia, com cerca de metade das observações de 11 anos sobre mais de 2 bilhões de estrelas.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "ESA",
-    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data"
-   }
-  },
-  {
-   "data": "2026-12-02",
-   "titulo": "Venda geral dos shows do Within Temptation no Brasil",
-   "descricao": "Abrem as vendas para Rio (6/6, Vivo Rio) e São Paulo (8/6, Vibra São Paulo) da turnê de 2027.",
-   "categoria": "rock",
-   "fonte": {
-    "nome": "Billboard Brasil",
-    "url": "https://billboard.com.br/within-temptation-shows-no-brasil-junho-de-2027/"
-   }
-  },
-  {
-   "data": "2026-12-02",
-   "titulo": "Começa o Stage 3 do Major de CS2 em Singapura",
-   "descricao": "Com o FUT já garantido, a terceira fase vai até 6/12, toda em melhor de três, e define os oito times dos playoffs.",
-   "categoria": "games",
-   "fonte": {
-    "nome": "The Loadout",
-    "url": "https://theloadout.com/pgl-major-singapore-2026"
-   }
-  },
-  {
-   "data": "2026-12-02",
-   "titulo": "Última rodada do Brasileirão 2026",
-   "descricao": "Grêmio, Inter e Botafogo jogam a permanência na Série A na quarta-feira.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "Espaço do Povo",
-    "url": "https://espacodopovo.com.br/brasileirao-2026-tabela-jogos-37-rodada/"
-   }
-  },
-  {
-   "data": "2026-12-02",
-   "titulo": "IBGE divulga o PIB do 3º trimestre",
-   "descricao": "Sai o número oficial depois de a prévia do Banco Central apontar queda no trimestre.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "IstoÉ",
-    "url": "https://istoe.com.br/previa-pib-cai-terceiro-trimestre-2026-banco-central"
-   }
-  },
   {
    "data": "2026-12-03",
    "titulo": "Europa Clipper passa raspando pela Terra",
@@ -7491,6 +8079,16 @@
    }
   },
   {
+   "data": "2026-12-03",
+   "titulo": "Trailer de revelação de Marvel's Iron Man",
+   "descricao": "A EA estreia o trailer completo do jogo do Iron Man feito pelo Motive, às 13h de Brasília.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "Gematsu",
+    "url": "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc"
+   }
+  },
+  {
    "data": "2026-12-04",
    "titulo": "Monster Hunter Wilds chega ao Switch 2",
    "descricao": "A versão de Switch 2 sai com todas as atualizações gratuitas, jogo local sem fio e cross-play, e a expansão fica para 2027.",
@@ -7531,6 +8129,16 @@
    }
   },
   {
+   "data": "2026-12-06",
+   "titulo": "Grêmio x Palmeiras na final da Copa do Brasil",
+   "descricao": "Final em jogo único, às 16h, no Mané Garrincha, em Brasília; se empatar, vai para os pênaltis.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "GC Mais",
+    "url": "https://gcmais.com.br/noticias/2026/12/01/final-da-copa-do-brasil-2026-veja-data-horario-e-onde-assistir-a-decisao"
+   }
+  },
+  {
    "data": "2026-12-09",
    "titulo": "BepiColombo: MPO e Mio se separam em Mercúrio",
    "descricao": "Entre 9 e 10 de dezembro os orbitadores europeu e japonês se desacoplam e seguem para suas próprias órbitas polares.",
@@ -7558,6 +8166,16 @@
    "fonte": {
     "nome": "Gematsu",
     "url": "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced"
+   }
+  },
+  {
+   "data": "2026-12-10",
+   "titulo": "NASA atualiza a ciência planetária no congresso da AGU",
+   "descricao": "No encontro de outono da AGU, a divisão de ciência planetária da NASA faz seu town hall à tarde e, à noite, tem sessão sobre as Voyager perto dos 50 anos.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "NASA",
+    "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/"
    }
   },
   {
@@ -7718,6 +8336,16 @@
    "fonte": {
     "nome": "Tenho Mais Discos Que Amigos!",
     "url": "https://www.tenhomaisdiscosqueamigos.com/2026/11/30/queens-of-the-stone-age-show-solo-brasil-2027/"
+   }
+  },
+  {
+   "data": "2027-04-24",
+   "titulo": "Children of Bodom no Bangers Open Air",
+   "descricao": "A banda finlandesa, de volta só para shows em tributo a Alexi Laiho, é atração principal do festival em São Paulo.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Wikimetal",
+    "url": "https://www.wikimetal.com.br/children-of-bodom-nao-gravara-musicas-ineditas-sem-alexi-laiho/"
    }
   }
  ],
@@ -8139,6 +8767,39 @@
    ],
    "certa": 0,
    "id": "kim-jong-un-pequim-visita-estado"
+  },
+  {
+   "pergunta": "Para mostrar que a ligação dos fosfoésteres do Bennu pode surgir sem vida, o que a equipe obteve aquecendo fosfato inorgânico com metanol?",
+   "opcoes": [
+    "Fosfato de metila",
+    "Ribose",
+    "Glicina",
+    "Ácido cianídrico"
+   ],
+   "certa": 0,
+   "id": "bennu-fosfoesteres-nature"
+  },
+  {
+   "pergunta": "Segundo o CEO da Cloudflare, que sistemas devem ser considerados em risco na transição para a criptografia pós-quântica?",
+   "opcoes": [
+    "Qualquer coisa que use RSA ou curvas elípticas",
+    "Só senhas com menos de oito caracteres",
+    "Apenas servidores com GPUs da Nvidia",
+    "Somente bancos de dados sem backup"
+   ],
+   "certa": 0,
+   "id": "big-techs-carta-criptografia-pos-quantica"
+  },
+  {
+   "pergunta": "Quanto o PIB do Brasil variou no 3º trimestre de 2026 frente ao trimestre anterior, segundo o IBGE?",
+   "opcoes": [
+    "Caiu 0,4%",
+    "Subiu 0,4%",
+    "Subiu 1,9%",
+    "Caiu 1,1%"
+   ],
+   "certa": 0,
+   "id": "pib-3tri-2026-queda-04"
   }
  ]
 }
