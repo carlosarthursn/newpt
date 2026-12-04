@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-03",
+ "atualizado_em": "2026-12-04",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-02"
+  "fim": "2026-12-03"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "bennu-fosfoesteres-nature",
-  "pib-3tri-2026-queda-04",
-  "big-techs-carta-criptografia-pos-quantica",
-  "major-cs2-stage3-furia-vence-nip-fallen-fica",
-  "alexandre-tumba-sema-alexandria",
-  "gaia-dr4-catalogo"
+  "europa-clipper-passou-terra",
+  "abiquim-qmeet-balanco-2026",
+  "major-cs2-stage3-furia-vira-navi",
+  "marvels-iron-man-trailer-chicago-2027",
+  "la-honradez-tumbas-maias-teotihuacan",
+  "pec-seguranca-promulgada-ec-142"
  ],
  "categorias": [
   {
@@ -8015,79 +8015,614 @@
     }
    ],
    "adicionado_em": "2026-12-03"
+  },
+  {
+   "id": "europa-clipper-passou-terra",
+   "categoria": "espaco",
+   "data": "2026-12-03",
+   "simbolo": "Ec",
+   "nome": "Europa Clipper",
+   "corpo": "Terra",
+   "titulo": "Europa Clipper passou a 3.228 km da Terra e segue saudável rumo a Júpiter",
+   "resumo": "Deu certo: na quinta (3), às 17h14 de Brasília (15h14 em Washington), a Europa Clipper passou a 3.228 km de altitude sobre a Terra, na última passagem por um planeta antes de chegar a Júpiter. Segundo a NASA, a sonda está em boa forma, operando normalmente e no rumo para chegar a Europa em 2030; pela AP, o ponto mais próximo foi sobre o Atlântico, a oeste da Guiné Equatorial. A NASA aproveitou a passagem para calibrar os instrumentos (o magnetômetro, por exemplo, pode ser aferido contra o campo magnético da Terra, que é bem conhecido), e a equipe promete mostrar o que viu 'nos próximos dias'.",
+   "angulo_quimico": "Entre os instrumentos testados estão o analisador de poeira, que vai coletar gelo e poeira lançados da superfície de Europa, e o espectrógrafo, que lê a composição da superfície e da atmosfera; a sonda não detecta vida, mas vai caçar compostos orgânicos e outras pistas de habitabilidade.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASA Science (blog da Europa Clipper)",
+     "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/"
+    },
+    {
+     "nome": "Phys.org (AP)",
+     "url": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html"
+    },
+    {
+     "nome": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "amazon-leo-120-new-glenn",
+   "categoria": "espaco",
+   "data": "2026-12-03",
+   "simbolo": "Ng",
+   "nome": "New Glenn",
+   "titulo": "Amazon encomenda 120 voos do New Glenn para a nova geração do Amazon Leo",
+   "resumo": "A Amazon fechou com a Blue Origin 120 lançamentos do New Glenn para a segunda geração do Amazon Leo (o antigo Projeto Kuiper): 50 na versão 7x2 e 70 na superpesada 9x4, a partir de 2029, levando mais de 5.000 satélites. Segundo a Amazon, cada 9x4 carrega o equivalente a mais de 70 satélites da primeira geração, o pacote inclui uma nova plataforma em Cabo Canaveral, e com ele a capacidade de lançamento contratada pela empresa mais que dobra. O valor não saiu, mas o Space.com diz que é provavelmente o contrato de lançamento mais rico da história. O detalhe irônico: o New Glenn está no chão desde que explodiu num teste em 28 de maio, e a Blue Origin mira voltar a voar em janeiro.",
+   "angulo_quimico": "O nome das versões conta motores: 7x2 são sete BE-4 no primeiro estágio e dois BE-3U no segundo; a 9x4 leva nove e quatro. O BE-3U é o motor a hidrogênio do estágio superior.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "About Amazon",
+     "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal"
+    },
+    {
+     "nome": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn"
+    },
+    {
+     "nome": "Blue Origin (BE-3U)",
+     "url": "https://www.blueorigin.com/engines/be-3u"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "marte-habitabilidade-intermitente",
+   "categoria": "espaco",
+   "data": "2026-12-03",
+   "simbolo": "Ma",
+   "nome": "Marte",
+   "corpo": "Marte",
+   "titulo": "Marte não secou de uma vez: foi habitável aos pedaços, diz revisão na Science",
+   "resumo": "Bethany Ehlmann (Universidade do Colorado em Boulder) e Robin Wordsworth (Harvard) publicaram na Science de quinta (3) uma revisão que desmonta a história linear de 'Marte quente e úmido que virou deserto gelado'. Eles listam 13 tipos de ambientes antigos potencialmente habitáveis, como rios, lagos e aquíferos, ao longo de pelo menos 2 bilhões de anos, e até três que podem existir hoje, mas sempre de forma intermitente: as grandes variações na inclinação do eixo do planeta, junto com impactos e vulcanismo, faziam o clima mudar várias vezes. Segundo a ZME Science, há uns 500 a 600 mil anos o eixo estava em cerca de 35° (hoje, uns 25°), o que pode ter permitido neve derretendo e um pouco de água correndo. 'Nunca houve um único clima estável em Marte', escrevem os autores.",
+   "angulo_quimico": "A revisão lembra uma conta química pesada: de 30% a 99% da água original de Marte pode estar presa quimicamente em minerais da crosta, segundo um estudo de 2021 do qual Ehlmann foi coautora.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Science",
+     "url": "https://www.science.org/doi/10.1126/science.adp0865"
+    },
+    {
+     "nome": "ZME Science",
+     "url": "https://www.zmescience.com/science/news-science/mars-habitable-500k-years-ago/"
+    },
+    {
+     "nome": "BrightSurf (CU Boulder)",
+     "url": "https://www.brightsurf.com/news/8OMX2Q21/the-changing-habitability-of-mars-and-implications-for-finding-life-beyond-earth.html"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "abiquim-qmeet-balanco-2026",
+   "categoria": "quimica",
+   "data": "2026-12-03",
+   "simbolo": "Aq",
+   "nome": "Abiquim",
+   "titulo": "Química brasileira fatura mais em 2026, mas produz menos e usa só 55% das fábricas",
+   "resumo": "No QMeet 2026, na Sala São Paulo, a Abiquim projetou para 2026 faturamento líquido de US$ 198,2 bilhões (+17,7% em dólar; R$ 1,037 trilhão, +11%), mas no segmento de químicos de uso industrial a produção caiu 7,7% em volume. A ocupação das fábricas deve fechar o ano em 55%, contra 59% em 2025 e 87% em 2007, e o presidente-executivo André Passos Cordeiro chamou os 45% de ociosidade de 'nível crítico'. As importações devem somar US$ 72,2 bilhões (+2,5% em valor, mas -8,6% em volume), o déficit fica em torno de US$ 57 bilhões e os importados já são metade do consumo aparente de químicos industriais (eram 28% em 2007).",
+   "angulo_quimico": "Entre os acordos assinados no evento, um com a Alada prevê estudar cenários de fornecimento de produtos químicos para veículos lançadores nos centros de lançamento brasileiros: química de indústria encontrando foguete.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Brasil 247",
+     "url": "https://www.brasil247.com/industria/fortalecimento-das-cadeias-nacionais-e-a-nova-ordem-diz-andre-passos-cordeiro-presidente-executivo-da-abiquim/"
+    },
+    {
+     "nome": "Times Brasil (CNBC)",
+     "url": "https://timesbrasil.com.br/empresas-e-negocios/qmeet-2026-industria-quimica-aposta-em-novo-programa-de-incentivo-para-ampliar-competitividade/"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "presiq-decreto-regulamenta",
+   "categoria": "quimica",
+   "data": "2026-12-03",
+   "simbolo": "Pq",
+   "nome": "Presiq",
+   "titulo": "Decreto regulamenta o Presiq: até R$ 3 bi por ano para a química, de 2027 a 2031",
+   "resumo": "O Decreto 13.196, publicado no Diário Oficial de quinta (3), regulamenta o Programa Especial de Sustentabilidade da Indústria Química, criado por lei em dezembro de 2025: são até R$ 3 bilhões por ano em créditos financeiros entre 2027 e 2031. Na modalidade industrial, a empresa recebe até 6% do que gastar em insumos químicos listados (teto de R$ 2,5 bi/ano); na de investimento, o teto é R$ 500 milhões/ano, com até R$ 50 milhões por projeto e por empresa a cada ano, por até dois anos seguidos. Em troca, pelo menos 8% (industrial) ou 10% (investimento) dos créditos têm que ir para P&D, e é preciso pré-habilitação no MDIC. Segundo a Abiquim, o investimento anual médio do setor caiu de US$ 2,52 bilhões (2007-2016) para US$ 660 milhões (2023-2026), e o programa é a aposta para virar esse jogo.",
+   "angulo_quimico": "O crédito incide justamente na compra de matéria-prima química, o ponto que Daniela Manique, CEO da Rhodia no Brasil, apontou no QMeet como maior desafio, com o custo do gás natural pesando na competitividade.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-edita-decreto-que-regulamenta-presiq-para-a-industria-quimica/"
+    },
+    {
+     "nome": "The Rio Times",
+     "url": "https://www.riotimesonline.com/brazil-chemical-tax-credits-presiq-decree/"
+    },
+    {
+     "nome": "Times Brasil (CNBC)",
+     "url": "https://timesbrasil.com.br/empresas-e-negocios/qmeet-2026-industria-quimica-aposta-em-novo-programa-de-incentivo-para-ampliar-competitividade/"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "monitor-baterias-onu-2026",
+   "categoria": "quimica",
+   "data": "2026-12-03",
+   "simbolo": "Bt",
+   "nome": "Baterias",
+   "titulo": "ONU conta as baterias velhas do mundo pela 1ª vez: 43% somem do radar",
+   "resumo": "O primeiro Global Batteries Monitor, lançado na quinta (3) pelo Unitar, o instituto de treinamento e pesquisa da ONU, estima que o mundo gerou 15,6 milhões de toneladas de baterias descartadas em 2024. Só 8,9 milhões (57%) tiveram tratamento documentado em instalações adequadas; os outros 6,7 milhões de toneladas podem ter ido para o lixo comum, reciclagem informal, exportação fora dos canais controlados ou simplesmente ficado por aí. Esse lixo guarda uns US$ 32 bilhões em materiais, incluindo 43 mil t de lítio, 138 mil t de cobalto e 484 mil t de manganês, e deve passar de 22 milhões de toneladas em 2030. Só 72 dos 193 países têm lei específica para bateria descartada.",
+   "angulo_quimico": "Em massa, o grosso ainda é chumbo: 6,15 milhões de toneladas no descarte de 2024, avaliadas em cerca de US$ 11,5 bilhões, contra 163 mil t de níquel.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Down To Earth",
+     "url": "https://www.downtoearth.org.in/energy-efficiency/about-67-million-tonnes-of-battery-waste-unaccounted-for-globally-in-2024-un-report"
+    },
+    {
+     "nome": "BrightSurf (Unitar)",
+     "url": "https://www.brightsurf.com/news/L3R63JZ8/un-documents-huge-surge-in-waste-batteries-as-evs-renewables-digital-technologies-boom.html"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "epr-chip-dendritos-litio",
+   "categoria": "quimica",
+   "data": "2026-12-03",
+   "simbolo": "Li",
+   "nome": "Dendritos",
+   "titulo": "Sensor num chip flagra o começo dos dendritos de lítio dentro da bateria",
+   "resumo": "Pesquisadores do Helmholtz-Zentrum Berlin (HZB) usaram um espectrômetro de ressonância paramagnética eletrônica (EPR) miniaturizado num chip para acompanhar, com a bateria funcionando, o lítio se depositando sobre o coletor de cobre de uma célula sem ânodo. Primeiro aparecem ilhas metálicas de poucas centenas de nanômetros e só depois os dendritos microestruturados, e a equipe conseguiu apontar no sinal de EPR o momento em que o crescimento dendrítico começa, depois de uma fase de incubação. O trabalho saiu na ACS Nano e junta um modelo físico do sinal com um modelo estocástico de crescimento refinado por deep learning. Segundo o HZB, baterias de lítio metálico sem ânodo poderiam passar do dobro do limite teórico de densidade de energia das de íon-lítio convencionais, de uns 280 Wh/kg.",
+   "angulo_quimico": "A bobina de EPR fica integrada no próprio chip, colada na interface onde o lítio deposita, o que dá uma medida local em vez de uma média da célula inteira. Dendritos consomem lítio ativo, encurtam a vida da bateria e podem comprometer a segurança.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "EurekAlert! (HZB)",
+     "url": "https://www.eurekalert.org/news-releases/1154429"
+    },
+    {
+     "nome": "ACS Nano",
+     "url": "https://pubs.acs.org/ancac3/article/doi/10.1021/acsnano.6c14773/5480218/Operando-Monitoring-of-the-Growth-of-Lithium-Metal"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "marvels-iron-man-trailer-chicago-2027",
+   "categoria": "games",
+   "data": "2026-12-03",
+   "simbolo": "Im",
+   "nome": "Iron Man",
+   "titulo": "Trailer de Marvel's Iron Man mostra Chicago e Obadiah Stane; sai em 2027",
+   "resumo": "Saiu na quinta (3/12) o trailer de revelação de Marvel's Iron Man, do estúdio Motive (EA): três minutos com o Tony saindo da oficina ao lado do J.A.R.V.I.S., voando por uma cidade que é Chicago e brigando num helicarrier da S.H.I.E.L.D. O lançamento ficou para 2027, no PS5, Xbox Series e PC, ainda sem data. O vilão em destaque é o Obadiah Stane ('Tony Stark, você faz qualquer coisa para sair na primeira página'; 'Ah, por favor, eu sou a primeira página'), e passam rapidinho Pepper, Rhodey, Pantera Negra, Madame Masque, Dínamo Carmesim e Ultron. A trilha, segundo a Billboard Philippines, é 'Icky Thump', dos White Stripes, e em 20 de janeiro tem uma apresentação só de gameplay, no YouTube e no Disney+.",
+   "ouvir": "'Icky Thump', dos White Stripes (álbum 'Icky Thump', 2007)",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Inven Global",
+     "url": "https://www.invenglobal.com/articles/29515/marvels-iron-man-gets-first-full-trailer-coming-in-2027"
+    },
+    {
+     "nome": "PlayStation LifeStyle",
+     "url": "https://www.playstationlifestyle.net/2026/12/03/marvels-iron-man-ps5-reveal-trailer-high-flying-combat"
+    },
+    {
+     "nome": "WDW News Today",
+     "url": "https://wdwnt.com/2026/12/first-trailer-revealed-for-marvels-iron-man-video-game-releasing-next-year/"
+    },
+    {
+     "nome": "Billboard Philippines",
+     "url": "https://billboardphilippines.com/culture/lifestyle/white-stripes-icky-thump-iron-man-game-trailer/"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "major-cs2-stage3-furia-vira-navi",
+   "categoria": "games",
+   "data": "2026-12-03",
+   "simbolo": "Fu",
+   "nome": "FURIA",
+   "titulo": "Major de CS2: FURIA vira sobre a NAVI e fica a uma vitória dos playoffs",
+   "resumo": "Na quinta (3/12), na segunda rodada do Stage 3 em Singapura, a FURIA perdeu o Ancient para a NAVI por 13 a 11, buscou o Inferno depois de estar perdendo por 10 a 5 e atropelou no Mirage, 13 a 2. Segundo a Insider Gaming, o trio KSCERATO, yuurih e molodoy foi quem segurou a NAVI no Inferno. Com o 2-1, a FURIA está 2-0 no suíço, junto de Spirit, FUT e The One (a 1win), e mais uma vitória põe o time nos playoffs, de 10 a 13 de dezembro, no Singapore Indoor Stadium. Na outra ponta, Aurora, Astralis, BetBoom e 100 Thieves estão 0-2 e a um tropeço da eliminação.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Insider Gaming",
+     "url": "https://insider-gaming.com/pgl-singapore-major-stage-3-day-2-roundup/"
+    },
+    {
+     "nome": "Hotspawn",
+     "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-3-results-day-2"
+    },
+    {
+     "nome": "Liquipedia",
+     "url": "https://liquipedia.net/counterstrike/PGL/2026/Singapore/Stage_3"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "witcher-4-teaser-game-awards-keighley",
+   "categoria": "games",
+   "data": "2026-12-03",
+   "simbolo": "Wi",
+   "nome": "Witcher 4",
+   "titulo": "Keighley chama fãs de Witcher para o Game Awards, e a resposta vem com a Ciri",
+   "resumo": "Na quinta (3/12), Geoff Keighley postou no X: 'Fãs de Witcher, talvez valha ficar de olho no The Game Awards', com um vídeo curtinho de engrenagens de relógio. A conta oficial de The Witcher respondeu com um GIF da Ciri, a protagonista de The Witcher 4. Confirmação oficial do que vai aparecer, não tem: a Push Square lê como um anúncio ligado ao Witcher 4, talvez mais um trecho de gameplay, e a Glitched lembra que o GIF não descarta algo de The Witcher 3. A cerimônia é na quinta que vem, 10 de dezembro.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Push Square",
+     "url": "https://www.pushsquare.com/news/2026/12/the-witcher-4-teased-for-the-game-awards-next-week"
+    },
+    {
+     "nome": "Glitched",
+     "url": "https://www.glitched.online/geoff-keighley-and-cd-projekt-red-tease-the-witcher-4-for-the-game-awards/"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "huang-senado-depoimento-publico-alice",
+   "categoria": "tecnologia",
+   "data": "2026-12-03",
+   "simbolo": "Jh",
+   "nome": "Jensen Huang",
+   "titulo": "No Senado, Huang diz que é 'muito complicado' saber quem usa os chips; Warren fala em mentira",
+   "resumo": "Na quinta (3/12), Jensen Huang encarou quase três horas e meia de perguntas públicas no Comitê Bancário do Senado dos EUA, o primeiro depoimento aberto desde que voltou ao comando da Nvidia, em 23/11. Segundo a CNBC, ele admitiu o caso com Alice Huang, executiva ligada à Megaspeed, mas disse não acreditar que ela fosse um ativo da inteligência chinesa, e sobre os chips que acabam na China resumiu: 'saber quem são os usuários finais é um problema muito complicado'. Elizabeth Warren disse que ele mentiu ao Congresso de forma demonstrável e se preparava para pedir o apoio do comitê a um encaminhamento criminal ao Departamento de Justiça. As ações da Nvidia caíram cerca de 1% depois do depoimento, e o comitê ainda autorizou intimar o secretário de Comércio, Howard Lutnick, se ele faltar à audiência de 17/12.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+    },
+    {
+     "nome": "The Hill",
+     "url": "https://thehill.com/homenews/senate/6258788-jensen-huang-warren-banking-hearing/"
+    },
+    {
+     "nome": "Boston Globe",
+     "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "doordash-vazamento-ataque-ia",
+   "categoria": "tecnologia",
+   "data": "2026-12-03",
+   "simbolo": "Dd",
+   "nome": "DoorDash",
+   "titulo": "DoorDash diz que hackers usaram ferramentas de IA para invadir seus sistemas",
+   "resumo": "A DoorDash começou a avisar usuários na quinta (3/12) sobre um vazamento: segundo o FAQ da empresa, os invasores 'usaram ferramentas automatizadas de IA para explorar uma vulnerabilidade' e sondaram os sistemas de 22 de outubro a 25 de novembro. Saíram principalmente dados de contato (nome, e-mail, telefone, endereços de entrega) e, de uma parte dos entregadores, número de entregas e valores de bônus de indicação; senhas, dados bancários completos e cartões ficaram de fora, diz a empresa. Ela não informou quantas pessoas foram afetadas nem quem está por trás. É mais um caso na fila dos ataques tocados por IA das últimas semanas.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "quantinuum-helios-tolerante-falhas-gpu",
+   "categoria": "tecnologia",
+   "data": "2026-12-02",
+   "simbolo": "Qh",
+   "nome": "Quantinuum",
+   "titulo": "Quantinuum faz conta quântica tolerante a falhas corrigida por GPU em tempo real",
+   "resumo": "A Quantinuum anunciou na quarta (2/12) um artigo em que diz ter feito a primeira computação lógica universal e tolerante a falhas guiada por decodificação em GPU em tempo real, no Helios, seu processador de 98 qubits. O decodificador rodou num Grace Hopper da Nvidia, ligado ao Helios pelo NVQLink, e o experimento usou o código de Bring, que guarda 8 qubits lógicos em 30 físicos; a conta exigia sete decisões no meio do caminho, o que dá 128 caminhos possíveis. Num teste separado, a correção baixou a taxa de erro lógico de 10,79% para 0,719% por camada de operações, cerca de 15 vezes menos. São resultados da própria empresa, ainda sem verificação independente, e servem de base para o Apollo, a máquina totalmente tolerante a falhas prometida para 2029.",
+   "angulo_quimico": "Os qubits do Helios são íons de bário-137 presos por campos elétricos num chip; a Quantinuum trocou o itérbio pelo bário porque as transições ópticas dele caem em luz verde e vermelha, comprimentos de onda em que é mais fácil ter lasers de alta precisão.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "The Quantum Insider",
+     "url": "https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/"
+    },
+    {
+     "nome": "Quantum Computing Report",
+     "url": "https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor/"
+    },
+    {
+     "nome": "Quantinuum",
+     "url": "https://www.quantinuum.com/blog/introducing-helios-the-most-accurate-quantum-computer-in-the-world"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "halo-effect-the-sum-of-us-lindberg",
+   "categoria": "rock",
+   "data": "2026-12-03",
+   "simbolo": "Ha",
+   "nome": "The Halo Effect",
+   "titulo": "The Halo Effect anuncia 'The Sum of Us' e homenageia Tomas Lindberg",
+   "resumo": "A banda de Mikael Stanne (Dark Tranquillity) com quatro ex-In Flames, Jesper Strömblad, Niclas Engelin, Peter Iwers e Daniel Svensson, anunciou na quinta (3/12) o terceiro disco, 'The Sum of Us', para 19 de fevereiro de 2027, pela Nuclear Blast. O primeiro single, 'Mechanism of Loss', saiu com clipe e é uma homenagem a Tomas Lindberg, vocalista do At the Gates, banda que criou o death metal melódico de Gotemburgo junto com o In Flames e o Dark Tranquillity. O Apocalyptica participa da faixa-título, e a turnê europeia começa em 18 de fevereiro, com Lacuna Coil e Omnium Gatherum.",
+   "ouvir": "'Mechanism of Loss', primeiro single de 'The Sum of Us' (2027)",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/the-halo-effect-announces-third-album-the-sum-of-us-unveils-new-single-mechanism-of-loss"
+    },
+    {
+     "nome": "Metal Injection",
+     "url": "https://metalinjection.net/new-music/the-halo-effect-announces-new-album-the-sum-of-us-hear-lead-single"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "ozzy-mama-im-coming-home-back-to-the-beginning",
+   "categoria": "rock",
+   "data": "2026-12-03",
+   "simbolo": "Oz",
+   "nome": "Ozzy",
+   "titulo": "Sai o vídeo oficial de Ozzy cantando 'Mama, I'm Coming Home' na despedida",
+   "resumo": "Saiu o vídeo oficial de 'Mama, I'm Coming Home' no Back to the Beginning, o show de volta para casa e de despedida do Ozzy e do Black Sabbath no estádio do Aston Villa, no ano passado. A Loudwire, que deu a notícia na quinta (3/12), descreve a voz do Ozzy falhando 'pelo transbordar de emoção' e chama o momento de um dos pedaços 'perfeitamente imperfeitos' da história do metal. Junto veio a versão de estúdio do Mastodon para 'Supernaut', do Sabbath, que abriu aquela noite. Tudo faz parte do pacote 'Ozzy & Black Sabbath: Back to the Beginning', com convidados e os sets completos de Ozzy e Sabbath, que chega em 11 de dezembro, inclusive em LP duplo e Blu-ray duplo.",
+   "ouvir": "'Mama, I'm Coming Home' (Ozzy Osbourne, álbum 'No More Tears', 1991)",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Loudwire",
+     "url": "https://loudwire.com/ozzy-mama-im-coming-home-back-to-the-beginning-official"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "windhand-turne-2027-disco-novo",
+   "categoria": "rock",
+   "data": "2026-12-02",
+   "simbolo": "Wh",
+   "nome": "Windhand",
+   "titulo": "Windhand faz em 2027 a primeira turnê própria desde 2019 e promete disco novo",
+   "resumo": "A banda de doom metal Windhand anunciou na quarta (2/12) sua primeira turnê como atração principal desde 2019: começa com dois shows em abril nos EUA, passa pela Europa de 7 a 22 de maio (de Gotemburgo a Londres) e fecha com duas pernas americanas, terminando em 18 de setembro, em Denver. Antes disso, nesta sexta (4/12), a banda divide a noite com o Acid Bath em Nashville. E vem disco: o sucessor de 'Eternal Return' (2018) deve sair em 2027, ainda sem nome.",
+   "ouvir": "'Eternal Return' (2018)",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Consequence",
+     "url": "https://consequence.net/2026/12/windhand-2027-tour-dates-new-album"
+    },
+    {
+     "nome": "Metal Injection",
+     "url": "https://metalinjection.net/tour-dates/windhand-2027-tour-dates"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "pec-seguranca-promulgada-ec-142",
+   "categoria": "brasil",
+   "data": "2026-12-03",
+   "simbolo": "Sg",
+   "nome": "PEC Segurança",
+   "titulo": "Congresso promulga a PEC da Segurança, e Lula assina a criação do ministério",
+   "resumo": "Virou a Emenda Constitucional 142: numa sessão solene no plenário do Senado, com Lula, Alckmin, Alcolumbre e Hugo Motta, o Congresso pôs o Susp (Sistema Único de Segurança Pública) na Constituição, e a regra já vale. Prefeituras passam a poder criar polícias municipais, a PRF ganha ferrovias e hidrovias, e chefes de facções e milícias terão de cumprir pena em presídio de segurança máxima, com menos benefícios. Logo depois, Lula assinou o ato de criação do Ministério da Segurança Pública, que vai ser tocado por Alckmin; segundo o Ministério da Justiça, a medida provisória sai no Diário Oficial no dia seguinte.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Agência Câmara",
+     "url": "https://www.camara.leg.br/noticias/1325576-promulgada-emenda-constitucional-que-fortalece-a-seguranca-publica-e-o-combate-ao-crime-organizado"
+    },
+    {
+     "nome": "Ministério da Justiça",
+     "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/pec-da-seguranca-publica-e-promulgada-no-congresso-nacional"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "mercosul-montevideu-vieira-erosao-unilateral",
+   "categoria": "brasil",
+   "data": "2026-12-03",
+   "simbolo": "Ms",
+   "nome": "Mercosul",
+   "titulo": "Mercosul: Brasil diz que não vai 'conviver com a erosão unilateral' do bloco",
+   "resumo": "A cúpula de Montevidéu começou nesta quinta (3) com chanceleres e ministros da Economia, e o clima foi de queda de braço. Mauro Vieira disse que o Brasil 'não está disposto a conviver com a erosão unilateral do Mercosul', enquanto o argentino Pablo Quirno pediu um bloco 'mais aberto, flexível e competitivo', que não seja 'um espartilho' a segurar a Argentina. A Reuters, citada pelo La Diaria, diz que o Brasil toparia negociar sozinho com o Canadá, mas uma fonte uruguaia afirmou que isso não foi posto na mesa. Nesta sexta (4), os presidentes se reúnem e o Uruguai passa a presidência temporária do bloco para a Argentina de Milei.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "la diaria",
+     "url": "https://ladiaria.com.uy/politica/articulo/2026/12/cumbre-del-mercosur-lubetkin-planteo-modernizar-los-relacionamientos-externos-y-brasil-defendio-la-negociacion-conjunta/"
+    },
+    {
+     "nome": "C5N",
+     "url": "https://www.c5n.com/politica/cumbre-del-mercosur-pablo-quirno-reclamo-un-bloque-mas-abierto-flexible-y-competitivo-n256050"
+    },
+    {
+     "nome": "La Nación (Paraguai)",
+     "url": "https://www.lanacion.com.py/politica/2026/12/03/mercosur-reune-a-cancilleres-y-ministros-de-economia-antes-de-la-cumbre-presidencial/"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "lula-ministerio-vai-demorar-rui-costa-mme",
+   "categoria": "brasil",
+   "data": "2026-12-03",
+   "simbolo": "Rc",
+   "nome": "Ministério",
+   "titulo": "'Vai demorar', diz Lula sobre o ministério; Rui Costa deve ir para Minas e Energia",
+   "resumo": "Perguntado sobre quando anuncia a equipe do quarto mandato, Lula respondeu, na saída da promulgação da PEC: 'Vai demorar. Eu vou para o Uruguai hoje', e prometeu começar a 'convocar a seleção brasileira' na semana que vem. Enquanto isso, a imprensa já crava nomes: segundo Metrópoles e O Globo, Rui Costa, ex-chefe da Casa Civil e senador eleito pela Bahia, vai para Minas e Energia no lugar de Alexandre Silveira, que deve ganhar outro posto. Fontes ouvidas pela Reuters, citadas pelo Terra, dizem ainda que Camilo Santana fica com a Casa Civil e Mauro Vieira segue no Itamaraty; por enquanto, só Trabuco (Fazenda) e Alckmin (Segurança Pública) foram confirmados pelo Planalto.",
+   "angulo_quimico": "Minas e Energia é a pasta que cuida de petróleo, gás e mineração, ou seja, de boa parte da matéria-prima da indústria química.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Terra",
+     "url": "https://www.terra.com.br/noticias/brasil/lula-diz-que-deve-anunciar-novos-ministros-na-proxima-semana,ee263735a76d662bcc4cb7cf22930c46yzi7nfvy.html"
+    },
+    {
+     "nome": "Brasil 247",
+     "url": "https://www.brasil247.com/brasil/lula-atende-pt-da-bahia-e-escolhe-rui-costa-para-comandar-pasta-de-minas-e-energia/"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "industria-outubro-dolar-568",
+   "categoria": "brasil",
+   "data": "2026-12-03",
+   "simbolo": "In",
+   "nome": "Indústria",
+   "titulo": "Indústria recua 0,2% em outubro, e o dólar sobe 1,8%, para R$ 5,68",
+   "resumo": "O IBGE mostrou nesta quinta (3) que a produção industrial caiu 0,2% de setembro para outubro e ficou 2,8% abaixo de outubro de 2025; desde maio, a perda acumulada é de 4,5%. Veio logo depois do PIB negativo do 3º trimestre, e o mercado não gostou: com dúvidas sobre a próxima etapa do ajuste fiscal, o dólar subiu 1,77%, a R$ 5,6864, e o Ibovespa caiu 1,11%, aos 170.703 pontos. No acumulado do ano as fontes divergem: o Canal Rural fala em alta de 0,1%, e o aRede, em queda de 0,1%.",
+   "angulo_quimico": "Entre as poucas altas do mês, coque, derivados de petróleo e biocombustíveis subiram 2,4%; a metalurgia foi para o outro lado e caiu 3,4%.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "aRede",
+     "url": "https://arede.info/cotidiano/697226/producao-industrial-brasileira-recua-02-em-outubro-aponta-ibge"
+    },
+    {
+     "nome": "Canal Rural",
+     "url": "https://www.canalrural.com.br/diversos/producao-industrial-recua-02-em-outubro-e-acumula-alta-de-01-em-2026-2/"
+    },
+    {
+     "nome": "BM&C News",
+     "url": "https://bmcnews.com.br/mercados/ibovespa-cai-1-11-com-temor-fiscal-e-dolar-chega-a-r-5-68/"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "feijoo-abascal-primeira-reuniao-equipe",
+   "categoria": "mundo",
+   "data": "2026-12-03",
+   "simbolo": "Es",
+   "nome": "PP-Vox",
+   "titulo": "Feijóo e Abascal fazem a 1ª reunião e montam equipe para negociar o governo",
+   "resumo": "PP e Vox confirmaram nesta quinta (3) o primeiro encontro entre Feijóo e Abascal desde a eleição, num hotel de Madri; a Euronews diz que foi na quarta, e o Moncloa.com, na manhã de quinta. Os dois combinaram uma equipe negociadora enxuta, que vai começar pelo programa, como o Vox exige, e só depois tratar do formato do governo e dos cargos. Com 132 cadeiras do PP e 52 do Vox (a maioria é 176), o primeiro teste será a eleição da Mesa do Congresso em 23 de dezembro; a investidura deve ficar, no mínimo, para a segunda semana de janeiro.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://es.euronews.com/2026/12/03/feijoo-abascal-celebran-primera-reunion-crean-equipo-negociador-formar-gobierno-espana"
+    },
+    {
+     "nome": "Moncloa.com",
+     "url": "https://www.moncloa.com/2026/12/03/reunion-feijoo-abascal-pacto-gobierno-3480407"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "ressa-encerra-depoimento-duterte",
+   "categoria": "mundo",
+   "data": "2026-12-03",
+   "simbolo": "Du",
+   "nome": "Duterte",
+   "titulo": "Ressa encerra o depoimento contra Duterte: 'propaganda com esteroides'",
+   "resumo": "A Nobel da Paz Maria Ressa terminou nesta quinta (3) o depoimento no julgamento de Rodrigo Duterte no Tribunal Penal Internacional, numa sessão de menos de uma hora. Ela disse que as falas de Duterte eram 'o gatilho' da máquina de comunicação da guerra às drogas, que descreveu como 'propaganda com esteroides', feita de velocidade, escala e engano; a defesa questionou a base do que ela sabe, e a juíza Joanna Korner registrou que a integridade dela não estava em questão. A próxima testemunha da acusação, segundo a GMA, é um ex-relator especial da ONU que documentou supostas execuções extrajudiciais nas Filipinas.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "GMA News",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1011587/day-4-of-rodrigo-duterte-s-icc-trial-ends-early-as-maria-ressa-wraps-up-testimony/story/"
+    },
+    {
+     "nome": "GMA News",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1011617/rodrigo-duterte-icc-trial-p-1100-is-second-to-take-prosecution-witness-stand/story/"
+    },
+    {
+     "nome": "Rappler",
+     "url": "https://www.rappler.com/philippines/video-recap-maria-ressa-witness-rodrigo-duterte-icc-trial-december-3-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "novembro-2026-passa-2-graus",
+   "categoria": "mundo",
+   "data": "2026-12-03",
+   "simbolo": "Cl",
+   "nome": "Clima",
+   "titulo": "Novembro de 2026 é o 1º mês a passar 2 °C acima da era pré-industrial",
+   "resumo": "Uma análise da AFP com dados preliminares do Copernicus, o serviço climático europeu, aponta que novembro ficou 2,05 °C acima da média de 1850-1900, a maior anomalia mensal já registrada (o recorde anterior era dezembro de 2023, com 1,78 °C). O dia 28 de novembro chegou a 2,3 °C, e o empurrão extra veio de um El Niño especialmente forte. Detalhe importante: a meta de Paris vale para médias de décadas, não para um mês, mas Zeke Hausfather, da Berkeley Earth, espera, numa nota publicada na quarta, mais um ou dois meses acima de 2 °C antes de o fenômeno acabar, e diz que 2027 quase certamente vai bater o recorde de ano mais quente, provavelmente com folga.",
+   "angulo_quimico": "O aquecimento de fundo vem do acúmulo de CO₂ e de outros gases que absorvem radiação infravermelha; o El Niño só soma, por uns meses, o calor que o Pacífico devolve para a atmosfera.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Free Malaysia Today (AFP)",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/03/world-crosses-2c-warming-threshold-in-november"
+    },
+    {
+     "nome": "The Manila Times (AFP)",
+     "url": "https://www.manilatimes.net/2026/12/04/news/national/world-crosses-2c-warming-threshold-in-november-afp-analysis/2483206"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "otan-sem-consenso-misseis-rubio",
+   "categoria": "mundo",
+   "data": "2026-12-02",
+   "simbolo": "Ot",
+   "nome": "Otan",
+   "titulo": "Otan não chega a consenso sobre abater mísseis russos sobre a Ucrânia",
+   "resumo": "Na reunião de chanceleres da Otan em Bruxelas, na quarta (2), a Polônia pediu para discutir a derrubada de mísseis e drones russos ainda no espaço aéreo ucraniano, e o secretário-geral Mark Rutte admitiu que 'não há consenso'. Marco Rubio alertou que 'a única coisa pior do que a guerra que existe é uma guerra que se espalha para outros países' e disse que os EUA não estão saindo da Otan, mas recalibrando compromissos; a Alemanha ficou na linha de defender o território aliado, 'nem mais, nem menos'. Rutte pediu pressa no envio de defesa aérea, drones e munição de artilharia antes do inverno.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "RFE/RL",
+     "url": "https://www.rferl.org/a/nato-rubio-ukraine-russia-war/33912063.html"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "burlison-material-1-preservacao",
+   "categoria": "misterios",
+   "data": "2026-12-03",
+   "simbolo": "Ov",
+   "nome": "Material-1",
+   "titulo": "Deputado dos EUA manda preservar arquivos sobre um suposto 'Material-1' de OVNI",
+   "resumo": "O republicano Eric Burlison anunciou 13 pedidos de preservação de registros, para que documentos de contratos e bolsas de pesquisa ligados a supostos materiais de OVNI não sejam apagados antes de o Congresso olhar.",
+   "teoria": "Segundo Jake Barber, assessor de UAP de Burlison desde 18 de novembro, laboratórios teriam recebido um 'Material-1' (esferas brancas, objetos em forma de ovo e espécimes preservados) que cientistas não identificados descreveriam como uma substância biológica nova, com estrutura parecida com a de ácidos nucleicos, que 'não se encaixa' na biologia conhecida.",
+   "fatos": "Nada disso foi verificado de forma independente, e nenhum resultado de laboratório foi publicado; o pedido de preservação, por si só, não prova que a pesquisa exista. Barber já tinha dito ter ajudado a recuperar um objeto em forma de ovo, relato também sem comprovação, e a NASA afirma não haver evidência de que UAPs venham de fora da Terra.",
+   "angulo_quimico": "Se fosse mesmo algo 'parecido com ácido nucleico', a química dá o caminho do teste: sequenciamento, espectrometria de massas e razões isotópicas dizem rápido se um material é terrestre ou não.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "IBTimes UK",
+     "url": "https://ibtimes.co.uk/burlison-uap-materials-records-preservation-requests-1836563"
+    },
+    {
+     "nome": "NewsNation",
+     "url": "https://newsnationnow.com/space/ufo/uap-materials-investigation-eric-burlison"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "la-honradez-tumbas-maias-teotihuacan",
+   "categoria": "misterios",
+   "data": "2026-12-03",
+   "simbolo": "Ma",
+   "nome": "Tumbas maias",
+   "titulo": "Duas tumbas reais maias intactas aparecem na Guatemala, com pista de Teotihuacan",
+   "resumo": "O Ministério da Cultura da Guatemala anunciou na quinta (3) duas tumbas reais de 300-400 d.C. sob um palácio em La Honradez, intactas apesar dos saqueadores, com pingente de jade do deus da chuva Chaak, colar de conchas Spondylus, 13 vasilhas e o comal completo mais antigo que se conhece.",
+   "teoria": "A 8 km dali, em Chochkitam, um poço ritual de 10 m dentro de uma pirâmide trouxe obsidiana verde de Pachuca e um vaso com guerreiros que remetem a Teotihuacan, no centro do México: gente de lá teria chegado à região, ou os maias locais adotaram costumes estrangeiros?",
+   "fatos": "A pergunta segue em aberto. A equipe do Projeto Arqueológico Holmul, liderada por Francisco Estrada-Belli, vai analisar isótopos de estrôncio nos restos humanos do poço para descobrir onde aquelas pessoas cresceram.",
+   "angulo_quimico": "O estrôncio de ossos e dentes copia a razão ⁸⁷Sr/⁸⁶Sr da rocha e da água do lugar onde a pessoa cresceu, então funciona como um RG geológico.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Arkeonews",
+     "url": "https://arkeonews.net/two-royal-tombs-sealed-for-over-1500-years-discovered-beneath-an-ancient-maya-palace/"
+    }
+   ],
+   "adicionado_em": "2026-12-04"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-03",
-   "titulo": "Europa Clipper passa raspando pela Terra",
-   "descricao": "Segundo e último estilingue gravitacional da sonda, que aproveita a Terra para ganhar o impulso final rumo a Júpiter e sua lua Europa.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "Wikipedia (Europa Clipper)",
-    "url": "https://en.wikipedia.org/wiki/Europa_Clipper"
-   }
-  },
-  {
-   "data": "2026-12-03",
-   "titulo": "Xenoblade Chronicles 3 ganha edição de Switch 2",
-   "descricao": "Versão com 4K na TV, 60 fps, cenas novas dubladas, o herói inédito Shimmer e o modo Heroes' Vault.",
-   "categoria": "games",
-   "fonte": {
-    "nome": "Gematsu",
-    "url": "https://www.gematsu.com/2026/11/xenoblade-chronicles-3-nintendo-switch-2-edition-overview-trailer"
-   }
-  },
-  {
-   "data": "2026-12-03",
-   "titulo": "Cúpula do Mercosul em Montevidéu",
-   "descricao": "Encontro de 3 e 4 de dezembro em que Milei assume a presidência do bloco; Lula vai, mas sem reunião com o argentino.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "bahia.ba",
-    "url": "https://bahia.ba/politica/em-meio-a-tensao-com-milei-lula-vai-a-cupula-do-mercosul/"
-   }
-  },
-  {
-   "data": "2026-12-03",
-   "titulo": "Abiquim apresenta o balanço da indústria química (com Victor Glover)",
-   "descricao": "No QMeet 2026, na Sala São Paulo, a Abiquim mostra os números do setor em 2026 com Alckmin presente, e o astronauta Victor Glover fala sobre exploração espacial e o papel da química.",
-   "categoria": "quimica",
-   "fonte": {
-    "nome": "Brasil 247",
-    "url": "https://www.brasil247.com/industria/abiquim-apresenta-balanco-anual-com-alckmin-e-mucio-na-sala-sao-paulo/"
-   }
-  },
-  {
-   "data": "2026-12-03",
-   "titulo": "Jensen Huang depõe em público no Senado dos EUA",
-   "descricao": "Depois de mais de 11 horas a portas fechadas na Câmara, o CEO da Nvidia vai à Comissão Bancária do Senado em sessão televisionada.",
-   "categoria": "tecnologia",
-   "fonte": {
-    "nome": "NBC News",
-    "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
-   }
-  },
-  {
-   "data": "2026-12-03",
-   "titulo": "Congresso promulga a PEC da Segurança Pública",
-   "descricao": "Sessão solene às 10h no plenário do Senado, comandada por Davi Alcolumbre, põe o Sistema Único de Segurança Pública na Constituição.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "Agência Senado",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/01/congresso-nacional-vai-promulgar-pec-da-seguranca-publica-nesta-quinta-feira"
-   }
-  },
-  {
-   "data": "2026-12-03",
-   "titulo": "Trailer de revelação de Marvel's Iron Man",
-   "descricao": "A EA estreia o trailer completo do jogo do Iron Man feito pelo Motive, às 13h de Brasília.",
-   "categoria": "games",
-   "fonte": {
-    "nome": "Gematsu",
-    "url": "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc"
-   }
-  },
   {
    "data": "2026-12-04",
    "titulo": "Monster Hunter Wilds chega ao Switch 2",
@@ -8116,6 +8651,16 @@
    "fonte": {
     "nome": "Yahoo News (GEEKSPIN)",
     "url": "https://yahoo.com/news/politics/articles/congress-demands-pentagon-release-six-150038171.html"
+   }
+  },
+  {
+   "data": "2026-12-04",
+   "titulo": "Milei recebe a presidência do Mercosul",
+   "descricao": "Na cúpula de presidentes em Montevidéu, o Uruguai passa o comando semestral do bloco para a Argentina.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "La Nación (Paraguai)",
+    "url": "https://www.lanacion.com.py/politica/2026/12/03/mercosur-reune-a-cancilleres-y-ministros-de-economia-antes-de-la-cumbre-presidencial/"
    }
   },
   {
@@ -8199,6 +8744,16 @@
    }
   },
   {
+   "data": "2026-12-11",
+   "titulo": "Sai 'Back to the Beginning', o show de despedida de Ozzy e Sabbath",
+   "descricao": "O pacote com o show completo no estádio do Aston Villa chega também em LP duplo e Blu-ray duplo.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Loudwire",
+    "url": "https://loudwire.com/ozzy-mama-im-coming-home-back-to-the-beginning-official"
+   }
+  },
+  {
    "data": "2026-12-13",
    "titulo": "Final do PGL Major Singapore (CS2)",
    "descricao": "O Major começa em 24/11, com MIBR no Stage 2 e FURIA no Stage 3, e os playoffs vão de 10 a 13/12 no Singapore Indoor Stadium.",
@@ -8279,6 +8834,26 @@
    }
   },
   {
+   "data": "2026-12-23",
+   "titulo": "Espanha instala as Cortes e elege a Mesa do Congresso",
+   "descricao": "Primeiro teste do acordo entre PP e Vox antes da investidura de Feijóo, esperada para janeiro.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "Moncloa.com",
+    "url": "https://www.moncloa.com/2026/12/03/reunion-feijoo-abascal-pacto-gobierno-3480407"
+   }
+  },
+  {
+   "data": "2026-12-24",
+   "titulo": "Superlua de Natal",
+   "descricao": "A Lua cheia de dezembro coincide com o perigeu na noite de 23 para 24, e é a 'Superlua Fria' da véspera de Natal.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "BBC Sky at Night Magazine",
+    "url": "https://www.skyatnightmagazine.com/news/stargazing-december-2026"
+   }
+  },
+  {
    "data": "2026-12-31",
    "titulo": "Fim do mandato da UNIFIL no Líbano",
    "descricao": "A força de paz da ONU já começou a entregar posições no sul do Líbano ao exército libanês antes de encerrar a missão.",
@@ -8316,6 +8891,26 @@
    "fonte": {
     "nome": "Blabbermouth",
     "url": "https://blabbermouth.net/news/ex-nightwish-singer-floor-jansen-releases-new-solo-single-reversed-polarity-from-upcoming-hytress-album"
+   }
+  },
+  {
+   "data": "2027-01-20",
+   "titulo": "Apresentação de gameplay de Marvel's Iron Man",
+   "descricao": "A EA mostra combate, voo e customização do jogo do Motive, com transmissão no YouTube e no Disney+.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "PlayStation LifeStyle",
+    "url": "https://www.playstationlifestyle.net/2026/12/03/marvels-iron-man-ps5-reveal-trailer-high-flying-combat"
+   }
+  },
+  {
+   "data": "2027-02-19",
+   "titulo": "Marte em oposição",
+   "descricao": "Marte fica do lado oposto ao Sol no céu, na próxima oposição do planeta; ao longo de dezembro ele já vai clareando, de magnitude +0,5 a -0,1.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "BBC Sky at Night Magazine",
+    "url": "https://www.skyatnightmagazine.com/news/stargazing-december-2026"
    }
   },
   {
@@ -8800,6 +9395,39 @@
    ],
    "certa": 0,
    "id": "pib-3tri-2026-queda-04"
+  },
+  {
+   "pergunta": "A que altitude a Europa Clipper passou sobre a Terra no estilingue de 3 de dezembro?",
+   "opcoes": [
+    "3.228 km",
+    "884 km",
+    "35.786 km",
+    "400 km"
+   ],
+   "certa": 0,
+   "id": "europa-clipper-passou-terra"
+  },
+  {
+   "pergunta": "Qual música dos White Stripes embala o trailer de revelação de Marvel's Iron Man?",
+   "opcoes": [
+    "Seven Nation Army",
+    "Icky Thump",
+    "Blue Orchid",
+    "Fell in Love with a Girl"
+   ],
+   "certa": 1,
+   "id": "marvels-iron-man-trailer-chicago-2027"
+  },
+  {
+   "pergunta": "Segundo a análise da AFP com dados do Copernicus, quanto novembro de 2026 ficou acima da média pré-industrial (1850-1900)?",
+   "opcoes": [
+    "2,05 °C",
+    "1,78 °C",
+    "1,57 °C",
+    "1,50 °C"
+   ],
+   "certa": 0,
+   "id": "novembro-2026-passa-2-graus"
   }
  ]
 }
