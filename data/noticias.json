@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-04",
+ "atualizado_em": "2026-12-05",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-03"
+  "fim": "2026-12-04"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "europa-clipper-passou-terra",
-  "abiquim-qmeet-balanco-2026",
-  "major-cs2-stage3-furia-vira-navi",
-  "marvels-iron-man-trailer-chicago-2027",
-  "la-honradez-tumbas-maias-teotihuacan",
-  "pec-seguranca-promulgada-ec-142"
+  "major-cs2-stage3-furia-3-0-playoffs",
+  "lagosta-azul-proteina-hpr",
+  "bepicolombo-separacao-roteiro",
+  "game-awards-musica-gta-vi-soul",
+  "mercosul-lula-linha-vermelha-milei-sem-aplauso",
+  "havana-aviao-misterioso-panfletos"
  ],
  "categorias": [
   {
@@ -8620,49 +8620,520 @@
     }
    ],
    "adicionado_em": "2026-12-04"
+  },
+  {
+   "id": "falcon9-mda-chorus-radar",
+   "categoria": "espaco",
+   "data": "2026-12-04",
+   "simbolo": "Ch",
+   "nome": "MDA Chorus",
+   "corpo": "Terra",
+   "titulo": "Falcon 9 leva os radares canadenses do Chorus e um satélite misterioso à órbita",
+   "resumo": "Na sexta (4), às 9h55 de Brasília (7h55 na Flórida), um Falcon 9 decolou do SLC-40, em Cabo Canaveral, com os dois satélites de radar de abertura sintética (SAR) do Chorus, da canadense MDA Space, que dá sequência ao programa Radarsat. Um, em banda C, varre faixas de até uns 700 km de largura e detecta navios a partir de 15 m; o outro, em banda X, construído pela finlandesa ICEYE, enxerga detalhes de menos de 1 metro e vai conferir o que o primeiro encontrar. Foram de carona dois satélites da própria ICEYE e o 'Rose', da texana SEOPS, cuja finalidade não foi divulgada. O propulsor B1090 pousou de volta no Cabo no seu 15º voo (segundo o Space.com, foi o 126º Falcon 9 do ano), e a operação comercial do Chorus deve começar em 2027.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/"
+    },
+    {
+     "nome": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "bepicolombo-separacao-roteiro",
+   "categoria": "espaco",
+   "data": "2026-12-04",
+   "simbolo": "Bc",
+   "nome": "BepiColombo",
+   "corpo": "Mercúrio",
+   "titulo": "Roteiro da ESA: lâmina corta os fios e mola separa as naves da BepiColombo",
+   "resumo": "A ESA publicou na sexta (4) o passo a passo da separação, marcada para a noite de 9 de dezembro: desde a chegada, em 21/11, a pilha vem baixando a órbita e no dia 9 alcança a órbita científica do Mio; aí os links de energia e dados são desligados, uma lâmina corta os fios que prendem as duas naves e uma mola empurra o MPO europeu e o Mio japonês para longe um do outro. O 'vai ou não vai' sai às 21h17 da Europa Central (17h17 de Brasília), e a separação acontece umas duas horas e meia depois, com as naves rodando comandos pré-programados sozinhas; a confirmação só vem depois das 10h (6h de Brasília) do dia 10, numa coletiva. Vai ser a primeira missão a orbitar Mercúrio com duas naves ao mesmo tempo. Depois disso, o Mio liga pela primeira vez os próprios painéis solares e vira a primeira nave estabilizada por rotação em órbita de Mercúrio, enquanto o MPO solta o escudo solar do Mio cerca de uma semana depois e leva três meses manobrando até sua órbita científica, mais baixa.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "ESA",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "mercurio-manto-ejetado-poeira",
+   "categoria": "espaco",
+   "data": "2026-12-03",
+   "simbolo": "Me",
+   "nome": "Manto ejetado",
+   "corpo": "Mercúrio",
+   "titulo": "Para onde foi o manto de Mercúrio? Virou poeira e o Sol varreu, diz simulação",
+   "resumo": "Mercúrio tem um vigésimo da massa da Terra, mas densidade parecida, porque o núcleo de ferro é uns 70% da massa do planeta (na Terra, 32%). A hipótese favorita é que a pancada de outro protoplaneta arrancou boa parte do manto, só que sempre ficou a dúvida: por que esse material não caiu de volta? A equipe de Tuhin Ghosh, da Universidade de Cambridge, simulou as colisões entre os próprios destroços em dois extremos: blocos de centenas de km se moem até grãos de ~1 mícron, que a pressão da radiação solar expulsa do sistema solar; manto vaporizado recondensa em gotas de milímetros a centímetros que, trombando, viram pó nanométrico, carregado pelo ultravioleta do Sol e removido camada por camada por forças eletromagnéticas. Nos dois casos uma parte significativa do manto vai embora antes de voltar, o que reforça a tese do impacto gigante, segundo o estudo publicado na MNRAS.",
+   "angulo_quimico": "No cenário vaporizado, a rocha do manto vira vapor e recondensa em gotas antes de se moer em pó de nanômetros; os autores sugerem que impactos gigantes perto de estrelas podem gerar, por pouco tempo, populações desse pó nanométrico.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-simulations-reveal-fate-mercury-ejected.html"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "cof-membrana-cs-sr-uranilo",
+   "categoria": "quimica",
+   "data": "2026-12-04",
+   "simbolo": "Cs",
+   "nome": "Membrana COF",
+   "titulo": "Membrana de COF separa césio, estrôncio e urânio numa etapa só",
+   "resumo": "Uma equipe do Instituto de Tecnologia e Engenharia de Materiais de Ningbo (NIMTE), da Academia Chinesa de Ciências, com a Universidade Nacional de Singapura, fez membranas de COF (rede orgânica covalente) que separam três íons de uma vez: o Cs⁺ atravessa fácil, o Sr²⁺ é fortemente barrado e o uranilo (UO₂²⁺) fica capturado na membrana. Numa mistura dos três, a melhor membrana chegou a fatores de separação de 81,5 para Cs⁺/Sr²⁺ e 326,9 para Cs⁺/UO₂²⁺, e em testes à parte capturou uns 336 mg de uranilo por grama. Ela aguentou 10 ciclos de separação e regeneração, e o grupo fez uma membrana autoportante de 40 cm × 40 cm para mostrar que dá para escalar; a CAS fala em recuperação de metais valiosos e tratamento de efluente nuclear. O trabalho saiu na Angewandte Chemie, como 'Hot Paper'.",
+   "angulo_quimico": "O truque é a hidroxila: grupos OH nos blocos de construção desaceleram a formação da membrana e reforçam as ligações de hidrogênio, o que dá canais mais ordenados, e ainda ajudam a formar 'bolsões' hidrazona-carbonila que se ligam seletivamente ao uranilo.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Academia Chinesa de Ciências",
+     "url": "https://english.cas.cn/newsroom/research-news/202612/t20261204_1232599.shtml"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-covalent-framework-membranes-ions.html"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "agbis2-upconversao-fonons",
+   "categoria": "quimica",
+   "data": "2026-12-04",
+   "simbolo": "Ag",
+   "nome": "Upconversão",
+   "titulo": "Vibração do cristal ajuda a transformar infravermelho em luz visível, com recorde",
+   "resumo": "Um grupo da Universidade de Ciência e Tecnologia de Hong Kong (HKUST), liderado por Lu Haipeng, do Departamento de Química, juntou nanocristais de sulfeto de prata e bismuto (AgBiS₂), sem chumbo, a moléculas orgânicas para converter infravermelho de 980 nm em luz visível, por volta de 560 nm. O rendimento quântico da upconversão foi de 6,22%, segundo a universidade o maior já relatado para esse tipo de sistema sob 980 nm, e 14 vezes o de sistemas anteriores que conseguem um ganho de energia tão grande em relação à luz que entra. O segredo são as vibrações da rede cristalina (fônons), que dão o empurrãozinho térmico para o nanocristal passar a energia às moléculas. O trabalho saiu na Science Advances, e uma das aplicações citadas é ler infravermelho com detectores comuns de silício.",
+   "angulo_quimico": "O título do artigo fala em 'sensibilização de tripleto endotérmica assistida por fônons': o nanocristal passa energia ao estado tripleto das moléculas, que depois juntam energia para emitir um fóton visível, e como essa transferência é um pouco 'morro acima', o calor da rede paga a diferença.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "HKUST",
+     "url": "https://hkust.edu.hk/news/hkust-researchers-harness-material-vibrations-boost-near-infrared-light-conversion"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-nanocrystal-vibrations-infrared-visible-efficiency.html"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "lagosta-azul-proteina-hpr",
+   "categoria": "quimica",
+   "data": "2026-12-03",
+   "simbolo": "Ax",
+   "nome": "Astaxantina",
+   "titulo": "Por que a lagosta é azul: uma proteína 'linha' muda a cor da astaxantina",
+   "resumo": "O pigmento da casca da lagosta é a astaxantina, um carotenoide vermelho-alaranjado; o azul aparece porque ela fica presa em complexos de proteína, as crustacianinas, que mudam o jeito como a molécula absorve luz (em muitos bichos, o azul vem de nanoestruturas que refletem luz). Uma equipe liderada por Michele Cianci, da Università Politecnica delle Marche (Itália), com o EMBL, o síncrotron ESRF e o ASRC de Nova York, achou com crio-microscopia eletrônica e espectrometria de massa a peça que faltava: a proteína HPR, que 'costura' várias unidades de β-crustacianina formando a α-crustacianina, de azul mais escuro. Juntar só um pedacinho da HPR à β-crustacianina já deixou a mistura com um azul próximo ao natural. O estudo saiu na Communications Biology, e o EMBL fala em corantes alimentares naturais em mais tons, mantendo o poder antioxidante da astaxantina.",
+   "angulo_quimico": "A HPR muda o ambiente químico em volta da astaxantina e desloca a absorção do pigmento; os cristais de α-crustacianina eram tão frágeis que montá-los e resfriá-los para a difração de raios X foi, nas palavras de Andrew McCarthy, do EMBL Grenoble, um desafio de verdade.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "EMBL",
+     "url": "https://www.embl.org/news/science-technology/international-collaboration-reveals-how-lobsters-get-their-deep-blue-shells/"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-lobsters-deep-blue-shells.html"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "major-cs2-stage3-furia-3-0-playoffs",
+   "categoria": "games",
+   "data": "2026-12-04",
+   "simbolo": "Fu",
+   "nome": "FURIA 3-0",
+   "titulo": "Major de CS2: FURIA atropela a The One, fecha 3-0 e está nos playoffs",
+   "resumo": "Deu FURIA de novo: na sexta (4), o time passou por 2-0 pela The One (nome que a 1win usa em Singapura, porque o patrocinador não tem licença no país), com 13-1 na Cache e 13-6 na Dust2, e fechou o Stage 3 invicto. Segundo o Pley.gg, o molodoy terminou a série com 39 abates e 15 mortes. A FUT também fez 3-0, batendo a Spirit por 2-1, e as duas foram as primeiras classificadas; Astralis e 100 Thieves caíram com 0-3. O Dust2.us lembra que é o quarto Major seguido em que a FURIA passa do Stage 3 com 3-0, e os playoffs começam em 10/12, no Singapore Indoor Stadium.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Dust2.us",
+     "url": "https://www.dust2.us/news/80685/furia-cruise-to-pgl-major-singapore-playoffs-with-fourth-consecutive-3-0-stage-3-major-performance"
+    },
+    {
+     "nome": "Pley.gg",
+     "url": "https://pley.gg/cs2/pgl-major-singapore-2026-live-stage-3-day-3/"
+    },
+    {
+     "nome": "GosuGamers",
+     "url": "https://www.gosugamers.net/counterstrike/news/79568-fut-esports-furia-become-first-teams-qualified-for-cs2-singapore-major-playoffs"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "monster-hunter-wilds-switch-2-lancamento",
+   "categoria": "games",
+   "data": "2026-12-04",
+   "simbolo": "Mh",
+   "nome": "MH Wilds",
+   "titulo": "Monster Hunter Wilds chega ao Switch 2 com todas as atualizações e cross-play",
+   "resumo": "Saiu na sexta (4): segundo o RPG Site, a versão de Switch 2 já vem com todo o conteúdo das atualizações gratuitas, incluindo Mizutsune, Lagiacrus, Seregios, o dragão ancião Gogmazios e a colaboração com Final Fantasy XIV, além de multiplayer local e cross-play. As análises publicadas em 2/12 deram notas entre 7,5 e 8,5, pelo levantamento do Tech Times; a Nintendo Life deu 8 e reclamou da falta de cross-save. A edição padrão custa US$ 39,99 (Gematsu), e a expansão Ascendance também vai sair no Switch 2 quando lançar, em 2027.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "RPG Site",
+     "url": "https://www.rpgsite.net/news/21860-monster-hunter-wilds-now-available-on-nintendo-switch-2-update-ps5-xbox-steam-pc"
+    },
+    {
+     "nome": "Tech Times",
+     "url": "https://www.techtimes.com/articles/332098/20261203/monster-hunter-wilds-switch-2-reviews-split-quality-versus-performance-graphics-mode.htm"
+    },
+    {
+     "nome": "Gematsu",
+     "url": "https://www.gematsu.com/2026/09/monster-hunter-wilds-for-switch-2-launches-december-4"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "game-awards-musica-gta-vi-soul",
+   "categoria": "games",
+   "data": "2026-12-04",
+   "simbolo": "Ga",
+   "nome": "Game Awards",
+   "titulo": "Game Awards terá show de GTA VI e uma tecnologia misteriosa chamada 'SOUL'",
+   "resumo": "Geoff Keighley anunciou na sexta (4) uma apresentação especial, de uma noite só, chamada 'The Music of Grand Theft Auto VI'; os artistas ainda não foram confirmados oficialmente (o Beebom diz que será o Justice, mas por enquanto é boato). GTA VI lidera a premiação com oito indicações, incluindo Jogo do Ano e Melhor Trilha Sonora. No mesmo dia, Keighley postou um teaser com a palavra SOUL sobre uma imagem que lembra uma lente ou um olho e prometeu estrear ao vivo 'uma nova tecnologia que vai literalmente mudar o seu futuro'. A cerimônia é na quinta (10), às 21h30 de Brasília.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Central Xbox",
+     "url": "https://centralxbox.com.br/2026/12/04/the-game-awards-tera-apresentacao-musical-especial-dedicada-a-trilha-sonora-de-gta-6/"
+    },
+    {
+     "nome": "Screen Rant",
+     "url": "https://screenrant.com/game-awards-2026-new-premiere-soul-teaser/"
+    },
+    {
+     "nome": "MP1st",
+     "url": "https://mp1st.com/news/the-game-awards-2026-will-reveal-a-new-technology-that-could-literally-change-your-future"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/justice-to-perform-gta-6-soundtrack-live-at-the-game-awards-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "nvidia-adia-10q-acoes-caem",
+   "categoria": "tecnologia",
+   "data": "2026-12-04",
+   "simbolo": "Nv",
+   "nome": "Nvidia",
+   "titulo": "Nvidia adia relatório à SEC, admite falhas da cúpula, e a ação cai quase 8%",
+   "resumo": "Na sexta (4), a Nvidia avisou que vai atrasar o 10-Q, o relatório trimestral entregue à SEC, e admitiu que a alta gestão 'falhou em dar o tom adequado' e em informar relacionamentos que podiam violar as regras internas, segundo a NBC News. A investigação sobre se o caso de Jensen Huang com uma mulher suspeita de ser agente da inteligência chinesa violou leis ou políticas da empresa continua, mesmo com ele de volta ao cargo, e a Nvidia revelou que também investiga o ex-executivo Ajay Puri por uma relação com uma ex-líder de vendas da Super Micro; as duas apurações olham possíveis violações de controle de exportação. A empresa diz que nada disso distorceu os números, mas a ação terminou a sexta em queda de quase 8%, e a NBC calcula que ela já perdeu quase 45% desde o recorde de 6 de outubro.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "NBC News",
+     "url": "https://www.nbcnews.com/business/corporations/nvidia-10q-jensen-huang-ajay-puri-rcna612878"
+    },
+    {
+     "nome": "Benzinga",
+     "url": "https://www.benzinga.com/markets/equities/26/12/63884869/stock-market-today-nvidia-10q-filing-delay-health-care-jobs-report"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "openai-receita-abaixo-meta-wsj",
+   "categoria": "tecnologia",
+   "data": "2026-12-04",
+   "simbolo": "Oa",
+   "nome": "OpenAI",
+   "titulo": "OpenAI fica quase 20% abaixo da meta de receita, diz WSJ, e o Nasdaq apanha",
+   "resumo": "Segundo o Wall Street Journal, a OpenAI fechou novembro com receita anualizada de cerca de US$ 50 bilhões, praticamente igual à de dois meses antes e quase 20% abaixo da meta interna para o quarto trimestre; segundo a CNBC, as vendas travaram depois da estreia morna do GPT-6.2. O Financial Times diz que a empresa reduziu a nova rodada de captação para até US$ 20 bilhões, com avaliação de US$ 1,25 trilhão (antes eram US$ 30 bi a pelo menos US$ 1,4 tri). Uma fonte ouvida pela CNBC ponderou que metas internas podem oscilar, e um porta-voz da OpenAI disse que a receita corporativa anualizada dobrou no terceiro trimestre. O mercado não perdoou: na sexta, o Nasdaq caiu 2,37%, a CoreWeave perdeu 12% e a AMD, 8%, segundo a CNBC.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    },
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "woolworths-vazamento-14-milhoes",
+   "categoria": "tecnologia",
+   "data": "2026-12-04",
+   "simbolo": "Wo",
+   "nome": "Woolworths",
+   "titulo": "Hackers invadem base da Woolworths com até 14 milhões de clientes australianos",
+   "resumo": "A rede de supermercados australiana Woolworths confirmou na sexta (4) que invasores acessaram um banco de dados com cerca de 14 milhões de registros de clientes e membros do programa Everyday Rewards; quantos foram de fato afetados ainda está sendo apurado. Na base havia nomes, datas de nascimento, endereços, e-mails, telefones e números do cartão de fidelidade, mas, segundo a empresa, cartões de crédito, dados bancários e senhas ficaram de fora. Ninguém reivindicou o ataque e a empresa não disse como os invasores entraram; o sistema foi isolado e o app de recompensas ficou com acesso restrito. A rival Coles também investiga um incidente, e ainda não se sabe se os dois casos têm ligação.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "breaking-benjamin-endless-2027",
+   "categoria": "rock",
+   "data": "2026-12-04",
+   "simbolo": "Bb",
+   "nome": "Breaking Benjamin",
+   "titulo": "Breaking Benjamin anuncia 'Endless', o primeiro disco em oito anos, para março",
+   "resumo": "Agora é oficial: o sétimo álbum do Breaking Benjamin se chama 'Endless', tem 12 faixas e sai em 19 de março de 2027, segundo a Loudwire. Junto com o anúncio veio 'Through the White', o terceiro single do disco. 'Todo disco captura um momento no tempo, e Endless não é diferente', disse Ben Burnley. Em fevereiro a banda começa uma turnê pela América do Norte com Starset, P.O.D. e Filter.",
+   "ouvir": "Through the White (single novo)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Loudwire",
+     "url": "https://loudwire.com/breaking-benjamin-endless-album-new-song-through-the-white/"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "shaman-volta-when-forever-comes",
+   "categoria": "rock",
+   "data": "2026-12-04",
+   "simbolo": "Sh",
+   "nome": "Shaman",
+   "titulo": "Shaman volta com formação nova, single novo e disco previsto para março",
+   "resumo": "O Shaman, banda que nasceu em 2000 com André Matos, Luís Mariutti e Ricardo Confessori recém-saídos do Angra, está de volta com nova formação, segundo o Wikimetal: Mariutti no baixo, Thiago Bianchi (Noturnall, que já cantou na banda entre 2007 e 2013) no vocal, Leo Mancini na guitarra e Pedro Tinello (ex-Almah) na bateria. O single 'When Forever Comes' saiu na sexta (4), com clipe oficial, e o plano é lançar um álbum de estúdio em março de 2027. A estreia ao vivo dessa formação será no fim de abril, na pré-festa do Bangers Open Air, em São Paulo.",
+   "ouvir": "When Forever Comes (single novo)",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Wikimetal",
+     "url": "https://www.wikimetal.com.br/shaman-anuncia-retorno-nova-formacao-e-single/"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "mastodon-supernaut-estudio-ozzy",
+   "categoria": "rock",
+   "data": "2026-12-03",
+   "simbolo": "Ma",
+   "nome": "Mastodon",
+   "titulo": "Mastodon lança em estúdio o 'Supernaut' que abriu a despedida de Ozzy",
+   "resumo": "No dia em que Ozzy faria 78 anos (3), o Mastodon soltou a versão de estúdio de 'Supernaut', do Black Sabbath, gravada no estúdio da própria banda e com vídeo visualizer; o vinil sai em 27 de março. Foi com essa música que eles abriram o 'Back to the Beginning', em Villa Park, em julho de 2025. 'Ser chamado para tocar no BTTB foi a maior honra das nossas vidas', disse a banda, e Brann Dailor lembrou que, quando Ozzy pisou no palco, 'tudo mudou'. A turnê europeia do Mastodon começa em março de 2027.",
+   "ouvir": "Supernaut (cover do Black Sabbath, versão de estúdio)",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Louder",
+     "url": "https://www.loudersound.com/news/mastodon-stream-black-sabbath-supernaut-studio-cover-2026"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "f16-abatido-ormuz-piloto-resgatado-drone",
+   "categoria": "mundo",
+   "data": "2026-12-04",
+   "simbolo": "Or",
+   "nome": "Ormuz",
+   "titulo": "Caça F-16 dos EUA cai em Ormuz, e o piloto é resgatado por um barco-drone",
+   "resumo": "Um F-16 da Força Aérea americana caiu perto do Estreito de Ormuz nesta sexta (4); o piloto se ejetou perto da costa de Omã e foi resgatado por um barco não tripulado, e o Comando Central diz que ele está em boas condições. A causa está em disputa: segundo um funcionário americano citado pela CBS, o jato teria sido derrubado por um míssil terra-ar, o comando militar iraniano falou em fogo amigo de outro F-16, e a agência semioficial Mehr diz que foi a defesa aérea do Irã. O próprio Trump resumiu: 'Ninguém sabe exatamente o que aconteceu com o avião'. EUA e Irã trocam ataques intermitentes ligados à escolta americana de navios pelo estreito, e o Irã recusa cessar-fogo sem que suas exigências sejam aceitas.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "ucrania-declaracao-conjunta-data-russia",
+   "categoria": "mundo",
+   "data": "2026-12-04",
+   "simbolo": "Uc",
+   "nome": "Ucrânia",
+   "titulo": "EUA, Europa e Ucrânia se dizem 'prontos' e cobram da Rússia data para negociar",
+   "resumo": "Depois de uma reunião virtual com os enviados de Trump (Steve Witkoff, Jared Kushner e o general Alexus Grynkewich, comandante da Otan na Europa), negociadores ucranianos, UE, Otan e os conselheiros de segurança do E5 (França, Alemanha, Itália, Polônia e Reino Unido) soltaram na noite de sexta (4) uma declaração dizendo estar 'totalmente alinhados e totalmente prontos' para negociar a paz. O texto, publicado no site do chanceler alemão Friedrich Merz, pede que Moscou 'concorde com uma data e se engaje de verdade' e propõe conversas a quatro (Ucrânia, Rússia, EUA e Europa) em nível de enviados, começando já. A última rodada mediada pelos EUA, em Abu Dhabi, em 10 e 11 de novembro, terminou sem avanço, e por enquanto não há data marcada.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/92134"
+    },
+    {
+     "nome": "Wise Voter",
+     "url": "https://wisevoter.com/world/2026/12/05/eu-uk-nato-urge-russia-ukraine-peace-talks-date"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "duterte-alston-relator-onu-depoe",
+   "categoria": "mundo",
+   "data": "2026-12-04",
+   "simbolo": "Du",
+   "nome": "Duterte",
+   "titulo": "Ex-relator da ONU depõe contra Duterte e descreve clima de medo em Davao",
+   "resumo": "A segunda testemunha da acusação no julgamento de Rodrigo Duterte no Tribunal Penal Internacional, que o tribunal chama só de P-1100, foi o ex-relator especial da ONU Philip Alston, segundo a imprensa filipina. Ele investigou em 2007 as execuções atribuídas ao Esquadrão da Morte de Davao, quando Duterte era prefeito, e disse nesta sexta (4) que havia 'indivíduos dispostos a usar meios violentos' e que as autoridades locais achavam 'muito imprudente' investigar as denúncias. Alston contou ter conversado até com o próprio Duterte na época; o julgamento volta na segunda (7), com a terceira testemunha, e a acusação quer fechar a primeira parte das provas até 11 de dezembro.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "GMA News",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1011632/live-updates-rodrigo-duterte-trial-at-icc-dec-4-2026/story/"
+    },
+    {
+     "nome": "Philstar",
+     "url": "https://www.philstar.com/headlines/2026/12/04/2574483/icc-trial-former-un-rapporteur-testify-vs-duterte"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "netanyahu-oferece-comissao-7-outubro",
+   "categoria": "mundo",
+   "data": "2026-12-04",
+   "simbolo": "Is",
+   "nome": "Israel",
+   "titulo": "Netanyahu oferece comissão sobre o 7 de Outubro; Eisenkot vê mais um 'esquema'",
+   "resumo": "Numa virada, Benjamin Netanyahu disse nesta sexta (4) que, num governo de união, aceitaria uma comissão estatal de inquérito sobre os fracassos do ataque do Hamas de 7 de outubro de 2023, 'chefiada por um juiz escolhido de comum acordo', e congelaria a reforma judicial; ele já tinha topado ser o segundo no rodízio de premiê. Segundo o Times of Israel, é a primeira vez que ele aceita algum formato de comissão estatal. Gadi Eisenkot, que tenta formar o governo, recusou: 'Um dos esquemas dele já fracassou nesta semana, e agora ele tenta passar para o próximo'. O prazo de Eisenkot vence no domingo (6), com prorrogação possível de até 14 dias, e o apoio do ultraortodoxo Judaísmo Unido da Torá ainda depende do aval de dois rabinos.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog_entry/in-u-turn-netanyahu-pledges-to-establish-oct-7-commission-of-inquiry-under-unity-government/"
+    },
+    {
+     "nome": "The Tribune",
+     "url": "https://www.tribuneindia.com/news/benjamin-netanyahu/im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed-eisenkot"
+    },
+    {
+     "nome": "i24NEWS",
+     "url": "https://www.i24news.tv/en/news/israel/politics/artc-eisenkot-aims-to-form-government-next-week-as-netanyahu-offers-state-inquiry-into-october-7"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "mercosul-lula-linha-vermelha-milei-sem-aplauso",
+   "categoria": "brasil",
+   "data": "2026-12-04",
+   "simbolo": "Ms",
+   "nome": "Mercosul",
+   "titulo": "Lula diz no Mercosul que uma 'linha vermelha' foi cruzada, e Milei nem aplaude",
+   "resumo": "Na cúpula de Montevidéu nesta sexta (4), Lula abriu os discursos com recado sem citar nomes: acordos individuais 'com EUA, Emirados Árabes e outros países violam a letra e o espírito do Mercosul', e 'uma linha vermelha está sendo cruzada'. Segundo diplomatas ouvidos pelo Metrópoles, Milei foi o único a não aplaudir no fim da fala. Na mesma cúpula, o argentino assumiu a presidência temporária do bloco para o 1º semestre de 2027, defendeu que o Tratado de Assunção não obriga a negociar tudo em bloco e chamou as Malvinas de 'causa sagrada', tema que ganhou texto especial na declaração final.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Ric",
+     "url": "https://ric.com.br/economia/em-indireta-a-milei-lula-critica-paises-do-mercosul-que-violam-acordos-do-bloco/"
+    },
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/milei-se-recusa-a-aplaudir-discurso-de-lula-em-reuniao-do-mercosul"
+    },
+    {
+     "nome": "Revista Oeste",
+     "url": "https://revistaoeste.com/mundo/milei-assume-mercosul-e-cobra-negociacao-pelas-malvinas/"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "ajuste-fiscal-adiado-dolar-571",
+   "categoria": "brasil",
+   "data": "2026-12-04",
+   "simbolo": "Aj",
+   "nome": "Ajuste fiscal",
+   "titulo": "Governo adia a 2ª etapa do ajuste fiscal, e o dólar fecha a R$ 5,71",
+   "resumo": "O anúncio da segunda parte do ajuste fiscal, esperado para esta sexta (4), ficou para segunda (7), por impasse nas medidas e porque Lula, que estava no Uruguai, quer estar em Brasília na hora, segundo o Estadão; ele barrou a ideia de limitar a alta dos gastos com saúde e educação a 2,5% ao ano. Pelo NeoFeed, o pacote mira uns R$ 80 bilhões por ano a partir do Orçamento de 2027, com gatilho para cortar isenções e teto para precatórios, e deixa a Previdência para depois. O mercado não gostou da espera: o dólar subiu 0,40%, a R$ 5,708 (3,5% na semana), e o Ibovespa caiu 0,25%, aos 170.284 pontos, a quarta queda seguida, num dia em que os EUA também mostraram corte de 6 mil vagas em novembro.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Diario de Pernambuco (Estadão Conteúdo)",
+     "url": "https://www.diariodepernambuco.com.br/anuncio-da-segunda-etapa-do-ajuste-fiscal-deve-ser-adiado-para-segunda-feira-7.html"
+    },
+    {
+     "nome": "NeoFeed",
+     "url": "https://neofeed.com.br/poder/com-gatilho-para-isencoes-teto-em-precatorios-e-sem-previdencia-novo-pacote-fiscal-mira-r-80-bilhoes/"
+    },
+    {
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/economia/2026/12/4/dolar-fecha-acima-de-r-5-70-e-sobe-3-5-na-semana"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "premio-brasileirao-samuel-lino-craque",
+   "categoria": "brasil",
+   "data": "2026-12-03",
+   "simbolo": "Fl",
+   "nome": "Prêmio Brasileirão",
+   "titulo": "Samuel Lino é eleito o craque do Brasileirão, e o Flamengo domina a seleção",
+   "resumo": "Na premiação da CBF em São Paulo, na noite de quinta (3), Samuel Lino, do campeão Flamengo, foi eleito o craque do Brasileirão 2026, com 14 gols e 9 assistências em 36 jogos pelos números da CBF citados pela Folhapress (outro site fala em 17 gols e 13 assistências). O Flamengo emplacou quatro nomes na seleção do campeonato (Léo Pereira, Jorginho, Arrascaeta e Lino), e o vice Palmeiras, três (Gustavo Gómez, Giay e Marlon Freitas). Artur Jorge, do Cruzeiro, levou o prêmio de melhor técnico, e Renê, do Vitória, o de revelação.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Portal 6 (Folhapress)",
+     "url": "https://portal6.com.br/2026/12/04/samuel-lino-e-eleito-o-craque-e-flamengo-e-palmeiras-dominam-selecao-do-brasileiro/"
+    },
+    {
+     "nome": "Flamengo",
+     "url": "https://www.flamengo.com.br/noticias/futebol/flamengo-tem-quatro-representantes-na-selecao-do-brasileirao-samuel-lino-e-eleito-o-craque"
+    },
+    {
+     "nome": "A Redação",
+     "url": "https://aredacao.com.br/samuel-lino-e-eleito-craque-do-brasileirao-pela-cbf-e-flamengo-e-palmeiras-dominam-selecao/"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "havana-aviao-misterioso-panfletos",
+   "categoria": "misterios",
+   "data": "2026-12-04",
+   "simbolo": "Cu",
+   "nome": "Avião de Havana",
+   "titulo": "Avião misterioso joga panfletos sobre Havana, e Cuba fala em provocação",
+   "resumo": "Nesta sexta (4), um avião pequeno sobrevoou o centro de Havana, perto do Capitólio, jogando panfletos com uma 'Declaração de Independência do Povo Cubano', que pede eleições livres, imprensa livre e até que autoridades eleitas andem de bicicleta; pouco depois, um jato que parecia militar cubano cruzou o céu da capital.",
+   "teoria": "A pergunta que ficou no ar é quem está por trás. Miguel Díaz-Canel chamou o voo de 'clara provocação contrarrevolucionária' e o encaixou numa campanha de agressão contra a ilha, sem acusar os EUA diretamente, e o próprio panfleto trazia uma nota negando ligação com a CIA ou com Trump.",
+   "fatos": "Ninguém assumiu a autoria e não se sabe de onde o avião decolou. O Departamento de Estado diz que os EUA 'não estiveram envolvidos'; pelo Flightradar24, a aeronave era um ultraleve com registro canadense. Testemunhas falam em dois aviões, e um jornalista da AFP viu um só; também não está claro se o jato militar tentou interceptá-lo. Em 1996, caças cubanos derrubaram dois aviões de exilados que também jogavam panfletos sobre Havana.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned"
+    },
+    {
+     "nome": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/04/latam-cuba-jet-leaflet-flight/4091796407850"
+    },
+    {
+     "nome": "CBC",
+     "url": "https://www.cbc.ca/news/world/cuba-us-relations-flyovers-9.7448240"
+    }
+   ],
+   "adicionado_em": "2026-12-05"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-04",
-   "titulo": "Monster Hunter Wilds chega ao Switch 2",
-   "descricao": "A versão de Switch 2 sai com todas as atualizações gratuitas, jogo local sem fio e cross-play, e a expansão fica para 2027.",
-   "categoria": "games",
-   "fonte": {
-    "nome": "Gematsu",
-    "url": "https://www.gematsu.com/2026/09/monster-hunter-wilds-for-switch-2-launches-december-4"
-   }
-  },
-  {
-   "data": "2026-12-04",
-   "titulo": "Vênus, Lua minguante e Espiga em fila antes do amanhecer",
-   "descricao": "Segundo a Sky at Night, Vênus, a Lua e a estrela Espiga ficam enfileiradas no céu antes do nascer do Sol, com Espiga entre as duas.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "Sky at Night Magazine",
-    "url": "https://www.skyatnightmagazine.com/news/venus-morning-star-november-december-2026"
-   }
-  },
-  {
-   "data": "2026-12-04",
-   "titulo": "Prazo para a DIA entregar seis arquivos de OVNI ao Congresso",
-   "descricao": "Deputados dos EUA deram até esta data para a agência liberar os relatórios sobre 'triângulos negros' e os papéis soviéticos.",
-   "categoria": "misterios",
-   "fonte": {
-    "nome": "Yahoo News (GEEKSPIN)",
-    "url": "https://yahoo.com/news/politics/articles/congress-demands-pentagon-release-six-150038171.html"
-   }
-  },
-  {
-   "data": "2026-12-04",
-   "titulo": "Milei recebe a presidência do Mercosul",
-   "descricao": "Na cúpula de presidentes em Montevidéu, o Uruguai passa o comando semestral do bloco para a Argentina.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "La Nación (Paraguai)",
-    "url": "https://www.lanacion.com.py/politica/2026/12/03/mercosur-reune-a-cancilleres-y-ministros-de-economia-antes-de-la-cumbre-presidencial/"
-   }
-  },
   {
    "data": "2026-12-06",
    "titulo": "Prazo de Eisenkot para formar governo em Israel",
@@ -8681,6 +9152,16 @@
    "fonte": {
     "nome": "GC Mais",
     "url": "https://gcmais.com.br/noticias/2026/12/01/final-da-copa-do-brasil-2026-veja-data-horario-e-onde-assistir-a-decisao"
+   }
+  },
+  {
+   "data": "2026-12-06",
+   "titulo": "GP de Abu Dhabi fecha a temporada da F1",
+   "descricao": "Última corrida de 2026, em Yas Marina, com Gabriel Bortoleto pela Audi.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "Formula 1",
+    "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
    }
   },
   {
@@ -8704,6 +9185,16 @@
    }
   },
   {
+   "data": "2026-12-09",
+   "titulo": "Fed decide os juros nos EUA",
+   "descricao": "Mesmo depois do payroll fraco, o mercado aposta numa alta de 0,25 ponto, segundo a CNBC.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+   }
+  },
+  {
    "data": "2026-12-10",
    "titulo": "The Game Awards 2026",
    "descricao": "Cerimônia no Peacock Theater, em Los Angeles, onde se decide se GTA VI leva o Jogo do Ano.",
@@ -8721,6 +9212,16 @@
    "fonte": {
     "nome": "NASA",
     "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/"
+   }
+  },
+  {
+   "data": "2026-12-10",
+   "titulo": "Começam os playoffs do Major de CS2, com a FURIA",
+   "descricao": "Os classificados do Stage 3, entre eles FURIA e FUT, abrem o mata-mata no Singapore Indoor Stadium.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "Pley.gg",
+    "url": "https://pley.gg/cs2/singapore-major-stage-3-day-one-matches/"
    }
   },
   {
@@ -8921,6 +9422,16 @@
    "fonte": {
     "nome": "Igor Miranda",
     "url": "https://igormiranda.com.br/2026/11/foo-fighters-dara-um-tempo-apos-turne-de-2027-segundo-dave-grohl/"
+   }
+  },
+  {
+   "data": "2027-03-19",
+   "titulo": "Sai 'Endless', do Breaking Benjamin",
+   "descricao": "Sétimo disco da banda, com 12 faixas, o primeiro em oito anos.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Loudwire",
+    "url": "https://loudwire.com/breaking-benjamin-endless-album-new-song-through-the-white/"
    }
   },
   {
@@ -9428,6 +9939,39 @@
    ],
    "certa": 0,
    "id": "novembro-2026-passa-2-graus"
+  },
+  {
+   "pergunta": "Na membrana de COF do NIMTE, qual dos três íons fica capturado na própria membrana?",
+   "opcoes": [
+    "Uranilo (UO₂²⁺)",
+    "Césio (Cs⁺)",
+    "Estrôncio (Sr²⁺)",
+    "Lítio (Li⁺)"
+   ],
+   "certa": 0,
+   "id": "cof-membrana-cs-sr-uranilo"
+  },
+  {
+   "pergunta": "Com que nome a 1win, adversária da FURIA na vaga para os playoffs, joga o Major de Singapura?",
+   "opcoes": [
+    "The One",
+    "1W Esports",
+    "Team Win",
+    "Number One"
+   ],
+   "certa": 0,
+   "id": "major-cs2-stage3-furia-3-0-playoffs"
+  },
+  {
+   "pergunta": "Segundo diplomatas ouvidos pelo Metrópoles, quem foi o único presidente a não aplaudir o discurso de Lula na cúpula do Mercosul em Montevidéu?",
+   "opcoes": [
+    "Javier Milei",
+    "Yamandú Orsi",
+    "Santiago Peña",
+    "Rodrigo Paz"
+   ],
+   "certa": 0,
+   "id": "mercosul-lula-linha-vermelha-milei-sem-aplauso"
   }
  ]
 }
