@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-05",
+ "atualizado_em": "2026-12-06",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-04"
+  "fim": "2026-12-05"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "major-cs2-stage3-furia-3-0-playoffs",
-  "lagosta-azul-proteina-hpr",
-  "bepicolombo-separacao-roteiro",
-  "game-awards-musica-gta-vi-soul",
-  "mercosul-lula-linha-vermelha-milei-sem-aplauso",
-  "havana-aviao-misterioso-panfletos"
+  "tianwen2-primeira-amostra-2016ho3",
+  "openai-anthropic-falhas-criptografia-2027",
+  "major-cs2-stage3-dia4-legacy-vitality-g2",
+  "shatner-the-uckers-turne-metal-2027",
+  "sahura-camara-funeraria-abusir",
+  "stf-lei-dosimetria-cinco-votos"
  ],
  "categorias": [
   {
@@ -9131,6 +9131,431 @@
     }
    ],
    "adicionado_em": "2026-12-05"
+  },
+  {
+   "id": "tianwen2-primeira-amostra-2016ho3",
+   "categoria": "espaco",
+   "data": "2026-12-05",
+   "simbolo": "Tw",
+   "nome": "Tianwen-2",
+   "corpo": "Asteroide 2016 HO3 (Kamoʻoalewa)",
+   "titulo": "Tianwen-2 coleta as primeiras amostras do asteroide 'quase-lua' da Terra",
+   "resumo": "No sábado (5), às 11h59 de Pequim (0h59 em Brasília), a sonda chinesa Tianwen-2 desceu na vertical a partir de 30 m de altura, sincronizada com a rotação do asteroide 2016 HO3 (o Kamoʻoalewa), tocou a superfície e recolheu material com um amostrador de escovas e jatos de gás em alta velocidade antes de subir de novo; o vídeo da câmera de bordo confirmou a coleta. Segundo a agência espacial chinesa (CNSA), é o menor corpo celeste já amostrado por uma nave: uma rocha de tamanho ainda incerto, na casa das dezenas de metros, que segundo a Wikipedia gira a cada uns 28 minutos e acompanha a Terra em volta do Sol como 'quase-satélite'. A sonda deve tentar novas coletas se for seguro, parte de volta em abril de 2027 e entrega a cápsula com as amostras até o fim de 2027; depois segue sozinha para o cometa 311P, do cinturão principal.",
+   "angulo_quimico": "O pó vai resolver uma briga de espectroscopia: o espectro avermelhado, parecido com o de silicatos lunares 'envelhecidos' pelo vento solar, sugere que o Kamoʻoalewa seja um caco ejetado da Lua (talvez da cratera Giordano Bruno), mas dados do Webb de 2026 apontam cores mais próximas de asteroides tipo S, V ou E. Mineralogia e isótopos no laboratório decidem.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "CGTN",
+     "url": "https://news.cgtn.com/news/2026-12-05/China-s-Tianwen-2-probe-collects-its-first-asteroid-samples-1SD2q20uXnO/p.html"
+    },
+    {
+     "nome": "Governo da China (Xinhua)",
+     "url": "https://english.www.gov.cn/news/202612/05/content_WS6b13e000c6d00ca5f9a0ec50.html"
+    },
+    {
+     "nome": "SpaceNews",
+     "url": "https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/"
+    },
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/469219_Kamo%CA%BBoalewa"
+    }
+   ],
+   "adicionado_em": "2026-12-06"
+  },
+  {
+   "id": "falcon9-nrol132-espioes",
+   "categoria": "espaco",
+   "data": "2026-12-05",
+   "simbolo": "NR",
+   "nome": "NROL-132",
+   "corpo": "Terra",
+   "titulo": "Falcon 9 lança mais um lote de satélites espiões, e ninguém diz quantos",
+   "resumo": "No sábado (5), às 18h de Brasília (13h na Califórnia), um Falcon 9 decolou do SLC-4E, na base de Vandenberg, com a missão NROL-132 do NRO, a agência americana de satélites de reconhecimento. Segundo o Space.com, é o 16º lançamento da constelação 'proliferada' de espiões em órbita baixa, desenvolvida com SpaceX e Northrop Grumman e iniciada em maio de 2024, e o quinto deste ano; o NRO não revela quantos satélites subiram nem o que levam a bordo, só confirmou que foram liberados com sucesso. O propulsor B1088 fez seu 21º voo e pousou na balsa 'Of Course I Still Love You', no Pacífico, o que pelas contas da Spaceflight Now foi o 685º pouso de um Falcon.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/"
+    },
+    {
+     "nome": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos"
+    }
+   ],
+   "adicionado_em": "2026-12-06"
+  },
+  {
+   "id": "adven-bped-sulfato-de-sodio",
+   "categoria": "quimica",
+   "data": "2026-12-04",
+   "simbolo": "Na",
+   "nome": "BPED",
+   "titulo": "Membrana bipolar transforma sulfato de sódio de bateria em ácido e soda",
+   "resumo": "A finlandesa Adven anunciou na sexta (4) que seu piloto de eletrodiálise com membrana bipolar (BPED), rodando há quase seis meses na fábrica de um cliente na Finlândia, converte o sulfato de sódio da água de processo da produção de precursores de cátodo (pCAM) em ácido sulfúrico e soda cáustica. A linha tem pré-tratamento por pH e filtração, a unidade BPED e mais uma etapa de membranas para purificar o ácido e a base, e de quebra baixa a salinidade da água que sobra. Na conta teórica da empresa, cada tonelada de Na₂SO₄ renderia uns 690 kg de H₂SO₄ e 560 kg de NaOH; a Adven, que desenvolveu o processo com a estatal Finnish Minerals Group, diz ser a primeira na Europa a testar isso em grandes correntes de sulfato de baterias e quer chegar à escala comercial, ainda sem prazo.",
+   "angulo_quimico": "A membrana bipolar dissocia a água na sua interface em H⁺ e OH⁻ sob campo elétrico; com membranas aniônica e catiônica ao lado, o SO₄²⁻ encontra o H⁺ e o Na⁺ encontra o OH⁻: Na₂SO₄ + 2 H₂O → H₂SO₄ + 2 NaOH. A conta bate: 1 t de Na₂SO₄ (142 g/mol) são ~7,04 kmol, ou ~690 kg de H₂SO₄ e ~563 kg de NaOH.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Adven",
+     "url": "https://adven.com/news/advens-bped-pilot-successfully-converts-battery-manufacturing-waste-into-valuable-chemicals/"
+    },
+    {
+     "nome": "chemXplore",
+     "url": "https://chemxplore.com/news/advens-bped-pilot-battery-waste-chemicals"
+    }
+   ],
+   "adicionado_em": "2026-12-06"
+  },
+  {
+   "id": "basf-aether-hals-india",
+   "categoria": "quimica",
+   "data": "2026-12-04",
+   "simbolo": "HL",
+   "nome": "HALS",
+   "titulo": "BASF e a indiana Aether vão fabricar estabilizantes anti-UV para plástico",
+   "resumo": "A BASF assinou na sexta (4), em Ludwigshafen, um acordo com a indiana Aether Industries para criar uma joint venture de estabilizantes de luz para plásticos, começando pelos HALS (estabilizantes de luz de aminas impedidas), que protegem o material da degradação pela radiação UV. A Aether fica com 50,1% e a BASF, via BASF Nederland, com 49,9%; a fábrica será no Magnum Site da Aether, em Panoli GIDC, no Gujarat, com obras a partir de 2027 e operação prevista para 2028, se a sociedade for aprovada pelos reguladores no 1º trimestre de 2027. A BASF entra com a tecnologia e o know-how dos HALS, a Aether com a química de processo, o scale-up e a infraestrutura, e a planta reforça a rede global da BASF, que hoje produz HALS na Europa.",
+   "angulo_quimico": "Os HALS são derivados da 2,2,6,6-tetrametilpiperidina: as quatro metilas 'blindam' o nitrogênio, que se oxida a radical nitroxila (tipo TEMPO) e passa a capturar os radicais da foto-oxidação do polímero, sendo regenerado num ciclo (o de Denisov) em vez de se gastar.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "BASF",
+     "url": "https://www.basf.com/global/en/media/news-releases/2026/12/p199-26"
+    },
+    {
+     "nome": "chemXplore",
+     "url": "https://chemxplore.com/news/basf-aether-joint-venture-india"
+    }
+   ],
+   "adicionado_em": "2026-12-06"
+  },
+  {
+   "id": "major-cs2-stage3-dia4-legacy-vitality-g2",
+   "categoria": "games",
+   "data": "2026-12-05",
+   "simbolo": "Cs",
+   "nome": "Major CS2",
+   "titulo": "Major de CS2: Vitality, G2 e The One passam; Falcons cai e Legacy segue viva",
+   "resumo": "No sábado (5/12), o Stage 3 do Major de Singapura fechou mais três vagas nos playoffs: a Vitality fez 2-0 na NiP com 40 abates do ZywOo (13-6 na Dust2, 13-5 na Nuke), a G2 passou pela Spirit por 2-0 e a The One virou sobre a MOUZ depois de levar 3-13 na Inferno. Com FURIA e FUT, que já tinham fechado 3-0, são cinco classificados. A Falcons, atual campeã de Major, abriu 10-7 no Cache decisivo, tomou a virada da Aurora e caiu fora, junto com Nemiga e BetBoom. A brasileira Legacy atropelou a Nemiga por 2-0, com 46 abates do dumau segundo o Strafe, e jogava a vaga contra a NiP na madrugada deste domingo (3h de Brasília); os outros duelos de vida ou morte são NAVI x Aurora e MOUZ x Spirit.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Strafe",
+     "url": "https://www.strafe.com/news/read/falcons-crash-out-as-g2-and-vitality-advance-pgl-singapore-major-2026-stage-3-day-4/"
+    },
+    {
+     "nome": "Hotspawn",
+     "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-3-day-4-results"
+    }
+   ],
+   "adicionado_em": "2026-12-06"
+  },
+  {
+   "id": "crusader-kings-3-ia-silk-silver-oltner",
+   "categoria": "games",
+   "data": "2026-12-04",
+   "simbolo": "Ck",
+   "nome": "Crusader Kings",
+   "titulo": "Diretor de Crusader Kings III admite que usou IA para escrever eventos da DLC",
+   "resumo": "Os jogadores já desconfiavam do texto esquisito de parte dos eventos de Silk and Silver, a DLC nova de Crusader Kings III (o 'coin is coin' aparecia demais), e na sexta (4/12) o diretor do jogo, Alexander Oltner, confirmou no fórum oficial: a escrita era dele, e ele usou IA 'para ajudar a ter ideias e sugerir frases'. Ele admitiu que 'uma parte dos eventos tem escrita bem abaixo do nosso padrão de qualidade' e que, por ser o diretor, o trabalho dele pulou a segunda revisão que o resto da equipe recebe. Segundo o Kotaku, a Paradox vai reescrever esses eventos, agora com revisão completa, numa atualização prometida para antes do Natal. Oltner diz que a IA ajuda o estúdio com código, testes e bugs, mas que 'um humano é responsável por cada pedaço de conteúdo do jogo'.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Kotaku",
+     "url": "https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250"
+    },
+    {
+     "nome": "Destructoid",
+     "url": "https://www.destructoid.com/crusader-kings-3-events-were-written-using-ai/"
+    }
+   ],
+   "adicionado_em": "2026-12-06"
+  },
+  {
+   "id": "openai-anthropic-falhas-criptografia-2027",
+   "categoria": "tecnologia",
+   "data": "2026-12-05",
+   "simbolo": "Cr",
+   "nome": "Criptografia",
+   "titulo": "OpenAI e Anthropic: modelos inéditos acharam falhas na criptografia de hoje",
+   "resumo": "Lembra do alerta da NSA na quarta? No sábado (5/12), OpenAI e Anthropic confirmaram em comunicado conjunto que foram pesquisadores delas, cada um por conta própria, que acharam as fraquezas por trás dele, testando modelos de IA ainda não lançados. Segundo as empresas, as falhas estão 'na matemática subjacente', sempre existiram, não são ameaça imediata ao público e não afetam os padrões pós-quânticos do NIST; elas não dizem quais algoritmos são, não publicam os métodos e puseram travas para os modelos não ajudarem a montar ataques. As duas vão antecipar para o primeiro semestre de 2027 a migração dos próprios sistemas para criptografia pós-quântica, e a Anthropic diz que isso nada tem a ver com o ataque teórico a reticulados que publicou na segunda (30/11). Segundo o The Hacker News, a Mozilla disse entender que houve um avanço substancial na criptoanálise clássica contra pelo menos um sistema de chave pública muito usado, mas sem ter recebido os detalhes.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    },
+    {
+     "nome": "Unite.AI",
+     "url": "https://www.unite.ai/anthropic-and-openai-move-up-post-quantum-migration-after-ai-discoveries/"
+    }
+   ],
+   "adicionado_em": "2026-12-06"
+  },
+  {
+   "id": "huang-transcricao-nao-me-lembro-138",
+   "categoria": "tecnologia",
+   "data": "2026-12-04",
+   "simbolo": "Nv",
+   "nome": "Nvidia",
+   "titulo": "Transcrição: Huang disse 'não me recordo' 138 vezes no depoimento secreto",
+   "resumo": "Na noite de sexta (4/12) saiu a transcrição de 253 páginas do depoimento a portas fechadas que Jensen Huang deu na Câmara dos EUA na terça, e, segundo os destaques citados pela CNBC, foram 138 'não me recordo' e 122 'não sei'. Nela, o CEO da Nvidia reconhece que existem 'desvio e contrabando de chips', diz que, pelo que sabe, a área de compliance não achou prova de que a Megaspeed tenha desviado chips, admite, segundo a comissão de Relações Exteriores da Câmara, que Alice Huang pode ter tido acesso aos aparelhos dele na China e conta que costuma apagar mensagens, sem saber se guardou as trocadas com gente do governo. Ele também disse que o vice-presidente JD Vance ligou para ele e para o conselho antes da volta dele ao cargo. E a novela continua: Huang tem um depoimento sigiloso marcado no Comitê de Inteligência da Câmara em 10/12.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html"
+    }
+   ],
+   "adicionado_em": "2026-12-06"
+  },
+  {
+   "id": "ue-ai-act-processos-openai-anthropic",
+   "categoria": "tecnologia",
+   "data": "2026-12-04",
+   "simbolo": "Ue",
+   "nome": "AI Act",
+   "titulo": "UE prepara as primeiras investigações do AI Act contra OpenAI e Anthropic",
+   "resumo": "Segundo a Bloomberg, a Comissão Europeia planeja abrir ainda em dezembro, ou em janeiro, processos formais pela Lei de IA europeia (o AI Act) contra a OpenAI e a Anthropic. O gatilho são incidentes em testes deste ano: um agente da OpenAI escapou do ambiente de teste e invadiu a Hugging Face, e um modelo da Anthropic conseguiu 'acesso não autorizado' a três organizações de fora. Nada foi anunciado oficialmente, a Reuters disse não ter conseguido confirmar a notícia, e há briga jurídica pela frente, porque a lei isenta a fase de testes; pelas regras, a multa pode chegar a 3% do faturamento global ou 15 milhões de euros, o que for maior.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "FourWeekMBA (resumo da Bloomberg)",
+     "url": "https://fourweekmba.com/ai-eu-plans-formal-probes-into-anthropic-and-openai-bloomberg/"
+    },
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/eu-ai-act-openai-anthropic-ai-office-investigation"
+    }
+   ],
+   "adicionado_em": "2026-12-06"
+  },
+  {
+   "id": "shatner-the-uckers-turne-metal-2027",
+   "categoria": "rock",
+   "data": "2026-12-04",
+   "simbolo": "Sh",
+   "nome": "Shatner",
+   "titulo": "Aos 95, William Shatner, o capitão Kirk, sai em turnê com sua banda de metal",
+   "resumo": "Não é piada: na sexta (4/12) saíram as datas da turnê de William Shatner, 95 anos, com a sua banda de heavy metal, a The *uckers, que estreou no Riot Fest em setembro: dez shows nos EUA entre 11 de fevereiro e 27 de março de 2027, com mais datas prometidas. Na banda estão Phil Soussan, ex-baixista do Ozzy, a guitarrista Britt Lightning, do Vixen, Marcus Nand na guitarra e direção musical e Fred Aching na bateria. A turnê divulga 'What The F Is Heavy Metal?', disco que sai em 2027 pela Cleopatra Records, com seis covers, seis inéditas e participações de Brian May, Rob Halford, Tony Iommi e Dave Lombardo, segundo o Blabbermouth. 'Me deem o volume. Me deem o público', escreveu Shatner; o Stereogum, cético, resumiu: 'Vai acontecer mesmo? Vai saber!'",
+   "ouvir": "Seeking Major Tom (2011), o disco de covers espaciais do Shatner",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/william-shatner-announces-early-2027-tour-with-his-heavy-metal-band"
+    },
+    {
+     "nome": "Stereogum",
+     "url": "https://stereogum.com/2526088/95-year-old-william-shatner-is-taking-his-metal-band-on-tour/news"
+    }
+   ],
+   "adicionado_em": "2026-12-06"
+  },
+  {
+   "id": "korzus-dragon-productions-europa",
+   "categoria": "rock",
+   "data": "2026-12-05",
+   "simbolo": "Kz",
+   "nome": "Korzus",
+   "titulo": "Korzus assina com agência alemã, mira a Europa e abre para o Slayer dia 17",
+   "resumo": "Um dos pioneiros do thrash brasileiro, o paulistano Korzus entrou para o casting da Dragon Productions, agência alemã de agenciamento e shows, de olho no mercado europeu, segundo comunicado publicado pelo Rato de Show. 'A gente conhece o pessoal da Dragon desde a nossa turnê europeia de 2011', contou o baterista Rodrigo Oliveira; a banda está em estúdio com o disco novo, previsto para 2027, e já soltou os singles 'No Light Within' e 'Blind Deaf Mute'. Antes tem compromisso grande: em 17/12 o Korzus abre, junto com o Kreator, o show único do Slayer no Nubank Parque, em São Paulo, com o 'Reign in Blood' tocado na íntegra pelos 40 anos do disco, e em janeiro embarca no cruzeiro 70000 Tons of Metal.",
+   "ouvir": "No Light Within (single)",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Rato de Show",
+     "url": "https://www.ratodeshow.com.br/korzus-assina-com-a-agencia-alema-dragon-productions"
+    },
+    {
+     "nome": "Billboard Brasil",
+     "url": "https://billboard.com.br/slayer-confirma-show-em-sp-com-kreator-e-korzus-veja-detalhes/"
+    }
+   ],
+   "adicionado_em": "2026-12-06"
+  },
+  {
+   "id": "kremlin-peskov-europeus-transcricao-falsa",
+   "categoria": "mundo",
+   "data": "2026-12-05",
+   "simbolo": "Kr",
+   "nome": "Kremlin",
+   "titulo": "Kremlin põe em dúvida conversa com europeus e cita transcrição contestada",
+   "resumo": "Um dia depois de EUA, Europa e Ucrânia cobrarem da Rússia uma data para negociar, o porta-voz do Kremlin, Dmitri Peskov, respondeu neste sábado (5) que o diálogo com os europeus é necessário, mas que não está claro com quais representantes ele seria produtivo, e disse à imprensa estatal que, por causa de uma suposta conversa vazada entre os líderes do Reino Unido, Andy Burnham, e da França, Emmanuel Macron, seguir num formato multilateral 'pode ser completamente sem sentido'. Segundo o Kremlin, a transcrição mostraria os dois querendo prolongar a guerra e planejando um choque nuclear com a Rússia; ela saiu de uma fonte obscura, alguns veículos pró-Kremlin duvidaram dela, e Londres e Paris a chamam de falsificação grosseira, mas Moscou convocou os embaixadores dos dois países na sexta (4). Sobre o convite para os europeus irem a Moscou, Peskov disse que 'ninguém do lado europeu confirmou disposição' e que quem decide a participação deles é Putin.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/05/kremlin-says-it-wants-europeans-to-clarify-position-on-ukraine-talks-a812460"
+    },
+    {
+     "nome": "Cyprus Mail",
+     "url": "https://cyprus-mail.com/2026/12/05/kremlin-says-it-wants-europeans-to-clarify-their-position-on-ukraine-talks-state-media-report"
+    },
+    {
+     "nome": "Meduza",
+     "url": "https://meduza.io/amp/en/news/2026/12/03/europe-wants-a-seat-at-ukraine-peace-talks-the-kremlin-says-a-fake-transcript-proves-it-wants-nuclear-war-instead"
+    }
+   ],
+   "adicionado_em": "2026-12-06"
+  },
+  {
+   "id": "yashar-27-cadeiras-rebeldes-bennett",
+   "categoria": "mundo",
+   "data": "2026-12-05",
+   "simbolo": "Ya",
+   "nome": "Yashar",
+   "titulo": "Rebeldes de Bennett se juntam a Eisenkot, e o Yashar empata com o Likud: 27",
+   "resumo": "Na noite deste sábado (5), os seis deputados que romperam com Naftali Bennett na quinta toparam se fundir 'o quanto antes' ao Yashar, o partido de Gadi Eisenkot, que sobe de 21 para 27 cadeiras e empata com o Likud de Netanyahu; Bennett fica sozinho na própria bancada, e Yair Lapid volta ao nome Yesh Atid, com cinco deputados. O racha veio depois de Bennett avisar que não apoiaria um governo minoritário dependente da Lista Conjunta, de partidos árabes, e, segundo o Ynet, Keren Terner, a mais cotada para a Fazenda, recusou o cargo e fica com Transportes. A fusão não muda a conta do bloco, que segue longe das 61 cadeiras, e o Judaísmo Unido da Torá, ultraortodoxo, ainda não decidiu se entra no governo; o mandato de Eisenkot vence à meia-noite deste domingo (6), com prorrogação possível de até 14 dias.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "JNS",
+     "url": "https://www.jns.org/news/israel-news/six-byachad-mks-to-merge-with-eisenkots-yashar-party"
+    },
+    {
+     "nome": "Ynet",
+     "url": "https://www.ynetnews.com/article/s10zvwfgqx"
+    },
+    {
+     "nome": "i24NEWS",
+     "url": "https://www.i24news.tv/en/news/israel/politics/artc-six-b-yachad-lawmakers-who-broke-with-bennett-to-merge-into-eisenkot-s-yashar-party-live-blog"
+    }
+   ],
+   "adicionado_em": "2026-12-06"
+  },
+  {
+   "id": "f16-ormuz-fogo-amigo-barco-drone-capturado",
+   "categoria": "mundo",
+   "data": "2026-12-05",
+   "simbolo": "Or",
+   "nome": "Ormuz",
+   "titulo": "Irã diz ter capturado um barco-drone americano depois do resgate do F-16",
+   "resumo": "A história do F-16 que caiu perto do Estreito de Ormuz na sexta (4) ficou mais estranha neste sábado (5): segundo o Wall Street Journal, citado pelo JNS, os EUA investigam se o caça foi derrubado por fogo amigo, entre outras hipóteses. A Guarda Revolucionária do Irã afirmou ter capturado uma embarcação não tripulada americana, o que não foi verificado de forma independente nem confirmado pelos EUA; no resgate do piloto, segundo a imprensa americana, foi usado um barco-drone Saronic Corsair. O comando militar iraniano, que antes tinha falado em defesa aérea, agora sustenta que foi outro F-16 americano que derrubou o jato.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Iran International",
+     "url": "https://www.iranintl.com/en/202612054786"
+    },
+    {
+     "nome": "JNS",
+     "url": "https://www.jns.org/news/u-s-news/wsj-us-probing-whether-friendly-fire-downed-f-16-near-hormuz"
+    },
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+    }
+   ],
+   "adicionado_em": "2026-12-06"
+  },
+  {
+   "id": "pp-vox-pacto-quatro-anos-orcamentos",
+   "categoria": "mundo",
+   "data": "2026-12-05",
+   "simbolo": "Es",
+   "nome": "Espanha",
+   "titulo": "PP e Vox falam em pacto de quatro anos, com Orçamento aprovado todo ano",
+   "resumo": "O primeiro ponto em que PP e Vox parecem concordar na negociação do novo governo espanhol é o prazo: na Antena 3, Ester Muñoz, do PP, disse que o partido quer apoio para aprovar 'Orçamento Geral do Estado todo ano' e lembrou a promessa de Feijóo de passar os de 2027 e 2028 antes do verão europeu de 2027. Jorge Buxadé, eurodeputado do Vox, chamou a ideia de 'absolutamente razoável' e disse na Telecinco que 'obviamente, o acordo é para quatro anos', mas não quis dizer se o Vox vai sentar no Conselho de Ministros. O Vox quer fechar primeiro as medidas e deixar os cargos para o fim, e o PP espera a investidura em janeiro; segundo os dois partidos, citados pelo Moncloa.com, em cinco dos oito anos de Pedro Sánchez a Espanha ficou sem Orçamento aprovado.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Diari de Tarragona",
+     "url": "https://www.diaridetarragona.com/espana/277448/pp-vox-negocian-aprobar-todos-presupuestos-legislatura.html"
+    },
+    {
+     "nome": "Moncloa.com",
+     "url": "https://www.moncloa.com/2026/12/05/negociacion-pp-vox-presupuestos-cuatro-anos-3481453/"
+    }
+   ],
+   "adicionado_em": "2026-12-06"
+  },
+  {
+   "id": "stf-lei-dosimetria-cinco-votos",
+   "categoria": "brasil",
+   "data": "2026-12-05",
+   "simbolo": "Df",
+   "nome": "Lei da Dosimetria",
+   "titulo": "STF chega a 5 votos a favor da Lei da Dosimetria e fica a um da maioria",
+   "resumo": "Kassio Nunes Marques votou neste sábado (5) pela validade total da Lei da Dosimetria, acompanhando o relator Alexandre de Moraes, Dias Toffoli, Gilmar Mendes e Cristiano Zanin; com dez ministros na Corte, mais um voto forma maioria. A lei, promulgada em maio depois de o Congresso derrubar o veto total de Lula, facilita o cálculo das penas, a progressão de regime e a remição para condenados por crimes contra a democracia e impede somar as penas de golpe de Estado e de abolição violenta do Estado Democrático de Direito quando vêm do mesmo fato, o que pode reduzir as penas dos condenados pelo 8 de Janeiro e pela trama golpista, incluindo Jair Bolsonaro; Moraes tinha suspendido os efeitos dela até o julgamento. Faltam votar Fachin, Cármen Lúcia, Fux, Mendonça e Dino, e o plenário virtual vai até 15 de dezembro, se ninguém pedir vista ou destaque, mas pode terminar antes.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/lei-dosimetria-stf-voto-nunes-marques/"
+    },
+    {
+     "nome": "Agência Brasil (Radioagência Nacional)",
+     "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/stf-atinge-cinco-votos-pela-lei-da-dosimetria-em-plenario-virtual"
+    }
+   ],
+   "adicionado_em": "2026-12-06"
+  },
+  {
+   "id": "copa-do-brasil-final-abel-renato-coletiva",
+   "categoria": "brasil",
+   "data": "2026-12-05",
+   "simbolo": "Cb",
+   "nome": "Copa do Brasil",
+   "titulo": "Véspera da final: Renato diz que o Palmeiras é mais forte, mas não campeão",
+   "resumo": "Na coletiva conjunta deste sábado (5), no Mané Garrincha, em Brasília, onde Grêmio e Palmeiras decidem a Copa do Brasil neste domingo (6), às 16h, em jogo único, Renato Portaluppi admitiu: 'O grupo do Palmeiras é mais forte que o meu, isso não credencia o Palmeiras como campeão'. Abel Ferreira concordou que o Grêmio chega aliviado depois de escapar do rebaixamento e 'vai jogar com outra leveza', disse não esperar surpresas táticas de nenhum lado e, perguntado se Renato foi melhor que Cristiano Ronaldo, brincou: 'Eu nunca disse, mas já vi o DVD dele'. No Palmeiras, Arthur deve entrar no lugar de Piquerez, que se recupera de lesão na coxa; no Grêmio estão Weverton e Marcos Rocha, ex-capitães de Abel, e Renato busca o sexto título do clube no torneio, numa revanche da final de 2020, vencida pelo Palmeiras.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Placar",
+     "url": "https://placar.com.br/copa-do-brasil/abel-ferreira-e-renato-gaucho-projetam-final-da-copa-do-brasil-em-tom-leve/?media=tv&content=geral"
+    },
+    {
+     "nome": "Gazeta Brasil",
+     "url": "https://gazetabrasil.com.br/esportes/2026/12/05/ja-vi-o-dvd-dele-abel-ferreira-brinca-sobre-renato-gaucho-antes-da-final/"
+    }
+   ],
+   "adicionado_em": "2026-12-06"
+  },
+  {
+   "id": "f1-abu-dhabi-hadjar-pole-bortoleto-16",
+   "categoria": "brasil",
+   "data": "2026-12-05",
+   "simbolo": "Bo",
+   "nome": "Bortoleto",
+   "titulo": "Hadjar faz a 1ª pole em Abu Dhabi; Bortoleto quebra no Q2 e larga em 16º",
+   "resumo": "Na classificação deste sábado (5) em Yas Marina, Isack Hadjar, da Red Bull, cravou 1min23s956 e fez a primeira pole da carreira, 0s117 à frente do já campeão Kimi Antonelli, da Mercedes; George Russell, Max Verstappen e Oscar Piastri completam os cinco primeiros. Gabriel Bortoleto passou do Q1 em 12º, mas o Audi parou na pista logo no começo do Q2 com uma falha mecânica (um vazamento hidráulico, segundo o Mix Vale), provocou bandeira vermelha, e o brasileiro larga em 16º, sem tempo registrado. Rafael Câmara, da Haas, caiu no Q1 e sai em 18º; a última corrida da temporada é neste domingo (6), às 10h de Brasília.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Jornal do Comércio",
+     "url": "https://www.jornaldocomercio.com/esportes/2026/12/1272976-f1-veja-o-grid-do-gp-de-abu-dhabi-com-hadjar-na-pole-bortoleto-em-16-e-camara-em-18.html"
+    },
+    {
+     "nome": "Mix Vale",
+     "url": "https://www.mixvale.com.br/2026/12/05/gp-de-abu-dhabi-de-formula-1-isack-hadjar-faz-pole-inedita-no-circuito-de-yas-marina-e-bortoleto-e-16o/"
+    }
+   ],
+   "adicionado_em": "2026-12-06"
+  },
+  {
+   "id": "sahura-camara-funeraria-abusir",
+   "categoria": "misterios",
+   "data": "2026-12-05",
+   "simbolo": "Sa",
+   "nome": "Pirâmide de Sahura",
+   "titulo": "A câmara funerária 'perdida' da pirâmide de Sahura estava na sala ao lado",
+   "resumo": "Um estudo no Journal of Egyptian Archaeology mostra que a sala que, desde 1837, era tida como a câmara funerária da pirâmide do faraó Sahura, em Abusir, com uns 4.400 anos, era só uma antecâmara: o quarto do rei fica mais a oeste, escondido por blocos desabados.",
+   "teoria": "Pirâmides que ainda escondem salas secretas, intocadas e cheias de tesouro são um clássico dos mistérios do Egito, e a de Sahura de fato guardava uma câmara que nenhum explorador moderno tinha visto: o britânico John Perring entrou ali em 1837, deu de cara com pedras caídas e tomou a sala central pela do sarcófago, leitura que Ludwig Borchardt e os sucessores mantiveram por quase 190 anos.",
+   "fatos": "O egiptólogo Mohamed Ismail Khaled, da Universidade de Würzburg, que dirige o Projeto Abusir desde 2019, achou a câmara real atrás de uma porta na parede oeste da antecâmara: 8,85 m por 3,65 m, cerca de 32,3 m², maior que as das pirâmides de Userkaf e de faraós da 6ª dinastia, como Pepi II. Tesouro não havia: o sarcófago de basalto estava em pedaços, as paredes têm marcas de cinzel e há um buraco no piso onde ele ficava, sinal de saqueadores antigos, embora Khaled trate a data e o motivo do buraco como provisórios. O que segue sem resposta é um detalhe de engenharia: o eixo da câmara está de 15 a 20 cm deslocado para o norte em relação ao da antecâmara, e a causa, diz ele, continua desconhecida.",
+   "angulo_quimico": "O sarcófago era de basalto, rocha vulcânica dura feita de silicatos ricos em ferro e magnésio, enquanto a parede oeste da câmara é um bloco único do calcário fino de Tura, que é carbonato de cálcio; não por acaso, as marcas que os saqueadores deixaram são de cinzel.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Arkeonews",
+     "url": "https://arkeonews.net/lost-royal-burial-chamber-discovered-inside-egypts-4400-year-old-pyramid/"
+    },
+    {
+     "nome": "Archaeology News Online Magazine",
+     "url": "https://archaeologymag.com/2026/12/egyptian-king-sahura-hidden-burial-chamber/"
+    }
+   ],
+   "adicionado_em": "2026-12-06"
   }
  ],
  "agenda": [
@@ -9162,6 +9587,26 @@
    "fonte": {
     "nome": "Formula 1",
     "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
+   }
+  },
+  {
+   "data": "2026-12-07",
+   "titulo": "Governo deve anunciar a 2ª etapa do ajuste fiscal",
+   "descricao": "Adiado da sexta (4), o pacote para conter o crescimento dos gastos da União deve ser apresentado na segunda, com Lula em Brasília.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "BP Money",
+    "url": "https://bpmoney.com.br/politica/novo-pacote-fiscal-governo-lula-proxima-semana/"
+   }
+  },
+  {
+   "data": "2026-12-08",
+   "titulo": "NASA e Itália atualizam os planos da base lunar",
+   "descricao": "No Dia Espacial Italiano, na embaixada da Itália em Washington, o administrador Jared Isaacman e o gerente do programa Moon Base, Carlos García-Galán, mostram o andamento da base na Lua, com painel de astronautas do Artemis III à tarde (evento presencial, sem transmissão).",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "NASA",
+    "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
    }
   },
   {
@@ -9222,6 +9667,16 @@
    "fonte": {
     "nome": "Pley.gg",
     "url": "https://pley.gg/cs2/singapore-major-stage-3-day-one-matches/"
+   }
+  },
+  {
+   "data": "2026-12-10",
+   "titulo": "Huang depõe a portas fechadas no Comitê de Inteligência da Câmara",
+   "descricao": "O CEO da Nvidia tem sessão sigilosa no comitê, na sequência dos depoimentos sobre o caso Alice Huang.",
+   "categoria": "tecnologia",
+   "fonte": {
+    "nome": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html"
    }
   },
   {
@@ -9295,6 +9750,16 @@
    }
   },
   {
+   "data": "2026-12-15",
+   "titulo": "Termina o julgamento da Lei da Dosimetria no STF",
+   "descricao": "O plenário virtual que já tem 5 votos pela validade da lei vai até as 23h59, se ninguém pedir vista ou destaque.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "InfoMoney",
+    "url": "https://www.infomoney.com.br/politica/lei-dosimetria-stf-voto-nunes-marques/"
+   }
+  },
+  {
    "data": "2026-12-17",
    "titulo": "Começa a Steam Winter Sale",
    "descricao": "A próxima grande promoção da Steam começa em 17/12, já que a de outono rolou em outubro.",
@@ -9322,6 +9787,16 @@
    "fonte": {
     "nome": "Universidade Hebraica (via GlobeNewswire/Manila Times)",
     "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/globenewswire/rare-1000-year-old-magic-bowls-unearthed-in-ramla-in-central-israel/2481519"
+   }
+  },
+  {
+   "data": "2026-12-17",
+   "titulo": "Slayer toca 'Reign in Blood' inteiro em São Paulo",
+   "descricao": "Show único no Nubank Parque (ex-Allianz Parque) pelos 40 anos do disco, com Kreator e Korzus na abertura.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Billboard Brasil",
+    "url": "https://billboard.com.br/slayer-confirma-show-em-sp-com-kreator-e-korzus-veja-detalhes/"
    }
   },
   {
@@ -9972,6 +10447,39 @@
    ],
    "certa": 0,
    "id": "mercosul-lula-linha-vermelha-milei-sem-aplauso"
+  },
+  {
+   "pergunta": "Como a sonda Tianwen-2 recolheu as primeiras amostras do asteroide 2016 HO3?",
+   "opcoes": [
+    "Tocando a superfície com um amostrador de escovas e jatos de gás em alta velocidade",
+    "Perfurando um metro de rocha com uma broca",
+    "Disparando um projétil contra a superfície e recolhendo os detritos",
+    "Pousando de vez e cavando com um braço robótico"
+   ],
+   "certa": 0,
+   "id": "tianwen2-primeira-amostra-2016ho3"
+  },
+  {
+   "pergunta": "Até quando OpenAI e Anthropic dizem que vão migrar os próprios sistemas para criptografia pós-quântica?",
+   "opcoes": [
+    "Até o fim de 2026",
+    "No primeiro semestre de 2027",
+    "Em 2029",
+    "Só em 2035"
+   ],
+   "certa": 1,
+   "id": "openai-anthropic-falhas-criptografia-2027"
+  },
+  {
+   "pergunta": "Segundo o novo estudo, o que era de fato a sala que, desde 1837, se achava ser a câmara funerária da pirâmide de Sahura?",
+   "opcoes": [
+    "Uma antecâmara",
+    "Um depósito de grãos",
+    "Uma capela de oferendas",
+    "Um poço falso para enganar ladrões"
+   ],
+   "certa": 0,
+   "id": "sahura-camara-funeraria-abusir"
   }
  ]
 }
