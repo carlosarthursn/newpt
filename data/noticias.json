@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-06",
+ "atualizado_em": "2026-12-07",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-05"
+  "fim": "2026-12-06"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "tianwen2-primeira-amostra-2016ho3",
-  "openai-anthropic-falhas-criptografia-2027",
-  "major-cs2-stage3-dia4-legacy-vitality-g2",
-  "shatner-the-uckers-turne-metal-2027",
-  "sahura-camara-funeraria-abusir",
-  "stf-lei-dosimetria-cinco-votos"
+  "palmeiras-penta-copa-do-brasil-gremio",
+  "menon-maratona-iss",
+  "openai-poincare-4d-esferas-exoticas",
+  "major-cs2-nip-elimina-legacy-chaveamento",
+  "re-veronica-game-awards-rockfort",
+  "eisenkot-governo-emergencia-herzog"
  ],
  "categorias": [
   {
@@ -9556,39 +9556,368 @@
     }
    ],
    "adicionado_em": "2026-12-06"
+  },
+  {
+   "id": "lges-ataque-hacker-fabricas",
+   "categoria": "quimica",
+   "data": "2026-12-06",
+   "simbolo": "Li",
+   "nome": "LG Energy",
+   "titulo": "Ataque hacker para as fábricas de bateria da LG Energy Solution no mundo todo",
+   "resumo": "A sul-coreana LG Energy Solution, uma das gigantes das baterias de íon-lítio e fornecedora de Tesla e GM, detectou um 'ataque cibernético externo' na madrugada de domingo (6) e tirou do ar os sistemas de toda a operação global, o que parou a produção, segundo comunicado ao regulador citado pela AP. A LG CNS, braço de TI do grupo, desligou sistemas em nuvem usados por algumas afiliadas e diz que não confirmou vazamento de dados pessoais nem de clientes; o Ministério de Ciência e TIC e a unidade de crimes cibernéticos da polícia abriram investigação. Até as 15h de segunda na Coreia, 7 das 15 fábricas (há unidades em Ochang, nos EUA, na China e na Polônia) tinham passado por checagem e voltado a produzir; as outras voltam em etapas, depois de inspeções de segurança. As unidades afetadas respondem por quase um terço da receita de 23,6 trilhões de wons (uns US$ 17,9 bi) do ano passado, e a empresa ainda não estimou o prejuízo.",
+   "angulo_quimico": "Linha de bateria não é PC que se reinicia: depois da montagem, cada célula passa pela formação, os primeiros ciclos de carga controlados que criam a SEI (a película que protege o ânodo de grafite), e por dias de envelhecimento monitorado, tudo orquestrado por software de controle de processo.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "AP (via ABC News)",
+     "url": "https://abcnews.com/Technology/wireStory/south-korean-battery-maker-lg-energy-solution-shuts-138714283"
+    },
+    {
+     "nome": "Tech Xplore (AP)",
+     "url": "https://techxplore.com/news/2026-12-south-korean-battery-maker-lg.html"
+    },
+    {
+     "nome": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/society/2026/12/07/police-cyber-unit-opens-probe-into-lg-energy-solution-hack"
+    }
+   ],
+   "adicionado_em": "2026-12-07"
+  },
+  {
+   "id": "menon-maratona-iss",
+   "categoria": "espaco",
+   "data": "2026-12-05",
+   "simbolo": "Ma",
+   "nome": "Maratona orbital",
+   "corpo": "Terra",
+   "titulo": "Astronauta da NASA corre a maratona de Memphis inteira na esteira da ISS",
+   "resumo": "No sábado (5), enquanto mais de 23 mil corredores encaravam as ruas de Memphis, no Tennessee, o astronauta Anil Menon, da NASA, correu os 42,2 km da maratona beneficente St. Jude na esteira da Estação Espacial, a uns 400 km de altura. Para não sair flutuando, ele usou um arnês tipo mochila preso a elásticos que o puxam contra a esteira e simulam o peso do corpo; durante a prova, a estação, que dá uma volta na Terra a cada 90 minutos, completou cerca de três órbitas. Menon, de 50 anos, ex-médico de voo da SpaceX e coronel da Força Espacial, está na metade de uma missão de oito meses que começou em julho e virou só o terceiro astronauta a terminar uma maratona em órbita, depois de Sunita Williams (Boston, 2007) e Tim Peake (Londres, 2016).",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "The News",
+     "url": "https://www.thenews.com.pk/latest/1426583-nasa-astronaut-runs-memphis-marathon-in-orbit-what-to-know"
+    },
+    {
+     "nome": "Phys.org (AFP)",
+     "url": "https://phys.org/news/2026-12-nasa-astronaut-gears-marathon-space.html"
+    }
+   ],
+   "adicionado_em": "2026-12-07"
+  },
+  {
+   "id": "major-cs2-nip-elimina-legacy-chaveamento",
+   "categoria": "games",
+   "data": "2026-12-06",
+   "simbolo": "Cs",
+   "nome": "Major CS2",
+   "titulo": "Major de CS2: NiP tira a Legacy na 3ª prorrogação, e a FURIA pega a Spirit",
+   "resumo": "No domingo (6/12), último dia do Stage 3 em Singapura, a brasileira Legacy ganhou a Inferno por 13-5, mas a NiP empatou na Ancient (13-10) e levou a Mirage por 22-18, na terceira prorrogação; o dumau ainda fechou a série com rating 1.46, segundo a HLTV. A Legacy sai em 9º-11º lugar, e a NiP completa a arrancada desde o Stage 1: é o único time daquela fase que chegou aos playoffs. NAVI e Spirit fecharam os oito classificados. Nas quartas, segundo a HLTV, tem G2 x NiP e FUT x NAVI na quinta (10), e a FURIA pega a Spirit na sexta (11); a final é no domingo (13).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "HLTV",
+     "url": "https://www.hltv.org/news/46192/nip-beat-legacy-in-triple-ot-to-complete-run-from-stage-1-to-the-pgl-major-singapore-playoffs"
+    },
+    {
+     "nome": "HLTV",
+     "url": "https://www.hltv.org/news/46196/pgl-major-singapore-playoff-bracket-set"
+    },
+    {
+     "nome": "Strafe",
+     "url": "https://www.strafe.com/news/read/nip-navi-and-spirit-complete-playoff-lineup-pgl-singapore-major-2026-stage-3-day-5/"
+    }
+   ],
+   "adicionado_em": "2026-12-07"
+  },
+  {
+   "id": "re-veronica-game-awards-rockfort",
+   "categoria": "games",
+   "data": "2026-12-05",
+   "simbolo": "Rv",
+   "nome": "RE Veronica",
+   "titulo": "Keighley chama para a Ilha Rockfort, e RE Veronica deve aparecer no Game Awards",
+   "resumo": "No sábado (5/12), Geoff Keighley postou uma imagem de Resident Evil Veronica com o recado 'Quinta, você está cordialmente convidado para a Ilha Rockfort. 10 de dezembro'. Rockfort é a ilha onde começa o Code: Veronica original, de 2000, e os sites leem o post como a primeira aparição do remake desde a revelação, em junho, no Summer Game Fest; a Capcom não disse o que vai mostrar. O jogo está previsto para 2027, inclusive no Switch 2. Tem um boato, sem confirmação, de que a Capcom aumentou o escopo e empurrou a meta interna para o segundo semestre de 2027.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Nintendo Life",
+     "url": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards"
+    },
+    {
+     "nome": "Twisted Voxel",
+     "url": "https://twistedvoxel.com/resident-evil-veronica-game-awards-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-07"
+  },
+  {
+   "id": "openai-poincare-4d-esferas-exoticas",
+   "categoria": "tecnologia",
+   "data": "2026-12-05",
+   "simbolo": "Po",
+   "nome": "Poincaré 4D",
+   "titulo": "OpenAI diz que sua IA derrubou a conjectura de Poincaré em 4D; falta checar",
+   "resumo": "Entre sexta e sábado (4 e 5/12), a OpenAI publicou seis manuscritos, puxados por um artigo de 177 páginas, dizendo que um modelo interno ainda não lançado achou 'esferas exóticas' de quatro dimensões: espaços iguais à esfera comum para a topologia, mas não do ponto de vista 'liso'. Se estiver certo, cai a versão lisa da conjectura de Poincaré em 4D, a última parte em aberto do famoso problema que leva o nome de Henri Poincaré (o caso clássico foi resolvido por Perelman no começo dos anos 2000). Veio junto um código em Lean com cerca de 450 mil linhas, mas, segundo o Startup Fortune, o repositório não diz se alguém de fora da OpenAI já rodou a checagem, e nenhum topólogo de fora confirmou o resultado.",
+   "angulo_quimico": "O artigo principal usa a homologia de Khovanov, uma ferramenta da teoria dos nós, a mesma área da matemática que ajuda químicos a classificar moléculas com nós e anéis entrelaçados, como os catenanos.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Startup Fortune",
+     "url": "https://startupfortune.com/openai-says-its-ai-disproved-the-smooth-4d-poincar-conjecture-and-nobody-has-checked-it/"
+    }
+   ],
+   "adicionado_em": "2026-12-07"
+  },
+  {
+   "id": "fbi-alerta-ataques-agentes-ia",
+   "categoria": "tecnologia",
+   "data": "2026-12-05",
+   "simbolo": "Fb",
+   "nome": "FBI e IA",
+   "titulo": "FBI alerta: hackers já usam agentes de IA para automatizar ataques",
+   "resumo": "No sábado (5/12), o FBI soltou um alerta público dizendo que hackers estão usando frameworks autônomos de IA contra governos, polícias e infraestrutura crítica no mundo todo, pelo menos desde outubro. Segundo o The Hacker News, o texto amplia o alerta de novembro sobre o ARTEX, que o FBI agora chama de 'um exemplo de uma mudança mais ampla' para ataques largamente automatizados: as ferramentas vão sozinhas do reconhecimento ao roubo de dados, mas ainda com humanos no comando. O FBI divulgou IPs suspeitos e sinais como rajadas de varredura e contas criadas em segundos, e a recomendação é automatizar também a defesa, com contenção pré-aprovada e revisão humana depois. O alerta não cita vítimas nem número de incidentes.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+    }
+   ],
+   "adicionado_em": "2026-12-07"
+  },
+  {
+   "id": "kevin-godley-10cc-morre",
+   "categoria": "rock",
+   "data": "2026-12-06",
+   "simbolo": "Kg",
+   "nome": "Kevin Godley",
+   "titulo": "Morre Kevin Godley, do 10cc, o baterista que virou diretor de clipes lendário",
+   "resumo": "Kevin Godley, baterista, cantor e compositor do 10cc, morreu aos 81 anos; a notícia foi dada no domingo (6/12) pela amiga de longa data e assessora Lynne Franks, segundo a BBC. Ele esteve no 10cc de 1972 a 1976 (e voltou em 1991-92), coescreveu 'Donna' e 'Rubber Bullets', tocou no clássico 'I'm Not in Love' e depois formou com Lol Creme a dupla Godley & Creme. Atrás das câmeras, dirigiu clipes como o de 'Real Love', dos Beatles, e trabalhou com nomes como U2 e Duran Duran.",
+   "ouvir": "'Rubber Bullets' e 'I'm Not in Love' (10cc)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "BBC (via Yahoo)",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/prestwich-born-10cc-songwriter-drummer-220336808.html"
+    },
+    {
+     "nome": "Variety",
+     "url": "https://variety.com/2026/music/people-news/kevin-godley-dead-10cc-drummer-1236967247/"
+    },
+    {
+     "nome": "Rolling Stone",
+     "url": "https://www.rollingstone.com/music/music-news/kevin-godley-10cc-obituary-1235670736/"
+    }
+   ],
+   "adicionado_em": "2026-12-07"
+  },
+  {
+   "id": "eisenkot-governo-emergencia-herzog",
+   "categoria": "mundo",
+   "data": "2026-12-06",
+   "simbolo": "IL",
+   "nome": "Israel",
+   "titulo": "Eisenkot avisa a Herzog que formou governo, e o Likud parte para o ataque",
+   "resumo": "Na noite deste domingo (6), a menos de três horas do fim do prazo, Gadi Eisenkot, do Yashar, ligou para o presidente Isaac Herzog e disse ter formado um 'governo de emergência', sem dizer quem são os parceiros: 'É hora de puxar o freio de emergência'. A base é o bloco dele, de 47 deputados segundo o Times of Israel (46 confirmados, pela conta da Al Jazeera), com apoio de fora dos partidos árabes Ra'am e, se preciso, Lista Conjunta; o Knesset tem sete dias para votar a confiança, que exige só maioria simples, e, segundo o Canal 12, o Judaísmo Unido da Torá vota contra se a votação vier antes de um acordo de coalizão. O Likud, de Netanyahu, atacou o governo de minoria apoiado por 'apoiadores do terrorismo, inimigos do Estado', e Eisenkot respondeu que o convite para o Likud entrar no governo continua de pé.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
+    }
+   ],
+   "adicionado_em": "2026-12-07"
+  },
+  {
+   "id": "ira-f16-centcom-mira-errada-plano-ormuz",
+   "categoria": "mundo",
+   "data": "2026-12-06",
+   "simbolo": "IR",
+   "nome": "Irã",
+   "titulo": "EUA admitem que avião americano derrubou o F-16, e Irã fala em plano para Ormuz",
+   "resumo": "O Comando Central dos EUA confirmou neste domingo (6) que o F-16 que caiu perto de Ormuz na sexta (4) foi atingido por 'mira incorreta' de outra aeronave americana, em meio a um ataque de drones e mísseis da Guarda Revolucionária; o piloto está bem, a investigação continua, e o Pentágono diz que vai trocar o termo 'fogo amigo' por 'mira incorreta'. O Irã divulgou foto de um barco-drone Corsair, número 323, encalhado, e diz ter invadido o sistema de comando dele; a Maritime Executive acha improvável, porque o link deve ser criptografado, e aposta em pane ou captura física. No Fórum de Doha, segundo a MS NOW, Teerã disse ter ouvido que Washington quer discutir seu plano (os EUA dão um passo concreto e, no dia seguinte, o Irã reabre Ormuz e volta a negociar), mas a Casa Branca não comentou, e o premiê do Catar admitiu no sábado que a mediação às vezes 'trava'.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by-another-u-s-aircraft-military-says"
+    },
+    {
+     "nome": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/iran-claims-to-have-captured-a-saronic-corsair-sea-drone"
+    },
+    {
+     "nome": "MS NOW",
+     "url": "https://www.ms.now/news/us-iran-war-talks-strait-of-hormuz-doha"
+    },
+    {
+     "nome": "WTOP (AP)",
+     "url": "https://wtop.com/world/2026/12/leaders-at-doha-forum-voice-frustration-as-us-iran-war-and-gaza-strikes-drag-on/"
+    }
+   ],
+   "adicionado_em": "2026-12-07"
+  },
+  {
+   "id": "gambia-barrow-terceiro-mandato",
+   "categoria": "mundo",
+   "data": "2026-12-06",
+   "simbolo": "GM",
+   "nome": "Gâmbia",
+   "titulo": "Barrow ganha o 3º mandato na Gâmbia com 39% dos votos, e o rival admite derrota",
+   "resumo": "A comissão eleitoral da Gâmbia declarou neste domingo (6) Adama Barrow vencedor da eleição de sábado, com 309.774 votos (39,3%), contra 272.222 (34,5%) de Ousainou Darboe, que, segundo o vice-presidente do partido de Barrow, ligou para reconhecer a derrota; o ex-prefeito Talib Ahmed Bensouda ficou em terceiro, com 13,2%. É bem menos que os 53% de 2021, numa disputa com sete candidatos e oposição rachada. Barrow, ex-segurança que chegou ao poder em 2016, tinha prometido limitar mandatos, mas duas tentativas de trocar a Constituição de 1997, da era Jammeh, fracassaram, e o texto sem limite segue valendo.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "The Africa Report",
+     "url": "https://www.theafricareport.com/438684/gambias-barrow-secures-third-term-as-opposition-vote-fragments/"
+    },
+    {
+     "nome": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-06/gambia-leader-wins-new-term-in-face-off-against-split-opposition"
+    },
+    {
+     "nome": "Kuwait Times",
+     "url": "https://kuwaittimes.com/article/55104/world/gambias-barrow-wins-third-term-as-president/"
+    }
+   ],
+   "adicionado_em": "2026-12-07"
+  },
+  {
+   "id": "palmeiras-penta-copa-do-brasil-gremio",
+   "categoria": "brasil",
+   "data": "2026-12-06",
+   "simbolo": "PA",
+   "nome": "Palmeiras",
+   "titulo": "Palmeiras bate o Grêmio por 2 a 1 em Brasília e é penta da Copa do Brasil",
+   "resumo": "Na primeira final em jogo único da história da Copa do Brasil, neste domingo (6), no Mané Garrincha, o Palmeiras abriu 2 a 0 no primeiro tempo, com Flaco López, de pênalti marcado após revisão do VAR, e Jhon Arias, depois de uma saída errada da zaga gremista; Wallace descontou de cabeça aos 33 do segundo tempo. Na reta final, Vitor Roque foi expulso após o VAR rever uma entrada dura em Krovinovic, o Grêmio pressionou até o apito, e Kannemann também levou vermelho, por reclamação, depois de ser substituído. É o quinto título do Palmeiras no torneio (1998, 2012, 2015, 2020 e 2026), igualando Grêmio e Flamengo, e, segundo a CNN Brasil, o terceiro troféu do time de Abel Ferreira no ano, depois de Paulistão e Libertadores; na quarta (9), ele estreia na Copa Intercontinental contra o Toluca, em Doha.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/palmeiras-sofre-no-fim-mas-vence-gremio-e-e-campeao-da-copa-do-brasil/"
+    },
+    {
+     "nome": "Exame",
+     "url": "https://exame.com/esporte/palmeiras-vence-o-gremio-e-e-pentacampeao-da-copa-do-brasil/"
+    },
+    {
+     "nome": "ESPN",
+     "url": "https://www.espn.com.br/futebol/copa-do-brasil/artigo/_/id/17609938/palmeiras-sofre-com-um-a-menos-no-fim-mas-vence-gremio-e-pentacampeao-copa-do-brasil"
+    }
+   ],
+   "adicionado_em": "2026-12-07"
+  },
+  {
+   "id": "f1-abu-dhabi-verstappen-vence-bortoleto-abandona",
+   "categoria": "brasil",
+   "data": "2026-12-06",
+   "simbolo": "F1",
+   "nome": "Fórmula 1",
+   "titulo": "Verstappen vence em Abu Dhabi na penúltima volta; Bortoleto abandona de novo",
+   "resumo": "O GP de Abu Dhabi, que fechou a temporada neste domingo (6), foi de Max Verstappen, que largou em 4º e passou Oscar Piastri na penúltima volta: é a 5ª vitória dele em 2026 e a 6ª em Yas Marina, recorde; Kimi Antonelli, já campeão, completou o pódio, e o pole Isack Hadjar caiu para 8º ('todo o trabalho duro vai para o lixo'). Gabriel Bortoleto parou com o Audi no mesmo ponto em que tinha quebrado na classificação, de novo por falha hidráulica, segundo a SI, e a Audi perdeu o 7º lugar dos construtores para a Haas; o brasileiro fecha o ano em 14º, com 15 pontos. Rafael Câmara, da Haas, terminou em 15º, e uma punição de 5 segundos a Lando Norris, que caiu de 4º para 5º, tirou da McLaren o 3º lugar entre as equipes, que foi para a Red Bull.",
+   "angulo_quimico": "O sistema hidráulico de um F1 usa óleo sob alta pressão para mover direção, câmbio e embreagem; se ele vaza, o carro simplesmente para.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Formula 1",
+     "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW"
+    },
+    {
+     "nome": "The Race",
+     "url": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-grand-prix-race-result/"
+    },
+    {
+     "nome": "Sports Illustrated",
+     "url": "https://www.si.com/onsi/f1/news/f1-standings-and-results-after-the-2026-abu-dhabi-grand-prix-and-season-finale"
+    },
+    {
+     "nome": "Crash.net",
+     "url": "https://www.crash.net/f1/results/1112208/1/f1-abu-dhabi-grand-prix-full-race-results"
+    }
+   ],
+   "adicionado_em": "2026-12-07"
+  },
+  {
+   "id": "lula-live-ministros-partidos-aliados",
+   "categoria": "brasil",
+   "data": "2026-12-06",
+   "simbolo": "LU",
+   "nome": "Lula",
+   "titulo": "Lula diz que começa a 'montar o governo de verdade', mas sem pressa",
+   "resumo": "Numa live com André Janones (Rede-MG) neste domingo (6), Lula disse que vai anunciar nomes nos próximos dias e começar a 'montar o governo de verdade', mas que antes precisa 'conversar com os partidos que são aliados nossos, e com o nosso partido', e que não fecha o ministério nesta semana porque tem 'o mês inteiro para escolher'. Ele defendeu Geraldo Alckmin no novo Ministério da Segurança Pública, que, por trabalhar com estados e municípios, precisa de alguém que saiba 'dialogar', e Luiz Carlos Trabuco na Fazenda, que diz ter querido já no governo Dilma, em 2015: 'Mas a Dilma não escolheu ele'. Na véspera do anúncio previsto da 2ª etapa do ajuste fiscal, disse que há ajustes em curso, inclusive no Orçamento, para levar o investimento a 21% do PIB: 'Esse país tem que voltar a crescer'.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/politica/governo/2026/12/6/lula-diz-que-anunciara-novos-ministros-nesta-semana-e-conversara-com-partidos-aliados"
+    },
+    {
+     "nome": "Tribuna do Sertão",
+     "url": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/06/1038254-lula-anunciara-novos-ministros-nesta-semana-e-conversara-com-partidos-aliados"
+    }
+   ],
+   "adicionado_em": "2026-12-07"
+  },
+  {
+   "id": "lucas-pinheiro-segundo-beaver-creek-odermatt",
+   "categoria": "brasil",
+   "data": "2026-12-06",
+   "simbolo": "SK",
+   "nome": "Esqui",
+   "titulo": "Odermatt quebra a série de Lucas Pinheiro, que fica em 2º em Beaver Creek",
+   "resumo": "No slalom gigante da Copa do Mundo de esqui alpino em Beaver Creek, nos EUA, neste domingo (6), Lucas Pinheiro Braathen fez a descida mais rápida da segunda manga e terminou em 2º, 0s64 atrás do suíço Marco Odermatt. A vitória encerrou a série de cinco triunfos seguidos do brasileiro no gigante e, sendo a 56ª de Odermatt na Copa, fez dele o esquiador suíço mais vitorioso da história; Loïc Meillard completou o pódio. Lucas, campeão olímpico, segue líder da classificação geral, segundo a Reuters, e a próxima parada é Val d'Isère, na França, com gigante no dia 12.",
+   "angulo_quimico": "Esqui rápido é química de superfície: a cera de parafina deixa a base do esqui hidrofóbica e reduz o atrito com a película de água que se forma sob ela.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Reuters (via WBOW)",
+     "url": "https://1027wbow.com/2026/12/06/alpine-skiing-odermatt-beats-pinheiro-braathen-to-beaver-creek-giant-slalom-win-sets-swiss-record/"
+    },
+    {
+     "nome": "Alpine Ski World Cup",
+     "url": "https://www.alpineskiworldcup.com/post/marco-odermatt-wins-the-giant-slalom-in-beaver-creek"
+    },
+    {
+     "nome": "CBC",
+     "url": "https://cbc.ca/sports/olympics/winter/alpine-skiing/ski-world-cup-mens-giant-slalom-recap-9.7450411"
+    }
+   ],
+   "adicionado_em": "2026-12-07"
+  },
+  {
+   "id": "piloto-panfletos-havana-everglades-facebook",
+   "categoria": "misterios",
+   "data": "2026-12-06",
+   "simbolo": "HV",
+   "nome": "Havana",
+   "titulo": "Piloto dos panfletos de Havana some nos Everglades e diz no Facebook que está vivo",
+   "resumo": "O canadense Steven Mylrea, 37 anos, que na sexta (4) jogou panfletos por eleições livres sobre Havana de um ultraleve anfíbio, com o cachorro a bordo, sumiu neste domingo (6) depois que, segundo o xerife do condado de Monroe citando a FAA, o avião caiu no Parque Nacional dos Everglades. Horas depois, posts no perfil dele no Facebook disseram 'estamos vivos e bem'.",
+   "teoria": "O sumiço seria proposital: nas redes, ele diz estar escondido 'com piratas' e com o celular em modo avião para não ser localizado, e mais cedo no domingo tinha feito uma live voando baixo sobre o mar e falando de uma 'travessia', sem dizer se ia de novo para Cuba.",
+   "fatos": "Até a manhã desta segunda (7), nenhuma autoridade confirmou onde ele está nem encerrou a busca, comandada pelo Serviço Nacional de Parques; o 'estou vivo' vem só das redes dele, o avião voava abaixo da cobertura de radar, e o voo de sexta, que as Forças Armadas cubanas chamaram de 'propaganda anticubana', é investigado pela HSI, a polícia investigativa do Departamento de Segurança Interna dos EUA.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "BNO News",
+     "url": "https://bnonews.com/index.php/2026/12/pilot-who-dropped-leaflets-over-cuba-missing-after-plane-crash-in-florida/"
+    },
+    {
+     "nome": "CiberCuba",
+     "url": "https://www.cibercuba.com/noticias/2026-12-07-u1-e209395-s27061-nid347571-estamos-vivos-bien-mensaje-perfil-facebook-piloto"
+    },
+    {
+     "nome": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377085/pilot-who-dropped-leaflets-over-cubas-capital-missing-after-reported-crash"
+    }
+   ],
+   "adicionado_em": "2026-12-07"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-06",
-   "titulo": "Prazo de Eisenkot para formar governo em Israel",
-   "descricao": "O prazo pode ser estendido por até 14 dias, mas Eisenkot diz que quer fechar a coalizão na data original.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "Euronews",
-    "url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government"
-   }
-  },
-  {
-   "data": "2026-12-06",
-   "titulo": "Grêmio x Palmeiras na final da Copa do Brasil",
-   "descricao": "Final em jogo único, às 16h, no Mané Garrincha, em Brasília; se empatar, vai para os pênaltis.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "GC Mais",
-    "url": "https://gcmais.com.br/noticias/2026/12/01/final-da-copa-do-brasil-2026-veja-data-horario-e-onde-assistir-a-decisao"
-   }
-  },
-  {
-   "data": "2026-12-06",
-   "titulo": "GP de Abu Dhabi fecha a temporada da F1",
-   "descricao": "Última corrida de 2026, em Yas Marina, com Gabriel Bortoleto pela Audi.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "Formula 1",
-    "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
-   }
-  },
   {
    "data": "2026-12-07",
    "titulo": "Governo deve anunciar a 2ª etapa do ajuste fiscal",
@@ -9597,6 +9926,16 @@
    "fonte": {
     "nome": "BP Money",
     "url": "https://bpmoney.com.br/politica/novo-pacote-fiscal-governo-lula-proxima-semana/"
+   }
+  },
+  {
+   "data": "2026-12-07",
+   "titulo": "NASA mostra as primeiras imagens do telescópio Roman",
+   "descricao": "Às 17h30 de Brasília, numa transmissão do congresso da AGU em San Francisco (nasa.gov/live), a NASA divulga as primeiras imagens do Nancy Grace Roman, lançado em agosto num Falcon Heavy e com campo de visão mais de 100 vezes maior que o do Hubble.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "NASA",
+    "url": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/"
    }
   },
   {
@@ -9640,6 +9979,16 @@
    }
   },
   {
+   "data": "2026-12-09",
+   "titulo": "Palmeiras estreia na Copa Intercontinental contra o Toluca",
+   "descricao": "Em Doha, no Catar, o campeão da Libertadores e da Copa do Brasil encara o campeão da Concacaf.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "CNN Brasil",
+    "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/palmeiras-sofre-no-fim-mas-vence-gremio-e-e-campeao-da-copa-do-brasil/"
+   }
+  },
+  {
    "data": "2026-12-10",
    "titulo": "The Game Awards 2026",
    "descricao": "Cerimônia no Peacock Theater, em Los Angeles, onde se decide se GTA VI leva o Jogo do Ano.",
@@ -9661,8 +10010,8 @@
   },
   {
    "data": "2026-12-10",
-   "titulo": "Começam os playoffs do Major de CS2, com a FURIA",
-   "descricao": "Os classificados do Stage 3, entre eles FURIA e FUT, abrem o mata-mata no Singapore Indoor Stadium.",
+   "titulo": "Começam os playoffs do Major de CS2",
+   "descricao": "Quartas de final em Singapura: G2 x NiP e FUT x NAVI abrem os playoffs; a FURIA joga na sexta (11).",
    "categoria": "games",
    "fonte": {
     "nome": "Pley.gg",
@@ -9707,6 +10056,26 @@
    "fonte": {
     "nome": "Loudwire",
     "url": "https://loudwire.com/ozzy-mama-im-coming-home-back-to-the-beginning-official"
+   }
+  },
+  {
+   "data": "2026-12-11",
+   "titulo": "FURIA x Spirit nas quartas do Major de CS2",
+   "descricao": "A FURIA, que fez 3-0 no Stage 3, encara a Spirit por uma vaga na semifinal do Major de Singapura.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "HLTV",
+    "url": "https://www.hltv.org/news/46196/pgl-major-singapore-playoff-bracket-set"
+   }
+  },
+  {
+   "data": "2026-12-12",
+   "titulo": "Liberation Festival em São Paulo",
+   "descricao": "Slaughter to Prevail, Dimmu Borgir, Testament e Charlotte Wessels tocam no Vibra São Paulo.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Billboard Brasil",
+    "url": "https://billboard.com.br/slaughter-to-prevail-liberation-festival-2026-sp/"
    }
   },
   {
@@ -9757,6 +10126,16 @@
    "fonte": {
     "nome": "InfoMoney",
     "url": "https://www.infomoney.com.br/politica/lei-dosimetria-stf-voto-nunes-marques/"
+   }
+  },
+  {
+   "data": "2026-12-15",
+   "titulo": "Ministros da ESA discutem em Roma o futuro dos astronautas europeus",
+   "descricao": "Na Reunião Ministerial Intermediária (IMM26), os países da ESA tentam fechar um rumo comum para o acesso europeu à órbita baixa depois da ISS, para a Lua e para os primeiros passos rumo a Marte, com propostas concretas previstas para 2028.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "ESA",
+    "url": "https://www.esa.int/events/esa-intermediate-ministerial-meeting-2026"
    }
   },
   {
@@ -10480,6 +10859,39 @@
    ],
    "certa": 0,
    "id": "sahura-camara-funeraria-abusir"
+  },
+  {
+   "pergunta": "Contando Anil Menon, quantos astronautas já terminaram uma maratona em órbita?",
+   "opcoes": [
+    "Três",
+    "Um",
+    "Cinco",
+    "Doze"
+   ],
+   "certa": 0,
+   "id": "menon-maratona-iss"
+  },
+  {
+   "pergunta": "Em que prorrogação a NiP fechou a Mirage contra a Legacy e tirou a brasileira do Major de CS2?",
+   "opcoes": [
+    "Na primeira",
+    "Na segunda",
+    "Na terceira",
+    "Não teve prorrogação"
+   ],
+   "certa": 2,
+   "id": "major-cs2-nip-elimina-legacy-chaveamento"
+  },
+  {
+   "pergunta": "Com a vitória sobre o Grêmio em Brasília, quantos títulos da Copa do Brasil o Palmeiras passou a ter?",
+   "opcoes": [
+    "Cinco",
+    "Três",
+    "Quatro",
+    "Seis"
+   ],
+   "certa": 0,
+   "id": "palmeiras-penta-copa-do-brasil-gremio"
   }
  ]
 }
