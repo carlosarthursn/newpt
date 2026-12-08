@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-07",
+ "atualizado_em": "2026-12-08",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-06"
+  "fim": "2026-12-07"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "palmeiras-penta-copa-do-brasil-gremio",
-  "menon-maratona-iss",
-  "openai-poincare-4d-esferas-exoticas",
-  "major-cs2-nip-elimina-legacy-chaveamento",
-  "re-veronica-game-awards-rockfort",
-  "eisenkot-governo-emergencia-herzog"
+  "roman-primeiras-imagens-agu",
+  "abrolhos-floresta-marinha-tropical",
+  "major-cs2-previa-furia-spirit-quartas",
+  "ozzfest-reino-unido-2027-limp-bizkit",
+  "ajuste-fiscal-pec-78-bi-ibovespa-cai",
+  "chrome-p256-otan-criptografia-ia"
  ],
  "categorias": [
   {
@@ -9915,29 +9915,487 @@
     }
    ],
    "adicionado_em": "2026-12-07"
+  },
+  {
+   "id": "roman-primeiras-imagens-agu",
+   "categoria": "espaco",
+   "data": "2026-12-07",
+   "simbolo": "Ro",
+   "nome": "Roman",
+   "corpo": "Via Láctea",
+   "titulo": "Roman estreia: o miolo da Via Láctea com 300 milhões de estrelas numa imagem",
+   "resumo": "A NASA mostrou nesta segunda (7), no congresso da AGU em San Francisco, as sete primeiras imagens do telescópio Nancy Grace Roman, apresentadas pelo administrador Jared Isaacman: seis de nebulosas e galáxias e uma de teste do coronógrafo. A maior delas, pelos números da Eos, é a do centro da Via Láctea, com cerca de 300 milhões de estrelas em mais de 10 bilhões de pixels (28 campos de visão costurados); a Nebulosa de Carina, que abriu a apresentação, tem 2,5 milhões de estrelas em 1,3 bilhão de pixels, e o pacote ainda traz Órion, a Grande Nuvem de Magalhães, Fornax A e o aglomerado Abell 3128. O coronógrafo apagou quase toda a luz de Beta Carinae, a 113 anos-luz, um ensaio para caçar planetas colados em estrelas brilhantes. Lançado em 30 de agosto num Falcon Heavy, o Roman enxerga um campo 100 vezes maior que o do Hubble e manda 1,4 terabyte por dia para a Terra (o Webb manda 50 a 60 GB), segundo a SpacePolicyOnline.",
+   "angulo_quimico": "A poeira interestelar, grãos de silicatos e carbono, espalha a luz visível muito mais que o infravermelho; por isso o Roman, que observa no infravermelho, atravessa as nuvens que escondem o centro da galáxia e conta estrelas onde o olho veria uma faixa escura.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "NASA",
+     "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
+    },
+    {
+     "nome": "Eos (AGU)",
+     "url": "https://eos.org/research-and-developments/dawn-of-the-roman-era"
+    },
+    {
+     "nome": "SpacePolicyOnline",
+     "url": "https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope/"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "falcon9-oneweb-renovacao-eutelsat",
+   "categoria": "espaco",
+   "data": "2026-12-07",
+   "simbolo": "Ow",
+   "nome": "OneWeb",
+   "corpo": "Terra",
+   "titulo": "Falcon 9 leva o 1º lote da nova geração da OneWeb, a rival europeia da Starlink",
+   "resumo": "Um Falcon 9 decolou de Vandenberg, na Califórnia, às 7h50 (hora do Pacífico) desta segunda (7), 12h50 em Brasília, com 32 satélites da OneWeb, a rede de internet em órbita baixa da europeia Eutelsat, e a empresa confirmou sinal de todos depois da separação. É o primeiro lote do programa de renovação da constelação: a Eutelsat encomendou 669 satélites à Airbus, segundo a Via Satellite. O propulsor B1095, no 9º voo, pousou na Landing Zone 4 menos de oito minutos após a decolagem, o 686º pouso de um primeiro estágio Falcon, conta a Spaceflight Now. Ironia de mercado: a concorrente da Starlink pega carona com a própria SpaceX porque mais da metade dos lançamentos originais da OneWeb era feita pela Roscosmos, contrato cancelado depois da invasão da Ucrânia em 2022.",
+   "angulo_quimico": "Os nove motores Merlin do primeiro estágio queimam RP-1, um querosene altamente refinado, com oxigênio líquido, e este propulsor já fez isso em nove voos.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/"
+    },
+    {
+     "nome": "Via Satellite",
+     "url": "https://www.satellitetoday.com/connectivity/2026/12/07/eutelsats-oneweb-renewal-program-lifts-off-in-first-launch/"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "carbonato-sulfato-litio-catodo-cobre",
+   "categoria": "quimica",
+   "data": "2026-12-07",
+   "simbolo": "Li",
+   "nome": "Cátodo de sais",
+   "titulo": "Carbonato e sulfato de lítio viram cátodo de bateria com ajuda de íons de cobre",
+   "resumo": "Químicos da Oregon State publicaram nesta segunda (7) na Nature Materials um cátodo feito de dois sais baratíssimos, carbonato de lítio (Li₂CO₃) e sulfato de lítio (Li₂SO₄), que ninguém levava a sério para isso: o carbonato se decompõe e solta gás durante a carga, e o sulfato é estável demais para reagir. O truque, segundo a universidade, foi colocar íons de cobre móveis no compósito, que 'ativam' as redes dos dois sais para guardar e liberar carga, sem níquel nem cobalto. Para o líder, Xiulei 'David' Ji, a química pode ocupar o meio do caminho entre os cátodos de níquel e cobalto (muita energia, caros) e o LFP (barato, menos denso); o comunicado não traz números de capacidade nem de ciclos, e Ji é cofundador de uma spin-off da universidade que desenvolve cátodos.",
+   "angulo_quimico": "Num cátodo clássico como o NMC, quem oxida e reduz durante a carga é o metal de transição (Ni²⁺/Ni⁴⁺, Co³⁺/Co⁴⁺). Li₂CO₃ e Li₂SO₄ não têm esse metal, e o carbonato ainda tende a se decompor soltando gás: por isso ninguém apostava neles, e o cobre móvel é a peça que muda o jogo.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Oregon State University",
+     "url": "https://news.oregonstate.edu/news/battery-scientists-unlock-hidden-energy-storage-potential-inexpensive-industrial-chemicals"
+    },
+    {
+     "nome": "Tech Xplore",
+     "url": "https://techxplore.com/news/2026-12-salts-battery-electrodes-energy.html"
+    },
+    {
+     "nome": "Nature Materials",
+     "url": "https://www.nature.com/articles/s41563-026-02818-w"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "haf11-buteno-isobuteno-separacao",
+   "categoria": "quimica",
+   "data": "2026-12-07",
+   "simbolo": "Bu",
+   "nome": "HAF-11",
+   "titulo": "Rede porosa separa 1-buteno e isobuteno a 99,9% e recupera 96,5% do produto",
+   "resumo": "Um grupo da China University of Petroleum (Pequim), da Universidade de Limerick (Irlanda) e de Ghent (Bélgica) publicou nesta segunda (7) na Nature Chemical Engineering o HAF-11, uma rede híbrida de azolatos com canais helicoidais que ataca uma separação chata da corrente C4: 1-buteno e isobuteno, isômeros de C₄H₈ com diâmetros cinéticos quase iguais (4,46 a 4,62 Å contra 4,84 Å). Numa coluna recheada a 25 °C e 1 bar, o isobuteno sai primeiro com 99,9% de pureza, e o 1-buteno, recuperado depois com vácuo, purga de hélio e aquecimento a 70 °C, também sai com 99,9%, com rendimento de 96,5%, contra 15,6% a 73,6% das peneiras moleculares de referência. O desempenho se manteve por 20 ciclos, com gás seco ou úmido, mas por enquanto é escala de bancada, sem planta piloto.",
+   "angulo_quimico": "O pulo do gato é um encaixe induzido: o canal força o 1-buteno a adotar o confórmero cis, metaestável, que se prende com entalpia de adsorção de cerca de −80 kJ/mol, enquanto o isobuteno quase não adsorve. Na indústria, o 1-buteno é comonômero do polietileno linear de baixa densidade, e o isobuteno vira borracha butílica e MTBE.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Nature Chemical Engineering",
+     "url": "https://www.nature.com/articles/s44286-026-00473-1"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "major-cs2-previa-furia-spirit-quartas",
+   "categoria": "games",
+   "data": "2026-12-07",
+   "simbolo": "FS",
+   "nome": "FURIA x Spirit",
+   "titulo": "Prévias do Major apostam na FURIA contra a Spirit, mesmo com 2 vitórias em 5",
+   "resumo": "O jogo da FURIA nas quartas do Major de Singapura é na sexta (11/12), às 9h de Brasília, em melhor de três contra a Spirit, e as prévias publicadas na segunda (7) pela Strafe e pela Insider Gaming apostam nos brasileiros. A Insider Gaming lembra que a FURIA fechou o Stage 3 em 3-0 e chegou embalada por títulos recentes (Thunderpick, PGL Masters Bucareste e BLAST Rivals Hong Kong), enquanto a Spirit só se classificou no jogo decisivo contra a MOUZ, com sinais de nervosismo do donk. O alerta vem da própria Strafe: em 2026 a FURIA só venceu a Spirit duas vezes em cinco confrontos. O duelo de estrelas é KSCERATO contra donk, e a Insider Gaming admite que 'dá para ver isso indo para qualquer lado'.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Strafe",
+     "url": "https://www.strafe.com/news/read/pgl-major-singapore-2026-playoffs-pick-em-guide/"
+    },
+    {
+     "nome": "Insider Gaming",
+     "url": "https://insider-gaming.com/pgl-singapore-major-2026-playoffs-pickems-predictions/"
+    },
+    {
+     "nome": "Dust2.us",
+     "url": "https://www.dust2.us/news/80738/pgl-major-singapore-playoffs-preview-spirit-versus-furia-quarterfinal-headlines-mixed-bracket"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "game-awards-players-voice-finalistas",
+   "categoria": "games",
+   "data": "2026-12-07",
+   "simbolo": "GA",
+   "nome": "Players' Voice",
+   "titulo": "Game Awards: GTA VI e mais quatro disputam a final do voto do público",
+   "resumo": "Saíram na segunda (7) os cinco finalistas do Players' Voice, o prêmio do Game Awards decidido só pelo público: GTA VI, Pragmata, Resident Evil Requiem, The Legend of Zelda: Ocarina of Time e Wuthering Waves, segundo a Insider Gaming. Nesta rodada final cada pessoa vota em um só, até quarta (9) às 23h de Brasília; o Phantom Blade Zero, que estava entre os 30 da primeira fase, ficou pelo caminho. A cerimônia é na quinta (10), às 21h30 de Brasília, e pela primeira vez passa também no Disney+, além de YouTube, Twitch e Kick.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Insider Gaming",
+     "url": "https://insider-gaming.com/final-5-players-voice-nominees-for-the-game-awards-announced/"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "gta-vi-topo-ps-store-novembro",
+   "categoria": "games",
+   "data": "2026-12-07",
+   "simbolo": "PS",
+   "nome": "PS Store",
+   "titulo": "GTA VI é o mais baixado de novembro na PS Store, e Red Dead 2 lidera no PS4",
+   "resumo": "A Sony soltou na segunda (7) o ranking de downloads de novembro da PlayStation Store, e não deu outra: GTA VI ficou em 1º no PS5 tanto nos EUA e Canadá quanto na Europa. Atrás dele vieram Call of Duty: Modern Warfare 4 e EA Sports FC 27, em ordem trocada entre as regiões, e no top 5 europeu ainda aparecem BeamNG.drive e 007 First Light. No PS4, o topo nas duas regiões ficou com outro jogo da Rockstar, o Red Dead Redemption 2.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "PlayStation Blog",
+     "url": "https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads/"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "fable-campanha-15-20-horas",
+   "categoria": "games",
+   "data": "2026-12-07",
+   "simbolo": "FB",
+   "nome": "Fable",
+   "titulo": "Novo Fable terá campanha de 15 a 20 horas, e outro tanto de missões paralelas",
+   "resumo": "Respondendo a um fã no X, a conta oficial do novo Fable cravou que a história principal leva de 15 a 20 horas, e o conteúdo paralelo soma mais 15 a 20, segundo a Insider Gaming; dá umas 40 horas para quem quiser fazer tudo. A Playground Games ainda listou o que tem fora da trama: mais de mil NPCs feitos à mão com quem dá para criar relações, casas para comprar, virar senhorio e tocar negócios. O RPG sai em 23 de fevereiro de 2027, no PS5, Xbox Series X|S e PC.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Insider Gaming",
+     "url": "https://insider-gaming.com/fable-to-have-a-playtime-of-15-20-hours/"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "nvidia-mellanox-acordo-china-processo-delaware",
+   "categoria": "tecnologia",
+   "data": "2026-12-07",
+   "simbolo": "NV",
+   "nome": "Nvidia",
+   "titulo": "Nvidia cai mais 6% com falhas nos controles contábeis e acordo sigiloso com a China",
+   "resumo": "Na segunda (7), a ação da Nvidia caiu 6,46%, para US$ 129,84, e somou cerca de 13,8% de queda em dois pregões, segundo o Yahoo Finance; já está uns 46% abaixo do pico de outubro, acima de US$ 240. A queda veio depois de a empresa revelar 'fraquezas materiais' nos controles dos relatórios financeiros, enquanto surgiam detalhes do acordo confidencial de 2020 para Pequim aprovar a compra da israelense Mellanox, de US$ 6,9 bilhões: a China impôs sete condições, duas sigilosas, e o senador republicano Jim Banks disse que a Nvidia se comprometeu a não levar tecnologia crítica da Mellanox para os EUA, o que, sozinho, não prova violação de regra de exportação. Para completar, o investidor Rob Jennis processou o conselho na Justiça de Delaware por devolver o cargo a Jensen Huang antes do fim da investigação independente. A Nvidia não comentou, e o prazo do relatório trimestral à SEC vence na quarta (9).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Decrypt via Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-plunge-secret-china-190209269.html"
+    },
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/nvidia-mellanox-china-approval-lawmaker"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "doordash-274-milhoes-hibp",
+   "categoria": "tecnologia",
+   "data": "2026-12-07",
+   "simbolo": "DD",
+   "nome": "DoorDash",
+   "titulo": "Vazamento da DoorDash chega a 274 milhões de e-mails no Have I Been Pwned",
+   "resumo": "Lembra da invasão da DoorDash em que os hackers usaram ferramentas de IA? Na segunda (7), os dados chegaram ao Have I Been Pwned, o site que avisa se o seu e-mail vazou: são cerca de 274 milhões de endereços, quase metade inéditos em vazamentos anteriores, segundo a SecurityWeek. A DoorDash diz que saíram nomes, e-mails, telefones e endereços de entrega, sem senhas nem cartões, e que avisou os afetados, mas Troy Hunt, criador do site, contou que a mulher e o filho estão na lista e não receberam aviso nenhum. A empresa segue sem dizer quantas pessoas foram atingidas nem quem fez o ataque; um grupo chamado The Cabal divulgou uma amostra dos dados.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "SecurityWeek",
+     "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/"
+    },
+    {
+     "nome": "Yahoo Tech",
+     "url": "https://tech.yahoo.com/cybersecurity/articles/doordash-says-hackers-used-ai-070000342.html"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "chrome-p256-otan-criptografia-ia",
+   "categoria": "tecnologia",
+   "data": "2026-12-07",
+   "simbolo": "CR",
+   "nome": "Chrome e P-256",
+   "titulo": "Otan vê ameaça da IA à criptografia, e Chrome e Windows vão barrar a curva P-256",
+   "resumo": "A novela das falhas de criptografia achadas por IA ganhou dois capítulos na segunda (7). O secretário-geral da Otan, Mark Rutte, disse a jornalistas que os avanços da IA podem ameaçar a criptografia da aliança antes do previsto e que o alerta da NSA é 'um impulso extra', segundo a Insider Paper. No mesmo dia, a SecurityWeek juntou as peças: até março de 2027, Chrome e Edge vão mostrar avisos em sites cuja cadeia de certificados use chaves de autoridade certificadora na curva elíptica P-256; a Microsoft vai cortar a confiança em raízes P-256 no Windows em fevereiro; e a Mozilla estuda migrar para P-384, RSA-4096 ou para a criptografia pós-quântica. A Mozilla já trabalha com a hipótese de que pelo menos um sistema de chave pública muito usado esteja ao alcance de Estados com muitos recursos.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "SecurityWeek",
+     "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/"
+    },
+    {
+     "nome": "Insider Paper",
+     "url": "https://insiderpaper.com/nato-chief-warns-ai-could-break-alliances-encryption-sooner-than-feared/"
+    },
+    {
+     "nome": "Help Net Security",
+     "url": "https://helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "ozzfest-reino-unido-2027-limp-bizkit",
+   "categoria": "rock",
+   "data": "2026-12-07",
+   "simbolo": "OZ",
+   "nome": "Ozzfest 2027",
+   "titulo": "Ozzfest volta ao Reino Unido após 17 anos, com Limp Bizkit e Rob Zombie",
+   "resumo": "Saiu na segunda (7) a escalação do Ozzfest britânico de 2027, o primeiro em 17 anos: 10 de julho, no National Bowl de Milton Keynes, com o Limp Bizkit de atração principal (único show da banda no ano), Architects, Rob Zombie, Spiritbox, The Pretty Reckless, Avatar e o Zakk Sabbath, de Zakk Wylde, além de um tributo especial com vários astros, ainda sem detalhes. Os palcos se chamam Blizzard e Madman, e os pacotes VIP incluem foto no trono que Ozzy usou na despedida 'Back to the Beginning'. A volta do festival tem ainda datas na Califórnia (11/9) e, pela primeira vez, na Cidade do México (18/9). 'Ozzy acendeu um fogo que vai queimar por gerações', disse Fred Durst.",
+   "ouvir": "Ozzy Osbourne, 'Blizzard of Ozz' (1980)",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Louder",
+     "url": "https://www.loudersound.com/bands-artists/limp-bizkit-architects-rob-zombie-spiritbox-confirmed-for-ozzfest-2027"
+    },
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/limp-bizkit-rob-zombie-architects-others-announced-for-u-k-edition-of-2027-ozzfest"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "sinfonica-gotemburgo-melodeath-lindberg",
+   "categoria": "rock",
+   "data": "2026-12-07",
+   "simbolo": "GS",
+   "nome": "Gothenburg Sound",
+   "titulo": "Sinfônica de Gotemburgo toca In Flames, At The Gates e Dark Tranquillity",
+   "resumo": "A Blabbermouth publicou na segunda (7) vídeos do 'The Gothenburg Sound', em que a Sinfônica de Gotemburgo tocou clássicos do death metal melódico da cidade em arranjos só de orquestra, sem guitarra elétrica nem gutural, com o barítono Anton Ljungqvist na voz. Foram três noites esgotadas, de 3 a 5/12, na sala de concertos da cidade, com fã vindo até da Austrália e do Japão, e o repertório foi de 'Lethe' e 'Colony' a 'Slaughter of the Soul', fechando com 'Only for the Weak'. Os concertos homenagearam Tomas Lindberg, o vocalista do At The Gates que morreu em 2025, e estrearam 'At The Gates of Poseidon', primeira peça orquestral do baixista Jonas Björler. Mikael Stanne, do Dark Tranquillity, assistiu da plateia de traje de gala e torce para que tudo tenha sido filmado e gravado.",
+   "ouvir": "At The Gates, 'Slaughter of the Soul' (1995)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/watch-songs-by-in-flames-at-the-gates-and-dark-tranquillity-performed-by-gothenburg-symphony-orchestra"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "kerry-king-end-of-all-gods-slayer",
+   "categoria": "rock",
+   "data": "2026-12-07",
+   "simbolo": "KK",
+   "nome": "Kerry King",
+   "titulo": "Kerry King promete disco 'pesadão' e diz que o Sabbath inspirou a faixa-título",
+   "resumo": "Depois do show do Slayer em Bogotá, no sábado (5/12), Kerry King disse à rádio colombiana Radioacktiva que o segundo disco solo, 'The End of All Gods', é 'bem especial' e que 'temos um disco pesadão aqui', segundo a Blabbermouth. O álbum sai em 12 de fevereiro de 2027, com Mark Osegueda (Death Angel) na voz, Phil Demmel, Kyle Sanders e Paul Bostaph, e aproveita pelo menos sete músicas quase prontas que sobraram do 'From Hell I Rise' (2024). A curiosidade: aprender 'Wicked World', do Black Sabbath, para a despedida de Ozzy em 2025 o levou a usar na faixa-título uma técnica de guitarra que ele admirava no Tony Iommi, e o disco abre com uma introdução falada em espanhol pelo lutador da WWE Damian Priest. O Slayer toca em São Paulo no dia 17.",
+   "ouvir": "Kerry King, 'My War' (single de 'The End of All Gods')",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/kerry-king-says-upcoming-second-solo-album-the-end-of-all-gods-is-pretty-special-we-got-a-slamming-record-here"
+    },
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/kerry-king-announces-the-end-of-all-gods-album-shares-my-war-single"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "knesset-voto-eisenkot-quinta-utj",
+   "categoria": "mundo",
+   "data": "2026-12-07",
+   "simbolo": "Kn",
+   "nome": "Knesset",
+   "titulo": "Governo Eisenkot chega ao Knesset, mas o voto deve ficar para quinta ou depois",
+   "resumo": "O presidente do Knesset, Matan Kahana, do Yashar, anunciou no plenário nesta segunda (7) que Gadi Eisenkot formou governo, e com isso a sessão de confiança tem de acontecer até segunda (14). Segundo a JNS, a votação não sai antes de quarta, e o Haaretz e a TV israelense falam em quinta, porque Eisenkot quer antes fechar acordo com o ultraortodoxo Judaísmo Unido da Torá (7 cadeiras); na manhã desta terça (8), o rabino Dov Lando mandou a bancada avançar nas conversas, segundo o Times of Israel. Basta ter mais votos a favor que contra: pela conta da JNS, com o Ra'am (8) a favor e a Lista Conjunta (11) se abstendo, seriam 55 votos contra no máximo 54, mas dois deputados do próprio bloco falam em votar contra. O Likud diz que Eisenkot está 'vendendo ilusões'.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Cleveland Jewish News (JNS)",
+     "url": "https://www.clevelandjewishnews.com/news/world_news/confidence-vote-on-eisenkot-government-not-before-wednesday/article_4178bcad-d743-4748-8c11-ae4dc7cff33f.html"
+    },
+    {
+     "nome": "Haaretz",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-07/ty-article/.premium/eisenkot-government-not-expected-to-be-sworn-in-before-thursday/000001a2-4fd7-dd6d-adb6-6fffbb700000"
+    },
+    {
+     "nome": "JTA",
+     "url": "https://www.jta.org/2026/12/07/israel/eisenkot-says-he-has-a-government-but-is-it-a-done-deal-what-happens-now"
+    },
+    {
+     "nome": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-08-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "ormuz-minas-araghchi-dois-dias",
+   "categoria": "mundo",
+   "data": "2026-12-07",
+   "simbolo": "Or",
+   "nome": "Ormuz",
+   "titulo": "Irã fala em petroleiros em chamas por minas e encurta plano para Ormuz a 2 dias",
+   "resumo": "A Guarda Revolucionária do Irã disse nesta segunda (7) que petroleiros pegaram fogo depois de bater em minas no Estreito de Ormuz: três, segundo a AP, e quatro, segundo a AFP, sem confirmação independente nem nomes dos navios. No mesmo dia, o chanceler Abbas Araghchi disse à rede Al Araby que a proposta iraniana para reabrir o estreito 'continua na mesa', que o prazo para aplicá-la caiu de sete para dois dias, como 'gesto de boa vontade', e que 'a bola está inteiramente com os EUA'. Do lado americano, o Comando Central disse que um avião militar inutilizou no domingo (6), no Golfo de Omã, o petroleiro Fogas, de bandeira angolana, por desrespeitar o bloqueio, sem feridos. O petróleo subiu mais de US$ 1 na segunda, mas no começo desta terça o Brent já estava abaixo de US$ 90, com operadores apostando que há oferta de sobra, segundo o OilPrice.",
+   "angulo_quimico": "O petróleo cru tem frações leves, como butano e pentano, que evaporam fácil e formam mistura inflamável com o ar; por isso petroleiros enchem o espaço vazio dos tanques com gás inerte, pobre em oxigênio, e um rombo que deixa o ar entrar vira risco de incêndio.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Houston Chronicle (AP)",
+     "url": "https://www.houstonchronicle.com/business/article/israel-s-parliament-to-vote-within-7-days-on-a-22568406.php"
+    },
+    {
+     "nome": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-7-2026"
+    },
+    {
+     "nome": "Drop Site News",
+     "url": "https://www.dropsitenews.com/p/eisenkot-israeli-government-gaza-storms-united-states-f16-hormuz"
+    },
+    {
+     "nome": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "ue-arquitetura-seguranca-russia-sem-rodada",
+   "categoria": "mundo",
+   "data": "2026-12-07",
+   "simbolo": "UE",
+   "nome": "Ucrânia",
+   "titulo": "UE larga uma condição para atrair a Rússia, e o Kremlin: nada antes do Ano-Novo",
+   "resumo": "A União Europeia deixou de exigir um cessar-fogo na Ucrânia antes de discutir a arquitetura de segurança da Europa, na tentativa de levar a Rússia à primeira negociação multilateral com ucranianos, americanos e europeus, segundo a Euronews, que diz ainda que os EUA não endossaram a declaração conjunta dos conselheiros de segurança de sexta (4). 'Estamos pedindo que a Rússia concorde com uma data e se engaje de verdade nas negociações', disse nesta segunda (7) a porta-voz da Comissão Europeia, Paula Pinho; 'o passo precisa vir da Rússia'. A resposta veio no mesmo dia: o Kremlin disse que é 'prematuro' falar em impasse, mas que não há planos de nova rodada antes do Ano-Novo.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Euronews (via Yahoo News)",
+     "url": "https://ca.news.yahoo.com/eu-dangles-security-architecture-draw-145724027.html"
+    },
+    {
+     "nome": "UA.News",
+     "url": "https://ua.news/en/war-vs-rf/kreml-ne-pidtverdiv-novii-raund-peregovoriv-z-ukrayinoiu-do-kintsia-roku"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "ajuste-fiscal-pec-78-bi-ibovespa-cai",
+   "categoria": "brasil",
+   "data": "2026-12-07",
+   "simbolo": "Aj",
+   "nome": "Ajuste fiscal",
+   "titulo": "Governo lança a PEC do ajuste, de até R$ 78 bi em 2027, e a Bolsa cai 0,8%",
+   "resumo": "Saiu nesta segunda (7) a 2ª etapa do ajuste fiscal: uma PEC que, pelas contas da equipe econômica, pode render ganhos de até R$ 78,4 bilhões em 2027, apresentada por Bruno Moretti (Planejamento), Dario Durigan (Fazenda) e Luiz Carlos Trabuco, que assume a Fazenda no novo mandato. Entre as medidas, segundo o Terra (Estadão Conteúdo), estão um gatilho que limita a alta da despesa quando a dívida sobe (o texto fala em 1,8% e em 2%), corte de 30% nas emendas parlamentares, pente-fino em benefícios da Previdência e no BPC, mais CSLL para o setor financeiro e IR mínimo de 10% para produtores rurais com renda acima de R$ 600 mil por ano; metade da economia vai para investimento. O dólar caiu 0,2%, a R$ 5,69, mas o Ibovespa recuou 0,83%, a 168.866 pontos: parte do mercado queria só corte de gastos, sem aumento de imposto, e teme que o Congresso desidrate a PEC, segundo a CNN Brasil.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Terra (Estadão Conteúdo)",
+     "url": "https://www.terra.com.br/economia/governo-apresenta-2-etapa-de-ajuste-com-pec-que-pode-economizar-ate-r-78-bi-em-2027-veja-medidas,0f637ecb0202d0993ae7d59ca35e5e6c0dq3t7hk.html"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-7-dezembro-2026/"
+    },
+    {
+     "nome": "Jornal Cruzeiro do Sul",
+     "url": "https://www.jornalcruzeiro.com.br/geral/economia/2026/12/769314-governo-apresenta-2-etapa-de-ajuste-que-pode-economizar-ate-rs-78-bi-em-2027.html"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "palmeiras-voa-doha-intercontinental",
+   "categoria": "brasil",
+   "data": "2026-12-07",
+   "simbolo": "PA",
+   "nome": "Palmeiras",
+   "titulo": "Penta no domingo, avião na segunda: Palmeiras chega a Doha com um treino só",
+   "resumo": "Um dia depois do penta da Copa do Brasil, o Palmeiras saiu de Brasília nesta segunda (7) rumo ao Catar e, depois de pouco mais de 13 horas de voo, desembarcou em Doha pouco depois das 9h locais desta terça (3h de Brasília), com 26 jogadores, segundo o Portal do Palestra. Dá tempo de um treino só, às 18h30 locais (12h30 de Brasília), antes da estreia na Copa Intercontinental, quarta (9), às 14h de Brasília, contra o Toluca, no Estádio Jassim Bin Hamad. A dúvida é o lateral Piquerez, que voltou a sentir dores e ficou no banco na final; Arthur é a alternativa. Se passar, pega o Mamelodi Sundowns no sábado (12), e a final, contra o PSG, está marcada para o dia 16.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Portal do Palestra",
+     "url": "https://portaldopalestra.com.br/palmeiras-chega-doha-relacionados-treino-copa-intercontinental-toluca/"
+    },
+    {
+     "nome": "Gazeta Esportiva",
+     "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-detalha-logistica-para-estreia-na-copa-intercontinental/"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "abrolhos-floresta-marinha-tropical",
+   "categoria": "brasil",
+   "data": "2026-12-07",
+   "simbolo": "Ab",
+   "nome": "Abrolhos",
+   "titulo": "Cientistas acham em Abrolhos a maior floresta marinha tropical do mundo",
+   "resumo": "Pesquisadores da UFRJ, da PUC-Rio e da Ufes descreveram na revista Current Biology, nesta segunda (7), uma floresta de algas de cerca de 14,5 mil km² no Banco dos Abrolhos, entre o sul da Bahia e o norte do Espírito Santo, umas 12 vezes a área da cidade do Rio, e que pode passar de 20 mil km², porque o limite norte ainda não foi mapeado. O mapeamento levou quase dez anos, com 81 estações submersas. 'Não se sabia da existência desses ecossistemas, com grande extensão, em áreas tropicais com águas mais quentes', disse o coordenador, Rodrigo Moura, da UFRJ; florestas marinhas eram conhecidas em mares temperados.",
+   "angulo_quimico": "A floresta fixa cerca de 500 mil toneladas de carbono por ano, e umas 50 mil toneladas ficam sequestradas quando pedaços de alga afundam para águas profundas, onde podem ficar por milhares de anos; já os rodolitos são algas calcárias, de carbonato de cálcio, o que os deixa sensíveis à acidificação do oceano.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "ClimaInfo",
+     "url": "https://climainfo.org.br/2026/12/07/cientistas-mapeiam-a-maior-floresta-marinha-tropical-do-mundo-no-litoral-do-brasil/"
+    },
+    {
+     "nome": "INPO",
+     "url": "https://inpo.org.br/cientistas-brasileiros-identificam-a-maior-floresta-marinha-tropical-do-mundo-no-banco-dos-abrolhos/"
+    },
+    {
+     "nome": "Revista Pesquisa FAPESP (rodolitos de Abrolhos)",
+     "url": "https://revistapesquisa.fapesp.br/en/the-living-rocks-of-abrolhos"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "mh370-busca-retomada-ocean-infinity",
+   "categoria": "misterios",
+   "data": "2026-12-07",
+   "simbolo": "MH",
+   "nome": "MH370",
+   "titulo": "Busca pelo MH370 recomeça no Índico, 12 anos depois do sumiço do avião",
+   "resumo": "O Ministério dos Transportes da Malásia confirmou nesta segunda (7) que a Ocean Infinity retomou, com o navio Armada 86-05, a busca pelo Boeing 777 do voo MH370, sumido em 8 de março de 2014: são 60 dias de operação intermitente na área tida como mais provável no sul do Oceano Índico, num contrato 'sem achado, sem pagamento' de US$ 70 milhões que vale até 30 de junho de 2027. O tamanho da área diverge: 15 mil km², pela gCaptain, ou cerca de 7.500 km², pelo que o ministro Anthony Loke havia dito, segundo a Al Jazeera.",
+   "teoria": "Sem pedido de socorro, sem exigência de resgate e sem sinal de pane ou mau tempo, o sumiço abriu espaço para todo tipo de hipótese, de sequestro a despressurização da cabine ou falha elétrica.",
+   "fatos": "O avião sumiu do radar 39 minutos depois de decolar de Kuala Lumpur rumo a Pequim, e o radar militar o viu dar meia-volta; dados de satélite indicam horas de voo até o sul do Índico, e um flaperon achado na Ilha da Reunião em 2015, além de outros fragmentos na costa da África, foram ligados ao 777. A investigação malaia de 2018 não descartou 'interferência ilícita', e cerca de 120 mil km² de fundo já foram vasculhados sem achar a fuselagem.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes"
+    },
+    {
+     "nome": "gCaptain",
+     "url": "https://gcaptain.com/ocean-infinity-resumes-search-for-missing-malaysia-airlines-flight-mh370/"
+    },
+    {
+     "nome": "AP (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/articles/know-mystery-malaysia-airlines-flight-125011484.html"
+    }
+   ],
+   "adicionado_em": "2026-12-08"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-07",
-   "titulo": "Governo deve anunciar a 2ª etapa do ajuste fiscal",
-   "descricao": "Adiado da sexta (4), o pacote para conter o crescimento dos gastos da União deve ser apresentado na segunda, com Lula em Brasília.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "BP Money",
-    "url": "https://bpmoney.com.br/politica/novo-pacote-fiscal-governo-lula-proxima-semana/"
-   }
-  },
-  {
-   "data": "2026-12-07",
-   "titulo": "NASA mostra as primeiras imagens do telescópio Roman",
-   "descricao": "Às 17h30 de Brasília, numa transmissão do congresso da AGU em San Francisco (nasa.gov/live), a NASA divulga as primeiras imagens do Nancy Grace Roman, lançado em agosto num Falcon Heavy e com campo de visão mais de 100 vezes maior que o do Hubble.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "NASA",
-    "url": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/"
-   }
-  },
   {
    "data": "2026-12-08",
    "titulo": "NASA e Itália atualizam os planos da base lunar",
@@ -9946,6 +10404,16 @@
    "fonte": {
     "nome": "NASA",
     "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
+   }
+  },
+  {
+   "data": "2026-12-08",
+   "titulo": "Macron deve confirmar oito novos reatores nucleares EPR2",
+   "descricao": "Num Conselho de Política Nuclear no Eliseu, o programa francês de novos reatores deve subir de 6 para 14.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "Yahoo News",
+    "url": "https://ca.news.yahoo.com/macron-confirm-eight-reactors-amid-214928462.html"
    }
   },
   {
@@ -10029,6 +10497,16 @@
    }
   },
   {
+   "data": "2026-12-10",
+   "titulo": "Soai e Kagan recebem o Nobel de Química em Estocolmo",
+   "descricao": "Os laureados de 2026, premiados por descobertas sobre efeitos não lineares e autocatálise na síntese orgânica assimétrica, recebem medalha e diploma na cerimônia do dia 10.",
+   "categoria": "quimica",
+   "fonte": {
+    "nome": "EurekAlert (Universidade de Hiroshima)",
+    "url": "https://www.eurekalert.org/news-releases/1154017"
+   }
+  },
+  {
    "data": "2026-12-11",
    "titulo": "Prazo do orçamento nos EUA",
    "descricao": "Democratas tentam usar a votação do financiamento do governo para limitar o dinheiro de operações ofensivas contra o Irã.",
@@ -10069,6 +10547,16 @@
    }
   },
   {
+   "data": "2026-12-11",
+   "titulo": "Path of Exile 2 sai do acesso antecipado",
+   "descricao": "O RPG de ação chega à versão 1.0 no PC, PS5 e Xbox Series X|S.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "RPGFan",
+    "url": "https://www.rpgfan.com/2026/12/06/rpgs-coming-this-week-december-6-12-2026/"
+   }
+  },
+  {
    "data": "2026-12-12",
    "titulo": "Liberation Festival em São Paulo",
    "descricao": "Slaughter to Prevail, Dimmu Borgir, Testament e Charlotte Wessels tocam no Vibra São Paulo.",
@@ -10096,6 +10584,16 @@
    "fonte": {
     "nome": "NASA",
     "url": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+   }
+  },
+  {
+   "data": "2026-12-14",
+   "titulo": "Prazo final para o Knesset votar o governo Eisenkot",
+   "descricao": "A sessão de confiança tem de acontecer até esta segunda, sete dias depois do aviso ao plenário, e basta ter mais votos a favor que contra.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "Cleveland Jewish News (JNS)",
+    "url": "https://www.clevelandjewishnews.com/news/world_news/confidence-vote-on-eisenkot-government-not-before-wednesday/article_4178bcad-d743-4748-8c11-ae4dc7cff33f.html"
    }
   },
   {
@@ -10209,6 +10707,16 @@
    }
   },
   {
+   "data": "2026-12-24",
+   "titulo": "Solar Orbiter passa por Vênus e inclina a órbita para 24°",
+   "descricao": "O estilingue gravitacional de Natal eleva a inclinação da órbita da sonda para 24 graus e, segundo a ESA, marca o início da fase de altas latitudes (data sujeita a ajuste).",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "ESA",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter/Solar_Orbiter_perihelia_and_flybys"
+   }
+  },
+  {
    "data": "2026-12-31",
    "titulo": "Fim do mandato da UNIFIL no Líbano",
    "descricao": "A força de paz da ONU já começou a entregar posições no sul do Líbano ao exército libanês antes de encerrar a missão.",
@@ -10276,6 +10784,16 @@
    "fonte": {
     "nome": "Igor Miranda",
     "url": "https://igormiranda.com.br/2026/11/foo-fighters-dara-um-tempo-apos-turne-de-2027-segundo-dave-grohl/"
+   }
+  },
+  {
+   "data": "2027-02-23",
+   "titulo": "Sai o novo Fable",
+   "descricao": "O RPG da Playground Games chega ao PS5, Xbox Series X|S e PC.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "Insider Gaming",
+    "url": "https://insider-gaming.com/fable-to-have-a-playtime-of-15-20-hours/"
    }
   },
   {
@@ -10892,6 +11410,39 @@
    ],
    "certa": 0,
    "id": "palmeiras-penta-copa-do-brasil-gremio"
+  },
+  {
+   "pergunta": "Quantas estrelas aparecem na imagem do centro da Via Láctea feita pelo telescópio Roman?",
+   "opcoes": [
+    "Cerca de 3 milhões",
+    "Cerca de 30 milhões",
+    "Cerca de 300 milhões",
+    "Cerca de 3 bilhões"
+   ],
+   "certa": 2,
+   "id": "roman-primeiras-imagens-agu"
+  },
+  {
+   "pergunta": "Segundo a Strafe, quantas vezes a FURIA venceu a Spirit nos cinco confrontos entre as duas em 2026?",
+   "opcoes": [
+    "Nenhuma",
+    "Duas",
+    "Três",
+    "Cinco"
+   ],
+   "certa": 1,
+   "id": "major-cs2-previa-furia-spirit-quartas"
+  },
+  {
+   "pergunta": "Onde cientistas brasileiros mapearam a maior floresta marinha tropical do mundo?",
+   "opcoes": [
+    "Na foz do Amazonas",
+    "No Banco dos Abrolhos, entre a Bahia e o Espírito Santo",
+    "Em Fernando de Noronha",
+    "Nas Ilhas Cagarras, no Rio"
+   ],
+   "certa": 1,
+   "id": "abrolhos-floresta-marinha-tropical"
   }
  ]
 }
