@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-08",
+ "atualizado_em": "2026-12-09",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-07"
+  "fim": "2026-12-08"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "roman-primeiras-imagens-agu",
-  "abrolhos-floresta-marinha-tropical",
-  "major-cs2-previa-furia-spirit-quartas",
-  "ozzfest-reino-unido-2027-limp-bizkit",
-  "ajuste-fiscal-pec-78-bi-ibovespa-cai",
-  "chrome-p256-otan-criptografia-ia"
+  "rovers-marte-recordes-2026",
+  "soai-palestra-nobel",
+  "gta-vi-bafta-12-indicacoes-patch",
+  "anthropic-microsoft-limites-ia-criptografia",
+  "sepultura-1984-2026-redes",
+  "pentagono-casepoint-ia-arquivos-ovni"
  ],
  "categorias": [
   {
@@ -10393,29 +10393,519 @@
     }
    ],
    "adicionado_em": "2026-12-08"
+  },
+  {
+   "id": "nasa-asi-habitat-mph-lua",
+   "categoria": "espaco",
+   "data": "2026-12-08",
+   "simbolo": "Mh",
+   "nome": "Casa na Lua",
+   "corpo": "Lua",
+   "titulo": "NASA e Itália assinam acordo: a ASI vai projetar o módulo-casa da base lunar",
+   "resumo": "Na terça (8), no Dia Espacial Italiano, na embaixada da Itália em Washington, o administrador da NASA, Jared Isaacman, e o comissário especial da Agência Espacial Italiana (ASI), Mario Cospito, assinaram o acordo de implementação do Módulo de Habitação Multipropósito (MPH): a ASI projeta e constrói o módulo pressurizado, e a NASA integra, lança e entrega na superfície da Lua. Lá dentro, astronautas americanos e de outros países poderão morar até 30 dias, com suporte de vida, preparo e estoque de comida, lugar para dormir, higiene e comunicações. A NASA ainda pretende dar à ASI duas vagas de astronauta em futuras missões à superfície lunar, e parte da tripulação do Artemis III, incluindo o italiano Luca Parmitano, da ESA, estava lá. O release da NASA não traz data de lançamento; segundo o Cosmic Herald, a ASI fala em não antes de 2033.",
+   "angulo_quimico": "Suporte de vida é química aplicada em ambiente fechado: tirar o CO₂ que a tripulação exala, repor O₂ e controlar a umidade, durante semanas, sem janela para abrir.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASA",
+     "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/"
+    },
+    {
+     "nome": "Cosmic Herald",
+     "url": "https://cosmicherald.com/article/nasa-italy-sign-moon-base-habitat-agreement-december-2026"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "imap-filamento-heliosfera",
+   "categoria": "espaco",
+   "data": "2026-12-08",
+   "simbolo": "Im",
+   "nome": "IMAP",
+   "corpo": "Heliosfera",
+   "titulo": "IMAP acha um 'filamento' na borda do sistema solar: 1ª evidência de vórtice",
+   "resumo": "Com seis meses de dados, a sonda IMAP, da NASA, apresentou no congresso da AGU (7 e 8/12) novos mapas da heliosfera, a bolha que o vento solar sopra no meio interestelar. A novidade é um 'filamento' que a NASA chama de primeira evidência de um vórtice na borda: ela seria recortada e mutável, com vórtices se formando quando o ciclo de 11 anos do Sol passa do mínimo ao máximo. Além disso, a 'fita' é bem mais estreita do que se pensava, o 'cinturão' visto pela Cassini não existe (são estruturas separadas, o que reforça a heliosfera alongada, tipo biruta) e apareceu uma estrutura nova no meio dos quatro lobos da cauda. E a heliosfera está numa região onde duas nuvens interestelares se sobrepõem, da qual deve sair aos poucos nos próximos milênios.",
+   "angulo_quimico": "O IMAP enxerga por átomos neutros energéticos: um íon rápido rouba um elétron de um átomo neutro e passa a voar em linha reta, imune ao campo magnético. Os instrumentos cobrem uma faixa de energia 15 vezes maior que antes, com até 100 vezes mais sensibilidade e resolução, segundo a NASA.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASA Science",
+     "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "rovers-marte-recordes-2026",
+   "categoria": "espaco",
+   "data": "2026-12-08",
+   "simbolo": "Cu",
+   "nome": "Rovers",
+   "corpo": "Marte",
+   "titulo": "Curiosity vira o veterano de Marte em 23/12; NASA fecha o ano dos rovers",
+   "resumo": "Num balanço divulgado no dia 8, o JPL confirmou que em 23/12 o Curiosity completa 5.112 sóis e passa os 5.111 da Opportunity, virando a nave que mais tempo operou na superfície de outro planeta. Neste ano ele chegou a 1 km de subida no Monte Sharp (em 26/8), fez o 49º furo de broca (no alvo 'Nazca', registrado em 7/11) e examinou a rocha 'Chiu Chiu', coberta de lascas do tamanho de grãos de arroz, sinal de que o começo da era mais seca de Marte foi surpreendentemente úmido. Já o Perseverance, dono do recorde de distância desde 11/10 (45,22 km, com mais de 90% do trajeto avaliado pelo piloto automático), achou no sítio 'Idubi', a oeste da borda da cratera Jezero, rochas ígneas e brechas de impacto com sinais de fusão 'diferentes de tudo' que a missão já viu; restam cinco tubos de amostra vazios.",
+   "angulo_quimico": "As lascas da 'Chiu Chiu' contam uma história de evaporação: segundo a NASA, formas parecidas crescem na Terra sob leitos de lagos secos, onde a água evapora, e o mineral cresceu dentro do sedimento antes de a rocha endurecer.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASA/JPL",
+     "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "koh-coupling-alcenos-tiois",
+   "categoria": "quimica",
+   "data": "2026-12-08",
+   "simbolo": "Kc",
+   "nome": "Acoplamento Koh",
+   "titulo": "Luz UV e ferro transformam alcenos comuns em agentes de alquilação",
+   "resumo": "Um grupo da Universidade Nacional de Singapura (NUS), liderado por Koh Ming Joo e Loh Kian Ping, publicou na Nature, no dia 8, o 'acoplamento Koh': a reação quebra seletivamente a dupla C=C de alcenos e usa um pedaço do esqueleto para acoplar com (hetero)aril tióis, formando novas ligações C–C e gerando (hetero)arenos alquilados. A luz UV primeiro monta um anel temporário de quatro membros, que depois se abre com a ajuda de um catalisador de ferro (cálculos computacionais esclareceram o papel do metal). Foram mais de 90 exemplos, e as sínteses do herbicida pirimisulfam e do fármaco omidenepag isopropil caíram de 10 para 5 etapas; no fármaco, o rendimento global subiu de menos de 1% para 24%.",
+   "angulo_quimico": "É uma inversão de lógica: em vez de adicionar algo à C=C, a reação sacrifica a dupla ligação e usa o alceno, um dos blocos mais baratos da química orgânica, como agente de alquilação 'não tradicional'.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NUS News",
+     "url": "https://news.nus.edu.sg/photochemical-coupling-redefines-molecular-synthesis"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-uv-iron-common-alkenes-blocks.html"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "nedo-craqueador-100-amonia",
+   "categoria": "quimica",
+   "data": "2026-12-07",
+   "simbolo": "Am",
+   "nome": "Forno a amônia",
+   "titulo": "Japão roda forno de craqueamento de nafta com 100% de amônia nos queimadores",
+   "resumo": "A NEDO e as parceiras Mitsui Chemicals, Maruzen Petrochemical, Toyo Engineering e Sojitz Machinery anunciaram no dia 7 que um forno de teste de craqueamento de nafta funcionou com amônia fornecendo 100% do calor dos queimadores de piso e de parede (os pilotos de ignição ainda usam um pouco de off-gas convencional). Os rendimentos de eteno e propeno ficaram comparáveis aos da queima tradicional, e a eficiência térmica, parecida com a de fornos existentes. É o passo seguinte ao teste de 85% anunciado em setembro, quando só os queimadores de piso usavam amônia; o projeto, do Green Innovation Fund, vai até o ano fiscal de 2030 e ainda não é a conversão de um craqueador comercial.",
+   "angulo_quimico": "NH₃ não tem carbono: queimada (4NH₃ + 3O₂ → 2N₂ + 6H₂O), não solta CO₂ no forno, uma das maiores fontes de emissão de um complexo petroquímico. O calcanhar de aquiles é o NOx vindo do nitrogênio do combustível, que as empresas ainda vão avaliar; a carga de nafta não muda, troca só o combustível.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Chemical Processing",
+     "url": "https://www.chemicalprocessing.com/industrynews/news/55423557/mitsui-achieves-100-ammonia-firing-in-cracker-test-furnace"
+    },
+    {
+     "nome": "IBTimes Japan",
+     "url": "https://jp.ibtimes.com/nedo-tests-naphtha-cracker-100-ammonia-main-burners-105424"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "soai-palestra-nobel",
+   "categoria": "quimica",
+   "data": "2026-12-08",
+   "simbolo": "So",
+   "nome": "Nobel",
+   "titulo": "Soai faz a palestra do Nobel com duas mãos direitas e exalta o poder da química",
+   "resumo": "Na terça (8), na Universidade de Estocolmo, o japonês Kenso Soai, 76 anos, da Universidade de Ciências de Tóquio, deu em cerca de 30 minutos sua palestra comemorativa do Nobel de Química de 2026, que divide com o francês Henri Kagan 'pela descoberta de efeitos não lineares e da autocatálise na síntese orgânica assimétrica'. Para explicar quiralidade, mostrou que duas mãos direitas se cumprimentam, mas uma direita e uma esquerda não, e por que a forma 3D das moléculas importa nos seres vivos. Sobre a 'reação de Soai', brincou que não foi ele quem deu o nome (o termo pegou depois que um professor de Princeton o usou num artigo de 2003), e fechou dizendo que 'a química tem o poder extraordinário de criar moléculas com estruturas e funções sem precedentes'. A entrega das medalhas é no dia 10.",
+   "angulo_quimico": "Na autocatálise assimétrica, o produto quiral catalisa a própria formação, então um pequeno excesso de uma das 'mãos' pode ser amplificado a cada ciclo; é por isso que a reação de Soai aparece sempre na discussão sobre por que a vida usa moléculas de uma mão só.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Jiji Press",
+     "url": "https://jen.jiji.com/japan/society/2026120802018/"
+    },
+    {
+     "nome": "NobelPrize.org",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2026/soai/lecture/"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "gta-vi-bafta-12-indicacoes-patch",
+   "categoria": "games",
+   "data": "2026-12-08",
+   "simbolo": "Ba",
+   "nome": "BAFTA Games",
+   "titulo": "GTA VI lidera a lista longa do BAFTA com 12 indicações e ganha mais um patch",
+   "resumo": "Na terça (8), o BAFTA soltou a lista longa do seu prêmio de games de 2027, e o GTA VI aparece na frente com 12 indicações, segundo a VGC. Entraram na disputa 252 jogos lançados entre 15/11/2025 e 19/11/2026, em 17 categorias; a lista ainda vai ser enxugada, os membros votam em Melhor Jogo a partir de fevereiro e os vencedores saem em 14 de abril. No mesmo dia, a Rockstar lançou o patch 1.003.001 no PS5 e no Xbox, que destrava as missões Fully Catered, Power Play e The Cartel Heist, deixa o autosave mais confiável e acaba com o bug de ficar preso na oficina do Joey, segundo a PlayStation LifeStyle.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "VGC",
+     "url": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/"
+    },
+    {
+     "nome": "PlayStation LifeStyle",
+     "url": "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "cyberpunk-2077-patch-2-51-mods",
+   "categoria": "games",
+   "data": "2026-12-08",
+   "simbolo": "Cy",
+   "nome": "Cyberpunk 2077",
+   "titulo": "Cyberpunk 2077 ganha patch 2.51 com mais de 70 mods novos, até nos consoles",
+   "resumo": "A CD Projekt Red soltou na terça (8) o patch 2.51 de Cyberpunk 2077 para PC, Mac, PS5, Xbox Series e Switch 2, com mais de 70 mods novos no suporte a mods entre plataformas, segundo o RPG Site. O botão de limpar dados de mods, que era exclusivo do Switch 2, chegou aos outros consoles para resolver downloads que travam, e a faca Boar Carver virou arma icônica com efeito próprio. Também vieram limite na cadência de tiro com duas armas, tempo de recarga para o golpe Heywood Hurricane, correções em missões como Clampdown e Welcome to Paradise e otimizações de desempenho no Switch 2.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "RPG Site",
+     "url": "https://www.rpgsite.net/news/21886-cyberpunk-2077-update-2-51-patch-notes-console-mods-switch-2-optimization-dogtown"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "anthropic-microsoft-limites-ia-criptografia",
+   "categoria": "tecnologia",
+   "data": "2026-12-08",
+   "simbolo": "Cr",
+   "nome": "Criptografia",
+   "titulo": "Anthropic proíbe o Claude de criar ataques à criptografia, e Microsoft pede lei",
+   "resumo": "Na terça (8), a Anthropic mudou suas regras de uso e passou a barrar o Claude de criar 'ataques novos ou melhorados' contra a criptografia amplamente usada, incluindo os substitutos pós-quânticos; as travas valem para todos os clientes, até para pesquisadores do programa de verificação cibernética da empresa, segundo o BleepingComputer. Achar falhas de implementação e corrigir configuração insegura continuam liberados, e a Anthropic estima que menos de 0,006% das sessões do seu modelo topo de linha serão afetadas. No mesmo dia, Brad Smith, presidente da Microsoft, escreveu que os governos precisam pôr 'fora de alcance' capacidades perigosas da IA, como quebrar criptografia, e defendeu limites para empresas privadas usarem esse tipo de IA, segundo o Business Insider. É a reação às fraquezas na matemática da criptografia que modelos ainda não lançados de OpenAI e Anthropic acharam; o NYT fala em ataque a curvas elípticas, mas a curva exata segue sem nome.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+    },
+    {
+     "nome": "Business Insider (via Yahoo)",
+     "url": "https://www.yahoo.com/news/politics/articles/microsoft-president-says-deploying-ai-142030038.html"
+    },
+    {
+     "nome": "The Washington Post",
+     "url": "https://www.washingtonpost.com/technology/2026/12/08/government-should-consider-blocking-private-firms-getting-most-dangerous-ai-microsoft-says/"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "nvidia-nota-credito-prazo-10q",
+   "categoria": "tecnologia",
+   "data": "2026-12-08",
+   "simbolo": "Nv",
+   "nome": "Nvidia",
+   "titulo": "Nvidia pode perder a nota AA, e o prazo do relatório à SEC vence nesta quarta",
+   "resumo": "A CNBC mostrou na terça (8) que a nota de crédito da Nvidia pode ser a próxima vítima do caso Jensen Huang: a S&P, que dá AA à empresa, a pôs em observação com viés negativo no fim de novembro e avisou que pode rebaixá-la em até 90 dias, e um analista da CreditSights vê chance 'bem alta' de corte de um degrau. O CDS de cinco anos, uma espécie de seguro contra calote, subiu quase 7% numa semana, para 135,7 pontos-base, e mais de 290% no ano. A ação fechou a terça em US$ 129,86 (-0,77%), e o prazo estendido para entregar o 10-Q termina nesta quarta (9); se a Nvidia perder, a Nasdaq manda um aviso de descumprimento e a empresa ganha 60 dias para apresentar um plano, explica o Motley Fool.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CNBC",
+     "url": "https://cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html"
+    },
+    {
+     "nome": "The Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "atom-computing-355-milhoes-quantica",
+   "categoria": "tecnologia",
+   "data": "2026-12-08",
+   "simbolo": "At",
+   "nome": "Atom Computing",
+   "titulo": "Atom Computing capta US$ 355 milhões para computador quântico de átomos neutros",
+   "resumo": "A americana Atom Computing anunciou na terça (8) uma rodada de US$ 355 milhões, que leva seu valor a US$ 5,9 bilhões, liderada pela USIT e com Fidelity International e J.P. Morgan entre os novos investidores, segundo o SiliconANGLE. A empresa diz ter juntado mais de US$ 780 milhões em 2026, somando investimento e contratos com o governo dos EUA. Ela usa como qubits átomos neutros presos por lasers numa grade 2D e, em outubro de 2023, foi a primeira a passar de mil qubits (1.180). 'A computação quântica tolerante a falhas está saindo da promessa científica para o uso real', disse o CEO Ben Bloom.",
+   "angulo_quimico": "Aqui o qubit é um átomo de verdade: como todos os átomos de um mesmo isótopo são idênticos, os qubits já nascem iguais, sem a variação de fabricação dos chips supercondutores, e a informação fica nos níveis de energia do átomo, controlados com laser.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/08/atom-computing-raises-355m-to-bring-capable-fault-tolerant-quantum-computing-to-the-world/"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "australia-post-woolworths-ataques",
+   "categoria": "tecnologia",
+   "data": "2026-12-08",
+   "simbolo": "Au",
+   "nome": "Austrália",
+   "titulo": "Correio da Austrália expõe dados de 5 milhões, e a Woolworths sofre novo ataque",
+   "resumo": "A Australia Post, o correio estatal australiano, revelou na terça (8) que um invasor entrou nos seus sistemas em 4 de dezembro e expôs nome, endereço e contato de até 5 milhões de clientes, além de dados de 335 mil funcionários e ex-funcionários, segundo a ABC; a empresa diz que não vazaram dados bancários, de cartão ou documentos e que o incidente foi contido. Ao mesmo tempo, a Woolworths, maior rede de supermercados do país, sofreu o segundo ataque em menos de uma semana e tirou as compras online do ar, segundo a Al Jazeera. O ministro de Assuntos Internos, Tony Burke, chamou os supermercados para uma reunião de emergência e ligou a onda de ataques à IA, que, segundo ele, está 'achando vulnerabilidades, e achando rápido'.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "ABC News (Austrália)",
+     "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "iron-maiden-nicko-sem-disco-novo",
+   "categoria": "rock",
+   "data": "2026-12-08",
+   "simbolo": "IM",
+   "nome": "Iron Maiden",
+   "titulo": "Nicko McBrain acha que o Iron Maiden não grava mais disco: 'vai ser mais turnê'",
+   "resumo": "Em entrevista à SiriusXM repercutida pela Louder na terça (8), Nicko McBrain, 74 anos, que se despediu da bateria do Iron Maiden na estrada no show de 7 de dezembro de 2024 em São Paulo, disse que não acredita que a banda volte ao estúdio: 'Vai ser mais turnê do que fazer outro álbum, eu acho'. Ele ainda elogiou o substituto Simon Dawson por ajudar a dar fôlego à banda. A opinião bate de frente com a de Bruce Dickinson, que em junho disse à Kerrang! que preferia um disco novo a mais turnê, enquanto Steve Harris pensaria o contrário. O último de estúdio segue sendo 'Senjutsu', de 2021, e a turnê Run For Your Lives fecha com uma perna na América do Norte entre abril e maio de 2027.",
+   "ouvir": "Senjutsu (2021), 'The Writing on the Wall'",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Louder",
+     "url": "https://loudersound.com/news/no-new-iron-maiden-album-nicko-mcbrain-2026"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "spiritbox-pausa-gta-vi",
+   "categoria": "rock",
+   "data": "2026-12-08",
+   "simbolo": "Sb",
+   "nome": "Spiritbox",
+   "titulo": "Spiritbox vai dar um tempo em 2027, e o guitarrista quer jogar GTA VI",
+   "resumo": "O guitarrista Mike Stringer, que fundou o Spiritbox em 2017 com a mulher, a vocalista Courtney LaPlante, contou à revista australiana Blunt, nos bastidores do Good Things Festival em Sydney, que a banda vai fazer uma pausa no ano que vem para 'ser humano um pouco', segundo a Vice, que publicou a história na terça (8). Ele diz que a banda deve continuar compondo por diversão, não necessariamente para um disco, porque 'nunca é uma pausa de verdade', e que nos planos estão uns dias de descanso jogando GTA VI. Por enquanto, o único show marcado é o Ozzfest 2027, em julho; o último álbum é 'Tsunami Sea', de 2025.",
+   "ouvir": "Tsunami Sea (2025)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Vice",
+     "url": "https://vice.com/en/article/grammy-nominated-metal-band-wants-to-take-a-break-and-play-gta-6"
+    },
+    {
+     "nome": "Mixdown",
+     "url": "https://mixdownmag.com.au/features/mike-stringer-on-spiritboxs-tranisiton-from-bedroom-moshers-to-arena-headliners/"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "sepultura-1984-2026-redes",
+   "categoria": "rock",
+   "data": "2026-12-07",
+   "simbolo": "Se",
+   "nome": "Sepultura",
+   "titulo": "Sepultura troca as redes por '1984-2026' e põe a data final na banda",
+   "resumo": "Um mês depois do último show, em 7 de novembro no Suhai Music Hall, em São Paulo, o Sepultura atualizou suas redes sociais na segunda (7) com o logo da banda e as datas '1984-2026', sem nenhuma mensagem, segundo o cleveland.com. A formação final foi Paulo Jr., Andreas Kisser, Derrick Green e Greyson Nekrutman, e a despedida da turnê '40 Years Celebrating Life Through Death' teve ex-integrantes como Jean Dolabella e Jairo Guedz. Kisser, porém, já tinha dito ao Metal On Tap que 'as possibilidades estão sempre abertas' e não descartou uma volta no futuro.",
+   "ouvir": "Chaos A.D. (1993), 'Refuse/Resist'",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "cleveland.com (via Yahoo)",
+     "url": "https://www.yahoo.com/entertainment/music/articles/heavy-metal-band-calls-quits-110808446.html"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "eisenkot-tropper-renuncia-voto-quinta",
+   "categoria": "mundo",
+   "data": "2026-12-08",
+   "simbolo": "IL",
+   "nome": "Knesset",
+   "titulo": "Aliado de Eisenkot renuncia para não votar contra, e Netanyahu chama protesto",
+   "resumo": "O deputado Chili Tropper, do Yashar, renunciou ao Knesset nesta terça (8) para não ter de votar contra o governo do próprio partido, que vai depender do apoio externo de partidos árabes; Eisenkot disse que ele cumpriu o que os dois tinham combinado, e o coronel da reserva Nir Hagbi fica com a vaga. Com só 47 das 120 cadeiras, Eisenkot quer empossar o governo na quinta e corre para fechar com o ultraortodoxo UTJ, que, segundo a mídia israelense, levaria três ministérios, mas o acordo ainda não saiu. Netanyahu, premiê interino, convocou apoiadores para protestar diante do Knesset contra o que chamou de 'governo da destruição'.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Times of Israel",
+     "url": "https://www.timesofisrael.com/yashar-mk-tropper-quits-knesset-heeding-pressure-not-to-vote-against-eisenkot-government/"
+    },
+    {
+     "nome": "Ynetnews",
+     "url": "https://www.ynetnews.com/article/r1c22trlmg"
+    },
+    {
+     "nome": "Times of Israel (ao vivo, 8/12)",
+     "url": "https://www.timesofisrael.com/liveblog-december-08-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "macron-oito-epr2-chinon-blayais",
+   "categoria": "mundo",
+   "data": "2026-12-08",
+   "simbolo": "FR",
+   "nome": "Nuclear francês",
+   "titulo": "Macron manda a EDF construir mais 8 EPR2, e a França chega a 14 novos reatores",
+   "resumo": "Num vídeo nas redes nesta terça (8), Macron pediu à EDF mais oito reatores EPR2, em pares, nas usinas de Chinon, Nogent-sur-Seine, Blayais e Creys-Malville; somados aos seis já previstos em Penly, Gravelines e Bugey, são 14 reatores em sete locais. O primeiro, em Penly, deve ligar em 2038, com a meta de pôr um por ano em operação depois disso, e Macron mandou a EDF estudar uma terceira leva, a ser decidida até 2030. Na véspera, Paris recebeu de Bruxelas uma 'carta de conforto' sobre a ajuda estatal aos seis primeiros, orçados pela EDF em € 72,8 bilhões (em euros de 2020), mas a decisão formal da Comissão Europeia ainda não saiu.",
+   "angulo_quimico": "Creys-Malville abrigou o Superphénix, protótipo de reator rápido refrigerado a sódio líquido, um metal que pega fogo no ar e reage violentamente com a água. Os EPR2 vão pelo caminho clássico: água sob pressão tirando o calor do urânio.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Journal du Net",
+     "url": "https://www.journaldunet.com/economie/industrie/1560003-emmanuel-macron-demande-a-edf-de-construire-huit-epr2-supplementaires/"
+    },
+    {
+     "nome": "MCE TV / Ouest-France",
+     "url": "https://mcetv.ouest-france.fr/2026/macron-huit-reacteurs-epr2-sites-nucleaire/"
+    },
+    {
+     "nome": "L'EnerGeek",
+     "url": "https://lenergeek.com/2026/12/08/epr2-edf-lettre-confort-bruxelles-aides-etat-decembre-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "afd-siegmund-saxonia-anhalt-governador",
+   "categoria": "mundo",
+   "data": "2026-12-08",
+   "simbolo": "DE",
+   "nome": "AfD no poder",
+   "titulo": "AfD faz seu 1º governador: Ulrich Siegmund assume a Saxônia-Anhalt",
+   "resumo": "Ulrich Siegmund foi eleito nesta terça (8) ministro-presidente (o equivalente a governador) da Saxônia-Anhalt, no 2º turno da votação no parlamento estadual, com 44 votos, dois a mais que o necessário: é a primeira vez que a AfD, de extrema direita, comanda um governo estadual na Alemanha. Como o partido tem 39 cadeiras, precisou de votos de outras bancadas. O chanceler Friedrich Merz falou numa 'ruptura profunda para o nosso país', e o democrata-cristão Mike Mohring, da CDU de Merz, vai fazer parte do gabinete da AfD, segundo o t-online.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "t-online",
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101566818/sachsen-anhalt-afd-politiker-ulrich-siegmund-ist-ministerpraesident.html"
+    },
+    {
+     "nome": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-siegmund-afd-100.html"
+    },
+    {
+     "nome": "Euronews",
+     "url": "https://de.euronews.com/2026/12/08/afd-sachsen-anhalt-wahl-siegmund"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "catar-umm-slal-culpa-ira-gnl",
+   "categoria": "mundo",
+   "data": "2026-12-08",
+   "simbolo": "QA",
+   "nome": "Gás do Catar",
+   "titulo": "Catar culpa o Irã por ataque a seu navio de gás: 'escalada séria'",
+   "resumo": "O governo do Catar acusou o Irã nesta terça (8) pelo ataque de segunda ao Umm Slal, navio-tanque de gás natural liquefeito da Nakilat atacado ao cruzar o Golfo; a tripulação saiu ilesa, mas o navio ficou avariado, e Doha chamou o ataque de 'escalada séria', segundo o Al-Monitor. O Irã não se pronunciou especificamente sobre o caso. Já a Marinha iraniana disse que outro petroleiro bateu numa mina a leste do estreito na madrugada de terça, numa área que Teerã declarou restrita.",
+   "angulo_quimico": "Para caber no navio, o gás natural (quase só metano) é resfriado a uns -162 °C e vira líquido, ocupando cerca de 600 vezes menos espaço.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/qatar-blames-iran-lng-tanker-attack-strait-hormuz-exports-lag"
+    },
+    {
+     "nome": "NewsCubby",
+     "url": "https://www.newscubby.com/briefings/qatar-accuses-iran-umm-slal-tanker-hormuz-december-2026"
+    },
+    {
+     "nome": "Times of Israel (ao vivo, 8/12)",
+     "url": "https://www.timesofisrael.com/liveblog-december-08-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "camara-urgencia-pacote-receitas-318",
+   "categoria": "brasil",
+   "data": "2026-12-08",
+   "simbolo": "R$",
+   "nome": "Pacote fiscal",
+   "titulo": "Câmara acelera a taxação de bancos e big techs, e a Bolsa cai pelo 6º dia",
+   "resumo": "Na noite desta terça (8), a Câmara aprovou por 318 a 153 a urgência do projeto que sobe a CSLL dos bancos de 20% para 25%, cria uma Cide-Digital de 5% sobre a receita das big techs e taxa produtores rurais que ganham mais de R$ 600 mil por ano; o mérito vai a voto nesta quarta. No Senado, Alcolumbre quer a PEC do ajuste como primeiro item da pauta de quarta, mas o corte de 30% nas emendas (R$ 17,2 bi em 2027) enfrenta resistência e pode cair para 20%. No mercado, o Ibovespa caiu 0,68%, a 167.726 pontos, sexto pregão seguido no vermelho, e o dólar fechou perto de R$ 5,72, no dia em que o Copom começou a reunião em que o mercado espera a Selic mantida em 13,75%.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Mix Vale",
+     "url": "https://www.mixvale.com.br/2026/12/09/camara-aprova-urgencia-por-318-votos-a-153-para-projeto-do-pacote-fiscal/"
+    },
+    {
+     "nome": "Tribuna do Sertão",
+     "url": "https://www.tribunadosertao.com.br/financas/2026/12/09/1040280-governo-tenta-votar-hoje-na-camara-e-no-senado-projetos-do-pacote-fiscal"
+    },
+    {
+     "nome": "Metrópoles",
+     "url": "https://metropoles.com/brasil/ajuste-fiscal-alcolumbre-diz-desejar-que-pec-seja-1o-item-da-pauta-na-4a"
+    },
+    {
+     "nome": "Money Times",
+     "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-8-12-26-lils-davs/"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "abel-coletiva-doha-toluca-cbf",
+   "categoria": "brasil",
+   "data": "2026-12-08",
+   "simbolo": "PA",
+   "nome": "Palmeiras",
+   "titulo": "Abel reclama da CBF e deve repetir no Catar o time que bateu o Grêmio",
+   "resumo": "Na véspera da estreia na Copa Intercontinental, contra o Toluca, nesta quarta às 14h (de Brasília) no estádio Jassim Bin Hamad, em Doha, Abel Ferreira disse que 'a probabilidade de jogar a mesma equipe é grande, mas posso fazer alterações'. O técnico reclamou que a CBF poderia ter marcado a final da Copa do Brasil para sábado, dando mais um dia de preparo: o time saiu de Brasília na segunda e só chegou ao Catar na terça, com um treino só para medir quem aguenta 100%. A dúvida é Piquerez, com dores musculares; Arthur deve seguir na lateral esquerda.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Flashscore",
+     "url": "https://www.flashscore.com.br/noticias/futebol-copa-intercontinental-fifa-abel-indica-palmeiras-para-intercontinental-e-critica-cbf-poderia-ter-ajudado/lArkN3Pr/"
+    },
+    {
+     "nome": "Tribuna do Sertão",
+     "url": "https://www.tribunadosertao.com.br/esportes/2026/12/08/1039767-abel-vai-medir-intensidade-do-grupo-para-definir-o-palmeiras-que-estreia-no-intercontinental"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/abel-ferreira-indica-escalacao-do-palmeiras-para-mundial/"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "pentagono-casepoint-ia-arquivos-ovni",
+   "categoria": "misterios",
+   "data": "2026-12-08",
+   "simbolo": "OV",
+   "nome": "Arquivos OVNI",
+   "titulo": "Pentágono contrata IA para acelerar a liberação dos arquivos sobre OVNIs",
+   "resumo": "O Pentágono anunciou nesta terça (8) um contrato de até US$ 4,9 milhões em cinco anos com a Casepoint, cujo software com IA vai ajudar o AARO, o escritório que investiga OVNIs, a triar, tarjar e desclassificar uma pilha de milhares de documentos e pedidos de acesso à informação.",
+   "teoria": "Para quem acompanha o tema, acelerar a desclassificação é o caminho para vir à tona o que o governo estaria escondendo, como provas de tecnologia não humana.",
+   "fatos": "O contrato é de ferramentas de revisão e tarja de documentos, não de investigação. E, até dezembro de 2026, nem o AARO, nem o francês GEIPAN, nem a equipe independente da NASA confirmaram evidência verificável de origem extraterrestre em nenhum caso resolvido.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "DefenseScoop",
+     "url": "https://defensescoop.com/2026/12/08/dod-buys-casepoint-software-products-uap-disclosure/"
+    },
+    {
+     "nome": "New Space Economy",
+     "url": "https://newspaceeconomy.ca/2026/12/08/what-do-80-years-of-reported-ufo-and-uap-shapes-reveal-about-hypothetical-extraterrestrial-visitors/"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "bilynskyj-dna-lula-sosia",
+   "categoria": "misterios",
+   "data": "2026-12-08",
+   "simbolo": "DN",
+   "nome": "Lula sósia?",
+   "titulo": "Deputado do PL pede DNA para provar que Lula não é sósia, e Lula faz piada",
+   "resumo": "O deputado Paulo Bilynskyj (PL-SP) pediu num vídeo que Lula faça um exame de DNA com o filho, Lulinha, e nesta terça (8) lançou um abaixo-assinado pelo teste em nome da 'transparência'.",
+   "teoria": "Vídeos e memes que circulam desde 2022 apontam supostas diferenças de aparência e dizem que o Lula de hoje seria um clone, um sósia ou alguém de máscara.",
+   "fatos": "Não há nenhuma evidência disso, e a imprensa trata o boato como desinformação. Lula ironizou numa live: 'não é possível alguém fazer um clone mais bonito do que aquele que a dona Lindu pariu'. Numa pesquisa Meio/Ideia de agosto, 12,5% dos eleitores disseram acreditar na troca e 59% acharam falso.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Tribuna do Norte (Estadão Conteúdo)",
+     "url": "https://tribunadonorte.com.br/politica/deputado-do-pl-propoe-que-lula-faca-um-teste-de-dna-para-provar-nao-e-um-sosia/"
+    },
+    {
+     "nome": "Diario de Pernambuco",
+     "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11731045-deputado-do-pl-propoe-que-lula-faca-um-teste-de-dna-para-provar-nao-e-um-sosia.html"
+    }
+   ],
+   "adicionado_em": "2026-12-09"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-08",
-   "titulo": "NASA e Itália atualizam os planos da base lunar",
-   "descricao": "No Dia Espacial Italiano, na embaixada da Itália em Washington, o administrador Jared Isaacman e o gerente do programa Moon Base, Carlos García-Galán, mostram o andamento da base na Lua, com painel de astronautas do Artemis III à tarde (evento presencial, sem transmissão).",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "NASA",
-    "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
-   }
-  },
-  {
-   "data": "2026-12-08",
-   "titulo": "Macron deve confirmar oito novos reatores nucleares EPR2",
-   "descricao": "Num Conselho de Política Nuclear no Eliseu, o programa francês de novos reatores deve subir de 6 para 14.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "Yahoo News",
-    "url": "https://ca.news.yahoo.com/macron-confirm-eight-reactors-amid-214928462.html"
-   }
-  },
   {
    "data": "2026-12-09",
    "titulo": "BepiColombo: MPO e Mio se separam em Mercúrio",
@@ -10454,6 +10944,26 @@
    "fonte": {
     "nome": "CNN Brasil",
     "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/palmeiras-sofre-no-fim-mas-vence-gremio-e-e-campeao-da-copa-do-brasil/"
+   }
+  },
+  {
+   "data": "2026-12-09",
+   "titulo": "Vence o prazo do relatório trimestral da Nvidia à SEC",
+   "descricao": "Último dia da extensão de cinco dias para a Nvidia entregar o 10-Q atrasado; se perder, recebe aviso de descumprimento da Nasdaq.",
+   "categoria": "tecnologia",
+   "fonte": {
+    "nome": "The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/"
+   }
+  },
+  {
+   "data": "2026-12-09",
+   "titulo": "Senado vota a PEC do ajuste, e a Câmara, o projeto que taxa bancos e big techs",
+   "descricao": "Votações simultâneas; na quinta as Casas trocam os textos, e o governo quer tudo aprovado antes do recesso.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "Tribuna do Sertão",
+    "url": "https://www.tribunadosertao.com.br/financas/2026/12/09/1040280-governo-tenta-votar-hoje-na-camara-e-no-senado-projetos-do-pacote-fiscal"
    }
   },
   {
@@ -10507,6 +11017,16 @@
    }
   },
   {
+   "data": "2026-12-10",
+   "titulo": "Knesset vota o governo Eisenkot",
+   "descricao": "O presidente do Knesset, Matan Kahana, marcou a sessão para as 14h de Israel (9h de Brasília); a negociação com o UTJ ainda corria.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog-december-09-2026/"
+   }
+  },
+  {
    "data": "2026-12-11",
    "titulo": "Prazo do orçamento nos EUA",
    "descricao": "Democratas tentam usar a votação do financiamento do governo para limitar o dinheiro de operações ofensivas contra o Irã.",
@@ -10554,6 +11074,16 @@
    "fonte": {
     "nome": "RPGFan",
     "url": "https://www.rpgfan.com/2026/12/06/rpgs-coming-this-week-december-6-12-2026/"
+   }
+  },
+  {
+   "data": "2026-12-11",
+   "titulo": "Until Dawn 2 mostra 75 minutos de gameplay",
+   "descricao": "Apresentação com gameplay e perguntas e respostas às 19h no horário do Pacífico (meia-noite de 11 para 12 em Brasília), no YouTube da PlayStation.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "Insider Gaming",
+    "url": "https://insider-gaming.com/until-dawn-2-gameplay-reveal-will-be-at-alamo-drafthouse-on-december-11/"
    }
   },
   {
@@ -10637,6 +11167,16 @@
    }
   },
   {
+   "data": "2026-12-16",
+   "titulo": "BepiColombo: MPO solta o escudo solar MOSIF",
+   "descricao": "Se a separação de 9–10/12 der certo, a europeia MPO solta a MOSIF, a estrutura-escudo que protegia a japonesa Mio, e fica livre para seguir rumo à própria órbita científica em Mercúrio.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "ESA",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
+   }
+  },
+  {
    "data": "2026-12-17",
    "titulo": "Começa a Steam Winter Sale",
    "descricao": "A próxima grande promoção da Steam começa em 17/12, já que a de outono rolou em outubro.",
@@ -10694,6 +11234,16 @@
    "fonte": {
     "nome": "Moncloa.com",
     "url": "https://www.moncloa.com/2026/12/03/reunion-feijoo-abascal-pacto-gobierno-3480407"
+   }
+  },
+  {
+   "data": "2026-12-23",
+   "titulo": "Curiosity passa a Opportunity e vira o veterano de Marte",
+   "descricao": "Com 5.112 sóis de operação, o Curiosity supera os 5.111 da Opportunity e vira a nave que mais tempo operou na superfície de outro planeta.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "NASA/JPL",
+    "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/"
    }
   },
   {
@@ -11443,6 +11993,39 @@
    ],
    "certa": 1,
    "id": "abrolhos-floresta-marinha-tropical"
+  },
+  {
+   "pergunta": "No teste japonês de 7/12, que combustível forneceu 100% do calor dos queimadores de um forno de craqueamento de nafta?",
+   "opcoes": [
+    "Hidrogênio",
+    "Amônia",
+    "Metanol",
+    "Biogás"
+   ],
+   "certa": 1,
+   "id": "nedo-craqueador-100-amonia"
+  },
+  {
+   "pergunta": "Com quantas indicações o GTA VI lidera a lista longa do BAFTA Games Awards de 2027?",
+   "opcoes": [
+    "8",
+    "10",
+    "12",
+    "17"
+   ],
+   "certa": 2,
+   "id": "gta-vi-bafta-12-indicacoes-patch"
+  },
+  {
+   "pergunta": "Com os oito novos EPR2 anunciados por Macron, quantos novos reatores desse tipo a França passa a planejar?",
+   "opcoes": [
+    "8",
+    "10",
+    "14",
+    "20"
+   ],
+   "certa": 2,
+   "id": "macron-oito-epr2-chinon-blayais"
   }
  ]
 }
