@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-09",
+ "atualizado_em": "2026-12-10",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-08"
+  "fim": "2026-12-09"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "rovers-marte-recordes-2026",
-  "soai-palestra-nobel",
-  "gta-vi-bafta-12-indicacoes-patch",
-  "anthropic-microsoft-limites-ia-criptografia",
-  "sepultura-1984-2026-redes",
-  "pentagono-casepoint-ia-arquivos-ovni"
+  "bepicolombo-mpo-mio-separados",
+  "storm58-exoluas-webb",
+  "pfas-plasmon-yale",
+  "twin-peaks-jogo-day-of-the-devs",
+  "google-computador-quantico-mit",
+  "the-town-2027-three-days-grace-crypta"
  ],
  "categorias": [
   {
@@ -10903,69 +10903,655 @@
     }
    ],
    "adicionado_em": "2026-12-09"
+  },
+  {
+   "id": "bepicolombo-mpo-mio-separados",
+   "categoria": "espaco",
+   "data": "2026-12-09",
+   "simbolo": "Bc",
+   "nome": "BepiColombo",
+   "corpo": "Mercúrio",
+   "titulo": "BepiColombo vira duas: MPO e Mio se separam em órbita de Mercúrio",
+   "resumo": "Deu certo. Na noite de quarta (9), depois do 'vai' dado pelo controle da ESA às 20h17 GMT (17h17 em Brasília), o orbitador europeu MPO e o japonês Mio deviam se soltar em órbita de Mercúrio por volta das 22h47 GMT (19h47 em Brasília): às 23h18 o Doppler já mostrava a mudança de velocidade, 'muito provavelmente' a ejeção do Mio, e às 23h37 a JAXA recebeu na antena de Usuda o primeiro sinal do Mio, acordado e já fora do escudo solar do MPO. À 0h36 GMT foi a vez do MPO, via New Norcia, avisar que reconheceu a separação e está no estado esperado como nave independente. Segundo a ESA, é a primeira missão a ter duas naves orbitando Mercúrio ao mesmo tempo; o balanço completo sai na manhã de quinta (10), e o MPO ainda solta o escudo MOSIF no dia 16.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "ESA (atualizações ao vivo)",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+    },
+    {
+     "nome": "ESA",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "mars-odyssey-fim-missao",
+   "categoria": "espaco",
+   "data": "2026-12-08",
+   "simbolo": "Od",
+   "nome": "Mars Odyssey",
+   "corpo": "Marte",
+   "titulo": "Fim da linha para a Odyssey: NASA encerra a veterana de Marte após 25 anos",
+   "resumo": "Lembra da pane de novembro? Não teve volta: num blog do dia 8, a NASA contou que a roda de reação que falhou no começo de novembro não serve mais para operar a nave; das quatro com que a Odyssey foi lançada, uma morreu em 2013 e só duas funcionavam direito, e ela precisa de pelo menos três para se orientar. O plano B eram os propulsores, mas a nave não tem medidor de combustível: no dia 6 a pressão nos tanques caiu, sinal de que restava só um dia ou dois de hidrazina, e no dia 7 os engenheiros mandaram a sequência de fim de missão. Em órbita desde 2001, ela passou mais tempo ao redor de Marte que qualquer outra nave; com isso, segundo a IFLScience, a NASA perde o segundo orbitador marciano no ano (o MAVEN foi dado como irrecuperável em junho). A boa notícia: o Perseverance voltou à ciência em 1º/12, usando o rádio UHF reserva com metade da potência, o que dá uns 70% a 80% do volume normal de dados.",
+   "angulo_quimico": "O relógio da Odyssey era químico: ela saiu da Terra com quase 225 kg de hidrazina (N₂H₄), e sem medidor a equipe só soube do fim pela queda de pressão. E foi a Odyssey que detectou hidrogênio perto da superfície, pista do gelo que a sonda Phoenix foi buscar em 2008.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASA Science",
+     "url": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/"
+    },
+    {
+     "nome": "IFLScience",
+     "url": "https://www.iflscience.com/rip-mars-odyssey-nasa-has-lost-a-second-mars-orbiter-this-year-85407"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "storm58-exoluas-webb",
+   "categoria": "espaco",
+   "data": "2026-12-09",
+   "simbolo": "St",
+   "nome": "Exoluas",
+   "corpo": "STORM 58",
+   "titulo": "Webb flagra três possíveis luas 'recém-nascidas' em volta de planeta em Órion",
+   "resumo": "Num artigo na Astrophysical Journal Letters divulgado na quarta (9), a equipe de Andrew Vanderburg (Harvard, Center for Astrophysics) e Mary Anne Limbach (Universidade de Michigan) relata quatro quedas de brilho no STORM 58, um suposto planeta de umas oito massas de Júpiter no Aglomerado do Trapézio, na Nebulosa de Órion, a uns 1.500 anos-luz. Seriam três luas de 3 a 7 vezes o tamanho da Terra, dando a volta em menos de um dia a uns cinco dias, a até 45 km/s, e com cerca de 1 milhão de anos, as mais jovens entre a dúzia de candidatas a exolua já relatadas; o Webb observou a região por umas 36 horas (cerca de 2.000 imagens). Mas calma: cada candidata tem só uma ou duas passagens (o normal é exigir três), nuvens de poeira passando na frente podem imitar o sinal, e a equipe já pede mais tempo de telescópio.",
+   "angulo_quimico": "Se forem luas, são 'grandes e fofas', nas palavras de Vanderburg: núcleos com massa não muito maior que a da Terra, de rocha ou gelo, inflados por envelopes de hidrogênio. O planeta em si tem uns 2.250 K na superfície, segundo o CfA.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Harvard-Smithsonian CfA",
+     "url": "https://www.cfa.harvard.edu/news/star-nursery-close-earth-signs-three-newborn-moons"
+    },
+    {
+     "nome": "Gizmodo",
+     "url": "https://gizmodo.com/alien-moons-are-nearly-impossible-to-find-astronomers-may-have-spotted-3-at-once-2000850287"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "oued-chebeika-carbonatos",
+   "categoria": "espaco",
+   "data": "2026-12-09",
+   "simbolo": "Ci",
+   "nome": "Meteorito",
+   "corpo": "Asteroides",
+   "titulo": "Meteorito do Marrocos mostra que o carbono 'pesado' nasceu dentro do asteroide",
+   "resumo": "O Oued Chebeika 002, de uns 420 g, caiu num deserto do Marrocos e foi recuperado em junho de 2024; é um condrito carbonáceo do tipo CI. A equipe de Damanveer Grewal e Surjyendu Bhattacharjee, de Yale, mediu isótopos de carbono e oxigênio nos cristais de carbonato ricos em magnésio e ferro e concluiu, na Science Advances, que o carbono incomumente pesado deles veio de reações da água com matéria orgânica dentro do asteroide-mãe, e não de gelo de CO₂ herdado das regiões frias do sistema solar, como se pensava. 'Esses minerais contam como o asteroide processou sua água e seu carbono, não onde ele nasceu', diz Grewal, para quem isso muda a leitura dos carbonatos das amostras do asteroide Bennu, trazidas pela OSIRIS-REx.",
+   "angulo_quimico": "O título do artigo fala em evolução do fluido controlada pelo estado redox: os carbonatos guardam, camada por camada, como a água do asteroide mudou, e Bhattacharjee compara o método a 'ler anéis de árvore'. Para isso a equipe teve de criar novos padrões de referência para analisar esses carbonatos.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org (Yale)",
+     "url": "https://phys.org/news/2026-12-moroccan-meteorite-hints-asteroids-heavy.html"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "foldcat-proteina-primeiro",
+   "categoria": "quimica",
+   "data": "2026-12-09",
+   "simbolo": "Pp",
+   "nome": "Origem da vida",
+   "titulo": "Cadeias aleatórias se dobram e viram catalisador: a tese da 'proteína primeiro'",
+   "resumo": "Contra o favorito 'mundo de RNA', Ken Dill (Stony Brook) defende desde 2017 a hipótese 'foldcat': cadeias de peptídeos primitivas teriam se dobrado em formas compactas capazes de catalisar o crescimento de cadeias mais longas. Agora, na PNAS, com Donghui Zhang (LSU) e Ron Zuckermann (Molecular Foundry, Berkeley Lab), eles sintetizaram polímeros com sequências aleatórias de unidades hidrofóbicas e polares, usando peptoides (imitações de peptídeos) para simular a bagunça química da Terra primitiva. Por espalhamento de raios X, viram que boa parte dessas sequências colapsa em água numa estrutura compacta de cadeia única, como uma proteína moderna, cheia de cavidades de polaridades diferentes que, segundo os autores, favorecem a formação de ligações peptídicas. É um modelo de laboratório, não prova de como a vida começou, mas Dill diz que, se estiver certo, é o primeiro exemplo de um processo químico passo a passo rumo à célula.",
+   "angulo_quimico": "É o efeito hidrofóbico em ação: as unidades apolares fogem da água e se juntam no miolo, como no enovelamento de proteínas. Nos peptoides a cadeia lateral sai do nitrogênio, não do carbono alfa, o que facilita montar sequências sob medida.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org (Stony Brook University)",
+     "url": "https://phys.org/news/2026-12-true-life-earth-lab-protein.html"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "fdca-serragem-krict",
+   "categoria": "quimica",
+   "data": "2026-12-09",
+   "simbolo": "Fd",
+   "nome": "FDCA",
+   "titulo": "Serragem vira FDCA, o monômero do 'PET verde', sem precisar de alta pressão",
+   "resumo": "Pesquisadores do KRICT e da POSTECH, na Coreia do Sul, publicaram no Chemical Engineering Journal uma rota de três etapas que transforma celulose, e até serragem de madeira dura, em ácido 2,5-furanodicarboxílico (FDCA), monômero que pode substituir o ácido tereftálico do petróleo em garrafas. Primeiro a celulose vira 5-bromometilfurfural (BMF) à pressão atmosférica, com ácido sulfúrico e um sal de brometo num sistema bifásico (82% de rendimento; 73% a 79% num reator de 10 L); depois o BMF vira 5-acetoximetilfurfural (AMF) a 25 °C numa resina de troca iônica reaproveitada por 15 ciclos (mais de 95%), e a oxidação direta entrega FDCA com mais de 99% de pureza. O rendimento global foi de 59% molar a partir da celulose e 47,2% a partir da serragem, e a análise de ciclo de vida, feita por simulação, aponta 2,77 kg de CO₂-eq por kg de FDCA, contra 6,91 kg na rota que parte de açúcar comestível.",
+   "angulo_quimico": "O pulo do gato é trocar o cloro do clássico CMF (clorometilfurfural, feito com HCl) pelo bromo: segundo a equipe, o processo gasta mais de 30 vezes menos reagente halogenado e tem mais que o triplo da produtividade das rotas CMF/BMF anteriores. Ainda falta provar operação contínua em escala e custo; na Holanda, uma fábrica de 5 mil t/ano de FDCA começou em setembro, mas a partir de açúcar.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org (NST/KRICT)",
+     "url": "https://phys.org/news/2026-12-atmospheric-pressure-plastic-feedstock-sawdust.html"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "pfas-plasmon-yale",
+   "categoria": "quimica",
+   "data": "2026-12-09",
+   "simbolo": "Pf",
+   "nome": "PFAS",
+   "titulo": "Luz UV e paládio de 1 nm arrancam todo o flúor do PFOA e do PFOS, a frio",
+   "resumo": "Na Nature Water, a equipe de John Fortner, chefe de engenharia química e ambiental de Yale, mostrou um catalisador que, em temperatura ambiente e só com luz UV de baixa intensidade, removeu cerca de 100% do flúor do PFOA e do PFOS em 72 horas. São partículas de paládio ou platina de cerca de 1 nm presas em nanoesferas de sílica bem porosas, que atraem os PFAS e os seguram colados ao metal; a luz excita os elétrons da superfície do metal (ressonância de plasmon de superfície), e alguns escapam para a água como elétrons hidratados, que quebram a ligação C–F. O flúor sai como fluoreto, um átomo por vez, trocado por hidrogênio, sem acúmulo medível de PFAS de cadeia curta nas condições testadas, e sem adição de hidrogênio nem de outros reagentes. O catalisador ficou estável em testes de vários dias, sem perder metal para a água, e a matéria-prima custaria uns US$ 3,80 por grama, segundo a estimativa do texto.",
+   "angulo_quimico": "A C–F é a ligação simples mais forte da química orgânica, e por isso os métodos térmicos costumam exigir mais de 1.000 °C. Aqui quem faz o serviço é o elétron hidratado, que dura menos de um segundo; o primeiro uso realista, diz a equipe, seria em áreas muito contaminadas, como campos de treino de bombeiros.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org (Yale)",
+     "url": "https://phys.org/news/2026-12-uv-powered-treatment-chemicals-room.html"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "uranio-arenocenos-utep",
+   "categoria": "quimica",
+   "data": "2026-12-08",
+   "simbolo": "Ur",
+   "nome": "Urânio",
+   "titulo": "Urânio entre anéis de naftaleno, antraceno e perileno: sanduíches inéditos",
+   "resumo": "A equipe de Skye Fortier, da Universidade do Texas em El Paso, descreveu no JACS três 'arenocenos de urânio' feitos com os aromáticos naftaleno, antraceno e perileno, com o urânio preso a três grupos derivados desses anéis, arranjados como as pás de um catavento; em dois deles, nada mais se liga diretamente ao metal. Os autores dizem que esses complexos 'não têm precedentes entre os actinídeos', porque os sanduíches de urânio anteriores dependiam de grupos de apoio extras. Raios X, espectroscopia, medidas magnéticas e simulações mostraram que a interação urânio–ligante é mais forte com o naftaleno, o menor dos três, enquanto os orbitais 5f do urânio respondem por uma fatia maior da ligação nos compostos com grupos orgânicos maiores. As moléculas são instáveis e exigiram controle fino de temperatura, e entender como os elétrons se distribuem nelas levou quase uma década.",
+   "angulo_quimico": "Quanto os orbitais 5f entram na ligação é a grande discussão da química dos actinídeos: diferente dos 4f dos lantanídeos, mais escondidos, eles podem participar de verdade. O próximo passo da equipe é ver se esses compostos fazem transferências de vários elétrons de uma vez.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-scientists-uranium-sandwiches-reveal-metal.html"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "game-awards-vespera-injustice-3-witcher-4",
+   "categoria": "games",
+   "data": "2026-12-09",
+   "simbolo": "Ij",
+   "nome": "Véspera do TGA",
+   "titulo": "Véspera do Game Awards: vaza Injustice 3, e a loja do Xbox mostra a Ciri",
+   "resumo": "Na quarta (9), quatro imagens atribuídas a Injustice 3, da NetherRealm, apareceram no X e no Reddit: Superman preparando a visão de calor, Batman num traje-robô e a Batwoman. Os posts caíram por pedido de direitos autorais, o que dá peso ao vazamento, mas a Warner não confirmou nada, e o Kotaku lembra que, com tanta imagem feita por IA, é difícil checar. No mesmo dia, uma página de The Witcher 4 com arte nova da Ciri e botão de lista de desejos apareceu na loja do Xbox e sumiu em poucas horas, sem preço nem data (o jogo segue mirando 2028). E a Wccftech achou no SteamDB entradas de teste novas ligadas a Capcom, Square Enix, Kojima Productions e Rockstar North; o site chuta que a da Rockstar seja o GTA VI de PC, mas é só palpite.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Kotaku",
+     "url": "https://kotaku.com/injustice-3-key-art-leaks-ahead-of-likely-reveal-at-the-game-awards-2001006598"
+    },
+    {
+     "nome": "EventHubs",
+     "url": "https://www.eventhubs.com/news/2026/dec/09/rumor-injustice-3-tga2026-leak/"
+    },
+    {
+     "nome": "Tbreak",
+     "url": "https://tbreak.com/witcher-4-xbox-store-ciri-art-game-awards-2026/"
+    },
+    {
+     "nome": "Wccftech",
+     "url": "https://wccftech.com/the-game-awards-2026-square-enix-capcom-rockstar-games-kojima-productions-leaked/"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "twin-peaks-jogo-day-of-the-devs",
+   "categoria": "games",
+   "data": "2026-12-09",
+   "simbolo": "Tp",
+   "nome": "Twin Peaks",
+   "titulo": "Twin Peaks vira jogo: Cooper preso no Black Lodge, com cara de PS1",
+   "resumo": "Na quarta (9), véspera do Game Awards, o Day of the Devs revelou Twin Peaks: The Game, do estúdio britânico Observer Interactive, publicado por Paramount Games e PM Studios e, segundo a Variety, feito em parceria com o espólio de David Lynch. A história se passa entre o fim da 2ª temporada (1991) e a volta de 2017: você é o agente Dale Cooper, preso no Black Lodge, tentando reconstruir o que aconteceu com ele e com Laura Palmer. É um jogo de detetive que mistura point-and-click em primeira pessoa, exploração isométrica e trechos no Red Room, com visual pixelado de PS1 inspirado em Resident Evil e Dino Crisis, e passa por lugares como o Double R Diner e o One Eyed Jack's. Sai para PS5, Xbox Series, Switch 2 e PC, ainda sem data.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "VGC",
+     "url": "https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/"
+    },
+    {
+     "nome": "Variety",
+     "url": "https://variety.com/2026/gaming/news/twin-peaks-video-game-david-lynch-estate-1236969375/"
+    },
+    {
+     "nome": "VGC (Day of the Devs)",
+     "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-day-of-the-devs-the-game-awards-2026-edition/"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "playstation-prazo-discos-2027",
+   "categoria": "games",
+   "data": "2026-12-08",
+   "simbolo": "Ps",
+   "nome": "Fim do disco",
+   "titulo": "PlayStation dá o último prazo para jogo novo em disco: 1º de dezembro de 2027",
+   "resumo": "Um comunicado da Sony às editoras, revelado na terça (8) por Stephen Totilo, do Game File, marca 1º de dezembro de 2027 como o último dia para encomendar discos de jogos novos de PlayStation; a recomendação é ter código e arte aprovados até 22 de novembro. O memorando confirma o anúncio de julho: a Sony para de produzir discos de jogos novos em janeiro de 2028, mas quem encomendar dentro do prazo ainda pode lançar em 2028. Reimpressões de jogos já lançados continuam liberadas depois disso, e a Sony diz que vai oferecer às editoras um jeito de vender jogos no varejo físico sem disco, sem explicar como.",
+   "angulo_quimico": "O disco óptico é basicamente policarbonato, plástico feito a partir do bisfenol A, com uma camada metálica refletora fininha onde o laser lê os dados.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Game File",
+     "url": "https://www.gamefile.news/p/playstation-disc-deadline-2027"
+    },
+    {
+     "nome": "CBR",
+     "url": "https://www.cbr.com/playstation-physical-game-order-deadline-sony/"
+    },
+    {
+     "nome": "Wccftech",
+     "url": "https://wccftech.com/playstation-discs-ending-january-2028-reorders-caveat/"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "nvidia-entrega-10q-ultima-hora",
+   "categoria": "tecnologia",
+   "data": "2026-12-09",
+   "simbolo": "Nv",
+   "nome": "Nvidia 10-Q",
+   "titulo": "Nvidia entrega o relatório à SEC 50 minutos antes do prazo e revela intimação",
+   "resumo": "A Nvidia protocolou o 10-Q, o relatório trimestral à SEC, às 16h41 de Nova York da quarta (9), menos de 50 minutos antes do fim do prazo estendido, segundo o BeInCrypto (via Yahoo Finance). O documento revela uma intimação de grande júri do Departamento de Justiça, de dezembro de 2025, pedindo informações sobre a Megaspeed, e admite que os controles de divulgação não foram eficazes, embora diga que nenhum número foi distorcido; pelo mesmo site, a receita do trimestre dobrou em um ano, para US$ 115,8 bi. Um 8-K enviado minutos antes diz que a saída de Jensen Huang em 11/11 foi por violar o código de conduta e a política de conflito de interesses: ele abriu mão de ações avaliadas em uns US$ 189 milhões e voltou ao cargo com salário de US$ 1 por ano. A ação fechou a US$ 132,82 e balançou depois do pregão: o investingLive fala em alta de cerca de 2,2%, e o BeInCrypto, em queda a US$ 125,87 seguida de salto a US$ 136; na véspera, a Justiça dos EUA acusou três homens de desviar cerca de US$ 2,5 bi em servidores com GPUs B200 e H200 para a Megaspeed, e a Nvidia diz que está cooperando.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Yahoo Finance (BeInCrypto)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/delayed-nvidia-10-q-finally-220046083.html"
+    },
+    {
+     "nome": "investingLive",
+     "url": "https://investinglive.com/stocks/nvidia-s-10-q-signals-the-huang-investigations-are-only-beginning-with-a-new-subpoena/"
+    },
+    {
+     "nome": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    },
+    {
+     "nome": "SEC (10-Q da Nvidia)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "google-computador-quantico-mit",
+   "categoria": "tecnologia",
+   "data": "2026-12-09",
+   "simbolo": "Qm",
+   "nome": "Google + MIT",
+   "titulo": "Google fecha a primeira venda de computador quântico, e o cliente é o MIT",
+   "resumo": "O Google anunciou na quarta (9) o primeiro contrato comercial da sua divisão quântica: vai instalar um computador quântico dedicado ao MIT, no novo Quantum Systems Laboratory, em Cambridge (EUA), num acordo de vários anos. A máquina usará o 'processador supercondutor mais novo disponível' do Google, sem nome nem número de qubits divulgados; o MIT diz que ele é bem mais rápido que o chip apresentado em 2024, que o SiliconANGLE presume ser o Willow, de 105 qubits. A instalação começa em 2027, a previsão é ligar em 2028, o Google Quantum AI vai operar o sistema para a universidade, e o preço não foi revelado. Os pesquisadores vão usá-lo para estudar física quântica, correção de erros e algoritmos.",
+   "angulo_quimico": "O Google vende a máquina como instrumento para física, materiais e ciências da vida: simular moléculas é um dos usos mais esperados da computação quântica. E qubit supercondutor só funciona perto do zero absoluto, num refrigerador de diluição que usa uma mistura de hélio-3 e hélio-4.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Google (blog)",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"
+    },
+    {
+     "nome": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/09/google-inks-its-first-commercial-quantum-computer-deal-with-mit/"
+    },
+    {
+     "nome": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/google-lands-mit-as-its-first-on-site-quantum-computing-customer-125504447.html"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "gemini-agente-claude-openai",
+   "categoria": "tecnologia",
+   "data": "2026-12-09",
+   "simbolo": "Gm",
+   "nome": "Agente Gemini",
+   "titulo": "Google abre o agente Gemini para empresas do mundo todo, com o Claude dentro",
+   "resumo": "Sundar Pichai anunciou na quarta (9) que o agente Gemini para empresas começa a chegar a companhias do mundo inteiro, na web e no celular, integrado ao Google Workspace. O curioso é que ele não roda só o Gemini: as empresas já podem plugar os modelos Claude, da Anthropic, e o agente escolhe o melhor modelo para cada tarefa; os modelos da OpenAI chegam 'na semana que vem', segundo Pichai. Também entram em prévia os 'Minis', agentes especializados em tarefas repetitivas, como preparar briefing de cliente ou controlar despesas, e os Minis de equipe ganham conta própria no Workspace, segundo o heise.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Google (blog)",
+     "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+    },
+    {
+     "nome": "heise online",
+     "url": "https://www.heise.de/en/news/Google-opens-Gemini-for-business-to-companies-worldwide-11555407.html"
+    },
+    {
+     "nome": "PYMNTS",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-challenges-enterprise-software-rivals-with-global-ai-agent-rollout/"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "criptografos-reagem-regra-anthropic",
+   "categoria": "tecnologia",
+   "data": "2026-12-09",
+   "simbolo": "Cr",
+   "nome": "Criptoanálise",
+   "titulo": "Criptógrafos reagem à trava do Claude: 'me gela até os ossos'",
+   "resumo": "A regra da Anthropic que proíbe usar o Claude para criar ataques à criptografia levou chumbo de pesquisadores da área. Paul Grubbs, professor da Universidade de Michigan, escreveu num ensaio que o anúncio 'me gela até os ossos': para ele, criptoanálise não é opcional, é parte de como se projeta um sistema seguro, e sugeriu que pesquisadores passem a rodar modelos abertos no próprio computador, segundo a MLQ.ai e o Digital Today (que cita o Gizmodo). Lukasz Olejnik, pesquisador independente de segurança, disse ao The Register que a regra 'compra, no máximo, um atraso breve e basicamente simbólico', e a criptógrafa Dariia Porechna contou ao Business Insider que teve trabalho bloqueado logo de cara (os dois relatos via MLQ.ai). A própria Anthropic admite que o filtro pode barrar pesquisa legítima de teoria dos números e pede que os casos sejam reportados pelo /feedback.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "MLQ.ai",
+     "url": "https://mlq.ai/news/cryptographers-push-back-on-anthropics-ban-on-claude-for-code-breaking/"
+    },
+    {
+     "nome": "Digital Today",
+     "url": "https://www.digitaltoday.co.kr/en/view/137485/cryptographers-warn-ai-crypto-crackdown-could-chill-security-research"
+    },
+    {
+     "nome": "The Decoder",
+     "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "the-town-2027-three-days-grace-crypta",
+   "categoria": "rock",
+   "data": "2026-12-08",
+   "simbolo": "Tg",
+   "nome": "The Town 2027",
+   "titulo": "The Town fecha a noite do metal com Three Days Grace e Crypta",
+   "resumo": "O The Town anunciou na terça (8) as duas últimas bandas do Palco Skyline em 4 de setembro de 2027, a noite de rock e metal que já tinha Slipknot e Marilyn Manson, em Interlagos. O Three Days Grace volta ao Brasil depois de 12 anos e com os dois vocalistas juntos, Adam Gontier (de volta à banda desde outubro de 2024) e Matt Walst; segundo a Rolling Stone Brasil, é o primeiro show do Gontier com a banda no país desde 2004. A Crypta, banda paulistana de death metal de Fernanda Lira, vai tocar na íntegra o terceiro disco, que nem saiu ainda e está previsto para o primeiro semestre de 2027, pela Napalm Records. A pré-venda do The Town Club começa nesta quinta (10), ao meio-dia, a venda geral em 15/12, e a pista sai a partir de R$ 470 (meia).",
+   "ouvir": "Three Days Grace – 'Animal I Have Become' (One-X, 2006)",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Rolling Stone Brasil",
+     "url": "https://rollingstone.com.br/musica/the-town-2027-anuncia-three-days-grace-e-crypta-e-completa-lineup-do-palco-skyline-para-4-de-setembro/"
+    },
+    {
+     "nome": "Terra",
+     "url": "https://www.terra.com.br/diversao/musica/the-town/the-town-2027-anuncia-shows-de-three-days-grace-e-crypta-em-4-de-setembro-saiba-mais,8527f7ff2b71a7c83bcb922200cf0916oebskcig.html"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "delain-lyra-2027",
+   "categoria": "rock",
+   "data": "2026-12-09",
+   "simbolo": "Dl",
+   "nome": "Delain",
+   "titulo": "Delain anuncia 'Lyra', disco sem vocalista fixa e com Hietala e Sharon den Adel",
+   "resumo": "O Delain anunciou na quarta (9) 'Lyra', que sai em 9 de abril de 2027 pela Napalm Records e é o primeiro disco no formato novo da banda holandesa: em vez de uma vocalista fixa, um time de convidados. Estão lá Marko Hietala, Sharon den Adel (Within Temptation), Fabienne Erni (Eluveitie), Anneke van Giersbergen, Noa Gruman, Paolo Ribaldini, Patty Gurdy, Johanna Kurkela e Tina Guo. O primeiro single, 'Forsaken Flame', tem Erni na voz e Kurkela no violino, e o tecladista Martijn Westerholt diz que quis mostrar um lado 'mais cinematográfico e atmosférico' da banda. Em fevereiro tem turnê pela Europa, com Infected Rain e Persefone.",
+   "ouvir": "'Forsaken Flame', primeiro single de 'Lyra'",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "FemMetal",
+     "url": "https://femmetal.rocks/2026/12/09/delain-announce-new-album-lyra-for-april-9-2027/"
+    },
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/delain-announces-new-album-lyra-featuring-all-star-vocal-lineup-releases-forsaken-flame-single"
+    },
+    {
+     "nome": "Chaoszine",
+     "url": "https://chaoszine.net/delain-announce-new-album-lyra-and-collaborative-single-forsaken-flame/"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "savatage-pompeia-ao-vivo",
+   "categoria": "rock",
+   "data": "2026-12-09",
+   "simbolo": "Sv",
+   "nome": "Savatage",
+   "titulo": "Savatage vai lançar o show com orquestra no anfiteatro de Pompeia",
+   "resumo": "Zak Stevens, vocalista do Savatage, contou ao programa Different Stages Radio que o show de 27 de julho no Anfiteatro de Pompeia, na Itália, vai sair em áudio e vídeo, provavelmente em DVD, ainda sem data. Foi a primeira vez da banda com orquestra, de 28 ou 29 músicos, com arranjos de Al Pitrelli e Jon Oliva; como o sítio é protegido, não teve telão nem estrutura pesada de luz, e a banda usou lasers do Trans-Siberian Orchestra para conseguir filmar. Para 2027, Stevens diz que turnê, festivais e um disco de estúdio, o primeiro desde 'Poets and Madmen' (2001), estão em discussão, mas as reuniões da banda ainda não aconteceram, e a dobradinha com o Nevermore por enquanto é boato.",
+   "ouvir": "'Edge of Thorns' (1993), a estreia do Zak Stevens no Savatage",
+   "angulo_quimico": "A cinza vulcânica da região do Vesúvio, a pozolana, é o ingrediente que reage com a cal e deixa o concreto romano tão durável, e é por isso que tanta coisa de Pompeia ainda está de pé.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/savatages-zak-stevens-discusses-upcoming-pompeii-live-album-dvd-release-and-2027-touring-and-studio-plans"
+    },
+    {
+     "nome": "Whiplash.Net",
+     "url": "https://whiplash.net/materias/news_664/385748-savatage.html"
+    },
+    {
+     "nome": "Mundo Metal",
+     "url": "https://www.mundometalbr.com/savatage-prepara-lancamento-de-show-historico-em-pompeia-e-considera-novo-album-para-2027/"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "fed-warsh-alta-4-425",
+   "categoria": "mundo",
+   "data": "2026-12-09",
+   "simbolo": "US",
+   "nome": "Fed",
+   "titulo": "Fed de Warsh sobe os juros para 4%–4,25% e acena com mais duas altas em 2027",
+   "resumo": "O Fed subiu os juros dos EUA em 0,25 ponto nesta quarta (9), para a faixa de 4% a 4,25% ao ano, e acenou com mais duas altas em 2027, talvez três, segundo a CNBC. Na entrevista, Kevin Warsh insistiu que a prioridade é derrubar a inflação; ele também se recusou a participar do 'gráfico de pontos', em que cada dirigente projeta os juros futuros. O pano de fundo é político: Natalie Harp, assessora próxima de Trump, mandou e-mails a diretores do Fed (menos ao próprio Warsh) pressionando por juros menores. No mesmo dia, o Copom manteve a Selic no Brasil.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+    },
+    {
+     "nome": "Suno",
+     "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "eisenkot-utj-acordo-54-cadeiras",
+   "categoria": "mundo",
+   "data": "2026-12-09",
+   "simbolo": "IL",
+   "nome": "Governo Eisenkot",
+   "titulo": "Ultraortodoxos fecham com Eisenkot, que chega ao voto com 54 cadeiras",
+   "resumo": "O Judaísmo Unido da Torá, partido ultraortodoxo que era aliado de Netanyahu, assinou nesta quarta (9) acordo com o Yashar, de Gadi Eisenkot, e levou a coalizão de 47 para 54 das 120 cadeiras, segundo o JNS. Na troca, Yitzhak Goldknopf fica com a Habitação, e o gabinete previsto põe Avigdor Liberman na Defesa, Yair Lapid nas Relações Exteriores e Yair Golan na Segurança Interna, segundo a Al Jazeera. Como no voto de confiança basta ter mais 'sim' que 'não', Eisenkot conta com os 8 votos do Ra'am e a abstenção dos 11 da Lista Conjunta, mas o deputado Elyasaf Peretz, do próprio Yashar, avisou que vota contra. O voto foi marcado para as 17h30 desta quinta (12h30 em Brasília), e Netanyahu chama a nova coalizão de 'governo da destruição'.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "JNS",
+     "url": "https://www.jns.org/news/israel-news/knesset-to-vote-on-eisenkot-minority-government"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+    },
+    {
+     "nome": "Times of Israel (ao vivo, 9/12)",
+     "url": "https://www.timesofisrael.com/liveblog-december-09-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "centcom-forum-londres-ormuz-4500",
+   "categoria": "mundo",
+   "data": "2026-12-09",
+   "simbolo": "OR",
+   "nome": "Ormuz",
+   "titulo": "EUA dizem que 4.500 navios cruzaram Ormuz sob escolta e pedem mais ousadia",
+   "resumo": "O Comando Central dos EUA abriu nesta quarta (9), em Londres, um fórum de dois dias com mais de 100 representantes de governos, petroleiras, tradings, armadores e seguradoras, e disse que cerca de 4.500 navios cruzaram o Estreito de Ormuz sob proteção militar americana nos últimos meses, levando mais de 2 bilhões de barris de petróleo. A portas fechadas, segundo o Financial Times, autoridades pediram que as empresas aceitem mais risco, e John Addison, conselheiro do secretário de Energia, sugeriu que quem não quiser passar venda os navios; o Comando indicou que não virá mais apoio militar ao estreito, só proteção às transferências de navio para navio no Golfo de Omã. Armadores e seguradoras ficaram céticos, citando os ataques e o custo do seguro; o fluxo por Ormuz caiu de 21,6 milhões de barris por dia no fim de 2025 para 9,1 milhões no 3º trimestre de 2026, segundo a agência americana de energia (EIA).",
+   "angulo_quimico": "As transferências de navio para navio esticaram de poucos dias para uns 18 dias o tempo para o óleo sair do Oriente Médio, diz a Kpler. E 2 bilhões de barris são cerca de 318 bilhões de litros de óleo cru, de onde sai também a nafta, matéria-prima de plásticos, solventes e fibras.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "gCaptain",
+     "url": "https://gcaptain.com/centcom-says-4500-ships-have-transited-hormuz-under-u-s-military-protection/"
+    },
+    {
+     "nome": "Iran International (relato do FT)",
+     "url": "https://www.iranintl.com/en/202612104330"
+    },
+    {
+     "nome": "Rudaw",
+     "url": "https://www.rudaw.net/english/categories/world/1080536"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "camara-aprova-361-taxa-bancos-big-techs",
+   "categoria": "brasil",
+   "data": "2026-12-09",
+   "simbolo": "R$",
+   "nome": "Taxa big techs",
+   "titulo": "Câmara aprova por 361 a 122 a taxa sobre big techs e bancos, mas derruba vapes",
+   "resumo": "Na noite desta quarta (9), a Câmara aprovou por 361 a 122 o texto-base do PL 6.155/2026, a parte de receitas do ajuste fiscal: o texto cria uma Cide-Digital de 5% para empresas com faturamento global de pelo menos € 750 milhões e R$ 100 milhões vindos de usuários brasileiros (com desconto de até 75% para quem emprega muita gente) e sobe a CSLL dos bancos de 20% para 25%. Também passa a cobrar 5% de IR de pessoa física em LCI, LCA, CRI, CRA e LIG emitidas a partir de 2027. O relator, Claudio Cajado (PP-BA), tinha posto no texto a liberação da venda e exportação de vapes, mas o plenário derrubou o artigo num destaque. O projeto vai ao Senado, onde o senador Efraim Filho (PL-PB) já pediu para votar só na semana que vem.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/politica/congresso/2026/12/9/camara-aprova-por-361-a-122-projeto-que-taxa-big-techs-e-bancos-e-libera-venda-de-vapes"
+    },
+    {
+     "nome": "CartaCapital",
+     "url": "https://www.cartacapital.com.br/politica/camara-aprova-pacote-fiscal-tributacao-de-big-techs-e-legaliza-vapes/"
+    },
+    {
+     "nome": "Revista Fórum",
+     "url": "https://revistaforum.com.br/politica/camara-aprova-ajuste-fiscal-lula-taxa-big-techs-bancos/"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "senado-adia-pec-ajuste-fundeb",
+   "categoria": "brasil",
+   "data": "2026-12-09",
+   "simbolo": "Aj",
+   "nome": "PEC do ajuste",
+   "titulo": "Senado aprova rito rápido, mas acordo desanda e a PEC do ajuste fica para quinta",
+   "resumo": "O Senado aprovou por 52 a 23, na noite de quarta (9), o calendário especial para votar os dois turnos da PEC do ajuste fiscal de uma vez, mas a votação travou de madrugada. O relator, Camilo Santana (PT-CE), anunciou na tribuna mudanças de última hora para evitar destaques, como tirar o trecho que deixava a União usar parte da complementação do Fundeb em merenda e transporte escolar, e Eduardo Braga (MDB-AM), líder do MDB e aliado do governo, disse que não sabia mais como votar. Davi Alcolumbre suspendeu a sessão pouco depois da 1h e remarcou tudo para as 10h desta quinta (10); o parecer já tinha reduzido o corte nas emendas parlamentares de 30% para 10%. Se aprovada, a PEC ainda vai à Câmara.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/politica/congresso/2026/12/10/acordo-de-camilo-desanda-aliados-se-rebelam-e-senado-adia-votacao-da-pec-do-ajuste-fiscal"
+    },
+    {
+     "nome": "Tribuna do Sertão",
+     "url": "https://www.tribunadosertao.com.br/geral/2026/12/09/1041227-senado-aprova-calendario-especial-para-pec-do-ajuste"
+    },
+    {
+     "nome": "Mix Vale",
+     "url": "https://www.mixvale.com.br/2026/12/10/senado-adia-votacao-da-pec-do-ajuste-fiscal-do-governo-lula/"
+    },
+    {
+     "nome": "Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/economia/senado-adia-votacao-da-pec-do-ajuste-fiscal-apos-divergencias/"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "copom-mantem-selic-1375-dezembro",
+   "categoria": "brasil",
+   "data": "2026-12-09",
+   "simbolo": "Se",
+   "nome": "Selic 13,75%",
+   "titulo": "Copom mantém a Selic em 13,75% pela 2ª vez e não diz quando volta a cortar",
+   "resumo": "Por unanimidade, o Copom manteve a Selic em 13,75% ao ano nesta quarta (9), na última reunião de 2026 e a segunda seguida sem mudança, depois de cinco cortes de 0,25 ponto entre março e setembro (a taxa começou o ano em 15%). O comunicado pede 'serenidade e cautela', não dá prazo para retomar os cortes e subiu de 3,5% para 3,6% a projeção de inflação para o 2º trimestre de 2028, acima do centro da meta, de 3%. No mesmo dia, o Fed fez o caminho inverso e subiu os juros nos EUA.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Suno",
+     "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/"
+    },
+    {
+     "nome": "Diário Carioca",
+     "url": "https://www.diariocarioca.com/2026/12/09/economia/copom-mantem-selic-13-75-2026/"
+    },
+    {
+     "nome": "Melhor Investimento",
+     "url": "https://melhorinvestimento.net/noticias/copom-mantem-selic-1375-dezembro-2026"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "palmeiras-2x1-toluca-doha-sundowns",
+   "categoria": "brasil",
+   "data": "2026-12-09",
+   "simbolo": "PA",
+   "nome": "Palmeiras",
+   "titulo": "Palmeiras bate o Toluca por 2 a 1 em Doha e pega o Mamelodi Sundowns no sábado",
+   "resumo": "O Palmeiras venceu o Toluca por 2 a 1 nesta quarta (9), no Estádio Jassim Bin Hamad, em Doha, na estreia na Copa Intercontinental. Flaco López abriu aos 13 minutos, depois de passe de Gustavo Gómez (26º gol dele na temporada, segundo a Placar), Nicolás Castro empatou aos 18, e Ramón Sosa fez o da vitória na reta final, com assistência de Andreas Pereira, que entrou no segundo tempo. O próximo rival é o Mamelodi Sundowns, da África do Sul, no sábado (12), às 14h de Brasília; quem passar pega o PSG na final, em 16 de dezembro, segundo o GC+.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Placar",
+     "url": "https://placar.com.br/mundial-de-clubes/palmeiras-aproveita-erro-vence-o-toluca-e-avanca-na-copa-intercontinental/"
+    },
+    {
+     "nome": "Exame",
+     "url": "https://exame.com/esporte/palmeiras-ganha-do-toluca-e-mantem-vivo-sonho-do-mundial/"
+    },
+    {
+     "nome": "GC+",
+     "url": "https://gcmais.com.br/noticias/2026/12/09/com-gol-de-sosa-no-fim-palmeiras-bate-toluca-por-2-a-1-e-e-semifinalista-do-mundial-de-clubes"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "uapda-fora-ndaa-quarta-vez",
+   "categoria": "misterios",
+   "data": "2026-12-09",
+   "simbolo": "OV",
+   "nome": "Lei dos OVNIs",
+   "titulo": "Lei que abriria os arquivos de OVNIs fica fora do orçamento militar dos EUA",
+   "resumo": "Segundo o site Liberation Times, o texto de 4.110 páginas da lei de defesa dos EUA para 2027 (NDAA), divulgado pela Câmara na terça (8), não menciona o UAP Disclosure Act, a lei de divulgação de OVNIs que o deputado Eric Burlison tinha emplacado na versão aprovada pelos deputados; seria o quarto ano seguido de derrota da proposta.",
+   "teoria": "Para quem acompanha o tema, a lei criaria um conselho independente com poder de intimação e deixaria o governo desapropriar material 'não humano' que estaria nas mãos de empresas privadas, e é por isso que cairia ano após ano.",
+   "fatos": "Os pontos que ficaram de fora (conselho de nove membros com poder de intimação até 2030, desapropriação de material privado e um plano de divulgação controlada) vêm do projeto original de 2023, dos senadores Chuck Schumer e Mike Rounds. Por enquanto, a ausência no texto final foi noticiada por um único veículo especializado, e a lei ainda precisa passar pelas duas Casas. Nenhuma investigação oficial confirmou até hoje a existência de material não humano.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Liberation Times",
+     "url": "https://www.liberationtimes.com/home/ufo-disclosure-act-suffers-fourth-consecutive-setback"
+    },
+    {
+     "nome": "UAP Times",
+     "url": "https://uaptimes.com/articles/house-uap-disclosure-amendment-ndaa-2027/"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "chalow-cabrito-cetro-enterro",
+   "categoria": "misterios",
+   "data": "2026-12-09",
+   "simbolo": "Ch",
+   "nome": "Cabrito de Chalow",
+   "titulo": "Cabrito de 4 mil anos foi enterrado como gente, com pulseiras, colar e cetro",
+   "resumo": "Um estudo na revista Anthropozoologica descreve o Túmulo 25 do cemitério de Chalow, no nordeste do Irã: um cabrito de menos de um ano deitado de lado, com duas pulseiras de bronze, um colar de pedras pretas e brancas, a ponta de bronze de um pequeno cetro junto ao focinho e 28 objetos em volta, do jeito que ali se enterravam pessoas.",
+   "teoria": "A leitura preferida dos autores é que o cabrito 'substituiu' um ser humano: alguém que morreu longe, sumiu ou era importante demais para ficar sem túmulo.",
+   "fatos": "Ninguém sabe quem ou o que o cabrito representava, admite a própria reportagem da Archaeology Magazine. O túmulo não foi datado por carbono-14, mas outros do cemitério são de cerca de 2031 a 1729 a.C. Os pesquisadores também concluíram que as pontas de bronze em forma de tulipa, antes tidas como clavas de guerra, são finas e leves demais para combate, e acharam peças parecidas em Gonur, no Turcomenistão.",
+   "angulo_quimico": "O bronze das pulseiras e do cetro é uma liga de cobre com estanho (ou arsênio, nas mais antigas), mais dura que o cobre puro. E o carbono-14 data restos orgânicos medindo quanto sobrou do isótopo, que cai pela metade a cada 5.730 anos.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Archaeology Magazine",
+     "url": "https://archaeologymag.com/2026/12/bronze-age-goat-buried-like-a-person-in-iran/"
+    },
+    {
+     "nome": "HeritageDaily",
+     "url": "https://www.heritagedaily.com/2026/12/4000-year-old-goat-buried-with-jewellery-and-ceremonial-objects-in-iran/160298"
+    },
+    {
+     "nome": "Anthropozoologica (MNHN)",
+     "url": "https://sciencepress.mnhn.fr/en/periodiques/anthropozoologica/61/12"
+    }
+   ],
+   "adicionado_em": "2026-12-10"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-09",
-   "titulo": "BepiColombo: MPO e Mio se separam em Mercúrio",
-   "descricao": "Entre 9 e 10 de dezembro os orbitadores europeu e japonês se desacoplam e seguem para suas próprias órbitas polares.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "Eos",
-    "url": "https://eos.org/research-and-developments/bepicolombo-arrives-at-mercury"
-   }
-  },
-  {
-   "data": "2026-12-09",
-   "titulo": "Copom decide a Selic pela última vez em 2026",
-   "descricao": "Fim da reunião de 8 e 9 de dezembro, com a decisão a partir das 18h30; em novembro, o Copom manteve a Selic em 13,75%.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "Valor Final",
-    "url": "https://valorfinal.com.br/copom"
-   }
-  },
-  {
-   "data": "2026-12-09",
-   "titulo": "Fed decide os juros nos EUA",
-   "descricao": "Mesmo depois do payroll fraco, o mercado aposta numa alta de 0,25 ponto, segundo a CNBC.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
-   }
-  },
-  {
-   "data": "2026-12-09",
-   "titulo": "Palmeiras estreia na Copa Intercontinental contra o Toluca",
-   "descricao": "Em Doha, no Catar, o campeão da Libertadores e da Copa do Brasil encara o campeão da Concacaf.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "CNN Brasil",
-    "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/palmeiras-sofre-no-fim-mas-vence-gremio-e-e-campeao-da-copa-do-brasil/"
-   }
-  },
-  {
-   "data": "2026-12-09",
-   "titulo": "Vence o prazo do relatório trimestral da Nvidia à SEC",
-   "descricao": "Último dia da extensão de cinco dias para a Nvidia entregar o 10-Q atrasado; se perder, recebe aviso de descumprimento da Nasdaq.",
-   "categoria": "tecnologia",
-   "fonte": {
-    "nome": "The Motley Fool",
-    "url": "https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/"
-   }
-  },
-  {
-   "data": "2026-12-09",
-   "titulo": "Senado vota a PEC do ajuste, e a Câmara, o projeto que taxa bancos e big techs",
-   "descricao": "Votações simultâneas; na quinta as Casas trocam os textos, e o governo quer tudo aprovado antes do recesso.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "Tribuna do Sertão",
-    "url": "https://www.tribunadosertao.com.br/financas/2026/12/09/1040280-governo-tenta-votar-hoje-na-camara-e-no-senado-projetos-do-pacote-fiscal"
-   }
-  },
   {
    "data": "2026-12-10",
    "titulo": "The Game Awards 2026",
@@ -11097,6 +11683,16 @@
    }
   },
   {
+   "data": "2026-12-12",
+   "titulo": "Palmeiras x Mamelodi Sundowns na Copa Intercontinental",
+   "descricao": "Em Doha, às 14h de Brasília; quem vencer vai à final contra o PSG.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "GC+",
+    "url": "https://gcmais.com.br/noticias/2026/12/09/com-gol-de-sosa-no-fim-palmeiras-bate-toluca-por-2-a-1-e-e-semifinalista-do-mundial-de-clubes"
+   }
+  },
+  {
    "data": "2026-12-13",
    "titulo": "Final do PGL Major Singapore (CS2)",
    "descricao": "O Major começa em 24/11, com MIBR no Stage 2 e FURIA no Stage 3, e os playoffs vão de 10 a 13/12 no Singapore Indoor Stadium.",
@@ -11167,6 +11763,16 @@
    }
   },
   {
+   "data": "2026-12-15",
+   "titulo": "Copom divulga a ata da reunião de dezembro",
+   "descricao": "O documento detalha por que o BC manteve a Selic em 13,75% e pode dar pistas de quando os cortes voltam.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "NC News",
+    "url": "https://ncnews.com.br/2026/12/09/copom-mantem-selic-13-75-suspende-cortes-2026-ata/"
+   }
+  },
+  {
    "data": "2026-12-16",
    "titulo": "BepiColombo: MPO solta o escudo solar MOSIF",
    "descricao": "Se a separação de 9–10/12 der certo, a europeia MPO solta a MOSIF, a estrutura-escudo que protegia a japonesa Mio, e fica livre para seguir rumo à própria órbita científica em Mercúrio.",
@@ -11214,6 +11820,16 @@
    "fonte": {
     "nome": "Billboard Brasil",
     "url": "https://billboard.com.br/slayer-confirma-show-em-sp-com-kreator-e-korzus-veja-detalhes/"
+   }
+  },
+  {
+   "data": "2026-12-17",
+   "titulo": "Ariane 6 lança o satélite meteorológico europeu Metop-SG B1",
+   "descricao": "Segundo o CNES, o voo VA272 decola de Kourou às 21h36 locais (mesmo horário de Brasília) para pôr o Metop-SG B1 numa órbita polar a uns 800 km.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "CNES",
+    "url": "https://cnes.fr/evenements/va272-suivez-lancement-dariane-6-satellite-europeen-metop-sgb1"
    }
   },
   {
@@ -11367,6 +11983,16 @@
    }
   },
   {
+   "data": "2027-04-09",
+   "titulo": "Sai 'Lyra', do Delain",
+   "descricao": "Disco com vozes convidadas como Marko Hietala e Sharon den Adel, pela Napalm Records.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "FemMetal",
+    "url": "https://femmetal.rocks/2026/12/09/delain-announce-new-album-lyra-for-april-9-2027/"
+   }
+  },
+  {
    "data": "2027-04-24",
    "titulo": "Children of Bodom no Bangers Open Air",
    "descricao": "A banda finlandesa, de volta só para shows em tributo a Alexi Laiho, é atração principal do festival em São Paulo.",
@@ -11374,6 +12000,16 @@
    "fonte": {
     "nome": "Wikimetal",
     "url": "https://www.wikimetal.com.br/children-of-bodom-nao-gravara-musicas-ineditas-sem-alexi-laiho/"
+   }
+  },
+  {
+   "data": "2027-09-04",
+   "titulo": "Noite do metal no The Town: Slipknot, Marilyn Manson, Three Days Grace e Crypta",
+   "descricao": "Palco Skyline do The Town 2027, no Autódromo de Interlagos, em São Paulo.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Rolling Stone Brasil",
+    "url": "https://rollingstone.com.br/musica/the-town-2027-anuncia-three-days-grace-e-crypta-e-completa-lineup-do-palco-skyline-para-4-de-setembro/"
    }
   }
  ],
@@ -12026,6 +12662,39 @@
    ],
    "certa": 2,
    "id": "macron-oito-epr2-chinon-blayais"
+  },
+  {
+   "pergunta": "Depois da separação da BepiColombo, quem recebeu primeiro o sinal do orbitador japonês Mio?",
+   "opcoes": [
+    "A JAXA, na antena de Usuda",
+    "A NASA, em Goldstone",
+    "A ESA, em New Norcia",
+    "O CNES, em Kourou"
+   ],
+   "certa": 0,
+   "id": "bepicolombo-mpo-mio-separados"
+  },
+  {
+   "pergunta": "Quem é o primeiro cliente comercial de um computador quântico do Google?",
+   "opcoes": [
+    "Harvard",
+    "MIT",
+    "Caltech",
+    "Stanford"
+   ],
+   "certa": 1,
+   "id": "google-computador-quantico-mit"
+  },
+  {
+   "pergunta": "Por qual placar a Câmara aprovou o projeto que taxa bancos e big techs?",
+   "opcoes": [
+    "361 a 122",
+    "318 a 153",
+    "52 a 23",
+    "308 a 41"
+   ],
+   "certa": 0,
+   "id": "camara-aprova-361-taxa-bancos-big-techs"
   }
  ]
 }
