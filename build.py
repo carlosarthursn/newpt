@@ -15,6 +15,8 @@ ROOT = pathlib.Path(__file__).resolve().parent
 DATA = ROOT / "data" / "noticias.json"
 TEMPLATE = ROOT / "src" / "template.html"
 IMGDIR = ROOT / "img"
+# img/<id>.webp -> URL no acervo de assets do artifact (o artifact aceita no máximo 511 arquivos por versão)
+ASSETS = ROOT / "data" / "assets.json"
 CAMPOS = ("id", "categoria", "data", "simbolo", "titulo", "resumo", "fontes")
 
 
@@ -80,13 +82,27 @@ def main():
         sys.exit(1)
 
     usados = anexar_imagens(d)
-    payload = json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     tpl = TEMPLATE.read_text(encoding="utf-8")
-    fragmento = tpl.replace("__DADOS__", payload)
+
+    def montar(dados):
+        payload = json.dumps(dados, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+        return tpl.replace("__DADOS__", payload)
+
+    # index.html usa os arquivos locais; o artifact usa a URL do asset quando a imagem já foi subida
+    assets = json.loads(ASSETS.read_text(encoding="utf-8")) if ASSETS.exists() else {}
+    fragmento = montar(d)
+    d_art = json.loads(json.dumps(d))
+    for it in d_art["itens"]:
+        im = it.get("imagem")
+        if im and im.get("arquivo") in assets:
+            im["arquivo"] = assets[im["arquivo"]]
+    fragmento_art = montar(d_art)
 
     (ROOT / "dist").mkdir(exist_ok=True)
-    (ROOT / "dist" / "artifact.html").write_text(fragmento, encoding="utf-8")
+    (ROOT / "dist" / "artifact.html").write_text(fragmento_art, encoding="utf-8")
     (ROOT / "dist" / "imagens.json").write_text(json.dumps(sorted(usados), indent=0) + "\n", encoding="utf-8")
+    pendentes = sorted(u for u in usados if u not in assets)
+    (ROOT / "dist" / "imagens-arquivo.json").write_text(json.dumps(pendentes, indent=0) + "\n", encoding="utf-8")
 
     head, body = fragmento.split("<!--/HEAD-->", 1)
     completo = (

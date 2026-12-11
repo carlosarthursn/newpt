@@ -42,6 +42,15 @@ dist/artifact.html   versão para publicar no claude.ai (gerada)
 3. Rode `python3 build.py` (ele avisa sobre campos faltando, ids repetidos, datas fora do período e agenda vencida).
 4. Abra `index.html` ou republique `dist/artifact.html` junto com os arquivos listados em `dist/imagens.json`.
 
+### Imagens no artifact (desde 11/12/2026)
+
+Uma versão do artifact aceita no máximo 511 arquivos, e esse limite foi atingido. As imagens antigas continuam como arquivos publicados; as novas vão para o acervo de assets do artifact (capacidade `assets`, até 5.000 arquivos):
+
+1. Suba as imagens novas com o Artifact (`asset: true`, `file_paths` com até 25 por chamada, `url` do artifact).
+2. Anote cada `img/<id>.webp` → `/_blob/<asset id>` em `data/assets.json`.
+3. Rode `python3 build.py`: o `dist/artifact.html` passa a apontar para o asset; o `index.html` continua usando o arquivo local.
+4. Republique `dist/artifact.html` sem `files` (os arquivos antigos já estão lá). `dist/imagens-arquivo.json` lista as imagens que ainda dependem dos arquivos publicados.
+
 Regras: toda notícia precisa de fonte com link real; toda imagem precisa de licença livre e crédito (o img.py cuida disso).
 
 ## Livro impresso (fascículos)
