@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-10",
+ "atualizado_em": "2026-12-11",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-09"
+  "fim": "2026-12-10"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "bepicolombo-mpo-mio-separados",
-  "storm58-exoluas-webb",
-  "pfas-plasmon-yale",
-  "twin-peaks-jogo-day-of-the-devs",
-  "google-computador-quantico-mit",
-  "the-town-2027-three-days-grace-crypta"
+  "game-awards-2026-gta-vi-jogo-do-ano",
+  "witcher-4-lady-gaga-2028",
+  "punch-vento-solar-3d",
+  "nobel-cerimonia-soai-medalha",
+  "eisenkot-empossado-58-50",
+  "videos-ovni-audio-powerpoint-arxiv"
  ],
  "categorias": [
   {
@@ -10912,7 +10912,7 @@
    "nome": "BepiColombo",
    "corpo": "Mercúrio",
    "titulo": "BepiColombo vira duas: MPO e Mio se separam em órbita de Mercúrio",
-   "resumo": "Deu certo. Na noite de quarta (9), depois do 'vai' dado pelo controle da ESA às 20h17 GMT (17h17 em Brasília), o orbitador europeu MPO e o japonês Mio deviam se soltar em órbita de Mercúrio por volta das 22h47 GMT (19h47 em Brasília): às 23h18 o Doppler já mostrava a mudança de velocidade, 'muito provavelmente' a ejeção do Mio, e às 23h37 a JAXA recebeu na antena de Usuda o primeiro sinal do Mio, acordado e já fora do escudo solar do MPO. À 0h36 GMT foi a vez do MPO, via New Norcia, avisar que reconheceu a separação e está no estado esperado como nave independente. Segundo a ESA, é a primeira missão a ter duas naves orbitando Mercúrio ao mesmo tempo; o balanço completo sai na manhã de quinta (10), e o MPO ainda solta o escudo MOSIF no dia 16.",
+   "resumo": "Deu certo. Na noite de quarta (9), depois do 'vai' dado pelo controle da ESA às 20h17 GMT (17h17 em Brasília), o orbitador europeu MPO e o japonês Mio se soltaram em órbita de Mercúrio às 22h47 GMT (19h47 em Brasília), e minutos depois o Doppler mostrou a mudança de velocidade, 'muito provavelmente' a ejeção do Mio, e às 23h37 a JAXA recebeu na antena de Usuda o primeiro sinal do Mio, acordado e já fora do escudo solar do MPO. À 0h36 GMT foi a vez do MPO, via New Norcia, avisar que reconheceu a separação e está no estado esperado como nave independente. Segundo a ESA, é a primeira missão a ter duas naves orbitando Mercúrio ao mesmo tempo; o balanço completo sai na manhã de quinta (10), e o MPO ainda solta o escudo MOSIF no dia 16.",
    "relevancia": 5,
    "fontes": [
     {
@@ -11549,69 +11549,681 @@
     }
    ],
    "adicionado_em": "2026-12-10"
+  },
+  {
+   "id": "bepicolombo-balanco-esa-saude",
+   "categoria": "espaco",
+   "data": "2026-12-10",
+   "simbolo": "Bc",
+   "nome": "BepiColombo",
+   "corpo": "Mercúrio",
+   "titulo": "ESA confirma: MPO e Mio estão saudáveis e já voam cada um por si em Mercúrio",
+   "resumo": "Agora é oficial: no balanço publicado na quinta (10), a ESA disse que a telemetria e os testes de saúde feitos durante a madrugada confirmaram a separação e os sistemas vitais das duas naves: a mola empurrou o MPO europeu e o Mio japonês um para cada lado às 23h47 do dia 9 (hora da Europa Central; 19h47 em Brasília), a 8.847 km da superfície de Mercúrio. Agora o Mio vai esticar duas hastes e quatro antenas de fio enquanto gira, virando a primeira nave estabilizada por rotação a orbitar Mercúrio, e o MPO passa uns três meses manobrando até a órbita científica de 480 x 1.500 km de altitude, prevista para março; a ciência das duas começa em abril de 2027. O balanço veio com a primeira foto do planeta inteiro feita pela câmera científica SIMBIO-SYS do MPO, tirada em 18 de outubro, o único dia em que dava para pegar Mercúrio todo num quadro só.",
+   "angulo_quimico": "A lista de tarefas tem muita química: o MPO vai mapear a composição da superfície e procurar gelo de água nas crateras dos polos, e o Mio vai medir quais gases escapam do planeta e como o Sol mexe no seu campo magnético.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "ESA",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "rubin-thor-6200-objetos",
+   "categoria": "espaco",
+   "data": "2026-12-10",
+   "simbolo": "Ru",
+   "nome": "Observatório Rubin",
+   "corpo": "Asteroides",
+   "titulo": "Software acha 6.200 possíveis asteroides novos em um mês de dados do Rubin",
+   "resumo": "O Instituto de Asteroides da Fundação B612 anunciou na quinta (10) que o THOR, programa que liga pontinhos de luz detectados em noites diferentes sem precisar antes formar pares na mesma noite, achou uns 6.200 objetos potencialmente novos do sistema solar em um mês de observações iniciais do Observatório Vera C. Rubin, no Chile. É cerca de 50% a mais que os 12 mil a 13 mil que a equipe do Rubin e outros astrônomos já tinham tirado dos mesmos dados; o mês inteiro foi vasculhado em menos de cinco dias, e cada achado foi visto pelo menos 10 vezes, em pelo menos cinco noites. Na lista há umas duas dúzias de centauros (grupo com só ~1.000 membros conhecidos), o 2025 OD743, de uns 250 m, cuja órbita passa a 4,5 milhões de km da órbita da Terra (umas 12 distâncias da Lua), mas sem risco de impacto por pelo menos um século, e o 2025 NQ585, que parece vir da nuvem de Oort interna. Segundo a Universe Today, mais de 5.200 já foram enviados ao Minor Planet Center, que confirmou 4.825 como novos.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "B612 Foundation",
+     "url": "https://b612foundation.org/press-release-asteroid-institute-finds-more-than-6000-new-solar-system-objects-in-rubin-observatory-data/"
+    },
+    {
+     "nome": "Universe Today",
+     "url": "https://www.universetoday.com/articles/asteroid-sleuths-identify-6200-new-prospects-in-rubin-observatory-data"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "atlas-3i-condritos-csic",
+   "categoria": "espaco",
+   "data": "2026-12-10",
+   "simbolo": "3I",
+   "nome": "3I/ATLAS",
+   "corpo": "3I/ATLAS",
+   "titulo": "3I/ATLAS reflete luz como os meteoritos mais antigos: 'é cometa', diz estudo",
+   "resumo": "Num artigo na Frontiers in Astronomy and Space Sciences divulgado na quinta (10), a equipe de Josep M. Trigo-Rodríguez, do Instituto de Ciências do Espaço (ICE-CSIC), na Espanha, comparou o espectro de refletância do cometa interestelar 3I/ATLAS, medido por Bin Yang no telescópio Gemini Sul, no Chile, com o de condritos carbonáceos da coleção de meteoritos antárticos da NASA guardada no ICE-CSIC; o cometa também foi acompanhado dos observatórios de Montsec e Montseny até novembro de 2025. Resultado: ele é escuro, reflete pouca luz, tem espectro sem feições marcantes parecido com o de alguns dos condritos mais primitivos e pode conter grãos de liga de ferro-níquel. O próprio artigo admite que a comparação direta é difícil, porque os espectros de laboratório têm inclinação muito baixa. Mesmo assim, para Trigo-Rodríguez a natureza do 3I/ATLAS é 'claramente cometária', o que, segundo ele, derruba a hipótese de que seria um objeto artificial.",
+   "angulo_quimico": "Segundo o CSIC, o gelo dominante é o CO₂, umas sete vezes mais abundante que a água, e a camada de fora foi alterada por raios cósmicos; análises anteriores dão ao cometa de 3 a 11 bilhões de anos e de 0,3 a 5,6 km de diâmetro.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "EurekAlert (CSIC)",
+     "url": "https://www.eurekalert.org/news-releases/1155203"
+    },
+    {
+     "nome": "Frontiers in Astronomy and Space Sciences",
+     "url": "https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2026.1908441/full"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "punch-vento-solar-3d",
+   "categoria": "espaco",
+   "data": "2026-12-09",
+   "simbolo": "Pu",
+   "nome": "PUNCH",
+   "corpo": "Sol",
+   "titulo": "PUNCH mostra o vento solar em 3D pela 1ª vez: 'é um ouriço-do-mar'",
+   "resumo": "A missão PUNCH, da NASA, lançada em março de 2025, divulgou na quarta (9) as primeiras imagens em 3D do vento solar, feitas com a luz do Sol que sai polarizada ao ser espalhada pelo plasma. São quatro satélites pequenos, construídos pelo Southwest Research Institute (SwRI), que funcionam como um único imageador de campo amplo, cobrindo 90 graus do céu a cada quatro minutos; cada quadro do filme junta 12 imagens das quatro naves, e como o vento solar é umas mil vezes mais fraco que a Via Láctea, o fundo do céu tem de ser removido com muito processamento. O filme cobre 40 dias a partir de setembro de 2025, com cores que separam o que está perto do plano da imagem do que se projeta em 3D. 'É como um ouriço-do-mar, com espinhos saindo em todas as direções', disse o investigador principal, Craig DeForest; segundo a cientista do projeto Sarah Gibson, já são mais de 2,5 milhões de quadros, e os dados são abertos.",
+   "angulo_quimico": "O truque é a polarização: segundo a cobertura da Orbital Wire, o turquesa marca estruturas muito polarizadas, perto do plano da imagem, e o laranja as menos polarizadas, que se projetam para fora dele. É assim que uma câmera 'chapada' ganha profundidade.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org (SwRI)",
+     "url": "https://phys.org/news/2026-12-scientists-3d-images-solar-nasa.html"
+    },
+    {
+     "nome": "Orbital Wire",
+     "url": "https://orbital-wire.com/astronomy-astrophysics/nasa-punch-mission-3d-solar-wind-images/"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "hera-manobra-autonoma",
+   "categoria": "espaco",
+   "data": "2026-12-09",
+   "simbolo": "He",
+   "nome": "Hera",
+   "corpo": "Didymos",
+   "titulo": "Hera faz curva sozinha em volta de Didymos: 1ª manobra autônoma europeia",
+   "resumo": "A ESA contou na quarta (9) que a sonda Hera usou as próprias câmeras para calcular e executar, sem ninguém comandando da Terra, uma das curvas de 90 graus da órbita 'retangular' que faz a 25–30 km do par de asteroides Didymos e Dimorphos (ela vira a cada três ou quatro dias). É a primeira vez que uma missão europeia de espaço profundo faz isso. O sistema de guiagem, navegação e controle, feito por um consórcio liderado pela espanhola GMV, usa a câmera de enquadramento (uma foto a cada 48 segundos), um rastreador de estrelas e um altímetro a laser, e já tinha sido testado no sobrevoo de Marte. Como o contato cai durante as manobras, a confirmação só veio horas depois; a partir de fevereiro de 2027 a Hera vai depender cada vez mais disso para chegar mais perto e, depois de soltar os CubeSats Juventas e Milani, poderá desviar sozinha se houver risco de colisão.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "ESA",
+     "url": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-deep-space-hera-asteroid-mission.html"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "nobel-cerimonia-soai-medalha",
+   "categoria": "quimica",
+   "data": "2026-12-10",
+   "simbolo": "No",
+   "nome": "Nobel de Química",
+   "titulo": "Soai recebe do rei a medalha do Nobel: 'emocionado por receber diretamente'",
+   "resumo": "Na noite de quinta (10), na cerimônia do Nobel em Estocolmo, o rei Carl XVI Gustaf, da Suécia, entregou medalhas e diplomas do Nobel de Química de 2026, dado ao japonês Kenso Soai, 76 anos, da Universidade de Ciências de Tóquio, e ao francês Henri Kagan, 95, professor emérito da Universidade Paris-Saclay, 'pela descoberta de efeitos não lineares e da autocatálise na síntese orgânica assimétrica'. Segundo o Japan Times, Soai disse estar profundamente emocionado por ter recebido a medalha diretamente, e no banquete repetiu que a química pode criar moléculas com estruturas e funções sem precedentes. Os dois dividem 12 milhões de coroas suecas, e Soai é o 31º laureado de origem japonesa. As reportagens divergem sobre se Kagan esteve em Estocolmo.",
+   "angulo_quimico": "A reação de Soai amplifica um desequilíbrio minúsculo entre as duas formas espelhadas de uma molécula até quase só uma delas sobrar, o que pode ajudar a explicar por que a vida usa só uma forma; o efeito não linear de Kagan mostra que o desequilíbrio no produto pode ficar maior que o do catalisador.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/science-health/soai-nobel-ceremony/"
+    },
+    {
+     "nome": "Wisevoter (com Jiji Press)",
+     "url": "https://wisevoter.com/world/2026/12/10/soai-kagan-2026-nobel-prize-chemistry"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "attossegundo-eletron-liquidos",
+   "categoria": "quimica",
+   "data": "2026-12-09",
+   "simbolo": "As",
+   "nome": "Attossegundos",
+   "titulo": "Cronômetro de attossegundos flagra elétron indo e voltando dentro da água",
+   "resumo": "Na Nature de quarta (9), uma equipe liderada pela Universidade de Tohoku, no Japão, com a ETH Zurique, o Technion, o Instituto Max Planck de Estrutura e Dinâmica da Matéria e outros, mediu pela primeira vez o 'tempo de voo' de elétrons em líquidos. Pulsos de laser intensos e ultracurtos arrancam um elétron de uma molécula, aceleram e o jogam de volta, e a luz ultravioleta extrema emitida na recolisão (espectroscopia de harmônicos altos) registra quanto tempo ele passou fora; as amostras eram lâminas de líquido com cerca de 1 micrômetro. Deu uns 124 attossegundos por elétron-volt na água (a simulação previa 125) e uns 208 no etanol, e no etanol líquido a mudança foi mais de três vezes maior que no gasoso. Numa segunda versão, a própria solução salina vira instrumento: a luz da água e a dos íons cloreto interferem, e trocar o cloreto por brometo ou iodeto desloca o mínimo de interferência para energias menores, enquanto trocar o cátion não muda nada.",
+   "angulo_quimico": "Um attossegundo é um bilionésimo de bilionésimo de segundo. As contas usaram DFT dependente do tempo (o código aberto Octopus) com aglomerados de ~100 moléculas de água, com e sem sal; o próximo alvo, segundo Mariana Rossi, é ver elétrons pulando entre moléculas e como a radiação dispara dano molecular.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "EurekAlert (Universidade de Tohoku)",
+     "url": "https://www.eurekalert.org/news-releases/1155553"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "geobacter-bcrii-anel-aromatico",
+   "categoria": "quimica",
+   "data": "2026-12-10",
+   "simbolo": "Ar",
+   "nome": "Anel aromático",
+   "titulo": "Bactéria da lama quebra anel aromático com máquina que divide elétrons",
+   "resumo": "Na Science de quinta (10), a equipe de Ben Engel, do Biozentrum da Universidade de Basileia, com grupos de Freiburg e Marburg, mostrou como a Geobacter metallireducens, bactéria que vive na lama sem oxigênio, desmonta anéis aromáticos, estáveis e presentes em material vegetal e no petróleo, inclusive em poluentes. A peça-chave é o complexo BCRII, uma 'máquina' de vários módulos: o primeiro junta elétrons de várias fontes e o segundo os divide em dois fluxos (a bifurcação de elétrons); um deles vai para a proteína ETF, que leva elétrons até a membrana para a produção de ATP e ajuda a empurrar os outros para o anel, desestabilizando-o. Como a ETF só encosta de passagem no BCRII, a equipe precisou de crio-tomografia eletrônica dentro das células, além de crio-microscopia para ver a estrutura em detalhe atômico. 'A evolução juntou blocos que já existiam numa máquina molecular muito eficiente', disse Engel.",
+   "angulo_quimico": "Reduzir um anel benzênico é osso duro: na bancada, a saída clássica é a redução de Birch, com sódio ou lítio dissolvido em amônia líquida. A bactéria faz isso em água, sem oxigênio, acoplando módulos de bifurcação de elétrons, como diz o título do artigo.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org (Universidade de Basileia)",
+     "url": "https://phys.org/news/2026-12-mud-bacterium-electron-pathways-oil.html"
+    },
+    {
+     "nome": "Science (Perspective)",
+     "url": "https://www.science.org/doi/10.1126/science.aen2301"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "chemrxiv-nih-preprints",
+   "categoria": "quimica",
+   "data": "2026-12-10",
+   "simbolo": "Pr",
+   "nome": "ChemRxiv",
+   "titulo": "Regra de preprints dos NIH deixa o ChemRxiv de fora, e químicos reclamam",
+   "resumo": "Os Institutos Nacionais de Saúde dos EUA (NIH) propuseram no dia 3 que quem tem verba da agência poste o manuscrito num servidor de preprints 'elegível' até a hora de submeter a uma revista, e a lista inicial tem só quatro: arXiv, bioRxiv, medRxiv e Research Square. Segundo a Chemistry World (10), o ChemRxiv, principal repositório da química, que pertence à ACS, à Royal Society of Chemistry, à Sociedade Alemã de Química e às sociedades de química da China e do Japão, ficou de fora. Bryan Dickinson, químico da Universidade de Chicago, perguntou no Bluesky se isso seria o fim do ChemRxiv; Alex Spokoyny, chefe de química da UCLA, diz que a inclusão é 'crítica para os químicos' e espera que os NIH revisem a lista depois da consulta pública. O ChemRxiv disse que vai buscar o reconhecimento como opção elegível; a minuta ainda não saiu, e os NIH querem publicá-la até o fim de 2026.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Chemistry World",
+     "url": "https://www.chemistryworld.com/news/nihs-planned-preprint-policy-sparks-concern-from-chemists-over-chemrxivs-exclusion/4024666.article"
+    },
+    {
+     "nome": "Wisevoter",
+     "url": "https://wisevoter.com/world/us/2026/12/03/nih-proposes-preprint-posting-for-funded-research"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "game-awards-2026-gta-vi-jogo-do-ano",
+   "categoria": "games",
+   "data": "2026-12-10",
+   "simbolo": "Gt",
+   "nome": "Game Awards",
+   "titulo": "GTA VI é o jogo do ano no Game Awards e leva 8 dos 9 prêmios que disputava",
+   "resumo": "Deu o esperado: GTA VI ganhou o jogo do ano no The Game Awards, a festa de Geoff Keighley no Peacock Theater, em Los Angeles, na noite de quinta (10). Foram 8 dos 9 prêmios que disputava, entre eles direção, narrativa, trilha, áudio, ação/aventura e atuação (Manni L. Perez); só perdeu direção de arte, para The Legend of Zelda: Ocarina of Time. Não bateu o recorde de uma noite só, que segue com os 9 de Clair Obscur: Expedition 33 em 2025. No resto, The Blood of Dawnwalker levou melhor RPG, Phantom Blade Zero melhor jogo de ação o velho Witcher 3, de 2015, ganhou como melhor jogo contínuo, e a Vitality, de CS2, foi o melhor time de eSports.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "VGC",
+     "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
+    },
+    {
+     "nome": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced"
+    },
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "witcher-4-lady-gaga-2028",
+   "categoria": "games",
+   "data": "2026-12-10",
+   "simbolo": "Wi",
+   "nome": "Witcher 4",
+   "titulo": "Lady Gaga vira a governadora de Cintra em The Witcher 4, que fica para 2028",
+   "resumo": "A surpresa da noite no Game Awards veio no trailer novo de The Witcher IV: Lady Gaga interpreta Aurelia Vanderhoff, a governadora de Cintra, terra natal da Ciri, e subiu ao palco para dizer que o mundo do jogo é 'sombrio, vibrante e selvagem'. O elenco ainda tem Travis Fimmel (de Vikings) e Matthew Lewis (de Harry Potter), e Geralt aparece ao lado de Iorveth, do Witcher 2, segundo a Reuters. A notícia ruim: o lançamento é só em 2028. De consolo, o jogo levou o prêmio de mais aguardado.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Reuters (via WTAQ)",
+     "url": "https://wtaq.com/2026/12/11/cd-projekt-red-unveils-witcher-4-trailer-with-lady-gaga/"
+    },
+    {
+     "nome": "TheGamer",
+     "url": "https://www.thegamer.com/the-witcher-4-trailer-lady-gaga/"
+    },
+    {
+     "nome": "Game Informer",
+     "url": "https://gameinformer.com/the-game-awards-2026/2026/12/11/heres-every-announcement-from-the-game-awards-2026-from-bioshock"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "bioshock-remake-memento-mori-tga",
+   "categoria": "games",
+   "data": "2026-12-10",
+   "simbolo": "Bi",
+   "nome": "BioShock",
+   "titulo": "BioShock volta em dose dupla: remake do original e o novo Memento Mori",
+   "resumo": "A 2K usou o Game Awards para mostrar um remake feito do zero do BioShock de 2007, de volta a Rapture e previsto para 2028, e BioShock Memento Mori, o quarto jogo da série, que vem depois do remake e não tem data oficial. O novo é tocado pelo estúdio de Rod Fergusson (o antigo Cloud Chamber), que promete um BioShock 'que defina uma era'. Segundo a Game Informer, o teaser se passa num cenário gelado e termina com sol e palmeiras, o que já virou teoria de viagem no tempo. Na mesma noite saíram ainda o remake de Resident Evil Code Veronica (outono de 2027) e Injustice 3 (27 de abril de 2027).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "80.lv",
+     "url": "https://80.lv/articles/bioshock-memento-mori-and-bioshock-remake-both-revealed-during-the-game-awards"
+    },
+    {
+     "nome": "Game Informer",
+     "url": "https://gameinformer.com/the-game-awards-2026/2026/12/11/heres-every-announcement-from-the-game-awards-2026-from-bioshock"
+    },
+    {
+     "nome": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/fps/the-next-bioshock-game-and-a-complete-ground-up-remake-of-the-original-revealed-at-the-game-awards/"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "major-cs2-quartas-navi-g2-semifinal",
+   "categoria": "games",
+   "data": "2026-12-10",
+   "simbolo": "Cs",
+   "nome": "Major CS2",
+   "titulo": "Major de CS2: NAVI e G2 fazem 2-0 nas quartas e se enfrentam no sábado",
+   "resumo": "Os playoffs do Major de Singapura abriram na quinta (10) com duas varridas. A NAVI despachou a FUT por 2-0 (13-10 no Ancient e 13-11 na Dust2), com b1t como melhor em rating e w0nderful com 38 abates; a G2 fez 2-0 na NiP. NAVI e G2 decidem no sábado (12) uma vaga na final de domingo. Hoje (11) tem FURIA x Spirit e Vitality x The One nas outras quartas, e a Vitality chega com moral: levou o prêmio de melhor time de eSports no Game Awards.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Skin.Club News",
+     "url": "https://community.skin.club/en/news/navi-beat-fut-to-set-up-g2-semifinal-at-pgl-major-singapore-2026"
+    },
+    {
+     "nome": "Esports News UK",
+     "url": "https://esports-news.co.uk/2026/12/10/g2-sweep-higher-ranked-nip-in-pgl-major-singapore-quarter-final/"
+    },
+    {
+     "nome": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "huang-comite-inteligencia-camara-sigiloso",
+   "categoria": "tecnologia",
+   "data": "2026-12-10",
+   "simbolo": "Nv",
+   "nome": "Huang",
+   "titulo": "Huang admite 'erro pessoal grave' a deputados, e Himes fala em 'catástrofe'",
+   "resumo": "Jensen Huang depôs na quinta (10) numa sessão sigilosa do Comitê de Inteligência da Câmara dos EUA. Na declaração preparada, segundo a CBS, chamou o caso com Alice Huang, ex-executiva da Megaspeed suspeita de ser agente chinesa, de 'erro pessoal grave', admitiu que deveria ter cuidado melhor dos aparelhos na China e disse não ver sinal de que tenham sido comprometidos. Na saída, o democrata Jim Himes falou em 'catástrofe de contrainteligência'; o presidente do comitê, Rick Crawford, disse que houve respostas, mas ficou decepcionado com as que faltaram; e o republicano Pat Fallon saiu se sentindo 'bem pior'.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/"
+    },
+    {
+     "nome": "Comitê de Inteligência da Câmara",
+     "url": "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "apple-android-p256-certificados",
+   "categoria": "tecnologia",
+   "data": "2026-12-10",
+   "simbolo": "Ec",
+   "nome": "Curva P-256",
+   "titulo": "Apple e Android seguem o Chrome e também vão abandonar a curva P-256",
+   "resumo": "A debandada da curva elíptica P-256 ganhou dois reforços na quinta (10). A Apple publicou a versão 2.1 das regras do seu programa de certificados raiz: a partir de 15 de janeiro, autoridades certificadoras não podem usar chave P-256 para assinar certificados de sites, e em 15 de março de 2027 iPhone, iPad e Mac bloqueiam todo certificado de CA com essa chave. No mesmo dia, o Google disse que o Android está trabalhando para seguir prazos parecidos com os do Chrome, que corta a P-256 na mesma data, e pediu aos desenvolvedores o híbrido pós-quântico X25519MLKEM768. Ninguém diz oficialmente que a P-256 foi quebrada: é precaução após o alerta da NSA sobre avanços de IA na criptoanálise.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Google (blog de segurança)",
+     "url": "https://blog.google/security/post-quantum-security-on-android/"
+    },
+    {
+     "nome": "PBX Science",
+     "url": "https://pbxscience.com/apple-joins-google-in-distrusting-p-256-ca-keys-from-march-15-2027/"
+    },
+    {
+     "nome": "Wisevoter",
+     "url": "https://wisevoter.com/world/2026/12/10/apple-deprecates-p256-certificate-keys"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "australia-onda-ataques-net-bunnings",
+   "categoria": "tecnologia",
+   "data": "2026-12-10",
+   "simbolo": "Au",
+   "nome": "Austrália",
+   "titulo": "Austrália: falha no .NET é explorada, Bunnings é invadida e ministro cita a IA",
+   "resumo": "A onda de ataques na Austrália ganhou capítulos novos na quinta (10). O ASD, a agência de ciberdefesa do país, alertou que uma falha de injeção de código no .NET Framework da Microsoft, que deixa rodar código remotamente sem login, já está sendo explorada contra organizações australianas; Exchange, SharePoint e apps ASP.NET podem estar expostos. A Wesfarmers confirmou acesso indevido a pelo menos 70 mil registros de clientes e fornecedores da Bunnings (nomes, e-mails e alguns telefones). E o ministro Tony Burke disse que a IA de fronteira acha brechas em até 31 minutos, contra até dois anos antes, e que não há origem única para os ataques; a loja online da Woolworths segue fora do ar.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "ABC News (Austrália)",
+     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+    },
+    {
+     "nome": "ABC News (Austrália)",
+     "url": "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198"
+    },
+    {
+     "nome": "Business Standard",
+     "url": "https://www.business-standard.com/world-news/australia-cyberattack-wave-widens-as-govt-department-suffers-data-breach-126121100166_1.html"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "broadcom-ia-22-bi-trimestre",
+   "categoria": "tecnologia",
+   "data": "2026-12-10",
+   "simbolo": "Br",
+   "nome": "Broadcom",
+   "titulo": "Broadcom fatura US$ 22,3 bi com chips de IA no trimestre, alta de 245%",
+   "resumo": "A Broadcom, que faz chips de IA sob medida para big techs, fechou o trimestre fiscal com receita de US$ 35,4 bilhões, quase o dobro de um ano antes, sendo US$ 22,3 bilhões só em semicondutores de IA (alta de 245%). Para o trimestre atual, Hock Tan prevê cerca de US$ 26 bilhões em chips de IA e US$ 38,7 bilhões no total, acima do que Wall Street esperava, e a previsão de receita de IA para o ano que vem subiu de US$ 115 para US$ 125 bilhões. Ainda anunciou recompra de US$ 20 bilhões em ações. Os números saíram na noite de quarta (9), e a ação subiu forte na quinta: a Motley Fool falava em 8,5% no início do pregão.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/broadcom-stock-climbs-on-strong-outlook-revenue-and-earnings-beats-094354142.html"
+    },
+    {
+     "nome": "Investing.com (via Yahoo)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
+    },
+    {
+     "nome": "The Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/10/why-broadcom-stock-popped-again-today/"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "don-mclean-american-pie-morre",
+   "categoria": "rock",
+   "data": "2026-12-10",
+   "simbolo": "Am",
+   "nome": "Don McLean",
+   "titulo": "Morre Don McLean, o autor de 'American Pie', aos 81 anos",
+   "resumo": "Don McLean morreu na quinta (10), aos 81 anos, na Califórnia, confirmou seu agente, Kirt Webster: 'Don era mais que um compositor, era um gênio musical'. 'American Pie', de 1971, é a crônica de quase oito minutos e meio da história do rock que parte do 'dia em que a música morreu', em 1959, quando o rock perdeu Buddy Holly, Ritchie Valens e J.P. Richardson. A faixa passou quatro semanas no topo da Billboard em 1972 e foi a mais longa a chegar ao número 1 até 'All Too Well', de Taylor Swift, em 2021. Ele ainda emplacou 'Vincent (Starry, Starry Night)' e estava no Hall da Fama dos Compositores desde 2004.",
+   "ouvir": "American Pie (1971)",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "ABC News (EUA)",
+     "url": "https://abcnews.com/Entertainment/american-pie-singer-songwriter-don-mclean-dies-81/story?id=138829273"
+    },
+    {
+     "nome": "ABC News (Austrália)",
+     "url": "https://www.abc.net.au/news/2026-12-11/don-mclean-american-pie-singer-dead-at-81/107487700"
+    },
+    {
+     "nome": "TMZ",
+     "url": "https://www.tmz.com/2026/12/10/don-mclean-dead/"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "green-lung-necropolitan-metal-hammer",
+   "categoria": "rock",
+   "data": "2026-12-10",
+   "simbolo": "Gl",
+   "nome": "Green Lung",
+   "titulo": "Metal Hammer elege 'Necropolitan', do Green Lung, o disco do ano de 2026",
+   "resumo": "A Metal Hammer fechou a lista dos 50 melhores álbuns de 2026, votada por 40 redatores, e o topo ficou com 'Necropolitan', do Green Lung, banda britânica de folk horror e rock ocultista. 'Estou impressionado, honrado', disse o vocalista Tom Templar, leitor da revista desde criança. Completam o top 5 Mastodon ('Marrow Deep'), Converge, Neurosis e Chelsea Wolfe; At The Gates vem em 6º. O disco saiu em setembro pela Nuclear Blast e foi gravado no Rockfield Studios, no País de Gales.",
+   "ouvir": "Necropolitan Line, sobre a ferrovia funerária de Londres, um Motörhead encontrando Deep Purple",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Louder (Metal Hammer)",
+     "url": "https://loudersound.com/news/green-lung-necropolitan-named-metal-hammer-album-of-the-year-2026"
+    },
+    {
+     "nome": "Kerrang!",
+     "url": "https://www.kerrang.com/mind-the-doors-check-out-green-lungs-sinister-new-rock-n-roll-single-necropolitan-line"
+    },
+    {
+     "nome": "Rock N Load",
+     "url": "https://rocknloadmag.com/?p=327401"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "bring-me-the-horizon-prototype-sonic-4",
+   "categoria": "rock",
+   "data": "2026-12-10",
+   "simbolo": "Bm",
+   "nome": "BMTH",
+   "titulo": "Bring Me The Horizon solta 'PROTOTYPE', faixa do filme 'Sonic 4'",
+   "resumo": "O Bring Me The Horizon lançou 'PROTOTYPE', parceria com o DJ e cantor irlandês Sega Bodega para a trilha de 'Sonic the Hedgehog 4', que estreia em 19 de março de 2027 nos EUA e no Reino Unido. É metal acelerado misturado com eletrônica de pista, feito sob medida para trailer. Oli Sykes resumiu a empolgação: 'se o meu eu de 8 anos visse isso, ele literalmente morreria'.",
+   "ouvir": "PROTOTYPE (com Sega Bodega)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Impericon Magazine",
+     "url": "https://www.impericon.com/blogs/magazine/bring-me-the-horizon-new-single-prototype-for-the-sonic-4-soundtrack"
+    },
+    {
+     "nome": "NME",
+     "url": "https://www.nme.com/news/bring-me-the-horizon-team-up-with-sega-bodega-on-intense-new-single-prototype-from-sonic-4-3978427"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "eisenkot-empossado-58-50",
+   "categoria": "mundo",
+   "data": "2026-12-10",
+   "simbolo": "IL",
+   "nome": "Governo Eisenkot",
+   "titulo": "Eisenkot vence por 58 a 50 e toma posse; Netanyahu vai para a oposição",
+   "resumo": "Acabou a era Netanyahu: o Knesset aprovou nesta quinta (10) o governo de Gadi Eisenkot por 58 votos a 50, e o ex-chefe do Exército, de 66 anos, tomou posse na hora como 15º primeiro-ministro de Israel. É um governo de minoria: o Ra'am votou a favor e os 11 da Lista Conjunta se abstiveram, o que 'desequilibrou a balança', nas palavras de Ahmad Tibi, segundo a Al Jazeera; o Times of Israel conta cinco votos contrários vindos do próprio lado do governo, entre eles Elyasaf Peretz, do Yashar, e dois deputados do Judaísmo Unido da Torá. Eisenkot prometeu criar, já na primeira semana, um comitê para investigar o 7 de Outubro e diz não ver necessidade imediata de voltar a atacar o Irã; ele acumula o Interior, com Avigdor Liberman na Defesa e Yair Lapid nas Relações Exteriores. Netanyahu e sua bancada cantaram o hino e saíram do plenário antes do anúncio do resultado, e ele prometeu voltar ao poder.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+    },
+    {
+     "nome": "Times of Israel",
+     "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "camara-eua-poderes-guerra-ira-orcamento-sexta",
+   "categoria": "mundo",
+   "data": "2026-12-10",
+   "simbolo": "US",
+   "nome": "Congresso dos EUA",
+   "titulo": "Câmara dos EUA manda Trump sair da guerra com o Irã; Senado vota verba na sexta",
+   "resumo": "Pela quarta vez desde o começo da guerra, em 28 de fevereiro, a Câmara dos EUA aprovou nesta quinta (10), por 213 a 208, uma resolução que manda o presidente tirar as tropas das hostilidades contra o Irã sem autorização do Congresso; quatro republicanos (Thomas Massie, Warren Davidson, Brian Fitzpatrick e Nancy Mace) votaram com os democratas. Por ser uma resolução concorrente, não depende da assinatura de Trump, mas o governo vem ignorando a Lei dos Poderes de Guerra e mantém a guerra e o bloqueio, segundo o Antiwar.com. A guerra também emperra o orçamento: o dinheiro do governo acaba às 23h59 desta sexta (11), e o Senado vota nesta sexta o projeto-tampão que a Câmara aprovou por 344 a 74 e que banca a máquina até 19 de março, segundo a Al Jazeera. São precisos 60 votos, e parte dos democratas quer o fim das operações ofensivas e do bloqueio naval ao Irã, segundo a WGAL.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Antiwar.com",
+     "url": "https://news.antiwar.com/2026/12/10/house-passes-iran-war-powers-resolution-for-fourth-time/"
+    },
+    {
+     "nome": "ABC News (ao vivo)",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
+    },
+    {
+     "nome": "WGAL",
+     "url": "https://www.wgal.com/article/senate-weighs-funding-bill-shutdown-deadline-nears/74667876"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "carbon-majors-35-gt-recorde",
+   "categoria": "mundo",
+   "data": "2026-12-09",
+   "simbolo": "CO",
+   "nome": "Clima",
+   "titulo": "Gigantes do petróleo, gás e carvão batem recorde: 35 bilhões de t de CO₂ em 2025",
+   "resumo": "As emissões ligadas aos maiores produtores de combustíveis fósseis e cimento do mundo chegaram ao recorde de 35 bilhões de toneladas de CO₂ em 2025, segundo a nova atualização do banco de dados Carbon Majors, do think tank InfluenceMap, divulgada na quarta (9). Em dez anos, as emissões do gás subiram mais de 10% e as do carvão cerca de 7%, enquanto as do petróleo caíram perto de 1%. Os dez maiores emissores são todos estatais, com Saudi Aramco, Coal India e a chinesa CHN Energy no topo, e somam mais de um quarto do total; 33 empresas respondem por mais da metade, segundo a Newsmax. 'As emissões de gás natural vêm subindo sem parar há uma década', disse Emmett Connaire, do InfluenceMap.",
+   "angulo_quimico": "No cimento, o CO₂ não sai só da queima: a calcinação do calcário (CaCO₃ → CaO + CO₂) libera o gás por pura química, por isso o setor entra na conta; segundo a Newsmax, essas emissões caíram 22,3% em dez anos.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Irish Examiner",
+     "url": "https://www.irishexaminer.com/world/arid-41948338.html"
+    },
+    {
+     "nome": "Newsmax (via Yahoo)",
+     "url": "https://www.yahoo.com/news/science/articles/report-emissions-linked-fossil-fuels-210411826.html"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "pec-ajuste-senado-camara-1-turno",
+   "categoria": "brasil",
+   "data": "2026-12-10",
+   "simbolo": "R$",
+   "nome": "PEC do ajuste",
+   "titulo": "PEC do ajuste passa no Senado e, na mesma noite, no 1º turno da Câmara",
+   "resumo": "Depois do impasse de quarta, o Senado aprovou nesta quinta (10) a PEC do ajuste fiscal por 68 a 7 no 1º turno e 66 a 8 no 2º, mas o relator Camilo Santana (PT-CE) teve de recuar: saíram os trechos sobre jornada de trabalho, a brecha para usar até 10% da complementação da União ao Fundeb em transporte e merenda e o dinheiro do pré-sal para o novo fundo de investimentos, e o corte nas emendas parlamentares caiu de 30% para 10%. O texto foi para a Câmara no mesmo dia e, à noite, passou em 1º turno por 356 a 116, com 3 abstenções (eram precisos 308 votos). Hugo Motta disse que a maioria dos partidos topou tirar o limite que amarrava os repasses da União ao Fundeb e aos fundos de estados e municípios à dotação de cada ano, e os destaques ficam para esta sexta (11). O governo estimava economizar cerca de R$ 78 bilhões por ano a partir de 2027, mas esse número é da versão original, antes das mudanças.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "BM&C News",
+     "url": "https://bmcnews.com.br/economia/senado-aprova-pec-ajuste-fiscal-texto-vai-camara/"
+    },
+    {
+     "nome": "Polêmica Paraíba",
+     "url": "https://www.polemicaparaiba.com.br/politica/senado-aprova-pec-ajuste-fiscal-mudancas-escala-5x2-fundo/"
+    },
+    {
+     "nome": "Agência Câmara",
+     "url": "https://www.camara.leg.br/noticias/1328507-camara-aprova-em-1o-turno-o-texto-base-da-pec-do-ajuste-fiscal"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "senado-aprova-cide-digital-csll-dolar-578",
+   "categoria": "brasil",
+   "data": "2026-12-10",
+   "simbolo": "BT",
+   "nome": "Taxa big techs",
+   "titulo": "Senado aprova taxa de big techs e bancos por 47 a 25, e o dólar vai a R$ 5,78",
+   "resumo": "O Senado aprovou nesta quinta (10), por 47 a 25, o projeto que cria a Cide-Digital de 5% sobre a receita das big techs e sobe a CSLL dos bancos de 20% para 25%. O relator Renan Filho (MDB-AL) mexeu no texto, que por isso volta à Câmara: incluiu a 'essencialidade do serviço' como motivo para o desconto de até 75% na Cide (o que pode beneficiar Uber e iFood, segundo O Tempo), restringiu a compensação de perdas com crédito rural inadimplido e estendeu o IR de 5% sobre LCI e LCA aos Fiagros e, segundo o Metrópoles, também aos fundos imobiliários. No mercado, o dia foi de aversão ao risco: o dólar subiu 1,71%, para R$ 5,782, e o Ibovespa caiu 1,51%, aos 165.566 pontos, com a incerteza sobre o pacote fiscal e a perspectiva de juros mais altos nos EUA, segundo a Agência Brasil.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/politica/congresso/2026/12/10/projeto-que-taxa-big-techs-e-bancos-e-aprovado-no-senado-mas-texto-tera-que-voltar-a-camara"
+    },
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/senado-taxa-big-techs-e-eleva-imposto-sobre-bancos"
+    },
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "lula-live-sabado-dez-ministros",
+   "categoria": "brasil",
+   "data": "2026-12-10",
+   "simbolo": "LU",
+   "nome": "Novo governo",
+   "titulo": "Lula deve anunciar até dez ministros numa live no sábado, dizem auxiliares",
+   "resumo": "Segundo auxiliares do Planalto ouvidos pelo blog de Amaury Alencar e pelo O Imparcial, Lula prepara para este sábado (12) uma transmissão ao vivo nas redes para anunciar até dez ministros do quarto mandato, a maioria do PT. Por enquanto só dois nomes são oficiais: Luiz Carlos Trabuco na Fazenda e Geraldo Alckmin no novo Ministério da Segurança Pública. Entre os cotados estão Camilo Santana na Casa Civil, Rui Costa em Minas e Energia, Alexandre Padilha na Saúde e Guilherme Boulos na Secretaria-Geral, e os prováveis escolhidos foram orientados a ficar em Brasília à espera do convite, segundo O Imparcial.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "O Imparcial",
+     "url": "https://oimparcial.com.br/politica/2026/12/lula-prepara-anuncio-de-ate-dez-ministros-em-live-no-sabado-12/"
+    },
+    {
+     "nome": "Blog do Amaury Alencar",
+     "url": "https://www.blogdoamauryalencar.com.br/2026/12/lula-anuncia-no-sabado-nomes-de-ate-10.html"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "palmeiras-piquerez-doha-sundowns",
+   "categoria": "brasil",
+   "data": "2026-12-10",
+   "simbolo": "PA",
+   "nome": "Palmeiras",
+   "titulo": "Palmeiras treina em Doha e deve encarar o Sundowns sem Piquerez",
+   "resumo": "O Palmeiras fez nesta quinta (10) o primeiro treino em Doha para a semifinal da Copa Intercontinental: quem jogou mais de 45 minutos contra o Toluca ficou no hotel em recuperação, e o resto do elenco treinou por cerca de uma hora na Universidade do Catar. O lateral Piquerez, que trata uma lesão na coxa direita desde 13 de novembro, fez só fisioterapia, e a expectativa interna é que fique fora; o substituto deve ser Arthur, de 21 anos, já que Jefté está suspenso preventivamente, segundo o Portal do Palestra. 'A gente só tem mais um treino para o jogo de sábado, mas a gente não descarta nada', disse Daniel Gonçalves, do Núcleo de Saúde e Performance do clube. O jogo é no sábado (12), às 14h de Brasília, no Estádio Jassim Bin Hamad, e quem vencer pega o PSG na final.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Portal do Palestra",
+     "url": "https://portaldopalestra.com.br/piquerez-lesao-situacao-palmeiras-x-mamelodi-sundowns-semifinal-copa-intercontinental-2026/"
+    },
+    {
+     "nome": "ABCD Jornal",
+     "url": "https://abcdjornal.com.br/esporte/noticia/2026/12/10/palmeiras-se-reapresenta-e-comeca-a-se-preparar-para-semi-do-intercontinental/"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "videos-ovni-audio-powerpoint-arxiv",
+   "categoria": "misterios",
+   "data": "2026-12-09",
+   "simbolo": "OV",
+   "nome": "Vídeos de OVNI",
+   "titulo": "O áudio entrega: parte dos vídeos de OVNI do Pentágono passou pelo PowerPoint",
+   "resumo": "Num estudo publicado no arXiv (ainda sem revisão por pares), Jacob Haqq-Misra, Ravi Kopparapu, Avi Loeb, Michael Shermer e colegas analisaram as 36 trilhas de som entre os 186 vídeos e áudios de UAPs liberados pelo programa PURSUE e pela AARO e concluíram que 'os arquivos divulgados não são todos filmagens originais'.",
+   "teoria": "Para quem desconfia do governo, cópias processadas reforçam a suspeita de que o material bruto, mais completo, continua guardado; e um relatório de inteligência cita como anexo um PowerPoint com seis vídeos de UAPs de 8 de setembro de 2021, filmados de um avião AC-130, que nunca foi divulgado (só os vídeos saíram).",
+   "fatos": "Pelo menos quatro gravações de cada fonte têm o áudio emendado em blocos de 20 segundos, com cerca de 0,7 milissegundo perdido a cada emenda, e duas exportações de teste no PowerPoint para Windows reproduziram essas marcas amostra por amostra; 27 vídeos repetem um quadro a cada 3 segundos, como nas exportações. Em três vídeos gravados da tela de um AC-130, descritos oficialmente como de um AC-130J, de hélices de seis pás, o som é de hélices de quatro pás, como nos modelos mais antigos. Os autores não concluem nada sobre o que são os objetos: dizem que a perícia de áudio serve para checar a integridade dos registros, não para identificar UAPs.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "arXiv",
+     "url": "https://arxiv.org/abs/2612.13663"
+    },
+    {
+     "nome": "Zenodo (dados do estudo)",
+     "url": "https://zenodo.org/records/24983820"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "stratton-triangulo-negro-ndas",
+   "categoria": "misterios",
+   "data": "2026-12-09",
+   "simbolo": "TN",
+   "nome": "Triângulo negro",
+   "titulo": "Jay Stratton diz que triângulo negro sobre base de mísseis 'não era nosso'",
+   "resumo": "Jay Stratton, ex-chefe da força-tarefa de OVNIs do Pentágono e autor do livro 'Out of the Shadows', lançado em outubro, contou no podcast de Mayim Bialik que viu, há 26 anos, imagens de um triângulo negro sobre uma base de mísseis nucleares dos EUA e que o objeto 'não era nosso', segundo o IBTimes UK.",
+   "teoria": "Stratton descreve um objeto de cantos arredondados, com luzes branco-amareladas, sem asas, cauda, exaustão ou barulho, que se movia de lado, inclinado, e acelerou rápido demais para a segurança acompanhar; como nenhum contato seu em projetos secretos pediu que ele assinasse um termo de sigilo (NDA) ao ouvir a descrição, ele concluiu que não era coisa americana, e chegou a temer que um adversário estivesse mais avançado do que se imaginava.",
+   "fatos": "As imagens não foram divulgadas, e a reportagem não traz resposta de nenhum órgão do governo. A parte da aceleração foi contada a ele por seguranças, ou seja, é de segunda mão, e a conclusão se apoia na falta de um pedido de sigilo, não numa identificação do objeto. Na mesma entrevista, Stratton também relatou ter visto, com a família, um 'portal' no quintal de casa, igualmente sem comprovação.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/jay-stratton-black-triangle-missile-site-ufo-1837790"
+    },
+    {
+     "nome": "The Hollywood Reporter",
+     "url": "https://www.hollywoodreporter.com/lifestyle/arts/jay-stratton-memoir-out-of-the-shadows-release-1236612113/"
+    }
+   ],
+   "adicionado_em": "2026-12-11"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-10",
-   "titulo": "The Game Awards 2026",
-   "descricao": "Cerimônia no Peacock Theater, em Los Angeles, onde se decide se GTA VI leva o Jogo do Ano.",
-   "categoria": "games",
-   "fonte": {
-    "nome": "Gematsu",
-    "url": "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced"
-   }
-  },
-  {
-   "data": "2026-12-10",
-   "titulo": "NASA atualiza a ciência planetária no congresso da AGU",
-   "descricao": "No encontro de outono da AGU, a divisão de ciência planetária da NASA faz seu town hall à tarde e, à noite, tem sessão sobre as Voyager perto dos 50 anos.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "NASA",
-    "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/"
-   }
-  },
-  {
-   "data": "2026-12-10",
-   "titulo": "Começam os playoffs do Major de CS2",
-   "descricao": "Quartas de final em Singapura: G2 x NiP e FUT x NAVI abrem os playoffs; a FURIA joga na sexta (11).",
-   "categoria": "games",
-   "fonte": {
-    "nome": "Pley.gg",
-    "url": "https://pley.gg/cs2/singapore-major-stage-3-day-one-matches/"
-   }
-  },
-  {
-   "data": "2026-12-10",
-   "titulo": "Huang depõe a portas fechadas no Comitê de Inteligência da Câmara",
-   "descricao": "O CEO da Nvidia tem sessão sigilosa no comitê, na sequência dos depoimentos sobre o caso Alice Huang.",
-   "categoria": "tecnologia",
-   "fonte": {
-    "nome": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html"
-   }
-  },
-  {
-   "data": "2026-12-10",
-   "titulo": "Soai e Kagan recebem o Nobel de Química em Estocolmo",
-   "descricao": "Os laureados de 2026, premiados por descobertas sobre efeitos não lineares e autocatálise na síntese orgânica assimétrica, recebem medalha e diploma na cerimônia do dia 10.",
-   "categoria": "quimica",
-   "fonte": {
-    "nome": "EurekAlert (Universidade de Hiroshima)",
-    "url": "https://www.eurekalert.org/news-releases/1154017"
-   }
-  },
-  {
-   "data": "2026-12-10",
-   "titulo": "Knesset vota o governo Eisenkot",
-   "descricao": "O presidente do Knesset, Matan Kahana, marcou a sessão para as 14h de Israel (9h de Brasília); a negociação com o UTJ ainda corria.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog-december-09-2026/"
-   }
-  },
   {
    "data": "2026-12-11",
    "titulo": "Prazo do orçamento nos EUA",
@@ -11673,6 +12285,16 @@
    }
   },
   {
+   "data": "2026-12-11",
+   "titulo": "Câmara retoma a votação da PEC do ajuste",
+   "descricao": "Depois do texto-base aprovado por 356 a 116, os deputados analisam nesta sexta os destaques que podem mudar a PEC.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "Agência Câmara",
+    "url": "https://www.camara.leg.br/noticias/1328507-camara-aprova-em-1o-turno-o-texto-base-da-pec-do-ajuste-fiscal"
+   }
+  },
+  {
    "data": "2026-12-12",
    "titulo": "Liberation Festival em São Paulo",
    "descricao": "Slaughter to Prevail, Dimmu Borgir, Testament e Charlotte Wessels tocam no Vibra São Paulo.",
@@ -11693,6 +12315,16 @@
    }
   },
   {
+   "data": "2026-12-12",
+   "titulo": "Semifinal do Major de CS2: NAVI x G2",
+   "descricao": "NAVI e G2, que venceram por 2-0 nas quartas, disputam uma vaga na final do Major de Singapura.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "Skin.Club News",
+    "url": "https://community.skin.club/en/news/navi-beat-fut-to-set-up-g2-semifinal-at-pgl-major-singapore-2026"
+   }
+  },
+  {
    "data": "2026-12-13",
    "titulo": "Final do PGL Major Singapore (CS2)",
    "descricao": "O Major começa em 24/11, com MIBR no Stage 2 e FURIA no Stage 3, e os playoffs vão de 10 a 13/12 no Singapore Indoor Stadium.",
@@ -11710,16 +12342,6 @@
    "fonte": {
     "nome": "NASA",
     "url": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
-   }
-  },
-  {
-   "data": "2026-12-14",
-   "titulo": "Prazo final para o Knesset votar o governo Eisenkot",
-   "descricao": "A sessão de confiança tem de acontecer até esta segunda, sete dias depois do aviso ao plenário, e basta ter mais votos a favor que contra.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "Cleveland Jewish News (JNS)",
-    "url": "https://www.clevelandjewishnews.com/news/world_news/confidence-vote-on-eisenkot-government-not-before-wednesday/article_4178bcad-d743-4748-8c11-ae4dc7cff33f.html"
    }
   },
   {
@@ -11780,6 +12402,16 @@
    "fonte": {
     "nome": "ESA",
     "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
+   }
+  },
+  {
+   "data": "2026-12-16",
+   "titulo": "Final da Copa Intercontinental contra o PSG",
+   "descricao": "O PSG espera quem passar de Palmeiras x Mamelodi Sundowns na decisão do Mundial.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "Portal do Palestra",
+    "url": "https://portaldopalestra.com.br/piquerez-lesao-situacao-palmeiras-x-mamelodi-sundowns-semifinal-copa-intercontinental-2026/"
    }
   },
   {
@@ -11960,6 +12592,16 @@
    "fonte": {
     "nome": "Insider Gaming",
     "url": "https://insider-gaming.com/fable-to-have-a-playtime-of-15-20-hours/"
+   }
+  },
+  {
+   "data": "2027-03-15",
+   "titulo": "Chrome, Edge e aparelhos Apple deixam de confiar em CAs com chave P-256",
+   "descricao": "Data em que Chrome, Edge e iPhone, iPad e Mac bloqueiam certificados de autoridades certificadoras com a curva P-256.",
+   "categoria": "tecnologia",
+   "fonte": {
+    "nome": "PBX Science",
+    "url": "https://pbxscience.com/apple-joins-google-in-distrusting-p-256-ca-keys-from-march-15-2027/"
    }
   },
   {
@@ -12695,6 +13337,39 @@
    ],
    "certa": 0,
    "id": "camara-aprova-361-taxa-bancos-big-techs"
+  },
+  {
+   "pergunta": "Quantos objetos potencialmente novos do sistema solar o programa THOR achou em um mês de dados do Observatório Rubin?",
+   "opcoes": [
+    "Cerca de 6.200",
+    "Cerca de 620",
+    "Cerca de 62 mil",
+    "Cerca de 1.000"
+   ],
+   "certa": 0,
+   "id": "rubin-thor-6200-objetos"
+  },
+  {
+   "pergunta": "Quem Lady Gaga interpreta em The Witcher 4?",
+   "opcoes": [
+    "Aurelia Vanderhoff, a governadora de Cintra",
+    "Yennefer de Vengerberg",
+    "A rainha Calanthe",
+    "Uma bruxa caçadora de Nilfgaard"
+   ],
+   "certa": 0,
+   "id": "witcher-4-lady-gaga-2028"
+  },
+  {
+   "pergunta": "Por qual placar o Knesset aprovou o governo de Gadi Eisenkot?",
+   "opcoes": [
+    "58 a 50",
+    "61 a 59",
+    "54 a 52",
+    "60 a 48"
+   ],
+   "certa": 0,
+   "id": "eisenkot-empossado-58-50"
   }
  ]
 }
