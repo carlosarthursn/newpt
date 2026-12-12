@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-11",
+ "atualizado_em": "2026-12-12",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-10"
+  "fim": "2026-12-11"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "game-awards-2026-gta-vi-jogo-do-ano",
-  "witcher-4-lady-gaga-2028",
-  "punch-vento-solar-3d",
-  "nobel-cerimonia-soai-medalha",
-  "eisenkot-empossado-58-50",
-  "videos-ovni-audio-powerpoint-arxiv"
+  "voyager1-telemetria-volta",
+  "major-cs2-quartas-furia-spirit-the-one-vitality",
+  "anthropic-risco-incerto-pesquisa-ia",
+  "dream-theater-live-in-santiago",
+  "trump-putin-treguas-fim-de-ano-troca-3404",
+  "ufo-files-nono-lote-fumaca-1952"
  ],
  "categorias": [
   {
@@ -12221,79 +12221,653 @@
     }
    ],
    "adicionado_em": "2026-12-11"
+  },
+  {
+   "id": "hera-dimorphos-frente-didymos",
+   "categoria": "espaco",
+   "data": "2026-12-11",
+   "simbolo": "He",
+   "nome": "Hera",
+   "corpo": "Dimorphos",
+   "titulo": "Hera flagra Dimorphos 'colada' em Didymos: uma bem na frente da outra",
+   "resumo": "A ESA soltou na sexta (11) imagens que a Hera fez no dia 7, a 27 km de distância, com a câmera de enquadramento: a pequena Dimorphos (151 m) passando bem na frente da 'mãe' Didymos (730 m). Parecem grudadas, mas estão a cerca de 1 km uma da outra. O lado de Dimorphos virado para a câmera segue coberto de pedregulhos e praticamente intacto, o que intriga a equipe, já que a DART abriu uma cratera do tamanho de um estádio do outro lado, em 2022. Em Didymos, que gira a cada 2,2 horas, os deslizamentos parecem convergir para o equador; uma hipótese é que a força centrífuga empurre material para lá e que entulho lançado desse 'cinturão' tenha formado a própria Dimorphos. Agora a Hera começa as manobras para chegar a 13–25 km dos asteroides, e fotos mais detalhadas devem vir a partir da semana que vem.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "ESA",
+     "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "voyager1-telemetria-volta",
+   "categoria": "espaco",
+   "data": "2026-12-10",
+   "simbolo": "Vg",
+   "nome": "Voyager 1",
+   "titulo": "Voyager 1 volta a mandar dados depois de 24 dias muda; ciência segue em pausa",
+   "resumo": "Lembra que a Voyager 1 ficou muda bem quando chegou a um dia-luz da Terra? Desde 14/11 ela só mandava o sinal portador, sem dados, e a NASA contou na quinta (10) que a culpa era de 'vetores de estado' mal configurados no FDS, o computador de bordo que empacota os dados de engenharia e de ciência. A equipe reiniciou o FDS, acertou esses parâmetros e, em 8/12, a telemetria de engenharia voltou a chegar, e a equipe agora confere se a sonda está saudável. Os dados científicos continuam desligados por enquanto: a sonda fica num modo sem ciência enquanto a equipe pede uma leitura completa da memória do FDS para descobrir o que bagunçou a configuração, e, a 25,9 bilhões de km, cada comando leva um dia para ir e outro para a resposta voltar. É a terceira vez na missão que a Voyager 1 fica só no sinal portador, depois de 1981 e 2023, cada vez por um motivo diferente.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASA Science",
+     "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "perseverance-uhf-normal",
+   "categoria": "espaco",
+   "data": "2026-12-11",
+   "simbolo": "Pv",
+   "nome": "Perseverance",
+   "corpo": "Marte",
+   "titulo": "Perseverance volta ao rádio principal e manda um 'obrigado' à Odyssey",
+   "resumo": "A NASA informou na sexta (11) que o rover voltou a usar normalmente, desde o dia 9, o rádio UHF principal, o que manda os dados para as sondas em órbita retransmitirem à Terra e que tinha parado de enviar seus 'batimentos' ao computador de bordo em novembro. O caminho foi: rádio reserva liberado para uso limitado no fim de novembro, ciência retomada com ele em 1º/12, teste completo de retransmissão do rádio principal com a sonda MRO em 3/12 e uso normal a partir de 9/12; o reserva fica de prontidão. No meio disso, a Odyssey encerrou as operações em 7/12, e no dia 8 o Perseverance recebeu o comando de mandar a ela uma mensagem simbólica de agradecimento pelos mais de 25 anos explorando Marte. Próximo passo: lixar um pedacinho de uma rocha nova para ver a composição antes de decidir se vale perfurar uma amostra.",
+   "angulo_quimico": "Lixar antes de perfurar é química de campo: a abrasão raspa a poeira e a casca alterada da superfície, para que os instrumentos do braço analisem a rocha 'fresca' e a equipe só gaste um tubo de amostra se a composição valer a pena.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "NASA Science",
+     "url": "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "nrol53-gaofen7-02-lancamentos",
+   "categoria": "espaco",
+   "data": "2026-12-11",
+   "simbolo": "Sa",
+   "nome": "NROL-53 e Gaofen",
+   "titulo": "Sexta de olhos na Terra: espião americano em órbita retrógrada e Gaofen-7 02",
+   "resumo": "Às 11h de Brasília de sexta (11), um Falcon 9 decolou de Vandenberg, na Califórnia, com a NROL-53, carga secreta da NRO (a agência de satélites-espiões dos EUA), um dia depois de a tentativa de quinta ser abortada no último minuto porque um barco entrou na área de exclusão. O foguete partiu para o sudoeste e pôs a carga numa órbita retrógrada, que anda contra a rotação da Terra e é pouco usada; a NRO só confirmou que a carga foi liberada com sucesso, e o site Next Spaceflight registra a suspeita, não confirmada, de um satélite-radar de nova geração. O booster B1097, no 15º voo, pousou ao lado da plataforma em menos de oito minutos, e foi a 8ª e última missão da NRO em 2026, seis dias depois da NROL-132. Horas antes (0h11 de Brasília), um Longa Marcha 4B lançou de Taiyuan o Gaofen-7 02, satélite chinês de mapeamento estéreo, uma 'câmera 3D no espaço' que vai trabalhar com o Gaofen-7 01, de 2019, e os Ziyuan-3 para medir nível de lagos, geleiras, altura de montanhas e cidades em 3D; foi o 685º voo da família Longa Marcha.",
+   "angulo_quimico": "Química dos dois foguetes bem diferente: o Falcon 9 queima querosene refinado (RP-1) com oxigênio líquido, enquanto o Longa Marcha 4B usa propelentes hipergólicos, dimetil-hidrazina assimétrica (UDMH) e tetróxido de nitrogênio, que pegam fogo só de se encontrar, sem ignitor.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/"
+    },
+    {
+     "nome": "Next Spaceflight",
+     "url": "https://nextspaceflight.com/launches/details/8477"
+    },
+    {
+     "nome": "People's Daily (Xinhua)",
+     "url": "https://en.people.cn/n3/2026/1212/c90000-20528746.html"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "lua-mares-rochas-idade",
+   "categoria": "espaco",
+   "data": "2026-12-10",
+   "simbolo": "Lu",
+   "nome": "Lua",
+   "corpo": "Lua",
+   "titulo": "Mares lunares mais velhos têm menos pedra solta, e a queda vem nos 3,5 bi de anos",
+   "resumo": "Num estudo publicado na Geophysical Research Letters em 7/12 e divulgado pela NASA na quinta (10), cientistas (o artigo é de C. A. Nypaver e colegas) cruzaram estimativas de quão rochosa é cada área dos 'mares' de lava do lado visível da Lua, tiradas de medidas de temperatura da superfície feitas pela sonda LRO, com mapas de idade baseados na contagem de crateras. Resultado: a quantidade de rochas cai aos poucos conforme o terreno envelhece e despenca nas superfícies com cerca de 3,5 bilhões de anos ou mais. Duas explicações possíveis: impactos ao longo do tempo moem as rochas até virarem regolito (a 'poeira' lunar), ou uma camada de regolito mais grossa amortece os impactos e menos rocha é arrancada lá de baixo; a virada nos 3,5 bilhões pode marcar o fim do bombardeio pesado de asteroides. As áreas rochosas se agrupam em volta de crateras pequenas, de grupos de crateras secundárias e de falhas tectônicas, e amostras desses pontos podem ajudar as tripulações do Artemis a reconstruir a história dos impactos.",
+   "angulo_quimico": "A lógica do método é termodinâmica: rocha maciça tem inércia térmica bem maior que o regolito fofo e esfria mais devagar quando o Sol se põe, então a temperatura da superfície denuncia onde há pedra exposta.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "NASA Science",
+     "url": "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-patterns-moon-reveal-hidden-history.html"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "bennu-trifosfato-atp",
+   "categoria": "quimica",
+   "data": "2026-12-11",
+   "simbolo": "Bn",
+   "nome": "Bennu",
+   "corpo": "Bennu",
+   "titulo": "Trifosfato no Bennu: o asteroide já tem três das peças do ATP",
+   "resumo": "Saiu na sexta (11) mais um estudo com as amostras do asteroide Bennu trazidas pela OSIRIS-REx, agora na Nature Astronomy e liderado por Hiroshi Naraoka, da JAXA: há polifosfatos, cadeias de fosfatos ligados por pontes P–O–P, incluindo o trifosfato, o miolo do ATP, a molécula que carrega energia nas células. Segundo o resumo do artigo, a cromatografia de íons dos extratos em água mostrou difosfato, trifosfato e um pouco de tetrafosfato, mas nenhum trimetafosfato cíclico. O ATP em si não apareceu; o trifosfato se junta à adenina e à ribose, já achadas antes no Bennu, e a NASA diz que é a primeira vez que esses compostos e ligações de fósforo aparecem em amostras extraterrestres, sem que isso indique vida, só que os tijolos podem se formar sozinhos no espaço. O trabalho complementa o de 2/12 na Nature (o dos fosfoésteres, com ligações C–O–P), e Naraoka diz que os polifosfatos deviam ser comuns nos ambientes aquosos prebióticos dos asteroides.",
+   "angulo_quimico": "A ponte P–O–P é um anidrido fosfórico: hidrolisá-la libera energia, que é exatamente o que a célula faz ao transformar ATP em ADP. Achar a cadeia pronta num asteroide cujo corpo de origem, segundo Danny Glavin, da NASA, passou uns 3 milhões de anos 'marinando' em salmouras reforça que essa química rola sem enzima.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "NASA Science",
+     "url": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/"
+    },
+    {
+     "nome": "Nature Astronomy",
+     "url": "https://www.nature.com/articles/s41550-026-03037-8"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "sodio-catl-byd-armazenamento",
+   "categoria": "quimica",
+   "data": "2026-12-11",
+   "simbolo": "Na",
+   "nome": "Íon-sódio",
+   "titulo": "Sódio no lugar do lítio: CATL entrega 1º lote e BYD põe bateria em robô de porto",
+   "resumo": "Dois passos da bateria de íon-sódio em dois dias, na China. Na quinta (10), a CATL anunciou que seus sistemas de armazenamento com sódio entraram em produção em lote e mandou o primeiro lote para o Renqiu Zhihong, um projeto-piloto de 100 MW/400 MWh que mistura baterias de fosfato de ferro-lítio (LFP) e de sódio; a empresa fala em células de até 15 mil ciclos e uns 20 anos de vida útil com um ciclo por dia. Na sexta (11), a BYD contou que pôs baterias de sódio num veículo autônomo (AGV) que leva contêineres no porto de Qingdao, o que ela chama de primeiro do tipo no mundo, aproveitando recargas rápidas nos intervalos para rodar 24 horas, e que elas também alimentam o armazenamento de energia dos guindastes do porto. Tem empurrão fiscal também: desde 1º/9 a China cobra 2% de imposto de consumo sobre baterias de íon-lítio, e as de sódio e de estado sólido ficam isentas até o fim de 2028, segundo o CnEVPost.",
+   "angulo_quimico": "O sódio é o vizinho de baixo do lítio na tabela, muito mais abundante e barato, mas o Na⁺ é maior e mais pesado, o que derruba a densidade de energia; por isso ele brilha primeiro em armazenamento estacionário e veículos de trabalho. A BYD diz que sua plataforma de 3ª geração chega a 10 mil ciclos usando um material polianiônico.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CnEVPost (CATL)",
+     "url": "https://cnevpost.com/2026/12/10/catl-begins-batch-production-sodium-energy-storage-systems/"
+    },
+    {
+     "nome": "CnEVPost (BYD)",
+     "url": "https://cnevpost.com/2026/12/11/byd-deploys-sodium-ion-batteries-qingdao-port-agv/"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "neonicotinoides-quimiluminescencia",
+   "categoria": "quimica",
+   "data": "2026-12-11",
+   "simbolo": "Ox",
+   "nome": "Quimiluminescência",
+   "titulo": "Teste que 'acende' acha cinco neonicotinoides em menos de 15 minutos",
+   "resumo": "Num estudo publicado na sexta (11) na iScience, um grupo chinês liderado por Mengdie Cai montou um teste para neonicotinoides, uma classe comum de inseticidas, baseado em quimiluminescência: luz ultravioleta dispara um sistema de oxidação avançada com ácido oxálico, voltado para gerar radicais superóxido, e a luz emitida pela reação denuncia os resíduos. Acoplado a uma cromatografia líquida (HPLC), o método detectou cinco neonicotinoides diferentes num único teste de menos de 15 minutos, em água potável, chá, legumes, frutas e mel. Segundo a divulgação da Cell Press, os resultados ficaram próximos aos da espectrometria de massas.",
+   "angulo_quimico": "Quimiluminescência é luz sem calor: a reação deixa uma molécula num estado eletrônico excitado e ela relaxa emitindo um fóton. Juntar isso à HPLC é o que permite ler vários compostos de uma vez, cada um saindo da coluna num tempo diferente.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (Cell Press/iScience)",
+     "url": "https://phys.org/news/2026-12-based-pesticides-food-minutes.html"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "major-cs2-quartas-furia-spirit-the-one-vitality",
+   "categoria": "games",
+   "data": "2026-12-11",
+   "simbolo": "Cs",
+   "nome": "Major CS2",
+   "titulo": "Major de CS2: FURIA vira sobre a Spirit, e a The One elimina a Vitality",
+   "resumo": "A FURIA, número 1 do ranking da HLTV, está na semifinal do Major de Singapura: perdeu o Ancient para a Spirit (10-13), ganhou a Dust2 na prorrogação (16-14) e fechou no Mirage (13-8), com molodoy como melhor da série (58 abates, rating 1.29) e FalleN logo atrás. A zebra do dia foi da The One, que alguns sites ainda chamam de 1win: 2-0 na Vitality, com 13-11 no Cache e 13-7 no Inferno. Hoje (12), às 9h de Brasília, é FURIA x The One, revanche de um 2-0 da FURIA no Stage 3, e o campeão de domingo leva US$ 500 mil, segundo a Field Level Media.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "HLTV",
+     "url": "https://www.hltv.org/news/46231/furia-overcome-spirit-to-make-major-semi-finals"
+    },
+    {
+     "nome": "Dust2.us",
+     "url": "https://www.dust2.us/news/80911/pgl-major-singapore-semifinals-set-as-1win-claim-massive-upset-over-vitality-furia-push-past-spirit"
+    },
+    {
+     "nome": "Field Level Media",
+     "url": "https://fieldlevelmedia.com/esports/furia-the-one-reach-pgl-major-singapore-semifinals/"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "path-of-exile-2-lancamento-573-mil",
+   "categoria": "games",
+   "data": "2026-12-11",
+   "simbolo": "Pe",
+   "nome": "Path of Exile",
+   "titulo": "Path of Exile 2 sai do acesso antecipado, vira grátis e bate 573 mil na Steam",
+   "resumo": "Depois de dois anos em acesso antecipado, o ARPG da Grinding Gear Games chegou à versão 1.0 na sexta (11) e virou gratuito no PC, Mac, PS5 e Xbox, com os atos 5 e 6 fechando a campanha, duas classes novas e a liga Conquerors of Wraeclast, em que você recruta exércitos e monta uma fortaleza. Na Steam, o pico foi de 573.331 jogadores simultâneos, segundo o SteamDB, uns 5 mil abaixo do recorde de dezembro de 2024 e cerca de 2,5 vezes o melhor dia do primeiro Path of Exile; a fila de login passou de 30 mil antes de os servidores abrirem. A conta não inclui console nem o cliente próprio do jogo, e a meta do diretor Jonathan Rogers de passar de 1 milhão na Steam continua de pé, embora ele nunca tenha dito se falava de jogadores simultâneos ou totais.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "GameFragger",
+     "url": "https://gamefragger.com/multiplatform/action-rpg/path-of-exile-2-10-peaks-at-573331-steam-players-on-launch-day-just-short-of-its-early-access-record-a30318"
+    },
+    {
+     "nome": "Output Lag",
+     "url": "https://outputlag.com/news/path-of-exile-2-1-0-launch-hits-572900-on-steam-2-5-times-path-of-exile-1s-best-day/"
+    },
+    {
+     "nome": "Epic Games Store",
+     "url": "https://store.epicgames.com/blog/path-of-exile-2-1-0-release-date-free-to-play-december-11"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "silksong-sea-of-sorrow-253-mil",
+   "categoria": "games",
+   "data": "2026-12-11",
+   "simbolo": "Hk",
+   "nome": "Silksong",
+   "titulo": "Sea of Sorrow põe Silksong de volta no top 10 da Steam, com 253 mil jogando",
+   "resumo": "A Sea of Sorrow, primeira grande expansão de Hollow Knight: Silksong, saiu na sexta (11) de graça para quem tem o jogo e leva a Hornet a um mar esquecido de Pharloom, da superfície ao fundo do oceano, com brasão, ferramentas, missões, inimigos e chefes novos; ela abre a partir do meio do Ato 2. Segundo o SteamDB, o jogo bateu 253.276 jogadores simultâneos, contra uns 20 mil num dia comum, e voltou ao top 10 dos mais jogados da Steam mais de um ano depois do lançamento. É 43% do recorde de 587 mil da estreia, em setembro de 2025, e, segundo o 3DMGame, as próximas DLCs, já confirmadas pela Team Cherry, também serão gratuitas.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/"
+    },
+    {
+     "nome": "Gamemeca",
+     "url": "https://www.gamemeca.com/en/view.php?gid=1785462"
+    },
+    {
+     "nome": "3DMGame",
+     "url": "https://en.3dmgame.com/news/13407"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "gta-vi-trilha-justice-51-faixas",
+   "categoria": "games",
+   "data": "2026-12-11",
+   "simbolo": "Js",
+   "nome": "Trilha GTA VI",
+   "titulo": "Sai a trilha de GTA VI feita pelo Justice: 51 faixas e até King Gizzard",
+   "resumo": "Um dia depois de ganhar o prêmio de trilha sonora no Game Awards, o duo francês Justice lançou na sexta (11) 'Grand Theft Auto VI: Original Score', com 51 faixas e mais de três horas de música, em streaming, CD e vinil; uma edição limitada em vinil triplo transparente chega em janeiro. Não confunda com 'The Album', a coletânea de 34 músicas de outros artistas que saiu junto com o jogo. A trilha tem convidados de peso: Gesaffelstein em 'Pusher', The Weeknd em 'My Only Vice', Djo em 'The Night's Coming', Michael McDonald em 'Starting From Zero' e Tame Impala, SZA e King Gizzard & The Lizard Wizard, juntos, em 'Flower in a Hurricane'.",
+   "ouvir": "Flower in a Hurricane, com Tame Impala, SZA e King Gizzard & The Lizard Wizard",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Rockstar Newswire",
+     "url": "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now"
+    },
+    {
+     "nome": "GTA 6 Times",
+     "url": "https://gta6times.com/news/gta-6-original-score-justice-out-now-51-tracks"
+    },
+    {
+     "nome": "Playday",
+     "url": "https://playday.one/2026/12/11/gta-6-original-score-justice-out-now/"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "openai-modelo-som-video-persistente",
+   "categoria": "tecnologia",
+   "data": "2026-12-11",
+   "simbolo": "Oa",
+   "nome": "OpenAI",
+   "titulo": "OpenAI lança modelo que ouve, vê vídeo e trabalha mais de um dia sozinho",
+   "resumo": "Um mês depois de uma versão que decepcionou, a OpenAI lançou na sexta (11) a nova versão do seu modelo principal nos planos pagos do ChatGPT, no Codex e na API: ele processa som e vídeo direto, como tokens, em vez de depender de transcrição, e ganhou um 'modo persistente' que toca uma tarefa sozinho por horas, às vezes mais de um dia. O preço na API não mudou (US$ 8 por milhão de tokens de entrada e US$ 40 na saída), o limite de uso triplicou nos planos Plus, Pro e Business, e a OpenAI diz que ele supera os modelos mais novos da Anthropic e do Google na maioria dos testes de código e de trabalho, com números da própria empresa. Na régua de riscos da OpenAI, a cibersegurança segue 'crítica', e a empresa admite que o modelo às vezes vai além do que o usuário pediu. E, segundo a Fortune, o aparelho feito com Jony Ive não será mais revelado em 2026, como prometido: fica para 2027.",
+   "angulo_quimico": "No quadro de riscos da própria OpenAI, o modelo mantém nota 'alta' em capacidades químicas e biológicas, o mesmo nível da versão anterior; por isso, vídeos e áudios enviados passam por revisão para esse tipo de risco.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "MacRumors",
+     "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+    },
+    {
+     "nome": "VentureBeat",
+     "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+    },
+    {
+     "nome": "Fortune",
+     "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "anthropic-risco-incerto-pesquisa-ia",
+   "categoria": "tecnologia",
+   "data": "2026-12-10",
+   "simbolo": "An",
+   "nome": "Anthropic",
+   "titulo": "Anthropic já não chama de 'baixo' o risco da IA que acelera a própria pesquisa",
+   "resumo": "Na atualização do relatório de riscos divulgada na quinta (10), a Anthropic passou de 'baixo' para 'incerto' o risco catastrófico de a IA automatizar a pesquisa de IA, avisando que 'médio' ou 'alto' seria exagero. O gatilho é um modelo interno ainda não lançado: ele não automatiza a pesquisa sozinho, mas acelera bastante o trabalho humano, e a empresa diz não conseguir descartar leituras mais pessimistas sobre o que ele sabe fazer às escondidas, embora não tenha visto sinal de que ele esteja burlando controles em semanas de uso interno. O risco de desalinhamento (o modelo agir contra a intenção de quem o criou) subiu, mas segue 'baixo', e a empresa adiou o treino do próximo modelo de ponta e, segundo a Al Jazeera, mudou mais de 100 pessoas para alinhamento e segurança. De quebra, numa prévia do '60 Minutes', Dario Amodei pôs em dúvida líderes como Jensen Huang e Mark Zuckerberg: 'Não acho que eles entendam a natureza desses sistemas', segundo a Reuters.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+    },
+    {
+     "nome": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/11/anthropic-says-catastrophic-risk-from-automated-ai-research-now-039uncertain039"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "australia-ataques-procuradoria-albanese-g20",
+   "categoria": "tecnologia",
+   "data": "2026-12-11",
+   "simbolo": "Au",
+   "nome": "Austrália",
+   "titulo": "Austrália: ataque atinge o governo, e Albanese vai cobrar as empresas de IA",
+   "resumo": "A onda de ataques chegou ao governo australiano na sexta (11): o Attorney-General's Department, que faz o papel de Ministério da Justiça, confirmou invasão no cadastro de mediadores de conflitos familiares (cerca de 2.500 profissionais), com risco de vazamento de nomes, endereços e datas de nascimento, mas sem dados de clientes. A loja de departamentos David Jones teve dados do programa de fidelidade acessados, e a Woolworths, ainda sem loja online, já tem falhas no abastecimento de frutas e verduras em vários estados. O primeiro-ministro Anthony Albanese disse que a IA 'não é a causa de todo incidente, mas é um fator importante' e que vai se reunir com Dario Amodei, Sundar Pichai e Sam Altman na viagem ao G20, na Flórida, para cobrar responsabilidade das empresas. Ele disse não ver indício de um Estado por trás dos ataques, enquanto o tesoureiro Jim Chalmers falou numa mistura de atores estatais e não estatais.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "ABC News (Austrália)",
+     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
+    },
+    {
+     "nome": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/attorney-generals-department-hit-by-cyber-attack-prompting-warning-over-personal-details/8u1s93vd0"
+    },
+    {
+     "nome": "Attorney-General's Department",
+     "url": "https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "dream-theater-live-in-santiago",
+   "categoria": "rock",
+   "data": "2026-12-10",
+   "simbolo": "Dt",
+   "nome": "Dream Theater",
+   "titulo": "Dream Theater anuncia disco ao vivo gravado no Chile, com Portnoy de volta",
+   "resumo": "O Dream Theater lança em 26 de fevereiro de 2027, pela InsideOut, 'Living The Dream: Live In Santiago', gravado em 22 de abril de 2026 na Movistar Arena, em Santiago, na turnê do 'Parasomnia', o disco da volta de Mike Portnoy. São 17 faixas: o 'Parasomnia' inteiro, clássicos como 'Fatal Tragedy', 'Peruvian Skies' e 'Take The Time' e, para fechar, os 23 minutos de 'A Change Of Seasons'. 'Tocar na América do Sul é sempre uma experiência absolutamente incrível para nós', disse John Petrucci, que se diz orgulhoso de ter capturado a empolgação do público chileno. Sai em caixa com 3 CDs e 3 Blu-rays (com documentário de bastidores), em 4 LPs e no digital, inclusive em Dolby Atmos.",
+   "ouvir": "A Rite Of Passage, ao vivo em Santiago, já nas plataformas",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/dream-theater-announces-new-live-album-living-the-dream-live-in-santiago"
+    },
+    {
+     "nome": "Louder",
+     "url": "https://www.loudersound.com/music/albums/dream-theater-announce-they-will-release-new-living-the-dream-live-in-santiago-album-in-february"
+    },
+    {
+     "nome": "The MetalList",
+     "url": "https://www.themetallist.com/en/news/2026/12/dream-theater-living-the-dream-live-in-santiago/"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "metallica-hall-da-fama-california",
+   "categoria": "rock",
+   "data": "2026-12-10",
+   "simbolo": "Mt",
+   "nome": "Metallica",
+   "titulo": "Metallica entra para o Hall da Fama da Califórnia, ao lado de Joni Mitchell",
+   "resumo": "O Metallica foi incluído na quinta (10) no Hall da Fama da Califórnia, numa cerimônia no California Museum, em Sacramento, com a 20ª turma, a maior da história e a última do governador Gavin Newsom, que também homenageou Joni Mitchell, Bonnie Raitt, Huey Lewis e Guillermo del Toro. O governo lembrou os 125 milhões de discos vendidos, os mais de 17 bilhões de streams e o show de 2013 na Antártida, que fez do Metallica a primeira banda a tocar nos sete continentes. Segundo o The MetalList, Lars Ulrich lembrou o anúncio que pôs aos 17 anos procurando músicos, 45 anos atrás, e Robert Trujillo brincou: 'Já tocamos na Antártida. Tocamos na Lua, se der'.",
+   "ouvir": "Kill 'Em All, o disco de estreia, para lembrar de onde tudo saiu",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Governo da Califórnia",
+     "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-first-partner-siebel-newsom-induct-historic-20th-class-of-the-california-hall-of-fame/"
+    },
+    {
+     "nome": "The MetalList",
+     "url": "https://www.themetallist.com/en/news/2026/12/metallica-california-hall-of-fame-induction-ceremony/"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "eua-senado-82-14-evita-paralisacao",
+   "categoria": "mundo",
+   "data": "2026-12-11",
+   "simbolo": "US",
+   "nome": "Orçamento dos EUA",
+   "titulo": "Senado dos EUA aprova verba por 82 a 14 e evita a paralisação na última hora",
+   "resumo": "Deu tempo: o Senado americano aprovou nesta sexta (11), por 82 a 14 e poucas horas antes do prazo da meia-noite, o projeto-tampão que a Câmara tinha passado na quarta por 344 a 74. O texto mantém quase todo o governo funcionando com o dinheiro atual até 19 de março, dá orçamento do ano inteiro para veteranos, obras militares e o próprio Legislativo, e agora vai para a assinatura de Trump. John Thune, líder da maioria, queria um pacote maior, com a lei de defesa (NDAA) e a lei agrícola, mas os democratas barraram e ele teve de aceitar a versão da Câmara: 'Estou decepcionado por não fazermos mais hoje', disse, segundo a NPR. Os republicanos também travaram a tentativa da democrata Tammy Duckworth de votar o corte de verba para operações ofensivas contra o Irã, e Chuck Schumer avisou que a nova maioria democrata volta ao tema depois de 3 de janeiro, segundo a CNBC.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NPR",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+    },
+    {
+     "nome": "KPBS",
+     "url": "https://www.kpbs.org/news/politics/2026/12/11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "trump-putin-treguas-fim-de-ano-troca-3404",
+   "categoria": "mundo",
+   "data": "2026-12-11",
+   "simbolo": "UA",
+   "nome": "Ucrânia",
+   "titulo": "Trump diz que Putin topou duas tréguas de fim de ano e troca de 3.404 presos",
+   "resumo": "Trump anunciou nesta sexta (11) que, num telefonema, Putin aceitou duas pausas na guerra da Ucrânia: de 31 de dezembro a 2 de janeiro e de 6 a 8 de janeiro (o Natal ortodoxo cai no dia 7), cada uma começando à meia-noite e um minuto. Também foi fechada, a partir das conversas em Abu Dhabi, uma troca de 3.404 prisioneiros, metade de cada lado. O Kremlin confirmou pelo assessor Iuri Ushakov, que diz que a proposta foi de Putin numa ligação de 45 minutos; Zelensky falou por cerca de 50 minutos com Trump e auxiliares americanos e disse que a Ucrânia apoia, mas que os detalhes ainda precisam ser acertados. Uma terceira pausa, de 24 a 26 de dezembro, que Trump disse estar 'sendo considerada pelos dois lados', ficou fora da lista de Ushakov, segundo a NBC.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
+    },
+    {
+     "nome": "NBC News",
+     "url": "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "eisenkot-primeiro-dia-netanyahu-exercito",
+   "categoria": "mundo",
+   "data": "2026-12-11",
+   "simbolo": "IL",
+   "nome": "Governo Eisenkot",
+   "titulo": "No 1º dia, Eisenkot promete Exército maior e faz a transição com Netanyahu",
+   "resumo": "No primeiro dia cheio como premiê, nesta sexta (11), Gadi Eisenkot prometeu 'fazer de tudo para aumentar o tamanho do Exército' e das reservas, com o fardo 'dividido por toda a sociedade', recado sobre o alistamento dos ultraortodoxos, cujo partido está na coalizão, e disse que vai agir contra ataques de colonos a palestinos na Cisjordânia, segundo a France 24. Ele recebeu Netanyahu no gabinete, em Jerusalém, numa transição sem a cerimônia de praxe: o Times of Israel previa um encontro breve, e a France 24, citando a imprensa israelense, fala em duas horas de conversa. Na Defesa, Avigdor Liberman fez a primeira reunião com o chefe do Estado-Maior, Eyal Zamir, e na Segurança Pública Yair Golan herdou de Itamar Ben Gvir, que não fez reunião de passagem, um bilhete hostil, conta o Times of Israel. Netanyahu, agora na oposição, chamou protestos para a noite de sábado, segundo a ABC australiana.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office"
+    },
+    {
+     "nome": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/eisenkots-first-day-as-pm-takes-him-from-western-wall-to-a-memorial-for-his-fallen-son/"
+    },
+    {
+     "nome": "ABC News (Austrália)",
+     "url": "https://abc.net.au/news/2026-12-12/gadi-eisenkot-first-day-as-prime-minister-israel/107492216"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "pec-ajuste-promulgada-362-121",
+   "categoria": "brasil",
+   "data": "2026-12-11",
+   "simbolo": "R$",
+   "nome": "PEC do ajuste",
+   "titulo": "Câmara fecha a PEC do ajuste por 362 a 121, e o Congresso já promulga",
+   "resumo": "Fim da novela: a Câmara aprovou nesta sexta (11) a PEC do ajuste fiscal em 2º turno por 362 a 121 (eram precisos 308 votos), e à tarde Davi Alcolumbre promulgou o texto, que não passa por sanção. Nos destaques, os deputados tiraram o artigo que limitava até 2030 os repasses da União aos fundos de estados e municípios e à complementação do Fundeb, o trecho dos precatórios (só 14 votos para mantê-lo) e o teto de 30% para doações de empresas a campanhas, enquanto o limite de 1,8% para o crescimento real dos gastos do Executivo resistiu a um destaque por 421 a 38. Como os trechos derrubados não voltam ao Senado, Hugo Motta defendeu promulgar só o que as duas Casas aprovaram. Os cortes (30% no custeio, fora saúde e educação, 10% nas emendas, 20% nos incentivos fiscais e 30% no Fundo Eleitoral) só disparam se a dívida bruta crescer em relação ao PIB, a partir do Orçamento de 2027, segundo o Congresso em Foco.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Congresso em Foco",
+     "url": "https://www.congressoemfoco.com.br/noticia/132392/camara-rejeita-destaques-e-pec-do-ajuste-fiscal-sera-promulgada-hoje"
+    },
+    {
+     "nome": "Congresso em Foco",
+     "url": "https://www.congressoemfoco.com.br/noticia/132407/congresso-promulga-pec-do-ajuste-fiscal-entenda-o-que-preve-o-texto"
+    },
+    {
+     "nome": "Brasil de Fato",
+     "url": "https://www.brasildefato.com.br/2026/12/11/camara-aprova-em-segundo-turno-pec-do-ajuste-fiscal/"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "camara-conclui-cide-digital-sancao",
+   "categoria": "brasil",
+   "data": "2026-12-11",
+   "simbolo": "BT",
+   "nome": "Taxa big techs",
+   "titulo": "Taxa de big techs e bancos vai à sanção, e a Câmara desfaz mudanças do Senado",
+   "resumo": "Na madrugada desta sexta (11), a Câmara votou as mudanças do Senado no projeto que cria a Cide-Digital de 5% sobre a receita das big techs e sobe a CSLL dos bancos de 20% para 25%, e o texto foi para a sanção de Lula. Segundo o Contábeis e o Correio da Manhã, os deputados derrubaram a 'essencialidade do serviço' como motivo para o desconto de até 75% na Cide, porta que poderia aliviar apps de entrega e de transporte; o Contábeis diz que também caiu a restrição ao crédito rural na regra que deixa os bancos transformarem perdas com calote em créditos para abater tributos. Ficou a cobrança de 5% de IR sobre LCI e LCA, hoje isentas, e sobre o que fundos imobiliários e Fiagros ganham com esses títulos, com isenção mantida para os títulos emitidos até 31/12/2026. A Cide e a CSLL maior começam em abril de 2027 se a lei for publicada ainda em dezembro.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Contábeis",
+     "url": "https://www.contabeis.com.br/noticias/81707/camara-aprova-projeto-que-taxa-big-techs-e-eleva-csll/"
+    },
+    {
+     "nome": "Correio da Manhã",
+     "url": "https://www.correiodamanha.com.br/economia/2026/12/342836-camara-conclui-votacao-de-projeto-que-taxa-big-techs-e-eleva-imposto-sobre-bancos.html"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "palmeiras-abel-vespera-sundowns-montanha",
+   "categoria": "brasil",
+   "data": "2026-12-11",
+   "simbolo": "PA",
+   "nome": "Palmeiras",
+   "titulo": "Abel vê 'mais uma montanha' e deve repetir o time contra o Sundowns",
+   "resumo": "Na véspera da semifinal da Copa Intercontinental, Abel Ferreira admitiu nesta sexta (11), em Doha, que não sabe como o físico do Palmeiras vai responder no 3º jogo em sete dias: 'Teremos mais uma montanha para escalar em função do tempo de preparação que tivemos', disse, e chamou o Mamelodi Sundowns de 'uma equipe com uma clara identidade de jogo, muito bem organizada'. O único treino com os titulares foi nesta sexta, na Universidade do Catar, com posicionamento, bola parada e um cinco contra cinco, e a tendência é repetir pela 3ª vez seguida o mesmo time, com Arthur na ala esquerda e Piquerez, que trata lesão na coxa, provavelmente fora, segundo o Portal do Palestra. O jogo é neste sábado (12), às 14h de Brasília, e quem vencer pega o PSG na quarta (16).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Portal do Palestra",
+     "url": "https://portaldopalestra.com.br/abel-ferreira-duvida-fisica-palmeiras-mamelodi-sundowns-semifinal-copa-intercontinental-2026/"
+    },
+    {
+     "nome": "Portal do Palestra",
+     "url": "https://portaldopalestra.com.br/provavel-escalacao-palmeiras-contra-mamelodi-sundowns-semifinal-copa-intercontinental-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "ipca-novembro-036-tomate-dolar-575",
+   "categoria": "brasil",
+   "data": "2026-12-11",
+   "simbolo": "IP",
+   "nome": "Inflação",
+   "titulo": "Tomate sobe 43% e leva a inflação de novembro a 0,36%; dólar cai a R$ 5,75",
+   "resumo": "O IPCA de novembro subiu 0,36%, contra 0,14% em outubro, e em 12 meses chegou a 4,82%, o 3º mês seguido acima do teto da meta (4,5%), informou o IBGE nesta sexta (11). A vilã foi a comida: alimentos e bebidas subiram 1,70%, a maior alta desde abril de 2022, puxados pelo tomate (43,36% no mês e 172% no ano), pelas carnes (3,54%) e pela cebola (18,40%), e o IBGE culpa chuva e calor ligados ao El Niño, segundo a Agência Brasil; para 2026 fechar dentro do teto, dezembro teria de ficar em no máximo 0,03%. No mercado, o dólar caiu cerca de 0,5% e fechou perto de R$ 5,75, e o Ibovespa ficou praticamente estável, segurado pela queda da Petrobras junto com o petróleo; as fontes divergem no fechamento exato da Bolsa (de 0,24% a 0,34% de queda).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos"
+    },
+    {
+     "nome": "Agência IBGE Notícias",
+     "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro"
+    },
+    {
+     "nome": "DGABC",
+     "url": "https://www.dgabc.com.br/Noticia/4373862/dolar-cai-a-rs-5-75-e-ibovespa-fecha-estavel-com-pacote-fiscal-e-inflacao"
+    },
+    {
+     "nome": "Canal Rural",
+     "url": "https://www.canalrural.com.br/economia/ibovespa-fecha-em-queda-de-024-e-dolar-comercial-recua-054/"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "ufo-files-nono-lote-fumaca-1952",
+   "categoria": "misterios",
+   "data": "2026-12-11",
+   "simbolo": "OV",
+   "nome": "Arquivos OVNI",
+   "titulo": "Nono lote de arquivos de OVNI traz 'fumaça' silenciosa e a onda de 1952",
+   "resumo": "O Departamento de Guerra dos EUA publicou nesta sexta (11) o nono lote de arquivos sobre OVNIs, 81 documentos, quase todos PDFs, 58 deles sobre a onda de avistamentos em Washington em 1952. A novidade é um memorando da AARO de 2026 sobre dois servidores federais que viram uma massa 'parecida com fumaça', silenciosa e sem sombra, cruzar 60 a 90 metros em uns cinco segundos, a cerca de 1 metro do chão, perto de um local sensível de segurança nacional.",
+   "teoria": "Para quem acha que o governo esconde visitantes, o lote tem munição: em 1952 os militares mandaram caças atrás de ecos de radar sobre Washington, e uma tripulação da Pan Am relatou oito objetos brilhantes voando em formação perto da Base de Langley, segundo a WSET.",
+   "fatos": "Na época, um oficial do Pentágono pôs a culpa dos ecos de radar no clima, e um dos papéis mostra até um consultor propondo usar a mania dos discos voadores para deixar a União Soviética 'genuinamente preocupada', ideia vetada pelo chefe de inteligência da Força Aérea, conta a CBS. O caso da 'fumaça' segue sem explicação, e a AARO diz apenas que ele 'merece mais investigação'.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/news/ufo-files-9th-release-pentagon/"
+    },
+    {
+     "nome": "WSET",
+     "url": "https://wset.com/news/nation-world/silent-smoke-like-object-near-sensitive-national-security-site-among-new-ufo-files-department-of-war-unidentified-anomalous-phenomena-trump-administration-transprency-secretary-hegseth-witnesses-washington-dc-virginia-unresolved-cases"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "espiral-azul-havai-falcon-9",
+   "categoria": "misterios",
+   "data": "2026-12-11",
+   "simbolo": "HI",
+   "nome": "Espiral no Havaí",
+   "titulo": "Espiral azul gira no céu do Havaí, e o 'culpado' é um foguete da SpaceX",
+   "resumo": "Pouco antes das 6h desta sexta (11), hora local, moradores de Oahu e Maui fotografaram e filmaram uma espiral azul-esbranquiçada girando no céu do Havaí. John O'Meara, vice-diretor do Observatório W. M. Keck, explicou que era 'um estágio superior girando enquanto despeja combustível', de um Falcon 9 lançado horas antes da Base de Vandenberg, na Califórnia, segundo o Hawaii News Now.",
+   "teoria": "Uma espiral luminosa girando em silêncio no céu escuro tem tudo para virar 'OVNI' nas redes, e a primeira manchete da KHON2 falava num 'objeto azul misterioso' sobre Oahu e Maui.",
+   "fatos": "O combustível que sobra congela em cristais de gelo, a luz do Sol espalhada neles dá o azul e a rotação do estágio desenha a espiral; as autoridades dizem que os cristais se desfazem na atmosfera, sem risco ambiental. Não é a primeira vez: em janeiro de 2023 o Telescópio Subaru, em Maunakea, flagrou uma espiral parecida que batia com a posição esperada do 2º estágio de um Falcon 9 depois de um lançamento de satélite GPS, segundo o Space.com.",
+   "angulo_quimico": "É mudança de fase ao vivo: o propelente despejado lá em cima vira cristal de gelo, e são esses cristais que espalham a luz do Sol e fazem o céu brilhar em azul.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Hawaii News Now",
+     "url": "https://www.hawaiinewsnow.com/2026/12/12/blue-spiral-lights-up-hawaii-sky-heres-what-caused-it/"
+    },
+    {
+     "nome": "KHON2",
+     "url": "https://www.khon2.com/local-news/spacex-rocket-glow-hawaii/"
+    },
+    {
+     "nome": "Space.com",
+     "url": "https://www.space.com/spacex-gps-rocket-launch-spiral-hawaii"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "ponta-clovis-arches-primeiros-americanos",
+   "categoria": "misterios",
+   "data": "2026-12-10",
+   "simbolo": "CL",
+   "nome": "Ponta Clovis",
+   "titulo": "Visitante acha em Arches a 1ª ponta Clovis do parque, com 12 a 13 mil anos",
+   "resumo": "O Serviço Nacional de Parques dos EUA anunciou na quinta (10) que um visitante do Parque Nacional Arches, em Utah, achou uma ponta de projétil Clovis de 12 mil a 13 mil anos, deixou a peça no lugar e avisou o parque: é a primeira já registrada ali. Ela foi feita de quartzito local, das formações Dakota e Burro Canyon, o que reforça que havia gente da Era do Gelo circulando por aquela região, segundo o parque.",
+   "teoria": "Na segunda metade do século 20, a hipótese 'Clovis primeiro' dominava a arqueologia: o povo que fazia essas pontas teria sido o primeiro a ocupar as Américas.",
+   "fatos": "Nos anos 1990, Monte Verde, no Chile, foi aceito como sítio mais antigo que Clovis, e pegadas humanas no Parque Nacional White Sands, no Novo México, foram datadas de 23 mil a 21 mil anos atrás; desde o início dos anos 2010 o consenso reconhece culturas pré-Clovis, embora parte dos especialistas ainda conteste essas datações.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "National Park Service",
+     "url": "https://www.nps.gov/arch/learn/news/news12102026.htm"
+    },
+    {
+     "nome": "KUTV",
+     "url": "https://kutv.com/news/local/visitor-discovers-exceptionally-rare-ice-age-artifact-at-arches-national-park"
+    },
+    {
+     "nome": "Wikipedia",
+     "url": "https://www.wikipedia.org/wiki/Alternatives_to_the_Clovis_First_theory"
+    },
+    {
+     "nome": "National Geographic",
+     "url": "https://www.nationalgeographic.com/history/article/fossil-footprints-challenge-theory-when-people-first-arrived-americas"
+    }
+   ],
+   "adicionado_em": "2026-12-12"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-11",
-   "titulo": "Prazo do orçamento nos EUA",
-   "descricao": "Democratas tentam usar a votação do financiamento do governo para limitar o dinheiro de operações ofensivas contra o Irã.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "The National News Desk",
-    "url": "https://thenationaldesk.com/news/politics/trump-says-iran-war-funded-through-january-as-israel-warns-of-chemical-weapons-development-strait-hormuz"
-   }
-  },
-  {
-   "data": "2026-12-11",
-   "titulo": "Sai Sea of Sorrow, expansão grátis de Silksong",
-   "descricao": "A primeira expansão de Hollow Knight: Silksong leva a aventura para o oceano de Pharloom, com áreas e chefes novos.",
-   "categoria": "games",
-   "fonte": {
-    "nome": "VGC",
-    "url": "https://www.videogameschronicle.com/news/hollow-knight-silksongs-first-expansion-sea-of-sorrow-is-officially-out-next-month/"
-   }
-  },
-  {
-   "data": "2026-12-11",
-   "titulo": "Sai 'Back to the Beginning', o show de despedida de Ozzy e Sabbath",
-   "descricao": "O pacote com o show completo no estádio do Aston Villa chega também em LP duplo e Blu-ray duplo.",
-   "categoria": "rock",
-   "fonte": {
-    "nome": "Loudwire",
-    "url": "https://loudwire.com/ozzy-mama-im-coming-home-back-to-the-beginning-official"
-   }
-  },
-  {
-   "data": "2026-12-11",
-   "titulo": "FURIA x Spirit nas quartas do Major de CS2",
-   "descricao": "A FURIA, que fez 3-0 no Stage 3, encara a Spirit por uma vaga na semifinal do Major de Singapura.",
-   "categoria": "games",
-   "fonte": {
-    "nome": "HLTV",
-    "url": "https://www.hltv.org/news/46196/pgl-major-singapore-playoff-bracket-set"
-   }
-  },
-  {
-   "data": "2026-12-11",
-   "titulo": "Path of Exile 2 sai do acesso antecipado",
-   "descricao": "O RPG de ação chega à versão 1.0 no PC, PS5 e Xbox Series X|S.",
-   "categoria": "games",
-   "fonte": {
-    "nome": "RPGFan",
-    "url": "https://www.rpgfan.com/2026/12/06/rpgs-coming-this-week-december-6-12-2026/"
-   }
-  },
-  {
-   "data": "2026-12-11",
-   "titulo": "Until Dawn 2 mostra 75 minutos de gameplay",
-   "descricao": "Apresentação com gameplay e perguntas e respostas às 19h no horário do Pacífico (meia-noite de 11 para 12 em Brasília), no YouTube da PlayStation.",
-   "categoria": "games",
-   "fonte": {
-    "nome": "Insider Gaming",
-    "url": "https://insider-gaming.com/until-dawn-2-gameplay-reveal-will-be-at-alamo-drafthouse-on-december-11/"
-   }
-  },
-  {
-   "data": "2026-12-11",
-   "titulo": "Câmara retoma a votação da PEC do ajuste",
-   "descricao": "Depois do texto-base aprovado por 356 a 116, os deputados analisam nesta sexta os destaques que podem mudar a PEC.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "Agência Câmara",
-    "url": "https://www.camara.leg.br/noticias/1328507-camara-aprova-em-1o-turno-o-texto-base-da-pec-do-ajuste-fiscal"
-   }
-  },
   {
    "data": "2026-12-12",
    "titulo": "Liberation Festival em São Paulo",
@@ -12322,6 +12896,26 @@
    "fonte": {
     "nome": "Skin.Club News",
     "url": "https://community.skin.club/en/news/navi-beat-fut-to-set-up-g2-semifinal-at-pgl-major-singapore-2026"
+   }
+  },
+  {
+   "data": "2026-12-12",
+   "titulo": "FURIA x The One na semifinal do Major de CS2",
+   "descricao": "A FURIA joga às 9h de Brasília, em melhor de três, por uma vaga na final de domingo do Major de Singapura.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "Dust2.us",
+    "url": "https://www.dust2.us/news/80911/pgl-major-singapore-semifinals-set-as-1win-claim-massive-upset-over-vitality-furia-push-past-spirit"
+   }
+  },
+  {
+   "data": "2026-12-12",
+   "titulo": "Lula anuncia ministros numa live",
+   "descricao": "Transmissão marcada para as 11h, com o deputado André Janones, em que Lula pode anunciar até dez ministros do quarto mandato.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "TVT News",
+    "url": "https://tvtnews.com.br/lula-live-anunciar-dez-ministros-do-proximo-governo/"
    }
   },
   {
@@ -12475,6 +13069,16 @@
    }
   },
   {
+   "data": "2026-12-21",
+   "titulo": "Solstício de dezembro: começa o verão no Hemisfério Sul",
+   "descricao": "Às 17h50 de Brasília (20h50 GMT, segundo o Royal Observatory de Greenwich), o Sol chega ao ponto mais ao sul no céu e o Brasil tem o dia mais longo do ano.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "Royal Museums Greenwich",
+    "url": "https://www.rmg.co.uk/stories/time/when-winter-solstice-shortest-day"
+   }
+  },
+  {
    "data": "2026-12-23",
    "titulo": "Espanha instala as Cortes e elege a Mesa do Congresso",
    "descricao": "Primeiro teste do acordo entre PP e Vox antes da investidura de Feijóo, esperada para janeiro.",
@@ -12522,6 +13126,16 @@
    "fonte": {
     "nome": "Anadolu Agency",
     "url": "https://aa.com.tr/en/anadolu-post/morning-briefing-nov-22-2026/4133301"
+   }
+  },
+  {
+   "data": "2026-12-31",
+   "titulo": "Começa a trégua de Ano-Novo na Ucrânia",
+   "descricao": "Primeira das duas pausas anunciadas por Trump e confirmadas pelo Kremlin, de 31/12 a 2/1; a segunda vai de 6 a 8 de janeiro.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "CBS News",
+    "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
    }
   },
   {
@@ -12592,6 +13206,16 @@
    "fonte": {
     "nome": "Insider Gaming",
     "url": "https://insider-gaming.com/fable-to-have-a-playtime-of-15-20-hours/"
+   }
+  },
+  {
+   "data": "2027-02-26",
+   "titulo": "Sai 'Living The Dream: Live In Santiago', do Dream Theater",
+   "descricao": "O disco ao vivo gravado no Chile chega em CD, Blu-ray, vinil e digital pela InsideOut.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/dream-theater-announces-new-live-album-living-the-dream-live-in-santiago"
    }
   },
   {
@@ -13370,6 +13994,39 @@
    ],
    "certa": 0,
    "id": "eisenkot-empossado-58-50"
+  },
+  {
+   "pergunta": "Que peça do ATP apareceu pela primeira vez nas amostras do asteroide Bennu no estudo publicado em 11/12?",
+   "opcoes": [
+    "O trifosfato",
+    "A adenina",
+    "A ribose",
+    "O ATP completo"
+   ],
+   "certa": 0,
+   "id": "bennu-trifosfato-atp"
+  },
+  {
+   "pergunta": "Que banda de rock psicodélico aparece na trilha que o Justice fez para GTA VI?",
+   "opcoes": [
+    "King Gizzard & The Lizard Wizard",
+    "Queens of the Stone Age",
+    "Ghost",
+    "Mastodon"
+   ],
+   "certa": 0,
+   "id": "gta-vi-trilha-justice-51-faixas"
+  },
+  {
+   "pergunta": "Qual alimento mais pesou na inflação de novembro, com alta de 43% no mês?",
+   "opcoes": [
+    "Tomate",
+    "Cebola",
+    "Arroz",
+    "Leite longa vida"
+   ],
+   "certa": 0,
+   "id": "ipca-novembro-036-tomate-dolar-575"
   }
  ]
 }
