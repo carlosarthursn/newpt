@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-12",
+ "atualizado_em": "2026-12-14",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-11"
+  "fim": "2026-12-13"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "voyager1-telemetria-volta",
-  "major-cs2-quartas-furia-spirit-the-one-vitality",
-  "anthropic-risco-incerto-pesquisa-ia",
-  "dream-theater-live-in-santiago",
-  "trump-putin-treguas-fim-de-ano-troca-3404",
-  "ufo-files-nono-lote-fumaca-1952"
+  "major-cs2-final-furia-navi",
+  "geminidas-2026-pico-13-14",
+  "amodei-60-minutes-planta-ponte",
+  "m-shadows-kerry-king-gta-vi-a7x",
+  "lucas-pinheiro-vence-val-disere",
+  "ovni-email-minot-corpo-alienigena"
  ],
  "categorias": [
   {
@@ -12865,69 +12865,678 @@
     }
    ],
    "adicionado_em": "2026-12-12"
+  },
+  {
+   "id": "geminidas-2026-pico-13-14",
+   "categoria": "espaco",
+   "data": "2026-12-13",
+   "simbolo": "Gm",
+   "nome": "Geminídeas",
+   "corpo": "3200 Phaethon",
+   "titulo": "Geminídeas chegaram ao pico na noite de domingo, e ainda dá para pegar algumas",
+   "resumo": "O pico das Geminídeas foi na noite de domingo (13) para esta segunda (14), com uma Lua crescente fina que se põe cedo e quase não atrapalha, segundo o guia da NASA; a agência fala em uns 50 meteoros por hora sob céu escuro, e a EarthSky lembra que a taxa teórica de pico (ZHR) é 120, mas que do Hemisfério Sul a contagem é menor. Quem perdeu ainda pega atividade mais fraca nas próximas noites: a NASA dá a chuva como ativa até o dia 17, recomenda começar antes da meia-noite, porque a taxa sobe ao longo da noite e o melhor é por volta das 3h, e pede uns 30 minutos longe das luzes para os olhos se acostumarem, sem telescópio nem binóculo. Os grãos vêm do asteroide 3200 Phaethon e entram na atmosfera a uns 35 km/s, segundo a revista Astronomy.",
+   "angulo_quimico": "Os meteoros das Geminídeas são conhecidos por ter pouco sódio. Um estudo de 2021 divulgado pela NASA propõe que, quando a superfície de Phaethon chega a uns 750 °C perto do Sol, o sódio vaporiza e escapa pelas rachaduras, num 'chiado' que ajuda a soltar os detritos da superfície, o que explicaria por que eles chegam aqui quase sem sódio.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASA",
+     "url": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/"
+    },
+    {
+     "nome": "EarthSky",
+     "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/"
+    },
+    {
+     "nome": "Astronomy",
+     "url": "https://www.astronomy.com/observing/the-sky-today-sunday-december-13-2026/"
+    },
+    {
+     "nome": "NASA/JPL (sódio em Phaethon)",
+     "url": "https://www.nasa.gov/solar-system/fizzing-sodium-could-explain-asteroid-phaethons-cometlike-activity/"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "marte-jezero-40-graus-pes-cabeca",
+   "categoria": "espaco",
+   "data": "2026-12-11",
+   "simbolo": "Ma",
+   "nome": "Cratera Jezero",
+   "corpo": "Marte",
+   "titulo": "Em Marte, o ar pode ter 40 °C de diferença entre os pés e a cabeça",
+   "resumo": "Na sexta (11), a Universidade do País Basco (EHU) divulgou um estudo na revista Icarus em que a equipe de Asier Munguira usa a estação meteorológica MEDA, do rover Perseverance, para medir a turbulência na camada de ar colada ao chão da cratera Jezero. Com temperatura do solo, temperatura do ar (de três sensores virados para lados diferentes) e vento, eles aplicaram fórmulas de turbulência criadas para a Terra e viram que os parâmetros mudam com o tipo de terreno e durante uma tempestade de poeira. O dado que chama atenção: a diferença de temperatura do ar entre os pés e a cabeça de uma pessoa pode chegar a 40 °C, porque o solo esquenta muito, a atmosfera fina transfere mal o calor e o ar rente ao chão fica bem mais quente que o de cima; a turbulência diurna sobe vários quilômetros. Segundo Munguira, os resultados podem ajudar a melhorar o projeto de aeronaves para explorar outros planetas, principalmente Marte.",
+   "angulo_quimico": "É fenômeno de transporte na veia: a base é a teoria de similaridade de Monin-Obukhov, de camada-limite, com velocidade de atrito, escala de temperatura e comprimento de Obukhov calculados em janelas de 5 minutos. No resumo que a equipe levou ao congresso EPSC 2026 (dados até o sol 313), a velocidade de atrito ficou entre 0,6 e 0,9 m/s e a camada superficial teve de 10 a 55 m de espessura, mais funda sobre terreno de alta inércia térmica.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "EHU (Campusa)",
+     "url": "https://www.ehu.eus/en/web/campusa-magazine/-/mars-can-help-us-better-understand-how-the-earth-s-atmosphere-functions"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-mars-earth-atmosphere-functions.html"
+    },
+    {
+     "nome": "EPSC 2026 (resumo)",
+     "url": "https://meetingorganizer.copernicus.org/EPSC2026/EPSC2026-71.html"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "starship-b24-chega-florida-gigabay",
+   "categoria": "espaco",
+   "data": "2026-12-13",
+   "simbolo": "SH",
+   "nome": "Super Heavy",
+   "titulo": "Primeiro Super Heavy da Flórida chega ao Kennedy e já está no Gigabay",
+   "resumo": "O Booster 24, um Super Heavy de mais de 60 m que viajou sem os 33 motores Raptor, chegou de barcaça ao Centro Espacial Kennedy no sábado (12), depois de mais de 1.600 km desde Starbase, no Texas, e no domingo (13) foi levado por uns 6 km até o Gigabay, o novo hangar de processamento da SpaceX, segundo a Spaceflight Now. Lá ele será preparado para testes no Complexo 39A, cuja torre de Starship já está pronta. Não há data oficial para o primeiro lançamento de Starship da Flórida: Elon Musk escreveu em 7/12 que seria 'mês que vem', o diretor do Kennedy, Brian Hughes, falou em fim de janeiro se o próximo voo no Texas der certo, e o estágio superior deve chegar ao Kennedy em janeiro. Esse próximo voo, o 16, com o Booster 23, está marcado provisoriamente para 20/12.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
+    },
+    {
+     "nome": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "castor30b-estagio-orion-orbita-lunar",
+   "categoria": "espaco",
+   "data": "2026-12-12",
+   "simbolo": "Ct",
+   "nome": "CASTOR 30B",
+   "corpo": "Lua",
+   "titulo": "NASA escolhe motor sólido CASTOR 30B para 'empurrar' a Orion até a órbita lunar",
+   "resumo": "A NASA anunciou no sábado (12) que está trabalhando com a Northrop Grumman num estágio extra ('kick stage') baseado numa variante do motor CASTOR 30B, que seria acoplado ao Módulo de Serviço Europeu da Orion para colocá-la em órbita lunar baixa antes do encontro com o módulo de pouso. Segundo a agência, isso simplifica as operações do lander, reduz manobras complexas de transferência de órbita, melhora as margens de propelente e diminui o risco; das opções avaliadas, a do CASTOR foi a melhor e não exige grandes mudanças no motor. A primeira fase compra materiais de prazo longo e religa a linha de produção do CASTOR em Promontory, Utah, e a seguinte prevê até 10 motores até 2028, para testes, certificação e voo, com queimas estáticas em condições ambientes e de vácuo. A meta é a volta de astronautas à superfície da Lua em 2028.",
+   "angulo_quimico": "Motor de propelante sólido é simples por natureza: combustível e oxidante já vêm misturados num bloco que, uma vez aceso, queima até o fim, sem bombas nem válvulas. Versões da família (CASTOR 30, 30B e 30XL) já voaram como estágio superior do foguete Antares levando carga à ISS, segundo a Northrop Grumman.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "NASA",
+     "url": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/"
+    },
+    {
+     "nome": "Northrop Grumman",
+     "url": "https://www.northropgrumman.com/what-we-do/space/Propulsion/commercial-rocket-motors"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "falcon9-ussf321-sb-amti-vandenberg",
+   "categoria": "espaco",
+   "data": "2026-12-13",
+   "simbolo": "F9",
+   "nome": "Falcon 9",
+   "titulo": "Falcon 9 lança satélites da Força Espacial que rastreiam alvos no ar",
+   "resumo": "Às 18h10 de domingo (13) na Califórnia (23h10 em Brasília; 2h10 UTC de segunda), um Falcon 9 decolou de Vandenberg com a missão USSF-321, do programa SB-AMTI da Força Espacial dos EUA, que quer detectar e rastrear alvos aéreos a partir do espaço, de forma contínua e global. O primeiro estágio, o B1103 no 8º voo, pousou uns 8,5 minutos depois no navio-drone Of Course I Still Love You, no 688º pouso de um propulsor Falcon, segundo a Spaceflight Now. O número de satélites desta vez não foi informado (as missões anteriores do programa levaram 17 cada), e a SpaceX ganhou em maio um contrato de US$ 4,16 bilhões para construir os primeiros satélites da constelação. Pelo Next Spaceflight, foi a 130ª missão do Falcon 9 em 2026; o secretário-assistente da Força Aérea, Erich Hernandez-Baquero, disse que o programa foi 'do pedido de proposta ao primeiro lançamento em seis meses'.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/"
+    },
+    {
+     "nome": "Next Spaceflight",
+     "url": "https://nextspaceflight.com/launches/details/8478"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "pb3fe2o5f2-spin-gira-380k",
+   "categoria": "quimica",
+   "data": "2026-12-11",
+   "simbolo": "Fe",
+   "nome": "Pb3Fe2O5F2",
+   "titulo": "Ao passar de 107 °C, cristal de chumbo e ferro vira seus spins em 90°",
+   "resumo": "Saiu na sexta (11), na Nature Communications, o Pb₃Fe₂O₅F₂, uma perovskita em camadas do grupo de Kengo Oka (Universidade Kindai), com Kyoto, Tohoku e outras instituições japonesas: um oxifluoreto em que oxigênio e flúor ocupam posições definidas em volta de cada ferro. O material tem ordem antiferromagnética até 490 K (uns 217 °C) e, perto de 380 K (uns 107 °C), passa por uma transição estrutural reversível em que os blocos do cristal mudam de arranjo e de inclinação. Junto com ela, os momentos magnéticos do ferro giram 90°: acima da transição apontam quase perpendiculares ao eixo c, abaixo ficam quase paralelos. A equipe mapeou isso com difração de raios X de síncrotron e de nêutrons, espectroscopia Mössbauer, medidas magnéticas e cálculos teóricos.",
+   "angulo_quimico": "A virada vem da química dos ânions: a coordenação mista O/F em volta do ferro e as distorções puxadas pelo par isolado de elétrons do chumbo mexem nos orbitais e mudam a direção preferida do spin. O composto sai de reação no estado sólido, em tubo selado, de óxido de chumbo, fluoreto de chumbo e óxido de ferro; a ideia agora é trocar elementos para ajustar a temperatura e, no futuro, girar o spin com campo elétrico ou pressão em vez de corrente, e os autores projetam de 5 a 10 anos para isso virar economia de energia em data centers.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-chemical-strategy-magnetic-solid-state.html"
+    },
+    {
+     "nome": "EurekAlert (Universidade Kindai)",
+     "url": "https://www.eurekalert.org/news-releases/1155220"
+    },
+    {
+     "nome": "Newscast (comunicado da Kindai, em japonês)",
+     "url": "https://newscast.jp/news/2893196"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "major-cs2-final-furia-navi",
+   "categoria": "games",
+   "data": "2026-12-13",
+   "simbolo": "Cs",
+   "nome": "FURIA",
+   "titulo": "FURIA bate a NAVI por 3-1 e é campeã de um Major de CS pela primeira vez",
+   "resumo": "Deu FURIA! No domingo (13), em Singapura, a FURIA venceu a NAVI por 3-1 na final do PGL Major: 13-5 na Dust2, 13-7 no Ancient, derrota por 13-8 no Inferno e 13-4 no Cache, fechando uma campanha de seis séries vencidas seguidas e levando US$ 500 mil. É o primeiro Major da organização, que segundo a Strafe é a primeira brasileira a ganhar um (os títulos de 2016 foram de elencos brasileiros em organizações do Canadá e da Alemanha). O cazaque molodoy foi o MVP, com 77 abates e 40 mortes nos quatro mapas, e o FalleN chegou ao terceiro Major da carreira, 3.808 dias depois do segundo, de 2016, segundo a Fragster. É a volta por cima depois da final perdida para a Falcons em Colônia, neste ano.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Strafe",
+     "url": "https://www.strafe.com/news/read/furia-defeat-navi-to-win-the-pgl-major-singapore-2026/"
+    },
+    {
+     "nome": "Fragster",
+     "url": "https://www.fragster.com/furia-win-pgl-major-singapore-2026/"
+    },
+    {
+     "nome": "HLTV (semifinal)",
+     "url": "https://www.hltv.org/news/46235/navi-beat-g2-to-reach-singapore-major-final"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "poe2-recorde-682-mil-domingo",
+   "categoria": "games",
+   "data": "2026-12-13",
+   "simbolo": "Pe",
+   "nome": "Path of Exile",
+   "titulo": "Path of Exile 2 bate 682 mil na Steam no domingo e fecha o fim de semana no topo",
+   "resumo": "O primeiro fim de semana da versão 1.0 gratuita foi de recorde atrás de recorde: no sábado (12), Path of Exile 2 passou de 629 mil jogadores simultâneos na Steam e, no domingo (13), chegou a 682.105, segundo o Insider Gaming, o 17º maior pico da história da Steam na lista do SteamDB e bem acima do recorde anterior do jogo, uns 578,5 mil no começo do acesso antecipado, em dezembro de 2024; o SteamCharts, que mede em intervalos, registra 681.518. A conta é só da Steam: quem joga no cliente próprio, no PS5 ou no Xbox fica de fora. No meio da festa, a Grinding Gear soltou uma série de hotfixes, com nerf na segunda fase do chefe Lumerius e correção do login pela Epic.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "GamerPapers",
+     "url": "https://en.gamerpapers.com/path-of-exile-2-steam-record-682k-players/"
+    },
+    {
+     "nome": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Path-of-Exile-2-Steam-player-count-set-to-top-578K-record-after-1-0-release-date.1475268.0.html"
+    },
+    {
+     "nome": "MMOHuts",
+     "url": "https://mmohuts.com/news/path-of-exile-2-hits-new-steam-peak-after-free-to-play-launch"
+    },
+    {
+     "nome": "GamerFuzion",
+     "url": "https://www.gamerfuzion.com/path-of-exile-2-1-0-0-hotfixes-lumerius-nerf-epic-login-fix-ps5-couch-co-op-steam-record-682105/"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "007-first-light-5-milhoes",
+   "categoria": "games",
+   "data": "2026-12-11",
+   "simbolo": "Bo",
+   "nome": "007 First Light",
+   "titulo": "007 First Light passa de 5 milhões de cópias, e Doja Cat entra no jogo em 2027",
+   "resumo": "Um dia depois do Game Awards, onde concorria a Jogo do Ano, a IO Interactive anunciou na sexta (11) que 007 First Light passou de 5 milhões de cópias vendidas no mundo: 'Mais de 5 milhões de vocês embarcaram com a gente nesta aventura pelo mundo', disse o estúdio. Na quinta (10) já tinha saído de graça a DLC 'You Only Live Once', que dá ao Bond uma vida só para a campanha inteira (morreu, o save é apagado), traz um modo roguelite e transforma em gadget os óculos inteligentes Even G2, de uma marca real. As primeiras '00 Missions' chegam como atualizações em fevereiro de 2027, e a primeira tem a Doja Cat protegendo o Bawma, o Rei Pirata vivido por Lenny Kravitz, segundo a GamesBeat. A versão de Switch 2 sai em 18 de março de 2027.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "GamesBeat",
+     "url": "https://gamesbeat.com/007-first-light-crosses-5m-copies-sold/"
+    },
+    {
+     "nome": "Nintendo Life",
+     "url": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales"
+    },
+    {
+     "nome": "Game Informer",
+     "url": "https://gameinformer.com/2026/12/10/free-007-first-light-yolo-dlc-adds-new-gadget-roguelike-and-permadeath-modes-and-more"
+    },
+    {
+     "nome": "Gematsu",
+     "url": "https://www.gematsu.com/2026/10/007-first-light-for-switch-2-launches-march-18-2027"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "albanese-amodei-miami-ciberdefesa",
+   "categoria": "tecnologia",
+   "data": "2026-12-13",
+   "simbolo": "Au",
+   "nome": "Austrália",
+   "titulo": "Albanese encontra Amodei em Miami, e a Anthropic oferece ajuda na ciberdefesa",
+   "resumo": "Na véspera do G20, o primeiro-ministro australiano Anthony Albanese teve no domingo (13), em Miami, a primeira de três conversas com chefes de IA, com Dario Amodei, da Anthropic: 'Estamos muito animados para trabalhar com vocês em ciberdefesa', disse Amodei, que também quer cooperar em supervisão e regulação da IA, segundo a SBS. Albanese, que já tinha cobrado que as empresas sejam 'uma solução, não um acelerador' da onda de ataques, disse que manter os humanos no controle 'é muito importante' e que isso causa ansiedade; depois viriam Sundar Pichai, do Google, e Sam Altman, da OpenAI, cujo porta-voz disse não haver indício de ligação da empresa com os ataques à Woolworths e à Bunnings, e nenhum acordo formal foi anunciado. Enquanto isso, o governo da Tasmânia teve um sistema interno invadido na noite de sexta (11), sem vazamento de dados pessoais, segundo o próprio governo, e a Woolworths já soma A$ 180 milhões em vendas perdidas.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/anthony-albanese-dario-amodei-anthropic-ai-cyber-attacks-g20-miami/2b992zbvu"
+    },
+    {
+     "nome": "ABC News (Austrália)",
+     "url": "https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938"
+    },
+    {
+     "nome": "ABC News (Austrália)",
+     "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"
+    },
+    {
+     "nome": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/australia-cyberassault-escalates-origin-hack-232324907.html"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "amodei-60-minutes-planta-ponte",
+   "categoria": "tecnologia",
+   "data": "2026-12-13",
+   "simbolo": "An",
+   "nome": "Anthropic",
+   "titulo": "No '60 Minutes', Amodei diz que fazer IA é como cultivar planta, não erguer ponte",
+   "resumo": "Foi ao ar no domingo (13) a entrevista de Dario Amodei, chefe da Anthropic, ao '60 Minutes', gravada na quarta na sede da empresa em San Francisco e conduzida por Ross Douthat. 'Nós não sabemos como eles funcionam', disse sobre os modelos de IA: 'é um pouco mais parecido com cultivar uma planta do que com projetar uma ponte'. Quando Douthat citou um pesquisador que estima em mais de 10% a chance de a IA acabar com a humanidade na próxima década, Amodei disse que acha a chance 'bem menor' e que probabilidade não é o melhor jeito de pensar nisso; perguntado se a Anthropic tem hoje algum modelo perigoso ou imprevisível demais para lançar, respondeu 'não'. Sobre a IA que acelera a criação da própria IA, resumiu que 'quanto mais rápida uma coisa é, mais rápido ela faz a próxima', e na geopolítica foi direto: 'temos de ficar à frente da China', porque ditaduras não deveriam liderar essa tecnologia.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "CBS News (transcrição)",
+     "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/"
+    },
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "eua-maryland-emergencia-ataques-ia",
+   "categoria": "tecnologia",
+   "data": "2026-12-11",
+   "simbolo": "Us",
+   "nome": "EUA",
+   "titulo": "Ataques com IA derrubam seguro-desemprego nos EUA, e Maryland decreta emergência",
+   "resumo": "A onda de ataques não é só australiana. Na sexta (11), o governador de Maryland, Wes Moore, decretou estado de emergência depois que o BEACON, o sistema de seguro-desemprego do estado, saiu do ar na terça (8), quando a fornecedora Sagitec viu anomalias, no que ele chamou de 'incidente coordenado de cibersegurança movido por IA'. Segundo a WYPR e a CBS, ataques suspeitos de usar IA atingiram pelo menos 17 sistemas estaduais de desemprego desde a sexta anterior; Moore vai pôr a unidade cibernética da Guarda Nacional no caso, diz que uns 90% dos cerca de 16 mil que receberam na semana passada devem ser pagos em dia e resumiu: 'Não dá para usar o manual de ontem contra as ameaças de amanhã'. No mesmo dia, segundo o Washington Post, Trump assinou um memorando que manda as agências federais usarem IA para varrer seus sistemas atrás de falhas e incentiva as empresas a compartilhar dados sobre ataques. Ainda não se sabe se houve vazamento de dados pessoais.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "WYPR",
+     "url": "https://www.wypr.org/wypr-news/2026-12-11/maryland-gov-wes-moore-declares-state-of-emergency-amid-nationwide-cyberattacks"
+    },
+    {
+     "nome": "CBS Baltimore",
+     "url": "https://www.cbsnews.com/baltimore/news/governor-wes-moore-marylands-response-unemployment-system-cyberattack/"
+    },
+    {
+     "nome": "The Peninsula (Washington Post)",
+     "url": "https://thepeninsulaqatar.com/article/12/12/2026/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "liberation-festival-sp-2026-testament-dimmu",
+   "categoria": "rock",
+   "data": "2026-12-12",
+   "simbolo": "Lf",
+   "nome": "Liberation Festival",
+   "titulo": "Liberation volta a SP com Testament de baú aberto, Dimmu Borgir e wall of death",
+   "resumo": "Depois de oito anos, o Liberation Festival voltou a São Paulo no sábado (12), no Zurich Hall (o antigo Vibra, ex-Credicard Hall), com seis bandas em pouco mais de oito horas e, segundo o site do Igor Miranda, sem atrasos. O Testament fez o 'Title Track Attack!', com nove faixas-título, de 'The New Order' a 'Para Bellum', e tirou do baú 'The Ritual', que não tocava ao vivo desde 1992, segundo o setlist.fm citado pela 89 A Rádio Rock. O Dimmu Borgir subiu às 22h para fechar a noite, no único show da turnê de 'Grand Serpent Rising' no Brasil, com 12 músicas de oito discos e, para o crítico Vagner Mastropaulo, o melhor som e a melhor luz do dia. Mas o topo da lista dele ficou com o Slaughter to Prevail, que puxou um wall of death em 'Bratva', e o Municipal Waste levou o título de show mais divertido, apesar do som 'ardido' nas guitarras.",
+   "ouvir": "'The Ritual' (The Ritual, 1992), do Testament",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Igor Miranda",
+     "url": "https://igormiranda.com.br/2026/12/liberation-festival-2026-sao-paulo-resenha/"
+    },
+    {
+     "nome": "89 A Rádio Rock",
+     "url": "https://www.radiorock.com.br/noticias/liberation-festival-2026-como-foi-dimmu-borgir-testament-setlists"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "m-shadows-kerry-king-gta-vi-a7x",
+   "categoria": "rock",
+   "data": "2026-12-13",
+   "simbolo": "A7",
+   "nome": "Avenged Sevenfold",
+   "titulo": "M. Shadows diz que Kerry King 'basicamente' tirou o Avenged Sevenfold do GTA VI",
+   "resumo": "A rádio de metal do GTA VI virou treta. O Kerry King, que apresenta a The Chamber 106.6 com o Tom Araya, contou à RadioacktivaColombia que teve a palavra final na playlist e que vetou sugestões da Rockstar ('eu nunca escolheria essa música... odeio essa banda', sem dizer quais). Aí um fã perguntou no X ao M. Shadows se era por isso que o Avenged Sevenfold não estava no jogo, e ele respondeu: 'Basicamente'. E completou: 'Fomos pagos pela música e pela imagem, mas isso ainda não apareceu... esperamos que apareça em algum momento. Jogo incrível'. Nem o King nem a Rockstar comentaram, e a rádio, dominada por bandas dos anos 1980, já era criticada por deixar de fora nomes como Ghost, Slipknot e Sleep Token.",
+   "ouvir": "'Hail to the King' (Hail to the King, 2013), do Avenged Sevenfold",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Louder",
+     "url": "https://www.loudersound.com/bands-artists/avenged-sevenfold-blocked-grand-theft-auto-by-kerry-king"
+    },
+    {
+     "nome": "ThePRP",
+     "url": "https://www.theprp.com/2026/12/13/news/m-shadows-suspects-slayers-kerry-king-might-have-kept-avenged-sevenfold-off-of-the-metal-station-in-grand-theft-auto-vi/"
+    },
+    {
+     "nome": "Louder",
+     "url": "https://www.loudersound.com/news/slayer-kerry-king-final-say-grand-theft-auto-vi-heavy-metal-playlist-2026"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "deen-castronovo-journey-morre",
+   "categoria": "rock",
+   "data": "2026-12-12",
+   "simbolo": "Dc",
+   "nome": "Deen Castronovo",
+   "titulo": "Morre Deen Castronovo, baterista e voz do Journey, aos 62 anos",
+   "resumo": "Deen Castronovo, baterista do Journey por mais de duas décadas, morreu na noite de sábado (12), aos 62 anos; a causa não foi divulgada. Na quarta (9), ele tinha anunciado que deixava a banda para cuidar de si e da família, e o Neal Schon escreveu: 'Ele era muito mais que um baterista e cantor incrivelmente talentoso. Era meu irmão'. Antes do Journey, tocou com o Schon no Bad English e no Hardline e gravou o 'Ozzmosis' (1995) com o Ozzy. Entrou no Journey em 1998, tocou com a banda até 2014, voltou em 2021 e foi a voz principal em faixas como 'Keep On Runnin'' e 'Lights'.",
+   "ouvir": "'Keep On Runnin'', do Journey, com ele no vocal",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Louder",
+     "url": "https://www.loudersound.com/bands-artists/journey-drummer-deen-castronovo-dead-at-62"
+    },
+    {
+     "nome": "Louder",
+     "url": "https://www.loudersound.com/bands-artists/neal-schon-tribute-deen-castronovo"
+    },
+    {
+     "nome": "Rolling Stone",
+     "url": "https://www.rollingstone.com/music/music-news/deen-castronovo-journey-drummer-dead-obituary-1235675345/"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "gnr-melbourne-som-cai-duas-vezes",
+   "categoria": "rock",
+   "data": "2026-12-11",
+   "simbolo": "Gn",
+   "nome": "Guns N' Roses",
+   "titulo": "Som do estádio cai duas vezes no começo, e o Guns N' Roses recomeça o show",
+   "resumo": "Na sexta (11), em Melbourne, na Austrália, o Slash puxou 'Welcome to the Jungle' e, segundos depois, o som do estádio (o Marvel Stadium, segundo a Louder) apagou; como no palco tudo funcionava, a banda seguiu tocando sem saber que o público não ouvia nada. Recomeçaram, e caiu de novo. Na terceira tentativa, depois de uma pausa, o Axl levou na esportiva e brincou que iam fazer um 'ensaio geral' de três horas para garantir que estava tudo certo. Daí em diante foi sem susto: segundo o Ultimate Classic Rock, o setlist teve 'Perfect Crime' pela primeira vez desde 1992, covers de Velvet Revolver, Rose Tattoo, The Damned e Black Sabbath e o fechamento com 'November Rain', 'Nightrain' e 'Paradise City'. Os próximos shows são em Sydney (14) e Auckland (17).",
+   "ouvir": "'Perfect Crime' (Use Your Illusion I, 1991)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Louder",
+     "url": "https://www.loudersound.com/bands-artists/watch-guns-n-roses-suffer-every-bands-worst-nightmare-as-start-to-giant-stadium-show-twice-derailed-by-sound-failure"
+    },
+    {
+     "nome": "Ultimate Classic Rock",
+     "url": "https://ultimateclassicrock.com/guns-n-roses-restart-show-australia/"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "tel-aviv-kaplan-protestos-netanyahu-eisenkot",
+   "categoria": "mundo",
+   "data": "2026-12-13",
+   "simbolo": "IL",
+   "nome": "Israel",
+   "titulo": "Depois da noite de tumulto em Tel Aviv, Netanyahu promete lutar 'sem violência'",
+   "resumo": "Netanyahu levou milhares de apoiadores à rua Kaplan, em Tel Aviv, na noite de sábado (12), contra o governo Eisenkot, enquanto a poucas centenas de metros, na Praça dos Reféns, outro ato comemorava o fim do governo dele; depois, postou: 'Estamos lutando juntos! Só estamos começando'. Parte do ato da direita desceu para a rodovia Ayalon e a fechou por cerca de cinco horas, e o número de presos mudou ao longo da madrugada (16 na Euronews, 30 no Jerusalem Post) até a polícia fechar a conta em 32 no domingo, segundo o Times of Israel. No domingo (13), Netanyahu prometeu combater o governo 'sem violência', mas à noite houve nova tentativa de bloquear a rodovia, com 16 presos, segundo o mesmo jornal. Eisenkot, por sua vez, trocou o secretário militar herdado de Netanyahu e deve se encontrar com Trump em Mar-a-Lago na semana que vem, segundo a ABC News.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-13-2026/"
+    },
+    {
+     "nome": "Jerusalem Post",
+     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917951"
+    },
+    {
+     "nome": "Euronews",
+     "url": "https://euronews.com/2026/12/13/rallies-for-and-against-israels-new-government-sweep-tel-aviv"
+    },
+    {
+     "nome": "ABC News",
+     "url": "https://abcnews.com/Politics/new-israeli-pm-gadi-eisenkot-meet-president-trump/story?id=138889333"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "g20-miami-vespera-trump-zelensky-putin-zoom",
+   "categoria": "mundo",
+   "data": "2026-12-13",
+   "simbolo": "MI",
+   "nome": "G20 em Miami",
+   "titulo": "Líderes chegam a Miami para o G20, com Putin por vídeo e Zelensky de fora",
+   "resumo": "Xi Jinping, Narendra Modi, Mark Carney, Friedrich Merz e Claudia Sheinbaum (que foi de voo comercial) estão entre os mais de 30 convidados que desembarcaram neste domingo (13) em Miami para a cúpula do G20, segunda e terça (14 e 15) no clube de golfe de Trump em Doral; a Rússia mandou o chanceler Lavrov, e Putin participa por vídeo, segundo a Anadolu. Zelensky, que não foi convidado, alertou os aliados contra 'receber a Rússia de volta' enquanto Moscou ataca a rede elétrica ucraniana, e Trump contou o que disse a ele: 'Você tem que fechar o acordo, tem que assinar e tem que terminar isso', segundo a AP. Na véspera, Trump tinha resumido: 'A Rússia é membro do G20, Zelensky não', e o Financial Times, citado pela Reuters, diz que na ligação de sexta ele sugeriu que Zelensky fosse a Moscou negociar direto com Putin. A troca de 3.404 prisioneiros acertada na sexta deve acontecer nos dias 15 e 16, segundo o assessor do Kremlin Iuri Ushakov.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/world-leaders-arrive-in-miami-for-21st-g20-summit-in-us/4157692"
+    },
+    {
+     "nome": "ABC News (AP)",
+     "url": "https://abcnews.com/Business/wireStory/zelenskyy-warns-partners-welcoming-russia-back-trump-presses-138884239"
+    },
+    {
+     "nome": "Express Tribune (Reuters)",
+     "url": "https://tribune.com.pk/story/2645338/trump-on-eve-of-g20-summit-urges-zelenskiy-to-agree-to-peace-deal"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "ira-irgc-recusa-oferta-mina-ormuz",
+   "categoria": "mundo",
+   "data": "2026-12-13",
+   "simbolo": "IR",
+   "nome": "Irã e Ormuz",
+   "titulo": "Trump recebe ministro saudita em Doral e fala em 'acabar de vez' com o Irã",
+   "resumo": "Neste domingo (13), Trump recebeu em Doral o ministro da Defesa saudita, o príncipe Khalid bin Salman, que foi no lugar do príncipe herdeiro e falou em esforços de 'desescalada' na região; depois, Trump disse que o Irã está 'muito dizimado' e que os EUA 'talvez partam para a ofensiva e acabem com tudo de vez', segundo o Gulf News e o The National. Ormuz segue quente: no sábado (12), a Guarda Revolucionária disse que um petroleiro bateu numa mina na rota aprovada pelos EUA, algo que os analistas do ISW/CTP não conseguiram confirmar, e na noite de domingo (horário de Brasília) a agência britânica UKMTO relatou um petroleiro atingido por um projétil a 11 milhas náuticas de Limah, em Omã, com incêndio a bordo e sem feridos. Antes disso, o Axios revelou uma oferta americana de remédios e gasolina em troca de 72 horas sem ataques a navios, que a Guarda teria recusado como 'insulto'; o governo iraniano nega que essa oferta tenha existido.",
+   "angulo_quimico": "Ter petróleo não é ter gasolina: o cru precisa passar por destilação, craqueamento e reforma catalítica para virar combustível, e é por isso que até um gigante do petróleo pode precisar de gasolina de fora.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Gulf News",
+     "url": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639"
+    },
+    {
+     "nome": "The National",
+     "url": "https://thenationalnews.com/news/gulf/2026/12/14/trump-not-happy-about-houthi-attacks-on-saudi-arabia"
+    },
+    {
+     "nome": "Critical Threats (ISW/CTP)",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-12-2026"
+    },
+    {
+     "nome": "Iran International",
+     "url": "https://www.iranintl.com/en/202612119561"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "trump-assina-verba-copyright-office",
+   "categoria": "mundo",
+   "data": "2026-12-12",
+   "simbolo": "US",
+   "nome": "Orçamento dos EUA",
+   "titulo": "Trump assina a verba até março e ganha poder sobre o órgão de direitos autorais",
+   "resumo": "'Não vai ter paralisação', disse Trump no sábado (12), ao confirmar que assinou o projeto-tampão aprovado na sexta pelo Senado, que mantém quase todo o governo americano funcionando até 19 de março de 2027. Um detalhe passou meio escondido: segundo a Time, o texto tira do bibliotecário do Congresso e passa ao presidente, com aval do Senado, a nomeação do chefe do Escritório de Direitos Autorais, órgão que já disse que treinar IA com obras protegidas nem sempre é legal, enquanto o governo Trump tem ficado do lado das empresas de IA nessas brigas. Ficaram de fora a lei de defesa, a lei agrícola e o horário de verão permanente, e a próxima queda de braço, em março, já será com os democratas no comando das duas Casas.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Time",
+     "url": "https://time.com/article/2026/12/12/trump-signs-stopgap-funding-bill-to-fund-government-through-march/"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "palmeiras-cai-penaltis-sundowns-williams",
+   "categoria": "brasil",
+   "data": "2026-12-12",
+   "simbolo": "PA",
+   "nome": "Palmeiras",
+   "titulo": "Palmeiras para no goleiro Williams e cai nos pênaltis para o Mamelodi Sundowns",
+   "resumo": "Deu ruim em Doha: o Palmeiras ficou no 0 a 0 com o Mamelodi Sundowns no sábado (12), mesmo com prorrogação, e perdeu por 5 a 4 nos pênaltis a semifinal da Copa Intercontinental; quem pega o PSG na final de quarta (16) são os sul-africanos. O nome do jogo foi o goleiro Ronwen Williams, com sete defesas em 120 minutos, segundo a TSN, e ainda os pênaltis de Gustavo Gómez e Felipe Anderson defendidos; o Palmeiras finalizou 26 vezes contra 15, segundo o SpaceMoney. Abel lamentou: 'Tivemos oportunidades mais que suficientes para marcar, mas por cansaço ou falta de calma não conseguimos', e chamou o rival de 'justo vencedor'. O elenco desembarcou em Guarulhos no domingo (13) e já saiu de férias: volta em 6 de janeiro, e o Paulista começa no dia 10, contra o Capivariano, segundo o Terra.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "TSN",
+     "url": "https://www.tsn.ca/soccer/article/mamelodi-beats-palmeiras-on-penalties-to-face-psg-in-intercontinental-cup-final/"
+    },
+    {
+     "nome": "Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/esportes/abel-ferreira-lamenta-chances-perdidas-e-diz-que-mamelodi-foi-justo-vencedor-sobre-o-palmeiras/"
+    },
+    {
+     "nome": "SpaceMoney",
+     "url": "https://www.spacemoney.com.br/esportes/palmeiras-mamelodi-sundowns-penaltis-semifinal-copa-intercontinental"
+    },
+    {
+     "nome": "Terra",
+     "url": "https://www.terra.com.br/esportes/palmeiras/palmeiras-desembarca-em-sp-apos-eliminacao-no-intercontinental-e-jogadores-entram-de-ferias,e84f52e01c7a120cbb5626e511cb68bbtdki8qaw.html"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "lula-live-janones-adia-ministros",
+   "categoria": "brasil",
+   "data": "2026-12-12",
+   "simbolo": "LU",
+   "nome": "Novo governo",
+   "titulo": "Lula adia ministros e avisa aos aliados: 'Se não vai entregar, não participa'",
+   "resumo": "Quem esperava até dez nomes na live com André Janones no sábado (12) ficou a ver navios: Lula disse que só anuncia os ministros na volta do G20, porque nem todos os nomes estão fechados. 'Quando eu voltar eu termino de montar o governo e anuncio os partidos que estão aliados com a gente e os ministros do PT', disse, segundo O Povo. Ele defendeu o centrão no governo ('Aliança tem que ser feita com os contrários. Os aliados já são nossos mesmo'), mas cobrou voto das bancadas aliadas ('Se não vai entregar, não participa') e avisou que quem for alvo de denúncia de corrupção será afastado na hora. No domingo (13), Lula desembarcou em Miami com bilateral prevista com Xi Jinping e uma trilateral com Mark Carney e Claudia Sheinbaum, mas sem reunião marcada com Trump, segundo a CNN Brasil.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "O Povo",
+     "url": "https://mais.opovo.com.br/jornal/farol/2026/12/13/lula-adia-anuncio-de-ministros-explica-aliancas-e-diz-que-ele-da-a-diretriz-do-governo.html"
+    },
+    {
+     "nome": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/em-live-com-janones-lula-nao-divulga-leva-de-ministros-para-o-novo-governo/"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/internacional/lula-chega-a-miami-para-cupula-do-g20-e-preve-reunioes-com-rivais-de-trump/"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "lucas-pinheiro-vence-val-disere",
+   "categoria": "brasil",
+   "data": "2026-12-13",
+   "simbolo": "LP",
+   "nome": "Lucas Pinheiro",
+   "titulo": "Dobradinha de Lucas Pinheiro em Val d'Isère: vence o gigante e o slalom",
+   "resumo": "Fim de semana perfeito: no sábado (12), Lucas Pinheiro Braathen venceu o slalom gigante da Copa do Mundo em Val d'Isère, 44 centésimos à frente do suíço Loïc Meillard, mesmo com uma 2ª descida 'um tanto caótica', segundo a Gazeta Esportiva; no domingo (13), levou também o slalom, 80 centésimos à frente do francês Antoine Azzolin, com Victor Muffat-Jeandet em 3º. Meillard liderava depois da 1ª descida, mas saiu da prova perto da chegada, e Lucas, que se recuperou de um erro no começo da 2ª descida, comemorou: 'Não acredito que terminei lá em cima de novo', segundo a France 24. Foi a primeira vez que ele ganhou duas provas no mesmo fim de semana e a 5ª vitória na temporada, e ele lidera a Copa do Mundo com 168 pontos de vantagem sobre Marco Odermatt, depois de 9 das 42 provas. O sábado ainda marcou a volta de Marcel Hirscher, de 37 anos, agora pelos Países Baixos, que nem passou para a 2ª descida do gigante.",
+   "angulo_quimico": "Desde a temporada 2023/24 a Federação Internacional de Esqui proíbe as ceras fluoradas, da família dos PFAS, que faziam a base do esqui repelir água; agora a briga por centésimos é com ceras de hidrocarboneto sobre a base de polietileno.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261213-double-sweep-for-pinheiro-braathen-in-val-d-isere-world-cup-slalom"
+    },
+    {
+     "nome": "Ski Racing",
+     "url": "https://skiracing.com/lucas-pinheiro-braathen-sweeps-val-disere-azzolin-and-muffat-jeandet-podium-for-france/"
+    },
+    {
+     "nome": "Gazeta Esportiva",
+     "url": "https://www.gazetaesportiva.com/mais-esportes/lucas-pinheiro-braathen-vence-em-val-disere-e-amplia-lideranca-no-esqui-alpino/"
+    },
+    {
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/sports/especializados/2026/12/12/lucas-pinheiro-braathen-vence-novamente-e-amplia-lideranca-na-copa-do-mundo-de-esqui"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "ovni-email-minot-corpo-alienigena",
+   "categoria": "misterios",
+   "data": "2026-12-11",
+   "simbolo": "OV",
+   "nome": "Arquivos OVNI",
+   "titulo": "Arquivos de OVNI trazem e-mail sobre corpo de alienígena perto da base de Minot",
+   "resumo": "No nono lote dos arquivos de OVNI, liberado na sexta (11), há um e-mail de 28 de março de 2006, guardado na Biblioteca Presidencial George W. Bush, em que Robert Biby conta a Kurt Schmid que um 'bom amigo, um federal aposentado' viu o corpo de um alienígena de uma nave caída 'na fronteira com o Canadá, perto da Base Aérea de Minot', em meados dos anos 1960.",
+   "teoria": "Para quem acredita em resgate secreto de naves, é prato cheio: segundo o e-mail, 'recuperamos a nave antes que os canadenses conseguissem chegar', o corpo (ou corpos) foi levado para Minot, pelo menos por um tempo, e o amigo, que estaria 'guardando' o achado, não teria dúvida nenhuma. Minot já tinha aparecido no sétimo lote, numa lista de incidentes com OVNIs em locais nucleares que a Bigelow Aerospace queria reestudar em 2009.",
+   "fatos": "É um relato de segunda mão, e não um registro oficial do caso: Biby repete o que teria ouvido de um amigo que não tem nome, e o e-mail não traz data exata, lugar preciso nem documento de apoio, segundo a Valley News Live. E a própria descrição publicada com o arquivo avisa que estar no acervo 'não estabelece, por si só,' que o que o documento diz é verdade.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Valley News Live",
+     "url": "https://www.valleynewslive.com/2026/12/11/pentagon-ufo-release-includes-email-about-alleged-1960s-crash-near-minot-afb/"
+    },
+    {
+     "nome": "The News International",
+     "url": "https://www.thenews.com.pk/latest/1427343-new-ufo-files-reveal-alleged-encounter-with-alien-bodies-at-us-military-base"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "bangladesh-objeto-nao-identificado-22-mil-pes",
+   "categoria": "misterios",
+   "data": "2026-12-12",
+   "simbolo": "BD",
+   "nome": "Objeto abatido",
+   "titulo": "Bangladesh diz ter derrubado 'objeto voador não identificado' a 22 mil pés",
+   "resumo": "A Força Aérea de Bangladesh derrubou no sábado (12) um 'objeto voador não identificado' a 22 mil pés (uns 6.700 metros) dentro do espaço aéreo do país, segundo o serviço de relações públicas das Forças Armadas (ISPR), que não disse o que era, onde nem quando aconteceu.",
+   "teoria": "Nas redes, a explicação que pegou foi a de um drone indiano: um post com a foto de um drone branco caído e a legenda 'drone indiano abatido' passou de 2.500 reações. O clima ajudou, porque dias antes o ISPR tinha dito ter detectado nove drones indianos no espaço aéreo do país, e a Índia negou, apontando para aves migratórias, segundo manchetes do bdnews24.",
+   "fatos": "A foto viral é de um drone da Marinha indiana que caiu num treino perto de Porbandar, no estado indiano de Gujarat, em 8 de julho, mostrou a checagem do Dismislab. O comunicado do ISPR não cita Índia nem drone, e o diretor do órgão disse ao bdnews24 que 'mais detalhes serão divulgados depois'.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "UNB",
+     "url": "https://unb.com.bd/category/Bangladesh/baf-shoots-down-unidentified-object-flying-in-bangladesh-airspace-ispr/202632"
+    },
+    {
+     "nome": "bdnews24",
+     "url": "https://bdnews24.com/bangladesh/pt0yvegdsr"
+    },
+    {
+     "nome": "Dismislab",
+     "url": "https://en.dismislab.com/indian-navy-drone-crash-photo-bangladesh-claim"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "debrief-grusch-fonte-jonathan-grey-removida",
+   "categoria": "misterios",
+   "data": "2026-12-11",
+   "simbolo": "GR",
+   "nome": "Caso Grusch",
+   "titulo": "Site tira da reportagem de Grusch a fonte 'Jonathan Grey' e publica nota",
+   "resumo": "O The Debrief, site que em 2023 publicou a reportagem de Leslie Kean e Ralph Blumenthal em que o ex-oficial de inteligência David Grusch diz que os EUA recuperaram naves de origem não humana, retirou na sexta (11) todo o material atribuído a uma segunda fonte, de pseudônimo 'Jonathan Grey', por 'dúvidas significativas' sobre as credenciais profissionais dela.",
+   "teoria": "A reportagem de 2023 foi o pontapé da era Grusch, que depois levou a história a uma audiência na Câmara dos EUA em julho de 2023, e para quem acredita que o governo esconde naves recuperadas ela segue de pé: os autores dizem que mantêm 'a reportagem original e suas fontes'.",
+   "fatos": "A própria nota admite que a retirada 'reduz um componente do testemunho que corroborava' a história, mas diz que a parte central sobre Grusch, incluindo o currículo dele e a denúncia formal que fez como informante, 'continua inalterada'; a versão original segue disponível no Internet Archive.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "The Debrief",
+     "url": "https://thedebrief.org/intelligence-officials-say-u-s-has-retrieved-non-human-craft/"
+    },
+    {
+     "nome": "Jason Colavito",
+     "url": "https://jasoncolavito.substack.com/p/the-week-in-weird-3"
+    }
+   ],
+   "adicionado_em": "2026-12-14"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-12",
-   "titulo": "Liberation Festival em São Paulo",
-   "descricao": "Slaughter to Prevail, Dimmu Borgir, Testament e Charlotte Wessels tocam no Vibra São Paulo.",
-   "categoria": "rock",
-   "fonte": {
-    "nome": "Billboard Brasil",
-    "url": "https://billboard.com.br/slaughter-to-prevail-liberation-festival-2026-sp/"
-   }
-  },
-  {
-   "data": "2026-12-12",
-   "titulo": "Palmeiras x Mamelodi Sundowns na Copa Intercontinental",
-   "descricao": "Em Doha, às 14h de Brasília; quem vencer vai à final contra o PSG.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "GC+",
-    "url": "https://gcmais.com.br/noticias/2026/12/09/com-gol-de-sosa-no-fim-palmeiras-bate-toluca-por-2-a-1-e-e-semifinalista-do-mundial-de-clubes"
-   }
-  },
-  {
-   "data": "2026-12-12",
-   "titulo": "Semifinal do Major de CS2: NAVI x G2",
-   "descricao": "NAVI e G2, que venceram por 2-0 nas quartas, disputam uma vaga na final do Major de Singapura.",
-   "categoria": "games",
-   "fonte": {
-    "nome": "Skin.Club News",
-    "url": "https://community.skin.club/en/news/navi-beat-fut-to-set-up-g2-semifinal-at-pgl-major-singapore-2026"
-   }
-  },
-  {
-   "data": "2026-12-12",
-   "titulo": "FURIA x The One na semifinal do Major de CS2",
-   "descricao": "A FURIA joga às 9h de Brasília, em melhor de três, por uma vaga na final de domingo do Major de Singapura.",
-   "categoria": "games",
-   "fonte": {
-    "nome": "Dust2.us",
-    "url": "https://www.dust2.us/news/80911/pgl-major-singapore-semifinals-set-as-1win-claim-massive-upset-over-vitality-furia-push-past-spirit"
-   }
-  },
-  {
-   "data": "2026-12-12",
-   "titulo": "Lula anuncia ministros numa live",
-   "descricao": "Transmissão marcada para as 11h, com o deputado André Janones, em que Lula pode anunciar até dez ministros do quarto mandato.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "TVT News",
-    "url": "https://tvtnews.com.br/lula-live-anunciar-dez-ministros-do-proximo-governo/"
-   }
-  },
-  {
-   "data": "2026-12-13",
-   "titulo": "Final do PGL Major Singapore (CS2)",
-   "descricao": "O Major começa em 24/11, com MIBR no Stage 2 e FURIA no Stage 3, e os playoffs vão de 10 a 13/12 no Singapore Indoor Stadium.",
-   "categoria": "games",
-   "fonte": {
-    "nome": "Strafe",
-    "url": "https://www.strafe.com/news/read/cs2-singapore-major-2026-format-teams-schedule-and-opening-matches/"
-   }
-  },
   {
    "data": "2026-12-14",
    "titulo": "Pico das Geminídeas",
@@ -12939,13 +13548,13 @@
    }
   },
   {
-   "data": "2026-12-15",
+   "data": "2026-12-14",
    "titulo": "Cúpula do G20 nos EUA",
-   "descricao": "Encontro do G20 em 15 e 16/12, e Lula pretende anunciar parte do novo ministério antes dele.",
+   "descricao": "Cúpula de segunda e terça (14 e 15/12) no clube de golfe de Trump em Doral, em Miami, com Putin por vídeo e Lula entre os convidados.",
    "categoria": "mundo",
    "fonte": {
-    "nome": "Folha de Pernambuco",
-    "url": "https://www.folhape.com.br/politica/lula-retorna-ao-brasil-e-inicia-articulacoes-para-definir-novo/524612/"
+    "nome": "Anadolu",
+    "url": "https://www.aa.com.tr/en/world/world-leaders-arrive-in-miami-for-21st-g20-summit-in-us/4157692"
    }
   },
   {
@@ -12989,6 +13598,16 @@
    }
   },
   {
+   "data": "2026-12-15",
+   "titulo": "Rússia e Ucrânia começam a troca de 3.404 prisioneiros",
+   "descricao": "A maior troca da guerra, 1.702 de cada lado, deve acontecer nos dias 15 e 16, segundo o assessor do Kremlin Iuri Ushakov.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "ABC News (AP)",
+    "url": "https://abcnews.com/Business/wireStory/zelenskyy-warns-partners-welcoming-russia-back-trump-presses-138884239"
+   }
+  },
+  {
    "data": "2026-12-16",
    "titulo": "BepiColombo: MPO solta o escudo solar MOSIF",
    "descricao": "Se a separação de 9–10/12 der certo, a europeia MPO solta a MOSIF, a estrutura-escudo que protegia a japonesa Mio, e fica livre para seguir rumo à própria órbita científica em Mercúrio.",
@@ -13000,12 +13619,12 @@
   },
   {
    "data": "2026-12-16",
-   "titulo": "Final da Copa Intercontinental contra o PSG",
-   "descricao": "O PSG espera quem passar de Palmeiras x Mamelodi Sundowns na decisão do Mundial.",
-   "categoria": "brasil",
+   "titulo": "Final da Copa Intercontinental: PSG x Mamelodi Sundowns",
+   "descricao": "Os sul-africanos, que eliminaram o Palmeiras nos pênaltis, decidem o título com o PSG em Doha.",
+   "categoria": "mundo",
    "fonte": {
-    "nome": "Portal do Palestra",
-    "url": "https://portaldopalestra.com.br/piquerez-lesao-situacao-palmeiras-x-mamelodi-sundowns-semifinal-copa-intercontinental-2026/"
+    "nome": "TSN",
+    "url": "https://www.tsn.ca/soccer/article/mamelodi-beats-palmeiras-on-penalties-to-face-psg-in-intercontinental-cup-final/"
    }
   },
   {
@@ -13179,6 +13798,16 @@
    }
   },
   {
+   "data": "2027-01-22",
+   "titulo": "Sai 'Animals 50', do Pink Floyd",
+   "descricao": "Edição de 50 anos do 'Animals', com o áudio restaurado de um show da turnê de 1977 em Oakland.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Ultimate Classic Rock",
+    "url": "https://ultimateclassicrock.com/pink-floyd-surprise-1977-concert-release/"
+   }
+  },
+  {
    "data": "2027-02-19",
    "titulo": "Marte em oposição",
    "descricao": "Marte fica do lado oposto ao Sol no céu, na próxima oposição do planeta; ao longo de dezembro ele já vai clareando, de magnitude +0,5 a -0,1.",
@@ -13229,6 +13858,16 @@
    }
   },
   {
+   "data": "2027-03-18",
+   "titulo": "007 First Light chega ao Switch 2",
+   "descricao": "A versão de Switch 2 do jogo do James Bond, adiada desde 2026, sai nesta data.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "Gematsu",
+    "url": "https://www.gematsu.com/2026/10/007-first-light-for-switch-2-launches-march-18-2027"
+   }
+  },
+  {
    "data": "2027-03-19",
    "titulo": "Sai 'Endless', do Breaking Benjamin",
    "descricao": "Sétimo disco da banda, com 12 faixas, o primeiro em oito anos.",
@@ -13236,6 +13875,16 @@
    "fonte": {
     "nome": "Loudwire",
     "url": "https://loudwire.com/breaking-benjamin-endless-album-new-song-through-the-white/"
+   }
+  },
+  {
+   "data": "2027-03-19",
+   "titulo": "Vence a verba-tampão do governo dos EUA",
+   "descricao": "Até lá o Congresso, já com maioria democrata nas duas Casas, precisa aprovar mais dinheiro para evitar outra paralisação.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
    }
   },
   {
@@ -14027,6 +14676,39 @@
    ],
    "certa": 0,
    "id": "ipca-novembro-036-tomate-dolar-575"
+  },
+  {
+   "pergunta": "De onde vêm os grãos que viram os meteoros das Geminídeas?",
+   "opcoes": [
+    "Do cometa Halley",
+    "Do asteroide 3200 Phaethon",
+    "Da poeira da Lua",
+    "Do cometa interestelar 3I/ATLAS"
+   ],
+   "certa": 1,
+   "id": "geminidas-2026-pico-13-14"
+  },
+  {
+   "pergunta": "Qual foi o placar da final do Major de CS2 em Singapura entre FURIA e NAVI?",
+   "opcoes": [
+    "3-1 para a FURIA",
+    "3-0 para a FURIA",
+    "3-2 para a NAVI",
+    "2-1 para a FURIA"
+   ],
+   "certa": 0,
+   "id": "major-cs2-final-furia-navi"
+  },
+  {
+   "pergunta": "Quem defendeu os pênaltis de Gustavo Gómez e Felipe Anderson na eliminação do Palmeiras?",
+   "opcoes": [
+    "Ronwen Williams",
+    "Marcelo Allende",
+    "Weverton",
+    "Loïc Meillard"
+   ],
+   "certa": 0,
+   "id": "palmeiras-cai-penaltis-sundowns-williams"
   }
  ]
 }
