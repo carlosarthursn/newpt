@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-14",
+ "atualizado_em": "2026-12-15",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-13"
+  "fim": "2026-12-14"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "major-cs2-final-furia-navi",
-  "geminidas-2026-pico-13-14",
-  "amodei-60-minutes-planta-ponte",
-  "m-shadows-kerry-king-gta-vi-a7x",
-  "lucas-pinheiro-vence-val-disere",
-  "ovni-email-minot-corpo-alienigena"
+  "starship-voo16-alvo-20-dezembro",
+  "gta-vi-metacritic-98-xbox-suspensoes",
+  "g20-doral-ia-stubb-catastrofe",
+  "deen-castronovo-homenagens-steve-vai",
+  "stf-5x2-placar-2-0-dino-moraes",
+  "golfinhes-xingamentos-satira"
  ],
  "categorias": [
   {
@@ -13534,29 +13534,557 @@
     }
    ],
    "adicionado_em": "2026-12-14"
+  },
+  {
+   "id": "starship-voo16-alvo-20-dezembro",
+   "categoria": "espaco",
+   "data": "2026-12-14",
+   "simbolo": "St",
+   "nome": "Starship",
+   "titulo": "SpaceX marca o voo 16 da Starship para domingo (20) e quer pegar os dois estágios",
+   "resumo": "A SpaceX anunciou na segunda (14) que o voo 16 da Starship pode decolar já no domingo (20), de Starbase, no Texas, numa janela de 75 minutos que abre às 15h do horário central dos EUA (18h em Brasília), se a liberação regulatória sair; 21 e 22 são datas reserva e, se não der, as tentativas recomeçam em 4 de janeiro. O plano é pegar com a torre tanto o Super Heavy (Booster 23) quanto a nave (Ship 43), o que seria, nas palavras da empresa, a primeira recuperação completa de um sistema orbital de lançamento. A nave leva 24 satélites Starlink V3, e três deles vão fotografar o escudo térmico em órbita para ajudar a decidir se ela volta mesmo para a torre. No voo 15, em novembro, a nave foi pega pela primeira vez, mas a queima de retorno do booster acabou cedo por falta de combustível e ele foi desviado para descer no mar.",
+   "angulo_quimico": "Os Raptor queimam metano com oxigênio líquido (CH₄ + 2 O₂ → CO₂ + 2 H₂O), os dois criogênicos. Depois do susto do voo 15, a SpaceX passou a guardar mais propelente de reserva para a queima de retorno e o pouso do booster, segundo a Starlust.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Tesla North",
+     "url": "https://teslanorth.com/2026/12/14/spacex-starship-flight-16-december-20-double-catch/"
+    },
+    {
+     "nome": "Starlust",
+     "url": "https://starlust.org/spacex-sets-december-20-launch-window-for-starship-flight-16-heres-what-could-delay-it-until-2027/"
+    },
+    {
+     "nome": "SpaceX",
+     "url": "https://www.spacex.com/launches/starship-flight-16"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "hera-sombra-dimorphos-didymos",
+   "categoria": "espaco",
+   "data": "2026-12-14",
+   "simbolo": "He",
+   "nome": "Hera",
+   "corpo": "Dimorphos",
+   "titulo": "Hera filma a sombra de Dimorphos passando por cima de Didymos",
+   "resumo": "A ESA divulgou na segunda (14) uma sequência que a câmera de enquadramento da Hera fez no dia 10, a 25–30 km dos asteroides: a pequena Dimorphos (151 m), que circula a cerca de 1 km da 'mãe', projeta a sua sombra sobre Didymos (730 m), com a cratera larga aberta pela DART em 2022 bem visível. É como um eclipse em miniatura visto de fora. Ainda nesta semana a Hera começa a fase de caracterização detalhada, voando a 13–25 km para fotos de mais resolução, e em janeiro solta dois CubeSats do tamanho de uma caixa de sapato para chegar ainda mais perto.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "ESA",
+     "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-dimorphos-asteroid-didymos-parent.html"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "starliner1-atlas-v-empilhamento",
+   "categoria": "espaco",
+   "data": "2026-12-14",
+   "simbolo": "SL",
+   "nome": "Starliner-1",
+   "titulo": "ULA começa a montar o Atlas V da Starliner-1, que pode voar já em janeiro",
+   "resumo": "A United Launch Alliance começou no sábado (12) a empilhar o Atlas V da missão Starliner-1 na torre de integração vertical do Complexo 41, em Cabo Canaveral, levando o primeiro estágio até a área da plataforma, contou a NASA num post de segunda (14). No próximo mês entram o estágio superior Centaur, de dois motores, e os dois propulsores sólidos, além de uma série de testes; a cápsula da Boeing é a última peça. O voo será sem tripulação, levando carga e suprimentos para a ISS, e pode sair já em janeiro de 2027, mas ainda não há data oficial. É uma missão de engenharia para avaliar o desempenho da nave, e os resultados vão guiar os redesenhos de que ela precisa para fazer rodízio de tripulações, o que pode começar em 2028.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "NASA",
+     "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1/"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "cazaquistao-acordos-artemis-79",
+   "categoria": "espaco",
+   "data": "2026-12-13",
+   "simbolo": "KZ",
+   "nome": "Acordos Artemis",
+   "titulo": "Cazaquistão, a terra de Baikonur, vira o 79º país a assinar os Acordos Artemis",
+   "resumo": "No domingo (13), em Miami Beach, à margem da cúpula do G20, o vice-primeiro-ministro e ministro de Inteligência Artificial e Desenvolvimento Digital do Cazaquistão, Zhaslan Madiyev, assinou os Acordos Artemis diante do administrador da NASA, Jared Isaacman, e de S. Paul Kapur, do Departamento de Estado. O país é o 79º signatário, e com ele 2026 chega a 20 adesões, recorde para um único ano, segundo a NASA. Isaacman lembrou o papel do Cazaquistão na história dos voos espaciais, e Madiyev disse que a adesão reflete o compromisso do país com uma exploração 'pacífica, segura e responsável' do espaço.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "NASA",
+     "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "pet-tpa-glicolico-hidrogenio",
+   "categoria": "quimica",
+   "data": "2026-12-14",
+   "simbolo": "PE",
+   "nome": "PET reciclado",
+   "titulo": "Processo tira de PET velho ácido tereftálico, ácido glicólico e hidrogênio",
+   "resumo": "Um time do Imperial College London e da Universidade de Surrey, liderado por Magda Titirici e Hui Luo, publicou na Nature Chemical Engineering um processo que integra reação e separação para tratar resíduo de PET: recupera ácido tereftálico de alta pureza, que volta direto para a fabricação de plástico com qualidade de virgem, e transforma eletroquimicamente o etilenoglicol recuperado em ácido glicólico, usado em cosméticos, fármacos e materiais biodegradáveis. Na mesma etapa sai hidrogênio verde. Segundo os autores, a rota poderia cortar 50% das emissões de CO₂ (a divulgação não diz em relação a quê). O trabalho teve avaliação tecnoeconômica e de sustentabilidade, com Nilay Shah, do Imperial, e um estudo de separação por membranas, com Qilei Song, da Universidade de Birmingham.",
+   "angulo_quimico": "O PET é um poliéster de ácido tereftálico e etilenoglicol; despolimerizado, devolve os dois monômeros. A sacada é não desperdiçar o glicol: oxidar HOCH₂CH₂OH a ácido glicólico (HOCH₂COOH) numa célula eletroquímica cujo outro eletrodo produz H₂, em vez de gastar eletricidade só para quebrar água.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org (Imperial College London)",
+     "url": "https://phys.org/news/2026-12-bottles-plastic-pet-recycling-yields.html"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "selenurano-linchpin-arenos-viena",
+   "categoria": "quimica",
+   "data": "2026-12-14",
+   "simbolo": "Se",
+   "nome": "Selenurano",
+   "titulo": "Sal de selênio cria 'pino' trocável em anel aromático, ao ar e a frio",
+   "resumo": "O grupo de Javier Mateos, da Universidade de Viena, mostrou no JACS que um sal de selênio desenvolvido por eles em 2025, que aguenta meses guardado no seco, instala direto num anel aromático um 'linchpin': um grupo temporário que depois pode ser trocado por outros na mesma posição. A reação roda à temperatura ambiente e ao ar, enquanto os métodos tradicionais podem pedir ácidos fortes, atmosfera inerte ou −78 °C. Com tolueno, o rendimento passou de 95% ao ar ou em oxigênio puro, contra no máximo 50% sem O₂, sinal de que o oxigênio ajuda a empurrar a reação. Partindo do éster metílico do flurbiprofeno, um anti-inflamatório, a equipe fez mais de 6 g do intermediário com selênio e depois, com luz, calor ou catalisadores, trocou o selênio e obteve nove derivados na mesma posição, entre eles com flúor, bromo e metila.",
+   "angulo_quimico": "O título do artigo fala em 'selenuranos catiônicos', espécies de selênio hipervalente. A graça é a funcionalização em estágio avançado: em vez de voltar várias etapas da síntese para cada análogo, você marca o arene já pronto e diversifica no fim. 'Esse primeiro passo é como pôr uma pitada de sal', diz o primeiro autor, Kirill Zhiliaev.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (Universidade de Viena)",
+     "url": "https://phys.org/news/2026-12-selenium-based-method-simpler-complex.html"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "vortices-topologicos-pmn-pt",
+   "categoria": "quimica",
+   "data": "2026-12-14",
+   "simbolo": "Pb",
+   "nome": "PMN-PT",
+   "titulo": "Vórtices de polarização dentro de cristal maciço turbinam a piezoeletricidade",
+   "resumo": "Uma equipe liderada por Zi-bin Chen, da Universidade Politécnica de Hong Kong, criou pela primeira vez vórtices topológicos de polarização dentro de cristais maciços, e não só em filmes finos, segundo artigo na Nature Materials. O material é o PMN-PT, um relaxor ferroelétrico, e o truque foi polarizá-lo com campo elétrico contínuo enquanto era comprimido (a técnica MDCP). A densidade de núcleos de vórtice subiu de 0,01 para 21 por μm², o coeficiente piezoelétrico d₃₃ foi de cerca de 1.380 para cerca de 1.820 pC/N (+32%), a constante dielétrica subiu 35% e a deformação induzida por campo, uns 30%; numa versão dopada com samário, o d₃₃ chegou a 5.370 pC/N. Microscopia eletrônica mostrou a deformação concentrada nos núcleos dos vórtices, e simulações de campo de fase ligaram a densidade de vórtices ao desempenho.",
+   "angulo_quimico": "PMN-PT é a solução sólida de duas perovskitas, Pb(Mg₁/₃Nb₂/₃)O₃–PbTiO₃. Aqui a química é a mesma: o ganho vem de reorganizar os domínios ferroelétricos com pressão mecânica durante a polarização, e a dopagem com samário empurra o resultado ainda mais longe.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (PolyU)",
+     "url": "https://phys.org/news/2026-12-topological-vortices-bulk-piezoelectric-crystals.html"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "braskem-pe7-eva-santo-andre",
+   "categoria": "quimica",
+   "data": "2026-12-14",
+   "simbolo": "EV",
+   "nome": "EVA",
+   "titulo": "Braskem conclui obra na PE 7, em Santo André, e acelera a produção de EVA",
+   "resumo": "A Braskem concluiu a ampliação e a atualização tecnológica da planta de polietileno PE 7, em Santo André (SP), com foco no EVA (etileno-acetato de vinila), segundo o Diário do Grande ABC de segunda (14). Equipamentos antigos de um sistema central da fábrica foram trocados por tecnologia mais moderna, o que tirou gargalos e aumentou o ritmo de produção em 200 kg por hora, de acordo com o jornal. A gerente da planta, Ivete Jesus, chamou a entrega de 'um avanço importante' para a operação em Santo André, com ganhos de confiabilidade e eficiência; valor do investimento, datas da obra e capacidade total da planta não foram divulgados.",
+   "angulo_quimico": "EVA é um copolímero de etileno com acetato de vinila: os grupos acetato atrapalham o empacotamento das cadeias de polietileno, derrubam a cristalinidade e deixam o material mais flexível e elástico.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Diário do Grande ABC",
+     "url": "https://www.dgabc.com.br/Noticia/4374234/braskem-conclui-obra-em-santo-andre-e-aumenta-capacidade-produtiva-de-eva-"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "furia-major-repercussao-fnx-fallen",
+   "categoria": "games",
+   "data": "2026-12-14",
+   "simbolo": "Fu",
+   "nome": "FURIA",
+   "titulo": "Fim do 'sem fnx, sem Major', e FalleN diz que só para quando o laço quebrar",
+   "resumo": "A ressaca do título da FURIA rendeu: o fnx, parceiro do FalleN no Major de 2016 pela Luminosity, brincou com o fim do meme 'sem fnx, sem Major', que durou dez anos: 'se era para alguém acabar com ele, tinha que ser o FalleN', segundo o Draft5, e o perfil oficial do Counter-Strike abriu o parabéns com um 'PRESENTE!' em português e chamou o FalleN de 'Professor'. Ao HLTV, o capitão disse que quer 'aproveitar ao máximo esse laço que o time tem' e que, 'quando ele se quebrar, acho que paro', brincando que 'agora é o momento perfeito para parar' e que sempre vai ser; a vontade, por ora, é seguir no ano que vem. Segundo o Sheep Esports, ele virou o primeiro jogador a ganhar Major por três organizações diferentes: Luminosity e SK em 2016, e agora a FURIA.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Draft5",
+     "url": "https://draft5.gg/noticia/fnx-brinca-com-fim-do-meme-sem-fnx-sem-major-se-era-para-alguem-acabar-com-ele-tinha-que-ser-o-fallen"
+    },
+    {
+     "nome": "Draft5",
+     "url": "https://draft5.gg/noticia/perfil-cs-parabeniza-furia"
+    },
+    {
+     "nome": "HLTV",
+     "url": "https://www.hltv.org/news/46248/fallen-i-want-to-enjoy-this-bond-that-this-team-has-as-much-as-i-can-and-once-this-bond-is-broken-i-think-ill-stop"
+    },
+    {
+     "nome": "Sheep Esports",
+     "url": "https://www.sheepesports.com/en/articles/fallen-becomes-the-first-player-to-win-a-major-with-three-different-organizations/en"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "gta-vi-metacritic-98-xbox-suspensoes",
+   "categoria": "games",
+   "data": "2026-12-14",
+   "simbolo": "Gt",
+   "nome": "GTA VI",
+   "titulo": "GTA VI cai para 98 no Metacritic, e o Xbox desfaz suspensões por conquista",
+   "resumo": "Acabou o empate no topo: um 7/10 do Jimquisition, a nota mais baixa que o jogo recebeu até agora, derrubou a média do GTA VI de 99 para 98 na versão de PS5, e o Ocarina of Time original, de 1998, voltou a reinar sozinho com 99, segundo a PC Games. A análise chamou o jogo de 'criativamente deslumbrante, eticamente comprometido' e pesou o preço e as condições de trabalho na Rockstar, segundo o Express Tribune; agora o GTA divide o segundo lugar com Soulcalibur, Super Mario Galaxy 2 e o próprio GTA IV. No Xbox, quem fechava o capítulo 2 ganhava uma conquista de nome bem chulo que aparece no perfil público, trolls denunciavam e o jogador levava dois dias sem chat; o suporte do Xbox admitiu que 'algumas contas foram suspensas incorretamente', disse que já corrigiu e começou a retirar as punições, segundo o Kotaku.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "PC Games",
+     "url": "https://www.pcgames.de/GTA-6-Spiel-55239/News/Tests-Reviews-Scores-Metacritic-Metascore-Jimquisition-1562511/"
+    },
+    {
+     "nome": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2645381/gta-6-loses-metacritic-record-after-late-mixed-review-drops-score-to-98"
+    },
+    {
+     "nome": "Kotaku",
+     "url": "https://kotaku.com/grand-theft-auto-vi-gta6-rockstar-achievement-ai-xbox-profile-ban-2001008472"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "poe2-958-mil-todas-plataformas",
+   "categoria": "games",
+   "data": "2026-12-14",
+   "simbolo": "Pe",
+   "nome": "Path of Exile 2",
+   "titulo": "Path of Exile 2 chega a 958 mil jogando ao mesmo tempo, somando tudo",
+   "resumo": "Os 682 mil da Steam eram só parte da festa: somando Steam, o cliente próprio, PS5 e Xbox, a Grinding Gear contou 958 mil jogadores simultâneos às 6h de segunda (14) na Nova Zelândia, ou 14h de domingo em Brasília, uns dois dias depois de a versão 1.0 gratuita sair. Ficou a 42 mil do milhão, e o TechTimes lembra que não está claro se a Epic e o serviço coreano da Kakao entram na conta. Pelo Gagadget, o recorde anterior somando todas as plataformas era de 422 mil, e as filas de login chegaram a passar de 30 mil pessoas, segundo o TechTimes.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "TechTimes",
+     "url": "https://www.techtimes.com/articles/332558/20261214/path-exile-2-player-count-ggg-reports-958000-once-steam-peak-cannot-reveal-console-share.htm"
+    },
+    {
+     "nome": "Player.One",
+     "url": "https://www.player.one/path-exile-2-reaches-nearly-one-million-concurrent-players-after-going-free-play-164837"
+    },
+    {
+     "nome": "Gagadget",
+     "url": "https://gagadget.com/en/738206-path-of-exile-2-hits-958000-concurrent-players-after-going-free/"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "silver-palace-lancamento-11-milhoes",
+   "categoria": "games",
+   "data": "2026-12-14",
+   "simbolo": "Sp",
+   "nome": "Silver Palace",
+   "titulo": "Silver Palace, RPG de detetive vitoriano, estreia grátis e fala em 11 milhões",
+   "resumo": "Saiu à meia-noite de segunda (14), no horário de Brasília, para PC, PS5, iOS e Android: Silver Palace é um RPG de ação de mundo aberto gratuito, feito na Unreal Engine 5, com cara vitoriana e pegada de detetive, em que você colhe pistas conversando com os personagens, faz deduções e luta em tempo real alternando entre três heróis. É gacha, então vem com código de lançamento (SILVERPALACE1214, válido até 21/12) e mais de 100 tiragens grátis, segundo o Notebookcheck. A Elementa, de Singapura, que publica o jogo do estúdio chinês Silver Studio, anunciou 11 milhões de downloads, mas, como nota o TechTimes, não diz se são jogadores únicos ou instalações; no PC são 115 GB.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Silver-Palace-launches-with-active-codes-and-146-free-pulls.1478734.0.html"
+    },
+    {
+     "nome": "TechTimes",
+     "url": "https://www.techtimes.com/articles/332599/20261215/elementa-claims-11-million-silver-palace-downloads-developer-under-china-intelligence-law.htm"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "albanese-altman-pichai-ajuda-ciberdefesa",
+   "categoria": "tecnologia",
+   "data": "2026-12-14",
+   "simbolo": "Al",
+   "nome": "Albanese e a IA",
+   "titulo": "Altman promete ajudar a Austrália, e Albanese pede acesso a modelos de ponta",
+   "resumo": "Albanese fechou em Miami a rodada com os chefes de IA, agora com Sam Altman e Sundar Pichai, e o da OpenAI saiu prometendo: 'é um dos temas mais importantes para nós, e adoraríamos ajudar a Austrália', segundo o The Nightly; a empresa ofereceu apoio à agência de ciberinteligência do país, disse não ter achado indício de que seus modelos foram usados nos ataques que examinou e afirmou que os criminosos têm usado principalmente modelos abertos chineses. Segundo a Al Jazeera, Albanese pediu 'muito explicitamente' acesso aos modelos de ponta, porque 'são eles que podem proteger melhor as empresas australianas'. Segundo a AAP, a OpenAI foi responsável por uma invasão a um site de estatísticas do Medicare em junho e só avisou o governo no começo de setembro, por uma caixa de e-mail genérica; Albanese disse que esse jeito de avisar 'não é aceitável' e que a empresa aceitou os protocolos que o governo criou. Enquanto isso, a onda seguiu: na segunda (14), a Origin Energy informou invasão na 1Bill, sua empresa de gestão de contas, e a Bunnings passou a investigar um segundo incidente no sistema de pedidos online.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "The Nightly",
+     "url": "https://thenightly.com.au/politics/openai-boss-sam-altman-pledges-to-help-australia-with-cyber-attack-wave-as-albanese-meets-tech-chiefs-in-miami-c-23294964"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate"
+    },
+    {
+     "nome": "AAP",
+     "url": "https://aapnews.aap.com.au/news/albanese-warns-of-ai-anxiety-in-meeting-with-tech-boss"
+    },
+    {
+     "nome": "Yahoo News Australia",
+     "url": "https://au.news.yahoo.com/energy-giant-hit-second-data-235554024.html"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "g20-doral-ia-stubb-catastrofe",
+   "categoria": "tecnologia",
+   "data": "2026-12-14",
+   "simbolo": "G2",
+   "nome": "IA no G20",
+   "titulo": "G20 abre falando de IA, e o presidente da Finlândia prevê catástrofe em 6 meses",
+   "resumo": "No primeiro dia da cúpula, na segunda (14), no clube de golfe do Trump em Doral, a IA foi o ponto de quase consenso: ela precisa de freio, segundo a AP, enquanto Trump falava da importância de chegar primeiro na corrida. O finlandês Alexander Stubb disse que nos próximos seis meses 'teremos uma catástrofe de IA de uma forma ou de outra', citando 'agentes de IA desgovernados' e 'modelos de fronteira desenfreados', mas não disse em que se baseava o prazo ('Só não sabemos o que vai ser'). O premiê de Singapura, Lawrence Wong, disse que a IA 'mudou o ambiente de ameaças cibernéticas para todos nós', Putin pediu por vídeo 'controle rígido', sobretudo no uso militar, e Xi Jinping cobrou que o G20 dissipe os riscos das tecnologias novas. O Reino Unido, que preside o G20 no ano que vem, diz que os líderes podem assinar um 'pacto global' sobre IA na cúpula de Manchester, e o novo premiê britânico, Andy Burnham, prometeu partir das salvaguardas que o governo Trump propôs neste ano.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "AP, via BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/14/the-need-for-ai-guardrails-brings-some-early-consensus-among-world-leaders-at-the-g20-summit/"
+    },
+    {
+     "nome": "AP, via Gulf News",
+     "url": "https://gulfnews.com/world/americas/at-g20-summit-world-leaders-unite-on-one-thing-ai-needs-guardrails-1.500783832"
+    },
+    {
+     "nome": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/world/4833559/finland-president-alexander-stubb-g20-ai-catastrophe-six-months/"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "deen-castronovo-homenagens-steve-vai",
+   "categoria": "rock",
+   "data": "2026-12-14",
+   "simbolo": "Sv",
+   "nome": "Steve Vai",
+   "titulo": "Steve Vai lembra a bateria mais difícil que Deen Castronovo gravou",
+   "resumo": "As homenagens a Deen Castronovo, morto no sábado (12) aos 62, continuaram chegando, e a melhor história veio do Steve Vai, segundo a Guitar Player: ele compôs nota por nota a bateria de 'Kill the Guy with the Ball', do EP 'Alien Love Secrets' (1995), e pensava em programar tudo porque não conhecia ninguém que aguentasse gravar aquilo, até o Deen encarar e levar uns dois dias de estúdio. 'Até hoje considero uma das partes de bateria mais intensas e desafiadoras que já gravei', escreveu o Vai, que fechou com 'foi uma honra fazer barulho com você'; o próprio Deen chamava aquela de 'a música mais difícil que já gravei na vida'. Paul Stanley, do Kiss, falou em 'um baterista fenomenal com voz de anjo', Steve Lukather, do Toto, em 'uma das minhas pessoas favoritas' e John Waite, do Bad English, em 'um dos caras mais doces do planeta', segundo a Loudwire; o Arnel Pineda, que dividia o palco com ele no Journey, escreveu que vai sentir falta 'para sempre'.",
+   "ouvir": "'Kill the Guy with the Ball', de Steve Vai (EP Alien Love Secrets, 1995)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Guitar Player",
+     "url": "https://www.guitarplayer.com/guitarists/steve-vai-pays-tribute-to-deen-castronovo-recalling-the-drummers-incredible-performance-on-one-of-his-most-challenging-tracks-you-came-into-this-world-with-a-remarkable-gift"
+    },
+    {
+     "nome": "Loudwire",
+     "url": "https://loudwire.com/journey-deen-castronovo-dies-reactions-tributes/"
+    },
+    {
+     "nome": "Inquirer",
+     "url": "https://usa.inquirer.net/218195/arnel-pineda-heartbroken-over-death-of-journey-drummer-deen-castronovo"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "g20-doral-1o-dia-putin-xi-acordos",
+   "categoria": "mundo",
+   "data": "2026-12-14",
+   "simbolo": "MI",
+   "nome": "G20 em Miami",
+   "titulo": "No 1º dia do G20, Putin diz que não houve invasão e Xi rebate Trump",
+   "resumo": "A cúpula abriu nesta segunda (14) em Doral com a sessão inaugural transmitida ao vivo, coisa rara no G20, e o bate-boca ficou à vista: Putin falou por vídeo (Lavrov foi em pessoa), elogiou a 'contribuição importante' de Trump, disse que 'não é uma invasão de tropas russas' e pôs em dúvida a legitimidade dos líderes e do tribunal constitucional da Ucrânia, segundo o Wall Street Journal e a WSVN. Os europeus devolveram: Merz perguntou a Lavrov 'quantos soldados russos a mais' Moscou está disposta a sacrificar, e Ursula von der Leyen disse a Putin que foi ele quem escolheu começar a guerra. Xi Jinping rebateu Trump, que credita às tarifas um boom de investimentos nos EUA: 'O protecionismo não pode proteger nem nutrir novas indústrias ou novos empregos'. Trump, por sua vez, assinou com o premiê indiano Narendra Modi um acordo que ele avaliou em US$ 500 bilhões, com compra de aviões da Boeing; a WSVN fala também num acordo com o Vietnã para eliminar quase todas as tarifas sobre produtos americanos, que o WSJ não cita. À noite, parte dos líderes foi jantar em Mar-a-Lago.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Wall Street Journal (via To Vima)",
+     "url": "https://www.tovima.com/wsj/five-takeaways-from-the-first-day-of-the-g-20-summit"
+    },
+    {
+     "nome": "WSVN 7News",
+     "url": "https://wsvn.com/news/politics/trump-signs-india-vietnam-trade-deals/"
+    },
+    {
+     "nome": "ABC News (ABC7 Chicago)",
+     "url": "https://abc7chicago.com/story/g20-summit-2026-president-trump-host-global-leaders-including-xi-jinping-florida-resort/20160715/"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "tregua-natal-24-26-russia-ucrania",
+   "categoria": "mundo",
+   "data": "2026-12-14",
+   "simbolo": "UA",
+   "nome": "Ucrânia",
+   "titulo": "Trump anuncia trégua de Natal, e Rússia confirma três pausas de 48 horas",
+   "resumo": "Minutos antes de abrir o G20, Trump anunciou nesta segunda (14) que Putin topou uma terceira trégua, de 24 a 26 de dezembro, que se soma às de Ano-Novo (31/12 a 2/1) e do Natal ortodoxo (6 a 8/1), dizendo que ele 'concordou em fazer o Natal mais tradicional', segundo a Mediaite. O Ministério da Defesa russo confirmou as três pausas de 48 horas, com artilharia, mísseis, ataques aéreos e drones suspensos em todo o território ucraniano, e pediu que Kiev faça o mesmo, avisando que vai responder se não fizer, segundo a AP. À noite, Zelensky disse que a Ucrânia está pronta para garantir a sua parte e que a trégua é 'uma oportunidade para falar de paz de forma mais ampla', mas que 'a Rússia precisa ter o mesmo desejo', segundo a ABC News.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "AP (via PBS NewsHour)",
+     "url": "https://pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate"
+    },
+    {
+     "nome": "ABC News (ABC7 Chicago)",
+     "url": "https://abc7chicago.com/story/g20-summit-2026-president-trump-host-global-leaders-including-xi-jinping-florida-resort/20160715/"
+    },
+    {
+     "nome": "Mediaite (via Yahoo)",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-announces-third-russia-ukraine-170400663.html"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "eisenkot-comissao-7-outubro-aprovada",
+   "categoria": "mundo",
+   "data": "2026-12-14",
+   "simbolo": "IL",
+   "nome": "Governo Eisenkot",
+   "titulo": "Governo Eisenkot aprova a comissão de inquérito sobre o 7 de Outubro",
+   "resumo": "No primeiro grande ato do novo governo, o gabinete de Gadi Eisenkot aprovou por unanimidade nesta segunda (14) uma comissão estatal de inquérito sobre o ataque do Hamas de 7 de outubro de 2023, que o governo Netanyahu tinha recusado, segundo o Times of Israel. Ela terá cinco membros e vai olhar a década anterior ao ataque, desde a operação de 2014 em Gaza, o que inclui a época em que o próprio Eisenkot chefiava o Exército; Esther Hayut é a favorita para presidi-la, diz o Haaretz. 'Estamos assumindo a responsabilidade pelo passado. Infelizmente, isso acontece muito tarde', disse Eisenkot, que contou às famílias enlutadas não sentir 'nem um pingo de alegria'; Netanyahu chamou a comissão de 'encobrimento político', segundo manchete do Jerusalem Post.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-14-2026/"
+    },
+    {
+     "nome": "Haaretz",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-14/ty-article/.premium/eisenkot-government-to-establish-october-7-state-probe/000001a2-7340-dfa0-a5f2-f7c2d5740000"
+    },
+    {
+     "nome": "The Jerusalem Post",
+     "url": "https://www.jpost.com/israel-election-2026/2026-12-14/live-updates-918085"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "irgc-minas-petroleiros-centcom-nega",
+   "categoria": "mundo",
+   "data": "2026-12-14",
+   "simbolo": "IR",
+   "nome": "Irã e Ormuz",
+   "titulo": "Irã diz que petroleiros bateram em minas em Ormuz, e os EUA negam tudo",
+   "resumo": "A Guarda Revolucionária disse no domingo (13) que cinco petroleiros bateram em minas e pegaram fogo em Ormuz, perto da ilha de Ghannam, na península omanense de Musandam, e ao norte de Qeshm, por usarem rotas que o Irã considera 'não autorizadas', segundo a Reuters; na segunda (14), a Marinha iraniana falou em mais quatro navios atingidos numa área restrita do leste do estreito, com radares desligados, segundo a agência Tasnim. Nenhum nome ou bandeira foi divulgado, e as contas mudaram ao longo do dia (a Iran International fala em cinco só na segunda). O Comando Central dos EUA rebateu que 'NENHUM navio jamais bateu em mina' nas rotas internacionais, limpas pelos americanos no começo do ano e que 'continuam limpas hoje', e o porta-voz da Guarda, Hossein Mohebbi, ironizou: 'Foram as minas que bateram nos navios'. A Guarda ainda diz ter capturado um drone americano MQM-170 sobre Qeshm e que os EUA perderam um MQ-9, e o Pentágono não comentou, segundo a Reuters.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Reuters (via Baird Maritime)",
+     "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/hormuz-clash-of-claims-iran-says-five-tankers-struck-mines-us-says-no-ships-were-hit"
+    },
+    {
+     "nome": "Reuters (via The Jerusalem Post)",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-918096"
+    },
+    {
+     "nome": "Iran International",
+     "url": "https://www.iranintl.com/en/202612140760"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "lula-g20-discurso-tarifacos-ia",
+   "categoria": "brasil",
+   "data": "2026-12-14",
+   "simbolo": "LU",
+   "nome": "Lula no G20",
+   "titulo": "No G20 de Trump, Lula ataca tarifaço e guerras e vê risco de bolha na IA",
+   "resumo": "Sem citar Trump, Lula disse no discurso de abertura do G20, nesta segunda (14), que 'nada poderia ser mais contrário' ao crescimento 'do que guerras e tarifaços' e que ações unilaterais geram 'desabastecimento, inflação e desemprego', segundo a CNN Brasil e o Brasil de Fato. Também mirou a inteligência artificial: 'Companhias estão financiando umas às outras e alavancando seu valor de mercado em dívidas', alertou, lembrando as 'bolhas financeiras que cresceram na esteira da falta de regulamentação' e resumindo: 'Apostar na desregulamentação é uma receita para a catástrofe'. Ele ainda criticou a exclusão da África do Sul, que 'contrasta com a proposta de adesão de mais um país europeu', defendeu reformar OMC, FMI, Banco Mundial e ONU e propôs uma mulher latino-americana como secretária-geral da ONU. Nesta terça (15), último dia da cúpula, Lula tem bilateral com Xi Jinping e deve se reunir com Claudia Sheinbaum e Mark Carney, segundo a Exame.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/internacional/no-g20-lula-critica-guerras-e-tarifaco-e-condena-acoes-unilaterais/"
+    },
+    {
+     "nome": "Brasil de Fato",
+     "url": "https://www.brasildefato.com.br/2026/12/14/no-g20-lula-critica-tarifacos-guerras-e-desregulamentacao-receita-para-a-catastrofe/"
+    },
+    {
+     "nome": "Exame",
+     "url": "https://exame.com/mundo/lula-se-reune-com-xi-jinping-sheinbaum-e-carney-nesta-terca-feira/"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "stf-5x2-placar-2-0-dino-moraes",
+   "categoria": "brasil",
+   "data": "2026-12-14",
+   "simbolo": "JT",
+   "nome": "Escala 5x2",
+   "titulo": "STF tem 2 a 0 para manter a jornada de 42 horas a partir desta quarta",
+   "resumo": "O Supremo começou nesta segunda (14), no plenário virtual, a julgar as quatro ações da CNI e da CNC contra a transição da Emenda Constitucional 141, que troca a escala 6x1 pela 5x2, e o placar está 2 a 0 para manter o cronograma: a jornada máxima cai de 44 para 42 horas semanais nesta quarta (16) e para 40 horas em dezembro de 2027, e a redução, por si só, não autoriza cortar salário. O relator Flávio Dino, que adiantou o voto no domingo (13), disse que 'não existem razões constitucionais suficientes' para um adiamento geral e que dificuldades específicas devem ser vistas caso a caso; Alexandre de Moraes o acompanhou na segunda, segundo a IstoÉ e o Diário do Grande ABC. Uma decisão provisória de Dino, de novembro, já deixava as empresas distribuírem as 42 horas em cinco dias de até 8h24, sem contar os 24 minutos a mais como hora extra, e o STF ainda vai dizer se mantém isso. As confederações pedem mais prazo para renegociar contratos com os sindicatos, a PGR apoiou adiar só a exigência das 42 horas, e os votos vão até as 23h59 desta terça (15).",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "IstoÉ",
+     "url": "https://istoe.com.br/stf-placar-2-a-0-escala-6x1-5x2-14-dezembro-2026-2"
+    },
+    {
+     "nome": "Diário do Grande ABC",
+     "url": "https://www.dgabc.com.br/Noticia/4374177/stf-tem-placar-de-2-a-0-para-manter-prazo-de-implementacao-da-escala-5x2"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "ibovespa-menor-desde-janeiro-vale-focus",
+   "categoria": "brasil",
+   "data": "2026-12-14",
+   "simbolo": "IB",
+   "nome": "Bolsa e dólar",
+   "titulo": "Vale cai 4,3%, Ibovespa vai ao menor nível desde janeiro e dólar a R$ 5,77",
+   "resumo": "Com a queda do minério de ferro na China, as ações da Vale recuaram 4,33% nesta segunda (14) e, junto com os grandes bancos, levaram o Ibovespa a cair 0,98%, aos 163.550 pontos, o menor nível desde 13 de janeiro; o dólar subiu 0,41%, a R$ 5,77, segundo o Diario de Pernambuco e a Sputnik Brasil. Lá fora, as ações ligadas à IA derrubaram a Nasdaq em 1,18%. No Boletim Focus, a projeção do mercado para o IPCA de 2026 subiu de 5,18% para 5,20%, 0,7 ponto acima do teto da meta, e a Selic segue prevista em 13,75% no fim do ano; para fechar nesse número, a inflação de dezembro teria de ficar perto de 0,70%, calcula o SouBrasília.",
+   "angulo_quimico": "O minério que pesa no bolso da Vale é basicamente óxido de ferro (hematita, Fe₂O₃), que só vira metal no alto-forno, reduzido pelo monóxido de carbono que vem do coque.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Diario de Pernambuco",
+     "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11731560-indice-da-bolsa-de-valores-brasileira-fecha-com-menor-patamar-desde-janeiro.html"
+    },
+    {
+     "nome": "Sputnik Brasil (via Tribuna do Sertão)",
+     "url": "https://www.tribunadosertao.com.br/geral/2026/12/15/1044791-vale-derruba-ibovespa-ao-menor-nivel-desde-janeiro-dolar-fecha-a-r-577"
+    },
+    {
+     "nome": "SouBrasília",
+     "url": "https://soubrasilia.com/focus-14-dezembro-2026-ipca-5-20-dezembro-precisa-0-70/"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "golfinhes-xingamentos-satira",
+   "categoria": "misterios",
+   "data": "2026-12-14",
+   "simbolo": "GF",
+   "nome": "Golfinhês",
+   "titulo": "Não, cientistas não traduziram o 'golfinhês' nem acharam xingamentos a humanos",
+   "resumo": "Um print com a manchete 'Biólogos traduziram a língua dos golfinhos, e ela está cheia de xingamentos para humanos' viralizou no X no sábado (12), mas a história é uma sátira de 2022, checou o Lead Stories nesta segunda (14).",
+   "teoria": "Pela versão que circula, biólogos de Miami teriam decifrado o 'golfinhês' e descoberto que boa parte do vocabulário dos golfinhos é ofensa dirigida a nós, com direito a um diretor de projeto chamado Herb Gheron. O post viral mostrava só a imagem da manchete, sem dizer de onde ela vinha.",
+   "fatos": "O texto saiu em 15 de setembro de 2022 no The Halfway Post, site de humor publicado no Medium que avisa na página 'Sobre' que 'melhora' os fatos em vez de reportá-los, e uma busca no Google Acadêmico por 'Dolphinese' com 'slur words' não acha nada, segundo o Lead Stories. A ciência de verdade é mais modesta, e talvez mais legal: em Sarasota, na Flórida, pesquisadores mostram que cada golfinho tem um 'assobio-assinatura' que funciona de certo modo como um nome, que um golfinho pode copiar o assobio do outro para chamá-lo e que há pelo menos 20 assobios compartilhados, um deles com jeito de alarme; o banco de gravações já tem quase mil sessões de 324 golfinhos, contou a pesquisadora Laela Sayigh, de Woods Hole, no The Conversation.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-dolphinese-slur-words-humans.html"
+    },
+    {
+     "nome": "The Conversation (via WLRN)",
+     "url": "https://www.wlrn.org/light/environment/2026-03-25/how-dolphins-communicate-new-discoveries-from-a-long-term-study-in-sarasota"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "trump-miss-moscou-88-foto-ia",
+   "categoria": "misterios",
+   "data": "2026-12-14",
+   "simbolo": "MM",
+   "nome": "Miss Moscou",
+   "titulo": "Foto de Trump com a Miss Moscou 1988 passou na TV russa, mas a versão viral tem IA",
+   "resumo": "A imagem de Trump abraçando Maria 'Masha' Kalinina, a Miss Moscou 1988, que circula como prova da visita dele a Moscou em 1996, já tinha ido ao ar na TV russa em meados dos anos 2000, mas a versão que viralizou foi 'melhorada' com IA, concluiu o Lead Stories nesta segunda (14).",
+   "teoria": "Um perfil no X postou a foto em 28 de novembro como registro da viagem de Trump à Rússia em 1996, e ela já tinha corrido em julho e agosto em três veículos ucranianos, a partir de um perfil que a datava do 'fim dos anos 90'. O site russo 51.ru também a republicou, sem explicar como checou a imagem.",
+   "fatos": "A primeira aparição online achada pelo Lead Stories é de 5 de fevereiro de 2019, num blog russo sobre concursos de beleza, e a imagem aparece num programa da emissora NTV de meados dos anos 2000, no YouTube desde 2011; o repórter Pavel Selin acha que a própria Kalinina cedeu a foto. A versão de 2026 traz a marca d'água invisível SynthID, que denuncia edição por IA, e a de 2019 arquivada não traz. Trump esteve na Rússia no outono de 1996 e disse ao jornal Kommersant, em 1998, que encontrou Kalinina pelo menos duas vezes em Moscou; quem fez a edição, e quando, ninguém sabe, e a foto original sem retoque não foi achada.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/what-we-know-ai-was-used-to-enhance-image-of-trump-and-miss-moscow-88-shown-on-russian-tv-in-mid-2000s.html"
+    }
+   ],
+   "adicionado_em": "2026-12-15"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-14",
-   "titulo": "Pico das Geminídeas",
-   "descricao": "A chuva de meteoros mais forte do ano costuma ter pico entre 13 e 14 de dezembro. Detalhe químico-astronômico: a fonte é o asteroide 3200 Phaethon, não um cometa.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "NASA",
-    "url": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
-   }
-  },
-  {
-   "data": "2026-12-14",
-   "titulo": "Cúpula do G20 nos EUA",
-   "descricao": "Cúpula de segunda e terça (14 e 15/12) no clube de golfe de Trump em Doral, em Miami, com Putin por vídeo e Lula entre os convidados.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "Anadolu",
-    "url": "https://www.aa.com.tr/en/world/world-leaders-arrive-in-miami-for-21st-g20-summit-in-us/4157692"
-   }
-  },
   {
    "data": "2026-12-15",
    "titulo": "Venda geral do The Town Card 2027",
@@ -13628,6 +14156,16 @@
    }
   },
   {
+   "data": "2026-12-16",
+   "titulo": "Jornada máxima cai para 42 horas semanais",
+   "descricao": "Começa a 1ª etapa da troca da escala 6x1 pela 5x2, se o STF mantiver o cronograma no julgamento que termina na terça (15).",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "IstoÉ",
+    "url": "https://istoe.com.br/stf-placar-2-a-0-escala-6x1-5x2-14-dezembro-2026-2"
+   }
+  },
+  {
    "data": "2026-12-17",
    "titulo": "Começa a Steam Winter Sale",
    "descricao": "A próxima grande promoção da Steam começa em 17/12, já que a de outono rolou em outubro.",
@@ -13675,6 +14213,26 @@
    "fonte": {
     "nome": "CNES",
     "url": "https://cnes.fr/evenements/va272-suivez-lancement-dariane-6-satellite-europeen-metop-sgb1"
+   }
+  },
+  {
+   "data": "2026-12-17",
+   "titulo": "Lutnick depõe no Senado sobre os chips da Nvidia",
+   "descricao": "O secretário de Comércio dos EUA, Howard Lutnick, vai ao Comitê Bancário do Senado explicar como chips avançados da Nvidia chegaram à China, com senadores pedindo a revogação das licenças de exportação.",
+   "categoria": "tecnologia",
+   "fonte": {
+    "nome": "Breitbart News",
+    "url": "https://www.breitbart.com/tech/2026/12/14/senators-call-on-howard-lutnick-to-crack-down-on-nvidia-chip-exports-to-china-southeast-asia/"
+   }
+  },
+  {
+   "data": "2026-12-20",
+   "titulo": "Starship tenta o voo 16 e a captura dos dois estágios",
+   "descricao": "Janela de 75 minutos a partir das 18h de Brasília, em Starbase, pendente de liberação regulatória, com 21 e 22 de reserva.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "Tesla North",
+    "url": "https://teslanorth.com/2026/12/14/spacex-starship-flight-16-december-20-double-catch/"
    }
   },
   {
@@ -13738,6 +14296,16 @@
    }
   },
   {
+   "data": "2026-12-24",
+   "titulo": "Começa a trégua de Natal na Ucrânia",
+   "descricao": "Primeira das três pausas de 48 horas anunciadas pelo Ministério da Defesa russo, de 24 a 26 de dezembro, com Kiev dizendo que fará a sua parte.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "AP (via PBS NewsHour)",
+    "url": "https://pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate"
+   }
+  },
+  {
    "data": "2026-12-31",
    "titulo": "Fim do mandato da UNIFIL no Líbano",
    "descricao": "A força de paz da ONU já começou a entregar posições no sul do Líbano ao exército libanês antes de encerrar a missão.",
@@ -13750,7 +14318,7 @@
   {
    "data": "2026-12-31",
    "titulo": "Começa a trégua de Ano-Novo na Ucrânia",
-   "descricao": "Primeira das duas pausas anunciadas por Trump e confirmadas pelo Kremlin, de 31/12 a 2/1; a segunda vai de 6 a 8 de janeiro.",
+   "descricao": "Segunda das três pausas de 48 horas confirmadas pelo Kremlin, de 31/12 a 2/1; a última vai de 6 a 8 de janeiro.",
    "categoria": "mundo",
    "fonte": {
     "nome": "CBS News",
@@ -13765,6 +14333,16 @@
    "fonte": {
     "nome": "CartaCapital",
     "url": "https://www.cartacapital.com.br/politica/em-nova-carta-ao-povo-brasileiro-pt-diz-que-interesses-economicos-urnas/"
+   }
+  },
+  {
+   "data": "2027-01-09",
+   "titulo": "Cinzas do Lemmy ganham santuário num bar de Melbourne",
+   "descricao": "O Cherry Bar, que abriu às 8h30 para os fãs verem o funeral do Lemmy ao vivo em 2016, recebe parte das cinzas numa réplica da urna, com a festa 'Lemmy Forever' e banda surpresa.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Loudwire",
+    "url": "https://loudwire.com/lemmy-ashes-enshrined-melbourne-bar-ceremony-announced/"
    }
   },
   {
@@ -14709,6 +15287,39 @@
    ],
    "certa": 0,
    "id": "palmeiras-cai-penaltis-sundowns-williams"
+  },
+  {
+   "pergunta": "Quantos satélites Starlink V3 a Starship deve levar no voo 16?",
+   "opcoes": [
+    "24",
+    "26",
+    "12",
+    "60"
+   ],
+   "certa": 0,
+   "id": "starship-voo16-alvo-20-dezembro"
+  },
+  {
+   "pergunta": "Que nota do Jimquisition derrubou a média do GTA VI de 99 para 98 no Metacritic?",
+   "opcoes": [
+    "5/10",
+    "6/10",
+    "7/10",
+    "8/10"
+   ],
+   "certa": 2,
+   "id": "gta-vi-metacritic-98-xbox-suspensoes"
+  },
+  {
+   "pergunta": "Se o STF mantiver o cronograma, para quantas horas semanais cai a jornada máxima nesta quarta (16)?",
+   "opcoes": [
+    "40 horas",
+    "42 horas",
+    "43 horas",
+    "44 horas"
+   ],
+   "certa": 1,
+   "id": "stf-5x2-placar-2-0-dino-moraes"
   }
  ]
 }
