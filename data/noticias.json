@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-15",
+ "atualizado_em": "2026-12-16",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-14"
+  "fim": "2026-12-15"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "starship-voo16-alvo-20-dezembro",
-  "gta-vi-metacritic-98-xbox-suspensoes",
-  "g20-doral-ia-stubb-catastrofe",
-  "deen-castronovo-homenagens-steve-vai",
-  "stf-5x2-placar-2-0-dino-moraes",
-  "golfinhes-xingamentos-satira"
+  "titan-metanimina-alma",
+  "openai-conjectura-beal-lean",
+  "divinity-gameplay-pax-east-90-min",
+  "judas-priest-disco-novo-turne-eua-2027",
+  "stf-42-horas-8x2-dosimetria-validada",
+  "loeb-esferulas-estroncio-84"
  ],
  "categorias": [
   {
@@ -14082,59 +14082,678 @@
     }
    ],
    "adicionado_em": "2026-12-15"
+  },
+  {
+   "id": "esa-imm26-roma-260-milhoes",
+   "categoria": "espaco",
+   "data": "2026-12-15",
+   "simbolo": "Es",
+   "nome": "ESA em Roma",
+   "titulo": "Europa dá o 1º passo para lançar os próprios astronautas: € 260 mi em Roma",
+   "resumo": "Os ministros dos países da ESA aprovaram na terça (15), em Roma, a resolução para turbinar a exploração espacial europeia e remanejaram € 260 milhões que já estavam no programa de exploração: € 100 mi para o trabalho preparatório de um sistema europeu que leve e traga astronautas da órbita baixa (com o Ariane 6 como foguete de referência), € 100 mi para a exploração robótica da Lua, incluindo as missões Luna Bridge com o Japão, e € 60 mi para os Módulos de Serviço Europeus 7 e 8 da Orion. Não é dinheiro novo: segundo a AFP, a verba estava reservada a programas com a NASA que os EUA largaram, e a meta é ter capacidade própria de voo tripulado até 2036. O programa completo, que a AFP estima em cerca de € 10 bilhões em dez anos, só será decidido na reunião ministerial de 2028; em Marte, a prioridade é o rover Rosalind Franklin, com lançamento previsto para 2028.",
+   "angulo_quimico": "Entre as tecnologias que os primeiros € 100 mi vão estudar está a reentrada na atmosfera, segundo a AFP: química de materiais pura, já que o escudo térmico de uma cápsula funciona por ablação, se decompondo de propósito e levando o calor embora com os gases.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "ESA",
+     "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration"
+    },
+    {
+     "nome": "ESA (página da reunião)",
+     "url": "https://www.esa.int/events/esa-intermediate-ministerial-meeting-2026"
+    },
+    {
+     "nome": "Phys.org (AFP)",
+     "url": "https://phys.org/news/2026-12-europeans-allocate-funds-space.html"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "titan-metanimina-alma",
+   "categoria": "espaco",
+   "data": "2026-12-14",
+   "simbolo": "Tt",
+   "nome": "Titã",
+   "corpo": "Titã",
+   "titulo": "ALMA acha metanimina em Titã, molécula no caminho da glicina e da adenina",
+   "resumo": "Pela primeira vez, astrônomos detectaram com o radiotelescópio ALMA a metanimina (CH₂NH) na atmosfera de Titã, a maior lua de Saturno; o estudo, liderado por Alexander Thelen, do Caltech, saiu no Astrophysical Journal Letters e foi anunciado pelo NRAO no domingo (14). A molécula pode ser precursora da glicina, o aminoácido mais simples, e da adenina, base que aparece no DNA, no RNA e no ATP, mas, como lembra o próprio NRAO, 'peças de montar não significam vida'. A Cassini indicava moléculas orgânicas grandes sem conseguir cravar a estrutura delas; agora a 'impressão digital' rotacional da molécula não deixa dúvida. Segundo o resumo do preprint, a abundância fica entre 0,1 e 1 parte por bilhão na mesosfera de Titã.",
+   "angulo_quimico": "A metanimina (H₂C=NH) é a imina mais simples. Somada ao HCN, que Titã tem de sobra, ela dá aminoacetonitrila, e a hidrólise disso dá glicina: é a síntese de Strecker na versão mais enxuta possível.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NRAO",
+     "url": "https://public.nrao.edu/news/stepping-stone-to-amino-acids-discovered-on-titan/"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-stone-amino-acids-titan.html"
+    },
+    {
+     "nome": "Astrobiology.com (preprint)",
+     "url": "https://astrobiology.com/2026/11/18/detection-of-ch2nh-on-titan/"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "muse-espectrografo-35-fendas",
+   "categoria": "espaco",
+   "data": "2026-12-15",
+   "simbolo": "Mu",
+   "nome": "MUSE",
+   "corpo": "Sol",
+   "titulo": "MUSE monta os instrumentos e mira o fim de 2027 para estudar a coroa do Sol",
+   "resumo": "A NASA contou na terça (15) que a MUSE, missão solar liderada pelo laboratório de física solar da Lockheed Martin, já está com os instrumentos montados e o espectrógrafo focado, e agora mira lançamento não antes do fim de 2027, num Falcon 9 saindo de Vandenberg. O trunfo é o espectrógrafo de 35 fendas no ultravioleta extremo: os anteriores tinham uma só, então a MUSE mede uma faixa muito maior da atmosfera solar de uma vez, com um imageador EUV dando o contexto. Para focar, a equipe usou uma fonte de íons Penning que imita a luz do Sol e uma 'peneira de fótons', uma folha com milhares de furinhos; o próximo passo é o teste térmico a vácuo. O alvo é o velho mistério de por que a coroa passa de 1 milhão de °C enquanto a superfície fica na casa dos 5.500 °C, além de entender flares e ejeções de massa coronal.",
+   "angulo_quimico": "O ultravioleta extremo da coroa vem de íons muito ionizados, como ferro que perdeu de 8 a 13 elétrons: cada estado de ionização só existe numa faixa de temperatura, então as linhas de emissão funcionam como termômetro.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "NASA",
+     "url": "https://science.nasa.gov/blogs/muse/2026/12/15/nasas-muse-targets-late-2027-launch-assembles-key-instruments/"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "polietileno-cetonas-ferro-nature",
+   "categoria": "quimica",
+   "data": "2026-12-15",
+   "simbolo": "Pe",
+   "nome": "Polietileno",
+   "titulo": "Catalisador de ferro põe cetonas só na pele do polietileno, que gruda 90x mais",
+   "resumo": "Grupos de Berkeley (John Hartwig e Brett Helms) publicaram na Nature um jeito de oxidar só a superfície de filmes sólidos de polietileno, virgem ou pós-consumo: um catalisador de ferro, num arcabouço que a indústria já fabrica para corantes, é dissolvido num solvente orgânico morno e, com um peróxido barato como oxidante, quebra ligações C–H na interface e troca hidrogênios por oxigênio, formando cetonas. Com isso o filme passa a aderir até 90 vezes mais a vidro, aço inox e náilon do que o PE sem tratamento, e mais de 4 vezes mais do que PE funcionalizado por outros métodos. As cetonas ficaram na superfície por semanas (medido por XPS) e a cromatografia de exclusão por tamanho a alta temperatura mostrou que as cadeias não foram picotadas. Segundo o resumo do artigo, basta 0,001 mol% de catalisador, abaixo de 80 °C.",
+   "angulo_quimico": "O PE é só CH₂ atrás de CH₂: sem grupo polar, não faz interação dipolo nem ligação de hidrogênio com vidro ou metal, e por isso nada gruda nele. Umas poucas carbonilas (C=O) na superfície já dão o 'gancho' polar que faltava, sem mexer no miolo do material.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org (Berkeley Lab)",
+     "url": "https://phys.org/news/2026-12-precision-chemistry-common-plastic-reactive.html"
+    },
+    {
+     "nome": "PubMed (Nature)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42869435/"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "braskem-dcpd-camacari-q1",
+   "categoria": "quimica",
+   "data": "2026-12-15",
+   "simbolo": "Dc",
+   "nome": "DCPD",
+   "titulo": "Braskem lança DCPD purificado em Camaçari para resina de pá eólica e casco",
+   "resumo": "A Braskem lançou uma nova versão de diciclopentadieno (DCPD) feita para resinas de poliéster insaturado (UPR), produzida na unidade Q1 do Polo de Camaçari (BA), com capacidade de 20 mil toneladas por ano e venda no Brasil e no exterior. Para isso, a empresa investiu em etapas de purificação e destilação, o que dispensa o beneficiamento intermediário que antes era feito por terceiros (o valor do investimento não foi divulgado). O alvo são compósitos leves e resistentes: peças automotivas, cascos de barco, infraestrutura e pás de aerogeradores. 'Produzimos DCPD em Camaçari há mais de 40 anos', diz Eduardo Perez, diretor de Especialidades Químicas da Braskem.",
+   "angulo_quimico": "O DCPD é o dímero que o ciclopentadieno forma sozinho por Diels-Alder, e vem da fração C5 do craqueamento de nafta. Aquecido, ele volta a ser monômero (retro-Diels-Alder), truque clássico de laboratório para ter ciclopentadieno fresco.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Correio",
+     "url": "https://correio24horas.com.br/economia/camacari-vai-produzir-novo-insumo-para-as-industrias-automotiva-naval-e-eolica-1226"
+    },
+    {
+     "nome": "Alô Alô Bahia",
+     "url": "https://aloalobahia.com/noticias/2026/12/15/braskem-amplia-producao-em-camacari-e-lanca-novo-produto-para-atender-mercado-global"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "empa-pneu-atmosfera-pygcms",
+   "categoria": "quimica",
+   "data": "2026-12-15",
+   "simbolo": "Pn",
+   "nome": "Pó de pneu",
+   "titulo": "Empa pesa o pó de pneu no ar da Suíça: 1/4 do desgaste viaja pela atmosfera",
+   "resumo": "Pesquisadores da Empa, com o Eawag, coletaram por um ano a deposição atmosférica em seis pontos da Suíça e estimam que cerca de 2.400 toneladas de partículas de pneu por ano caem do ar nas regiões abaixo de 2.000 m, fora da beira das estradas: perto de um quarto das ~10 mil toneladas de pneu que o país gasta por ano, quando se supunha algo entre 1% e 5%. A taxa vai de ~700 µg/m² por dia colado à estrada a 150–250 nas áreas rurais e ~140 em Chaumont, a 1.140 m, e o depósito de borracha de pneu foi cerca de 10 vezes o de outros microplásticos. O pulo do gato é analítico: como o pneu é preto por causa do negro de fumo e engole o infravermelho, a equipe usou pirólise acoplada a cromatografia gasosa e espectrometria de massas, combinando seis produtos de decomposição das borrachas natural e sintéticas e calibrando com mais de 20 pneus de carro, caminhão e ônibus. O trabalho ainda é um preprint, no EGUsphere.",
+   "angulo_quimico": "Na Py-GC-MS a amostra é aquecida sem oxigênio até as cadeias de borracha se quebrarem em fragmentos característicos (a borracha natural tipicamente solta isopreno e dipenteno; a SBR, estireno e butadieno). Usar seis marcadores em vez de um ou dois deixa a conta menos sensível à receita de cada pneu.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (Empa)",
+     "url": "https://phys.org/news/2026-12-abrasion-atmosphere-disperses-particles-assumed.html"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "ferroceno-fotomecanoforo-uva",
+   "categoria": "quimica",
+   "data": "2026-12-15",
+   "simbolo": "Fc",
+   "nome": "Ferroceno",
+   "titulo": "Luz e tensão de anel juntas quebram o ferroceno: nasce o 'fotomecanóforo'",
+   "resumo": "Químicos da Universidade de Amsterdã prenderam o ferroceno, o 'sanduíche' de ferro(II) entre dois anéis de ciclopentadienila, em nano-anéis curvos de 6, 7 e 8 anéis de benzeno, que guardam tensão mecânica como uma mola de arco. No JACS, eles mostram que a luz e essa carga mecânica agem juntas para quebrar o ferroceno e liberar o Fe(II), e que a reatividade fotoquímica acompanha a tensão guardada longe do ferroceno. A equipe chama isso de um novo modo de ativação, o 'fotomecanóforo', com base em estruturas de raios X, rendimentos quânticos, cálculos de estado excitado e experimentos de controle. A ideia é levar o conceito para materiais responsivos, como polímeros que acusam tensão ou liberam carga química.",
+   "angulo_quimico": "O ferroceno é famoso por ser duro na queda: 18 elétrons na conta do ferro e estável até uns 400 °C. Abrir esse sanduíche com luz mais tensão de anel, sem reagente agressivo, é justamente o que chama a atenção.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (Univ. de Amsterdã)",
+     "url": "https://phys.org/news/2026-12-mechanical-ferrocene-nanohoops.html"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "g20-declaracao-doral-superinteligencia",
+   "categoria": "tecnologia",
+   "data": "2026-12-15",
+   "simbolo": "Si",
+   "nome": "Superinteligência",
+   "titulo": "Declaração final do G20 chama a IA de 'superinteligência' do começo ao fim",
+   "resumo": "A Declaração de Doral, publicada pela Casa Branca na terça (15), no fim do G20, chama a IA de 'Superinteligência (SI)' do começo ao fim, e uma nota de rodapé explica que é 'por respeito à Presidência' americana, já que 'alguns países' falam em inteligência artificial. No conteúdo, nada de órgão internacional nem regra obrigatória: cada país mantém a 'soberania' para fazer as próprias políticas, com cooperação internacional 'voluntária' e regras proporcionais ao risco de cada setor, segundo a SBS e o Olhar Digital. O Brasil ficou de fora do texto, por motivos que vão além da IA (veja na família Brasil).",
+   "angulo_quimico": "Si também é o símbolo do silício, o elemento 14, que é a matéria-prima dos chips que rodam essa tal superinteligência.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "SBS News",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008894867"
+    },
+    {
+     "nome": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/g20-usa-termo-superinteligencia-em-declaracao-final-brasil-nao-assina-documento"
+    },
+    {
+     "nome": "Congresso em Foco",
+     "url": "https://www.congressoemfoco.com.br/noticia/132500/apos-criticar-pauta-lula-deixa-de-assinar-declaracao-do-g20"
+    },
+    {
+     "nome": "Xinhua",
+     "url": "https://english.news.cn/northamerica/20261216/4834ec4f87f64c37b0d83b3a68968fee/c.html"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "nvidia-suspende-l20-rtx-pro-china-lutnick",
+   "categoria": "tecnologia",
+   "data": "2026-12-15",
+   "simbolo": "Nv",
+   "nome": "Nvidia e China",
+   "titulo": "Nvidia suspende até chips liberados para a China, a 2 dias de Lutnick no Senado",
+   "resumo": "A Reuters contou na terça (15), citando duas fontes, que a Nvidia parou de mandar para a China chips que as regras dos EUA ainda permitem vender: L20, RTX Pro 5000 e RTX Pro 6000D (o South China Morning Post põe também a RTX Pro 5500 na lista). Ninguém explicou o motivo nem por quanto tempo, e a Nvidia não comentou; segundo a IDC, citada pela Reuters, a Huawei já tinha 28% do mercado chinês de aceleradores de IA no 1º semestre, contra 34% da Nvidia. Enquanto isso, quatro senadores dos dois partidos (Warren, Kim, Banks e Kennedy) cobraram por carta o secretário de Comércio, Howard Lutnick, sobre o desvio de chips para a China, citando a Megaspeed, de Singapura, e a Novagate, parceira de nuvem da Nvidia que seria tocada pelo mesmo time. Segundo o The Bureau, eles pedem a suspensão de licenças de exportação antes do depoimento de Lutnick nesta quinta (17).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Yahoo Finance (Reuters)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-freeze-hands-chinas-ai-042126919.html"
+    },
+    {
+     "nome": "Senador John Kennedy",
+     "url": "https://www.kennedy.senate.gov/2026/12/15/kennedy-bipartisan-banking-committee-members-call-on-lutnick-to-address-diversion-of-advanced-ai-chips/"
+    },
+    {
+     "nome": "The Bureau",
+     "url": "https://www.thebureau.news/p/bipartisan-group-of-senators-demand"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "nemesiis-iis-80-servidores-governo-eua",
+   "categoria": "tecnologia",
+   "data": "2026-12-14",
+   "simbolo": "Nm",
+   "nome": "NemesIIS",
+   "titulo": "Hackers com IA invadem mais de 80 servidores do governo dos EUA",
+   "resumo": "Uma falha no IIS, o servidor web da Microsoft, apelidada de NemesIIS, foi corrigida em 8/12, mas já no dia seguinte estava sendo explorada. Segundo a Reuters, citada pela Sociedade Nuclear Americana, mais de 80 servidores federais, estaduais e municipais dos EUA foram invadidos a partir de 9/12, entre eles os do Departamento de Energia, do Laboratório Nacional de Oak Ridge e do Nevada National Security Site; o departamento diz que tomou 'medidas apropriadas'. Ninguém assumiu oficialmente a autoria: a GovInfoSecurity, com base na empresa SocRadar, diz que pelo menos dois grupos de língua chinesa usaram IA na campanha, incluindo um sistema ofensivo chamado Artex, que vasculhou portais de identidade, pagamentos, impostos e compras do governo.",
+   "angulo_quimico": "Oak Ridge nasceu no Projeto Manhattan: no prédio K-25, o urânio-235 era separado do 238 por difusão gasosa do hexafluoreto de urânio (UF6), que atravessa barreiras porosas um tiquinho mais rápido quando a molécula é mais leve (lei de Graham).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "ANS Nuclear Newswire",
+     "url": "https://www.ans.org/news/article-8664/nuclear-energy-agencies-among-targets-in-cybersecurity-incidents/"
+    },
+    {
+     "nome": "GovInfoSecurity",
+     "url": "https://www.govinfosecurity.com/hackers-exploit-nemesiis-to-breach-us-government-servers-a-33710"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "openai-conjectura-beal-lean",
+   "categoria": "tecnologia",
+   "data": "2026-12-15",
+   "simbolo": "Bc",
+   "nome": "Conjectura de Beal",
+   "titulo": "OpenAI diz que sua IA provou a conjectura de Beal, que vale US$ 1 milhão",
+   "resumo": "Depois da Poincaré em 4D, a OpenAI publicou na segunda (14) quatro artigos de matemática feitos por um modelo interno, um deles dizendo provar a conjectura de Beal, generalização do Último Teorema de Fermat: se A^x + B^y = C^z com expoentes maiores que 2, então A, B e C têm um fator primo em comum (tipo 3³ + 6³ = 3⁵). Na terça (15), o matemático Andrew Sutherland, do MIT, relatou que a prova formal em Lean, com mais de 176 mil linhas em 925 módulos, passou: 'todas as checagens passaram'. A pegadinha: a própria OpenAI avisa que a prova em Lean usa um argumento diferente do artigo, que ainda precisa ser lido e revisado por matemáticos. E o prêmio de US$ 1 milhão, administrado pela Sociedade Americana de Matemática, exige publicação revisada por pares e pelo menos dois anos de escrutínio, então ninguém leva o cheque tão cedo.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "The Neuron",
+     "url": "https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/"
+    },
+    {
+     "nome": "TechStartups",
+     "url": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "metroid-ravenous-direct-7-janeiro",
+   "categoria": "games",
+   "data": "2026-12-15",
+   "simbolo": "Mt",
+   "nome": "Metroid Ravenous",
+   "titulo": "Metroid Ravenous ganha uma Nintendo Direct só dele em 7 de janeiro",
+   "resumo": "A Nintendo anunciou na terça (15) uma Direct de uns 15 minutos dedicada só a Metroid Ravenous, no dia 7 de janeiro, às 11h de Brasília (6h no horário do Pacífico), no YouTube. O jogo, sequência de Metroid Dread (2021), sai em 28 de janeiro, só para Switch 2. Na história, a Samus é dada como morta numa lua depois do ataque de um inimigo desconhecido e revida com um poder novo de drenar a energia vital das criaturas, herança do DNA de Metroid que ela carrega, sem largar o canhão e a morph ball.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Game Informer",
+     "url": "https://gameinformer.com/2026/12/15/metroid-ravenous-gets-its-own-nintendo-direct-next-month"
+    },
+    {
+     "nome": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/metroid-ravenous-direct-set-for-january-7-2027"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "divinity-gameplay-pax-east-90-min",
+   "categoria": "games",
+   "data": "2026-12-14",
+   "simbolo": "Dv",
+   "nome": "Divinity",
+   "titulo": "Larian vai mostrar 90 minutos de Divinity ao vivo, e Vincke provoca BG3",
+   "resumo": "A Larian marcou para 22 de abril de 2027, na PAX East, em Boston, a primeira demonstração de gameplay de Divinity: 90 minutos jogados ao vivo, sem edição, com Swen Vincke comentando no palco e transmissão pela internet. O diretor provocou: 'a quantidade de escolhas e consequências em Divinity faz Baldur's Gate 3 parecer um jogo linear'. Quem estiver no estande ainda vê, a portas fechadas, outras versões da mesma sequência jogada no palco. Data de lançamento e plataformas continuam sem anúncio.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "VGC",
+     "url": "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/"
+    },
+    {
+     "nome": "Game Informer",
+     "url": "https://gameinformer.com/2026/12/14/larian-will-reveal-more-than-an-hour-of-divinity-gameplay-at-pax-east-2027"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "pragmata-3-milhoes",
+   "categoria": "games",
+   "data": "2026-12-15",
+   "simbolo": "Pg",
+   "nome": "Pragmata",
+   "titulo": "Pragmata, a ficção científica lunar da Capcom, passa de 3 milhões",
+   "resumo": "A Capcom anunciou na terça (15) que Pragmata passou de 3 milhões de cópias no mundo, segundo o Gematsu. O jogo saiu em 17 de abril para PS5, Xbox Series, Switch 2 e PC, e já tinha feito 1 milhão em dois dias e 2 milhões em 16 dias. A Capcom atribui o sucesso à mistura de ação com quebra-cabeça, ao cenário de ficção científica na Lua e à dupla Hugh e Diana, e já falou em estudar transformar o jogo numa série.",
+   "angulo_quimico": "O solo lunar tem uns 40% a 45% de oxigênio em massa, preso em óxidos e silicatos; dá para tirar O2 dele por eletrólise do regolito derretido, uma das apostas para respirar numa base na Lua.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/pragmata-sales-top-three-million"
+    },
+    {
+     "nome": "GamesRadar",
+     "url": "https://www.gamesradar.com/games/action/pragmata-hits-2-million-sales-in-16-days-and-after-capcom-teased-its-potential-future-as-a-franchise-im-even-more-hopeful-for-a-sequel/"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "vampire-survivors-final-update-terraria",
+   "categoria": "games",
+   "data": "2026-12-15",
+   "simbolo": "Vs",
+   "nome": "Vampire Survivors",
+   "titulo": "Vampire Survivors marca a 'Final Update', com Terraria, para fevereiro",
+   "resumo": "Para comemorar cinco anos, a poncle soltou na terça (15) a versão 1.17, 'Biggus Discus', com suporte oficial a mods: personagens customizados no PC, pela Steam Workshop, com mais de 40 parceiros, de Castle Crashers e Darkest Dungeon a Dave the Diver. E mostrou o roteiro final: em fevereiro de 2027 vem a 1.18, a 'Final Update', em parceria com Terraria, com mais de 30 personagens, mais de 80 armas e evoluções e 15 músicas, da Floresta ao Submundo. Combina com o parceiro, que já vai para a sexta 'atualização final'; e nem é o fim mesmo, porque as versões 1.19 a 1.21 ainda saem ao longo de 2027.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/vampire-survivors-final-updates-roadmap-announced-including-terraria-collaboration"
+    },
+    {
+     "nome": "GamesRadar",
+     "url": "https://gamesradar.com/terraria-145-will-be-the-games-sixth-final-update-in-three-years"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "the-town-card-2027-esgota-87-min",
+   "categoria": "rock",
+   "data": "2026-12-15",
+   "simbolo": "Tw",
+   "nome": "The Town",
+   "titulo": "The Town Card 2027 esgota em 87 minutos, a venda mais rápida do festival",
+   "resumo": "Os cards do The Town 2027 acabaram em 87 minutos na tarde de terça (15), na Ticketmaster: a Pista Premium, novidade desta edição, sumiu em 15 minutos, a Área VIP em 34 e a Pista foi a última. Segundo a Billboard Brasil, foi a venda de card mais rápida desde a estreia do festival, em 2023, e antes de o line-up estar completo. O card vale para um dia à escolha, e a venda geral, com data marcada, ainda vai ser anunciada. A noite do metal é 4 de setembro, em Interlagos, com Slipknot, Marilyn Manson, Three Days Grace e Crypta.",
+   "ouvir": "Crypta – 'Shades of Sorrow' (2023)",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Billboard Brasil",
+     "url": "https://billboard.com.br/the-town-card-esgotado-87-minutos-venda-geral/"
+    },
+    {
+     "nome": "A Setlist",
+     "url": "https://www.asetlist.com.br/2026/12/the-town-card-2027-esgota-em-87-minutos.html"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "judas-priest-disco-novo-turne-eua-2027",
+   "categoria": "rock",
+   "data": "2026-12-15",
+   "simbolo": "Jp",
+   "nome": "Judas Priest",
+   "titulo": "Judas Priest marca turnê nos EUA com In This Moment e promete disco novo",
+   "resumo": "O Judas Priest anunciou na terça (15) 18 shows nos EUA entre 29 de abril (Boston) e 30 de maio de 2027 (Las Vegas), com o In This Moment abrindo 15 deles. O comunicado diz que a turnê vem junto 'com um novo álbum de estúdio', ainda sem nome nem data, que seria o primeiro desde 'Invincible Shield', de 2024. Depois, entre 22 de junho e 17 de julho, a turnê 'Only the Strong Survive' roda a Europa.",
+   "ouvir": "Judas Priest – 'Invincible Shield' (2024), faixa 'Panic Attack'",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Loudwire",
+     "url": "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "slipknot-samples-membro-misterioso",
+   "categoria": "rock",
+   "data": "2026-12-15",
+   "simbolo": "Sk",
+   "nome": "Slipknot",
+   "titulo": "Slipknot adota 'Samples', apelido criado pelos fãs, para o membro misterioso",
+   "resumo": "O integrante que entrou no lugar de Craig Jones em 2023, e o único da formação atual com identidade ainda secreta, agora é oficialmente 'Samples': o nome aparece na nova linha de oito camisetas da banda, uma por membro, segundo a Loudwire. O apelido nasceu de uma legenda 'Samples/Media' que o Slipknot usou numa foto dele em 2024. Boato, sem confirmação: os fãs apostam que por trás da máscara está Jeff Karnowski, que tocou com o Clown nos Dirty Little Rabbits, com pistas como um 'Jeff' no código do site da banda e um 'Jeff K.' num case de equipamento.",
+   "ouvir": "Slipknot – 'Duality' (Vol. 3: The Subliminal Verses, 2004)",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Loudwire",
+     "url": "https://loudwire.com/slipknot-mystery-member-named-by-fans/"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "acdc-pollstar-7o-morumbis",
+   "categoria": "rock",
+   "data": "2026-12-14",
+   "simbolo": "Ac",
+   "nome": "AC/DC",
+   "titulo": "AC/DC é o único rock no top 10 de turnês de 2026, e o MorumBIS rendeu US$ 25 mi",
+   "resumo": "A Pollstar detalhou na segunda (14) a turnê Power Up, 7ª que mais faturou no mundo em 2026: US$ 318.853.102 com 2.062.051 ingressos em 36 shows, média de US$ 156,63 por entrada. As duas noites no MorumBIS, em São Paulo, renderam US$ 25.348.735 e 139.936 ingressos, no ano em que a banda finalmente chegou à América Latina com essa turnê. Segundo o Blabbermouth, o AC/DC foi o único artista de rock no top 10 mundial do ano.",
+   "ouvir": "AC/DC – 'Power Up' (2020), faixa 'Shot in the Dark'",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Pollstar",
+     "url": "http://news.pollstar.com/2026/12/14/top-tours-of-2026-no-7-ac-dc/"
+    },
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/ac-dc-lands-at-no-7-on-pollstars-2026-top-touring-artists-chart-with-massive-318-8-million-power-up-run"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "g20-encerra-doral-sem-ucrania-clima",
+   "categoria": "mundo",
+   "data": "2026-12-15",
+   "simbolo": "Dr",
+   "nome": "Fim do G20",
+   "titulo": "G20 de Trump termina com a Declaração de Doral, sem Ucrânia e sem clima",
+   "resumo": "A cúpula de Doral fechou nesta terça (15) com a Declaração de Doral, um texto sobre desregulação, 'abundância energética', IA e comércio que não cita a guerra na Ucrânia, algo inédito desde 2022 segundo a TASS, nem mudança climática, como notou o think tank E3G. Pela conta da ABC News, todos os membros do G20 presentes assinaram, menos o Brasil (a África do Sul nem foi convidada, lembra o E3G), e de comércio só saíram 'discussões construtivas', sem acordo fechado. Na entrevista final, Trump disse que, por um 'feeling' que admite poder estar errado, acha que Putin quer um acordo e Zelensky não, e que a paz poderia sair 'em 10 minutos'; segundo o Jerusalem Post, ele também anunciou US$ 625 bilhões em investimentos e negócios fechados durante a cúpula. A presidência do grupo passa ao Reino Unido, com cúpula em Manchester em 27 e 28 de novembro de 2027, segundo o E3G.",
+   "angulo_quimico": "O capítulo de energia trata como questão de soberania a escolha de cada país entre combustíveis fósseis e fontes de baixa emissão, e fala em reservas estratégicas de petróleo, redes e armazenamento, segundo o E3G.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "E3G",
+     "url": "https://www.e3g.org/news/g20-summit-concludes-in-miami/"
+    },
+    {
+     "nome": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363"
+    },
+    {
+     "nome": "TASS",
+     "url": "https://tass.com/world/2235957"
+    },
+    {
+     "nome": "The Jerusalem Post",
+     "url": "http://www.jpost.com/international/article-918359"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "troca-presos-500-gomel-1a-etapa",
+   "categoria": "mundo",
+   "data": "2026-12-15",
+   "simbolo": "Tc",
+   "nome": "Troca de presos",
+   "titulo": "Rússia e Ucrânia trocam os primeiros 500 de cada lado na maior troca da guerra",
+   "resumo": "Começou nesta terça (15), na região de Gomel, em Belarus, perto da fronteira com a Ucrânia, a maior troca de prisioneiros da guerra: três aviões com ucranianos pousaram no aeroporto de Gomel, os ônibus seguiram para a fronteira, e cada lado devolveu 500 militares na primeira etapa, confirmou o Ministério da Defesa russo, segundo a AP. O acordo fechado entre Trump e Putin prevê 3.404 pessoas, 1.702 de cada lado, e a AP diz que a troca deve terminar nesta quarta (16); os enviados americanos Steve Witkoff e Jared Kushner foram a Belarus acompanhar. Kyrylo Budanov, chefe de gabinete de Zelensky, disse que é a 78ª troca desde a invasão em grande escala, e Zelensky agradeceu a mediação dos EUA: 'Vamos trazer todo o nosso povo de volta do cativeiro russo', segundo a UPI.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "ABC News (AP)",
+     "url": "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195"
+    },
+    {
+     "nome": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/15/ukraine-prisoner-swap-russia/3851797360053/"
+    },
+    {
+     "nome": "NPR",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "trump-xi-jantar-chips-xinhua",
+   "categoria": "mundo",
+   "data": "2026-12-15",
+   "simbolo": "XT",
+   "nome": "Trump e Xi",
+   "titulo": "Xi e Trump jantam em Miami, e a China diz que os dois vão cooperar em chips",
+   "resumo": "Fechado o G20, Trump recebeu Xi Jinping para jantar na terça (15), no quarto encontro dos dois no ano, e quem contou o resultado foi a agência estatal chinesa Xinhua: os países teriam concordado em 'cooperar no setor de chips para obter benefício mútuo', e Xi expôs a posição chinesa sobre Taiwan, segundo o Jerusalem Post. A Xinhua, citada pelo South China Morning Post, diz ainda que Trump afirmou estar disposto a exportar mais chips para a China e que a política americana para Taiwan não mudou; o JPost não traz nenhum relato da Casa Branca, então por ora essa é a versão chinesa. Antes do jantar, um alto funcionário dos EUA tinha falado em 'balanço' da trégua comercial, que vence em 10 de janeiro, e Trump disse que os dois iam discutir se salvaguardas ('guardrails') são 'necessárias', segundo a ABC News.",
+   "angulo_quimico": "Chip de ponta é química de precisão, de silício com 99,9999999% de pureza a gases ultrapuros e fotorresinas para litografia, e é por isso que liberar ou travar a exportação virou moeda diplomática.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "The Jerusalem Post",
+     "url": "http://www.jpost.com/international/article-918359"
+    },
+    {
+     "nome": "South China Morning Post",
+     "url": "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit"
+    },
+    {
+     "nome": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "brasil-fora-declaracao-doral-clima",
+   "categoria": "brasil",
+   "data": "2026-12-15",
+   "simbolo": "Dd",
+   "nome": "Brasil x Doral",
+   "titulo": "Brasil não assina a Declaração de Doral, e Lula reclama do sumiço do clima",
+   "resumo": "O Brasil ficou fora da lista de países que endossaram a Declaração de Doral, divulgada pela Casa Branca nesta terça (15); a África do Sul, que nem foi convidada, também não aparece, segundo o Times Brasil e a CNN Brasil. Diplomatas brasileiros dizem que o texto não vale como declaração do G20, que exige consenso de todos, e sim como uma declaração da presidência americana; à CNN, fontes citaram três motivos: nenhuma menção a mudança do clima, energia limpa ou transição energética (uma versão preliminar falava em clima), um trecho sobre trabalho forçado em cadeias de produção visto como brecha para tarifas, e o uso de 'superinteligência' no lugar de 'inteligência artificial'. Na sessão sobre energia, Lula disse que é a primeira cúpula do grupo em 18 anos a ignorar o clima e questionou a 'abundância energética' como prioridade.",
+   "angulo_quimico": "Sem transição energética nem Acordo de Paris no texto (segundo o Times Brasil), o carbono só aparece pelo lado do petróleo: o capítulo de energia fala em reservas estratégicas, segundo o E3G.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/blogs/priscila-yazbek/internacional/g20-brasil-nao-apoia-declaracao-de-doral-e-questiona-status-do-documento/"
+    },
+    {
+     "nome": "Times Brasil",
+     "url": "https://timesbrasil.com.br/brasil/brasil-fica-fora-de-declaracao-final-do-g20-em-meio-a-divergencias-com-os-eua/"
+    },
+    {
+     "nome": "E3G",
+     "url": "https://www.e3g.org/news/g20-summit-concludes-in-miami/"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "lula-carney-sheinbaum-marco-trilateral",
+   "categoria": "brasil",
+   "data": "2026-12-15",
+   "simbolo": "Am",
+   "nome": "Lula nas bilaterais",
+   "titulo": "Lula, Carney e Sheinbaum lançam parceria própria, e Lula confirma ida à China",
+   "resumo": "À margem do G20, nesta terça (15), Brasil, Canadá e México lançaram um 'novo marco de cooperação' em seis áreas (comércio com a OMC no centro, minerais críticos, segurança alimentar, clima, crime organizado e democracia), com plano de trabalho a cargo dos ministros e nova reunião de líderes em 2027, diz o comunicado conjunto. O texto não cita os EUA, e Canadá e Brasil vão negociar por via rápida um acordo bilateral de livre comércio, fora do Mercosul, segundo o Latin Times. No mesmo dia, Lula se reuniu com Xi Jinping, propôs ampliar a parceria em comércio, minerais críticos, IA, ciência e saúde e confirmou que vai à cúpula do Brics na China em 2027; o comércio bilateral bateu recorde em 2026, acima de US$ 175 bilhões, segundo nota do Planalto citada pelo Metrópoles.",
+   "angulo_quimico": "O capítulo de minerais críticos fala em agregar valor no próprio país, em fechamento e recuperação de minas e em economia circular: ou seja, refino e química, não só minério embarcado.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Gabinete do Primeiro-Ministro do Canadá (comunicado conjunto)",
+     "url": "https://www.newswire.ca/news-releases/statement-by-prime-minister-carney-president-lula-and-president-sheinbaum-856125814.html"
+    },
+    {
+     "nome": "Latin Times",
+     "url": "https://www.latintimes.com/brazil-canada-mexico-cooperation-framework-trade-602816"
+    },
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/lula-se-reune-com-xi-jinping-em-miami-e-confirma-ida-a-china-em-2027"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "stf-42-horas-8x2-dosimetria-validada",
+   "categoria": "brasil",
+   "data": "2026-12-15",
+   "simbolo": "ST",
+   "nome": "STF",
+   "titulo": "STF fecha 8 a 2 pelas 42 horas, que valem hoje, e valida a Lei da Dosimetria",
+   "resumo": "O Supremo encerrou nesta terça (15) dois julgamentos no plenário virtual. Por 8 a 2, rejeitou adiar a nova jornada, que cai de 44 para 42 horas semanais nesta quarta (16), com dois dias de descanso na mesma semana e sem corte de salário; Luiz Fux e André Mendonça queriam mais prazo (Fux propôs 13 de fevereiro), e, sem acordo coletivo, as 42 horas podem ser feitas em cinco dias de até 8h24, sem pagar hora extra pelos 24 minutos, até 15 de dezembro de 2027, segundo O Tempo. A Lei da Dosimetria, que impede somar as penas de golpe de Estado e de abolição violenta do Estado de Direito e acelera a progressão de regime, foi validada: o Brasil 247 conta 9 a 1, com divergência parcial de Edson Fachin, e o Money Times fala em oito votos com o relator, Alexandre de Moraes, divergência parcial de Fachin e um voto de Fux pela validade total, mas com leitura mais favorável aos condenados. Advogados dos condenados pelo 8 de Janeiro, Bolsonaro incluído, já podem pedir revisão das penas, e cada pedido será analisado por Alexandre de Moraes, segundo o Brasil 247.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/politica/judiciario/2026/12/15/stf-rejeita-adiar-fim-da-escala-6x1-por-8-a-2-e-jornada-de-42-horas-comeca-nesta-quarta"
+    },
+    {
+     "nome": "Brasil 247",
+     "url": "https://www.brasil247.com/brasil/stf-valida-lei-da-dosimetria-por-9-a-1-e-abre-caminho-para-reducao-da-pena-de-bolsonaro/"
+    },
+    {
+     "nome": "Money Times",
+     "url": "https://www.moneytimes.com.br/stf-valida-lei-da-dosimetria-e-condenados-pelo-8-de-janeiro-podem-ter-penas-reduzidas-fets/"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "copom-ata-dezembro-incertezas",
+   "categoria": "brasil",
+   "data": "2026-12-15",
+   "simbolo": "Se",
+   "nome": "Ata do Copom",
+   "titulo": "Ata do Copom vê mais incerteza e não diz quando a Selic volta a cair",
+   "resumo": "Na ata divulgada nesta terça (15), o Copom repetiu que a Selic de 13,75% é 'substancialmente contracionista', apontou aumento significativo das incertezas, expectativas de inflação mais altas e desaceleração mais forte da atividade, e disse que seguirá acompanhando o cenário para manter a restrição adequada, sem orientação explícita sobre os próximos passos, segundo reportagem reproduzida pela Tribuna do Sertão. No cenário de referência, o IPCA fica em 5,5% em 2026 e 5,1% em 2027, acima do teto de 4,5%, e em 3,6% no 2º trimestre de 2028, o horizonte que o BC mira, contra meta de 3%; a alta dessa última projeção, que era 3,5%, foi atribuída a choques de oferta, segundo o Times Brasil. As contas partem de dólar a R$ 5,70 e de bandeira verde na conta de luz em 2026 e 2027.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Tribuna do Sertão",
+     "url": "https://www.tribunadosertao.com.br/geral/2026/12/15/1044911-copom-seguira-acompanhando-cenario-para-manter-restricao-da-selic-diz-ata"
+    },
+    {
+     "nome": "Times Brasil",
+     "url": "https://timesbrasil.com.br/brasil/bc-atribui-alta-na-projecao-do-ipca-para-o-2o-trimestre-de-2028-a-incorporacao-de-choques-de-oferta/"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "video-falso-trump-macron-g20",
+   "categoria": "misterios",
+   "data": "2026-12-15",
+   "simbolo": "Vf",
+   "nome": "Vídeo alterado",
+   "titulo": "Não, Trump não disse no G20 que tem 'zero respeito' por Macron",
+   "resumo": "Um vídeo que circulou no X nesta terça (15) mostraria Trump detonando Macron num discurso do G20, mas é uma versão alterada do brinde que ele fez no jantar dos líderes em Mar-a-Lago, na segunda (14), checou o Lead Stories.",
+   "teoria": "Pelo post, Trump teria dito no G20 que tem 'zero respeito' pelo presidente francês, num texto longo atribuído a ele que também falava de Marine Le Pen e da guerra entre Rússia e Ucrânia.",
+   "fatos": "O vídeo completo e a transcrição publicados pelo Roll Call Factbase mostram que Trump não citou Macron: ele disse que 'de alguns deles eu não gosto, preciso ser honesto' e que 'há alguns que eu não respeito nem um pouco', sem dar nomes. O Lead Stories também não achou nenhuma reportagem de veículo estabelecido com a tal frase sobre Macron.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Lead Stories",
+     "url": "https://hoax-alert.leadstories.com/2026/12/fact-check-fake-video-of-trump-blasting-macron-in-g20-speech-saying-he-has-zero-respect-for-him-is-altered-he-did-not-name-names.html"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "loeb-esferulas-estroncio-84",
+   "categoria": "misterios",
+   "data": "2026-12-14",
+   "simbolo": "Sr",
+   "nome": "Esférulas do Loeb",
+   "titulo": "Loeb diz ter achado estrôncio 'de fora do Sistema Solar' em esférulas do Pacífico",
+   "resumo": "Um estudo de Eugenia Hyung, Stein Jacobsen e Avi Loeb, de Harvard, aceito no Astrophysical Journal Letters e anunciado no domingo (14), mediu em duas esférulas tiradas do fundo do Pacífico uma razão entre estrôncio-84 e estrôncio-86 que se afasta até cerca de 3.692 partes por milhão da terrestre, uns 5,6 desvios-padrão.",
+   "teoria": "Para os autores, a variação é muito maior que a de qualquer material conhecido do Sistema Solar (menos de 300 ppm) e combina com um corpo rochoso diferenciado, com núcleo e crosta, formado em outro sistema planetário. Loeb liga as esférulas ao IM1, o bólido que explodiu sobre o Pacífico, perto de Papua-Nova Guiné, em 8 de janeiro de 2014 e que ele defende ser interestelar, e calcula menos de 1 chance em 100 milhões de o material ser daqui.",
+   "fatos": "É a medida de um só grupo e ainda precisa ser reproduzida por outros laboratórios. A ligação das esférulas com o meteoro de 2014 não está provada, críticos questionam a própria detecção do IM1, e em 2023 especialistas já tinham dito que as esférulas coletadas lembram as esférulas cósmicas comuns, achadas em sedimentos e no gelo. Mesmo confirmado, seria material natural de outra estrela, não sinal de vida nem de tecnologia.",
+   "angulo_quimico": "A medida foi feita por espectrometria de massa por ionização térmica; como o ⁸⁴Sr é o isótopo estável mais raro do estrôncio (0,56% do total), um desvio de milhares de ppm na razão ⁸⁴Sr/⁸⁶Sr sugeriria outra mistura de nucleossíntese, a 'impressão digital' de outra nuvem de poeira estelar.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "arXiv (Hyung, Jacobsen e Loeb)",
+     "url": "https://arxiv.org/abs/2612.19344"
+    },
+    {
+     "nome": "TLDR Daily News",
+     "url": "https://tldrdailynews.com/news/science/science/harvard-study-finds-isotopic-anomalies-in-ocean-spherules-linked-to-2014-meteor-xx2k4n-t8y"
+    },
+    {
+     "nome": "The Conversation",
+     "url": "https://theconversation.com/have-we-really-found-the-first-samples-from-beyond-the-solar-system-the-evidence-is-not-convincing-212789"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "luz-voo-natal-piloto-timelapse",
+   "categoria": "misterios",
+   "data": "2026-12-14",
+   "simbolo": "Lz",
+   "nome": "Luz no voo",
+   "titulo": "Piloto filma ponto de luz cruzando o céu da Paraíba a caminho de Natal",
+   "resumo": "Um timelapse gravado da cabine pelo piloto e criador de conteúdo Rogério Mercaldi na aproximação para Natal, sobre Campina Grande (PB), mostra um ponto luminoso que cruza o alto da imagem e some em instantes, e o vídeo se espalhou desde domingo (14), segundo o Diário do Pará.",
+   "teoria": "Nas redes teve quem visse um OVNI, enquanto outros apostaram em meteoro das Geminídeas, satélite Starlink, a Estação Espacial Internacional, outro avião ou reflexo no vidro da cabine. Não é a primeira vez: vídeos anteriores do mesmo piloto com luzes no céu já tinham chamado atenção.",
+   "fatos": "Diário do Pará e Terra Brasil Notícias dizem que a gravação não tem elementos suficientes para identificar o fenômeno, e o timelapse acelera tudo, então a velocidade aparente engana. O vídeo surgiu logo depois do pico das Geminídeas, na noite de 13 para 14 de dezembro, o que deixa meteoro e satélite como os suspeitos mais prosaicos.",
+   "angulo_quimico": "Meteoro brilha porque a rocha aquece e ioniza o ar ao entrar na atmosfera; satélite só reflete a luz do Sol e por isso pode sumir de repente ao entrar na sombra da Terra.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Diário do Pará",
+     "url": "https://diariodopara.com.br/noticias/ovni-piloto-de-bell-marques-flagra-luz-misteriosa-durante-voo-noturno-para-natal-video/"
+    },
+    {
+     "nome": "Terra Brasil Notícias",
+     "url": "https://terrabrasilnoticias.com/2026/12/luz-misteriosa-cruza-o-ceu-durante-voo-com-destino-a-natal-e-piloto-registra-tudo-veja-video/"
+    },
+    {
+     "nome": "Quenty",
+     "url": "https://quenty.com.br/resumo/15-dezembro-2026/luz-misteriosa-em-voo-para-natal-piloto-de-bell-marques-filma-ponto-luminoso-e-internautas-apontam-meteoro-satelite-e"
+    }
+   ],
+   "adicionado_em": "2026-12-16"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-15",
-   "titulo": "Venda geral do The Town Card 2027",
-   "descricao": "Começa ao meio-dia, pela Ticketmaster Brasil, a venda do passe do festival que terá Bon Jovi, Slipknot e Marilyn Manson.",
-   "categoria": "rock",
-   "fonte": {
-    "nome": "Rolling Stone Brasil",
-    "url": "https://rollingstone.com.br/musica/the-town-2027-anuncia-bon-jovi-como-headliner-em-show-unico-no-brasil/"
-   }
-  },
-  {
-   "data": "2026-12-15",
-   "titulo": "Termina o julgamento da Lei da Dosimetria no STF",
-   "descricao": "O plenário virtual que já tem 5 votos pela validade da lei vai até as 23h59, se ninguém pedir vista ou destaque.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "InfoMoney",
-    "url": "https://www.infomoney.com.br/politica/lei-dosimetria-stf-voto-nunes-marques/"
-   }
-  },
-  {
-   "data": "2026-12-15",
-   "titulo": "Ministros da ESA discutem em Roma o futuro dos astronautas europeus",
-   "descricao": "Na Reunião Ministerial Intermediária (IMM26), os países da ESA tentam fechar um rumo comum para o acesso europeu à órbita baixa depois da ISS, para a Lua e para os primeiros passos rumo a Marte, com propostas concretas previstas para 2028.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "ESA",
-    "url": "https://www.esa.int/events/esa-intermediate-ministerial-meeting-2026"
-   }
-  },
-  {
-   "data": "2026-12-15",
-   "titulo": "Copom divulga a ata da reunião de dezembro",
-   "descricao": "O documento detalha por que o BC manteve a Selic em 13,75% e pode dar pistas de quando os cortes voltam.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "NC News",
-    "url": "https://ncnews.com.br/2026/12/09/copom-mantem-selic-13-75-suspende-cortes-2026-ata/"
-   }
-  },
-  {
-   "data": "2026-12-15",
-   "titulo": "Rússia e Ucrânia começam a troca de 3.404 prisioneiros",
-   "descricao": "A maior troca da guerra, 1.702 de cada lado, deve acontecer nos dias 15 e 16, segundo o assessor do Kremlin Iuri Ushakov.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "ABC News (AP)",
-    "url": "https://abcnews.com/Business/wireStory/zelenskyy-warns-partners-welcoming-russia-back-trump-presses-138884239"
-   }
-  },
   {
    "data": "2026-12-16",
    "titulo": "BepiColombo: MPO solta o escudo solar MOSIF",
@@ -14158,11 +14777,11 @@
   {
    "data": "2026-12-16",
    "titulo": "Jornada máxima cai para 42 horas semanais",
-   "descricao": "Começa a 1ª etapa da troca da escala 6x1 pela 5x2, se o STF mantiver o cronograma no julgamento que termina na terça (15).",
+   "descricao": "Começa a 1ª etapa da troca da escala 6x1 pela 5x2, mantida pelo STF por 8 a 2; as 40 horas vêm em dezembro de 2027.",
    "categoria": "brasil",
    "fonte": {
-    "nome": "IstoÉ",
-    "url": "https://istoe.com.br/stf-placar-2-a-0-escala-6x1-5x2-14-dezembro-2026-2"
+    "nome": "O Tempo",
+    "url": "https://www.otempo.com.br/politica/judiciario/2026/12/15/stf-rejeita-adiar-fim-da-escala-6x1-por-8-a-2-e-jornada-de-42-horas-comeca-nesta-quarta"
    }
   },
   {
@@ -14336,6 +14955,16 @@
    }
   },
   {
+   "data": "2027-01-07",
+   "titulo": "Nintendo Direct de Metroid Ravenous",
+   "descricao": "Cerca de 15 minutos só sobre o novo Metroid, às 11h de Brasília, três semanas antes do lançamento no Switch 2.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "Gematsu",
+    "url": "https://www.gematsu.com/2026/12/metroid-ravenous-direct-set-for-january-7-2027"
+   }
+  },
+  {
    "data": "2027-01-09",
    "titulo": "Cinzas do Lemmy ganham santuário num bar de Melbourne",
    "descricao": "O Cherry Bar, que abriu às 8h30 para os fãs verem o funeral do Lemmy ao vivo em 2016, recebe parte das cinzas numa réplica da urna, com a festa 'Lemmy Forever' e banda surpresa.",
@@ -14343,6 +14972,16 @@
    "fonte": {
     "nome": "Loudwire",
     "url": "https://loudwire.com/lemmy-ashes-enshrined-melbourne-bar-ceremony-announced/"
+   }
+  },
+  {
+   "data": "2027-01-10",
+   "titulo": "Vence a trégua comercial entre EUA e China",
+   "descricao": "A trégua tarifária entre Washington e Pequim expira nesse dia, e os americanos dizem esperar estendê-la.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "ABC News",
+    "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363"
    }
   },
   {
@@ -14486,6 +15125,16 @@
    }
   },
   {
+   "data": "2027-04-22",
+   "titulo": "Larian mostra 90 minutos de Divinity na PAX East",
+   "descricao": "Primeira demonstração de gameplay de Divinity, ao vivo e sem edição, em Boston, com transmissão pela internet.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "VGC",
+    "url": "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/"
+   }
+  },
+  {
    "data": "2027-04-24",
    "titulo": "Children of Bodom no Bangers Open Air",
    "descricao": "A banda finlandesa, de volta só para shows em tributo a Alexi Laiho, é atração principal do festival em São Paulo.",
@@ -14503,6 +15152,16 @@
    "fonte": {
     "nome": "Rolling Stone Brasil",
     "url": "https://rollingstone.com.br/musica/the-town-2027-anuncia-three-days-grace-e-crypta-e-completa-lineup-do-palco-skyline-para-4-de-setembro/"
+   }
+  },
+  {
+   "data": "2027-12-16",
+   "titulo": "Jornada máxima cai para 40 horas semanais",
+   "descricao": "Segunda etapa da troca da escala 6x1 pela 5x2, mantida pelo STF por 8 a 2.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "O Tempo",
+    "url": "https://www.otempo.com.br/politica/judiciario/2026/12/15/stf-rejeita-adiar-fim-da-escala-6x1-por-8-a-2-e-jornada-de-42-horas-comeca-nesta-quarta"
    }
   }
  ],
@@ -15320,6 +15979,39 @@
    ],
    "certa": 1,
    "id": "stf-5x2-placar-2-0-dino-moraes"
+  },
+  {
+   "pergunta": "Que molécula o ALMA detectou pela primeira vez na atmosfera de Titã?",
+   "opcoes": [
+    "Metanimina",
+    "Glicina",
+    "Adenina",
+    "Benzonitrila"
+   ],
+   "certa": 0,
+   "id": "titan-metanimina-alma"
+  },
+  {
+   "pergunta": "Que nome a Declaração de Doral, do G20, usou no lugar de 'inteligência artificial'?",
+   "opcoes": [
+    "Superinteligência",
+    "Mente digital",
+    "Cognição sintética",
+    "Algoritmo avançado"
+   ],
+   "certa": 0,
+   "id": "g20-declaracao-doral-superinteligencia"
+  },
+  {
+   "pergunta": "Qual membro do G20 presente em Miami não endossou a Declaração de Doral?",
+   "opcoes": [
+    "Brasil",
+    "China",
+    "México",
+    "Canadá"
+   ],
+   "certa": 0,
+   "id": "brasil-fora-declaracao-doral-clima"
   }
  ]
 }
