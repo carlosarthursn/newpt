@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-16",
+ "atualizado_em": "2026-12-17",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-15"
+  "fim": "2026-12-16"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "titan-metanimina-alma",
-  "openai-conjectura-beal-lean",
-  "divinity-gameplay-pax-east-90-min",
-  "judas-priest-disco-novo-turne-eua-2027",
-  "stf-42-horas-8x2-dosimetria-validada",
-  "loeb-esferulas-estroncio-84"
+  "la-sc-h-supercondutor-270k",
+  "osiris-apex-brilho-oceanos-terra",
+  "squadron-42-30-junho-2027",
+  "estados-processam-ia-alto-risco",
+  "slayer-vespera-sinalizadores-sp",
+  "jornada-42h-1o-dia-marinho-hora-extra"
  ],
  "categorias": [
   {
@@ -14751,39 +14751,640 @@
     }
    ],
    "adicionado_em": "2026-12-16"
+  },
+  {
+   "id": "la-sc-h-supercondutor-270k",
+   "categoria": "quimica",
+   "data": "2026-12-16",
+   "simbolo": "Sc",
+   "nome": "La–Sc–H",
+   "titulo": "Hidreto de lantânio e escândio vira supercondutor perto de 0 °C (sob pressão)",
+   "resumo": "Um grupo do Instituto Max Planck de Química, em Mainz, publicou na Nature indícios de supercondutividade começando perto de 270 K (uns -3 °C, praticamente o ponto de congelamento da água) num hidreto ternário de lantânio e escândio, o La–Sc–H, espremido numa célula de bigorna de diamante. Quatro amostras viraram supercondutoras entre 258 e 267 K, enquanto as de referência, sem escândio, só chegaram lá abaixo de 250 K; os sinais incluem resistência zero, transição empurrada para baixo por campo magnético e histerese e oscilações na magnetorresistência perto de 260 K. O pulo do gato na bancada foi trocar a agulha manual por um feixe de íons focalizado, controlado por computador, que deposita o precursor numa área de 20 µm² na ponta do diamante e deixou os resultados reprodutíveis. A ressalva: o raio-X achou várias fases cristalinas e ainda não se sabe qual é a supercondutora, e o pesquisador cita um experimento a 250 GPa, quase 2,5 milhões de atmosferas.",
+   "angulo_quimico": "Nesses hidretos sob pressão o hidrogênio forma uma rede quase metálica; por ser levíssimo, vibra em frequências altas, e esses fônons amarram os elétrons em pares de Cooper com muita força, o que puxa a temperatura crítica para cima. Pôr um segundo metal, como o escândio, é o jeito de ajustar essa rede, e a meta do campo é achar composições que segurem o efeito com menos pressão.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Phys.org (Max Planck)",
+     "url": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "alumina-clorada-reforma-nafta",
+   "categoria": "quimica",
+   "data": "2026-12-16",
+   "simbolo": "Cl",
+   "nome": "Alumina clorada",
+   "titulo": "Cloro deixa catalisador de refinaria mais ativo sem deixá-lo mais ácido",
+   "resumo": "A explicação de livro dizia que o cloro na γ-alumina da reforma de nafta, o processo que faz gasolina de alta qualidade, deixava o sólido um ácido mais forte; um estudo da Universidade de Oklahoma com a Phillips 66 e a Tufts, publicado na Nature Catalysis, diz que não é isso. Juntando cálculo e experimento, o time viu que o cloro não muda a energia para arrancar um próton da superfície (o indicador de acidez), e os catalisadores clorados também não seguraram bases com mais força. O que o cloro faz é baixar a energia de um estado de transição-chave, em que o reagente carrega carga positiva: a superfície clorada responde melhor a essa carga por uma interação de dipolo superficial, que Bin Wang comparou ao sal se dissolvendo na água. 'Eram, como a gente esperava, muito mais ativos', disse Steven Crossley, um dos autores; o primeiro autor é o pós-doc Quy P. Nguyen.",
+   "angulo_quimico": "Acidez mais forte e catalisador mais rápido costumam andar juntos, mas aqui se separam: em vez de mexer no estado inicial (a força do sítio ácido), o cloro estabiliza a carga do estado de transição, do mesmo jeito que a água estabiliza Na⁺ e Cl⁻ quando dissolve o sal. Barreira menor, reação mais rápida, sem precisar de um ácido mais bravo.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org (Universidade de Oklahoma)",
+     "url": "https://phys.org/news/2026-12-widely-gasoline-refining-catalyst.html"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "ftalocianina-ferro-grafite-amonia",
+   "categoria": "quimica",
+   "data": "2026-12-16",
+   "simbolo": "Fe",
+   "nome": "FePc + grafite",
+   "titulo": "Ferro e grafite fazem amônia a 65 °C e 30 bar, longe dos 500 °C do Haber-Bosch",
+   "resumo": "Grupos da TU Darmstadt (Jörg J. Schneider) e da Universidade de Mainz (Angela Möller) moeram em moinho de bolas ftalocianina de ferro (β-FePc) com grafite e conseguiram amônia a partir de N₂ e H₂ a cerca de 65 °C e 30 bar, enquanto o Haber-Bosch trabalha com até 500 °C e até 300 bar. Espectroscopia Mössbauer e medidas in operando mostraram que o ferro é o único sítio ativo, que o contato com o oxigênio do ar funciona como 'chave de ignição' do centro de ferro e que, sem o grafite, o ferro não consegue capturar o nitrogênio da mistura. Como o grafite conduz eletricidade, um campo elétrico externo fraco ainda aumenta o rendimento. O trabalho saiu na Materials Horizons, mas a divulgação não diz quanta amônia sai: por enquanto é química de bancada, não um rival do Haber-Bosch.",
+   "angulo_quimico": "A ftalocianina é um macrociclo primo da porfirina do grupo heme: segura o Fe por quatro nitrogênios e deixa as posições axiais livres para um ligante como o N₂. O osso duro é a tripla N≡N, de uns 945 kJ/mol; o Haber-Bosch vence isso com temperatura alta e usa pressão alta para empurrar o equilíbrio (4 mols de gás viram 2).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org (TU Darmstadt)",
+     "url": "https://phys.org/news/2026-12-iron-graphite-ammonia-milder-conditions.html"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "ceria-cobalto-biogas-gas-sintese",
+   "categoria": "quimica",
+   "data": "2026-12-16",
+   "simbolo": "Ce",
+   "nome": "Co–CeO₂",
+   "titulo": "Céria com cobalto transforma biogás de esterco em gás de síntese por 45 horas",
+   "resumo": "No IIT Gandhinagar, na Índia, o grupo de Sudhanshu Sharma (com a Universidade de Ulsan, a Universiti Malaysia Pahang e o IIT Jodhpur) pôs íons de cobalto dentro da rede cristalina da céria (CeO₂) e usou o material na reforma seca do biogás, que junta CH₄ e CO₂ para dar gás de síntese (H₂ + CO). Segundo o artigo na Journal of Materials Chemistry A, a energia para formar vacância de oxigênio caiu umas quatro vezes em relação à céria pura; a seco, a 750 °C, a conversão começou em cerca de 89% do metano e 98% do CO₂, e o catalisador ainda tinha atividade substancial depois de 45 horas. Com umidade, a 725 °C, aguentou 40 horas e o rendimento de H₂ subiu de 53–59% para 69–76% (o de CO, de 41–44% para 59–61%), embora a conversão de CH₄ e CO₂ tenha caído. A perda de massa ligada ao carbono depositado no catalisador usado foi de cerca de 20% com umidade, contra 30% a seco.",
+   "angulo_quimico": "Na reforma seca (CH₄ + CO₂ → 2 CO + 2 H₂) o vilão é o coque que entope o catalisador. A céria funciona como um 'pulmão' de oxigênio, alternando Ce⁴⁺/Ce³⁺ e cedendo O da rede para queimar o carbono depositado; facilitar a vacância, como o cobalto fez, é acelerar esse pulmão.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (IIT Gandhinagar)",
+     "url": "https://phys.org/news/2026-12-cattle-dung-industrial-chemicals-cobalt.html"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "osiris-apex-brilho-oceanos-terra",
+   "categoria": "espaco",
+   "data": "2026-12-16",
+   "simbolo": "Ap",
+   "nome": "OSIRIS-APEX",
+   "corpo": "Terra",
+   "titulo": "OSIRIS-APEX olha para trás e flagra o Sol brilhando nos oceanos da Terra",
+   "resumo": "A caminho do asteroide Apófis, a OSIRIS-APEX (a antiga OSIRIS-REx, que trouxe as amostras do Bennu) apontou câmeras e espectrômetro para a Terra na passagem de assistência gravitacional de 2025 e registrou o glint, o reflexo do Sol nos oceanos, que num exoplaneta seria uma pista forte de mar líquido; o resultado saiu na Nature nesta quarta (16). Só um crescente da Terra estava iluminado, com o planeta entre o Sol e a sonda, o ângulo ideal para pegar o brilho: a coleta começou a uns 16 milhões de km, e uma imagem da StowCam de 24/9/2025 foi feita a cerca de 59.600 km. 'A Terra ocupava só um por cento do nosso campo de visão, então me surpreendeu ter um sinal tão claro', disse Amy Simon, cientista do projeto. Os dados cobrem ângulos e comprimentos de onda que a Galileo (anos 1990) e a Deep Impact (2008) não pegaram, vão alimentar os modelos do futuro Habitable Worlds Observatory, e a sonda repete a dose nas passagens de 2027 e 2029.",
+   "angulo_quimico": "O glint denuncia líquido porque só uma superfície lisa, como a água, reflete o Sol feito espelho, num ângulo bem definido. E a luz que volta atravessou a atmosfera, então o mesmo espectro traz as bandas de absorção de moléculas como H₂O e O₂.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASA Science",
+     "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-spacecraft-aids-seas-solar-earth.html"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "perseverance-mapa-borda-jezero",
+   "categoria": "espaco",
+   "data": "2026-12-16",
+   "simbolo": "Pv",
+   "nome": "Perseverance",
+   "corpo": "Marte",
+   "titulo": "Mapa da borda da Jezero aponta rochas que podem ser mais velhas que Isidis",
+   "resumo": "Numa atualização publicada pela NASA nesta quarta (16), Margaret Deahn, doutoranda da Purdue, contou como mais de 30 cientistas da Mars 2020 mapearam com imagens de órbita a borda oeste da cratera Jezero, cerca de um ano antes de a Perseverance começar a subida, em agosto de 2024. A borda foi fatiada em 36 quadrângulos com nomes informais de parques nacionais da Terra: equipes desenharam os contatos em cada um, três especialistas juntaram tudo e um líder deixou o mapa coerente. Saíram dois produtos, um mapa geológico com rocha e cobertura de superfície e um mapa interpretado do embasamento com nove unidades que contam a formação da Jezero e da bacia de Isidis, o último impacto gigante de Marte. Os autores apontam possíveis unidades mais antigas que Isidis, que, se confirmadas, seriam 'o embasamento in situ mais antigo já explorado em qualquer planeta', e os mapas já guiam a escolha de alvos para análise e coleta de amostras.",
+   "angulo_quimico": "Mapear unidades é estratigrafia: quem corta quem e quem está por cima conta a ordem dos eventos. Idade absoluta, porém, só sai de relógios radioativos medidos em laboratório, por isso amostras dessas rochas valem tanto para um eventual retorno à Terra.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "NASA Science (blog da Perseverance)",
+     "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "skyfall-helicopteros-tunel-vento",
+   "categoria": "espaco",
+   "data": "2026-12-16",
+   "simbolo": "Sf",
+   "nome": "SkyFall",
+   "corpo": "Marte",
+   "titulo": "SkyFall, os 3 helicópteros soltos na descida a Marte, passa no 1º túnel de vento",
+   "resumo": "A NASA anunciou nesta quarta (16) que a SkyFall, missão a Marte desenvolvida pelo JPL com a AeroVironment, terminou a primeira fase de testes de rotores em túnel de vento. A ideia herda a tecnologia do Ingenuity, mas sem módulo de pouso: os três helicópteros são soltos durante a entrada na atmosfera marciana. Os testes rodaram por várias semanas em outubro e novembro no Transonic Dynamics Tunnel do centro Langley, na Virgínia, capaz de gerar vento a pressões baixíssimas, parecidas com a do ar de Marte, e mediram desempenho e controle do rotor em descida rápida, voo pairado e voo para frente. Uma segunda série está marcada para 2027; o plano é que os helicópteros procurem gelo no subsolo, mapeiem o terreno, estudem o tempo e ajudem a escolher locais seguros e ricos em recursos para futuros astronautas.",
+   "angulo_quimico": "O ar de Marte é quase todo CO₂ e tem menos de 1% da pressão da Terra; com tão poucas moléculas para empurrar, a pá precisa girar muito mais rápido para sustentar o voo, e por isso o teste exige um túnel que rarefaz o ar.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "NASA Science (blog de Marte)",
+     "url": "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "falcon9-ussf491-sdn-backbone",
+   "categoria": "espaco",
+   "data": "2026-12-16",
+   "simbolo": "F9",
+   "nome": "Falcon 9",
+   "titulo": "Falcon 9 leva a USSF-491, mais um lote da rede de dados da Força Espacial",
+   "resumo": "Às 22h19 de quarta (16) na Califórnia (3h19 desta quinta em Brasília; 6h19 UTC), depois de adiar o alvo inicial das 20h16, um Falcon 9 decolou de Vandenberg com a missão secreta USSF-491 (também chamada R-8), para a Space Data Network Backbone da Força Espacial dos EUA. O primeiro estágio B1093, no 19º voo, pousou uns 8,5 minutos depois no navio-drone Of Course I Still Love You, no Pacífico. Quantos satélites subiram não foi dito; segundo a Spaceflight Now, a USSF-366, em agosto, levou 9 e as seis missões seguintes levaram 23 cada, e o secretário da Força Aérea, Troy Meink, espera cobertura global em meados de 2027.",
+   "angulo_quimico": "O Falcon 9 queima RP-1, um querosene altamente refinado, com oxigênio líquido: é combustão de hidrocarboneto como a do carro, só que levando o oxidante junto, em forma criogênica.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/"
+    },
+    {
+     "nome": "ByteWire News",
+     "url": "https://bytewire.news/spacex-launches-ussf-491-advances-space-data-network-backbone/"
+    },
+    {
+     "nome": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "esferas-dyson-hephaistos-sobram-duas",
+   "categoria": "espaco",
+   "data": "2026-12-16",
+   "simbolo": "Dy",
+   "nome": "Esferas de Dyson",
+   "titulo": "Das 10 'esferas de Dyson' candidatas, só 2 continuam sem explicação",
+   "resumo": "O Projeto Hephaistos vasculhou uns 5 milhões de estrelas atrás de excesso de infravermelho médio, o calor que uma megaestrutura alienígena em volta da estrela deixaria vazar, e chegou a 10 candidatas. Agora Tongtian Ren, do Jodrell Bank (Reino Unido), revisou todas num artigo na Monthly Notices of the Royal Astronomical Society, com arquivos do Gaia, do WISE e do 2MASS, imagens mais profundas, rádio de alta resolução e o James Webb: a G tinha atrás dela uma galáxia com buraco negro se alimentando, B e C parecem galáxias quentes cheias de poeira, o Webb achou galáxias quase exatamente atrás de D e E, H e J têm vizinhos contaminando e a A tem uma fonte de rádio colada demais para separar. Sobram F e I, cujo excesso segue sem explicação, mas o próprio Phys.org frisa que isso pede mais observação, não prova megaestrutura nenhuma.",
+   "angulo_quimico": "Quem captura a energia de uma estrela tem que jogar o calor fora, e a uns 300 K isso sai em infravermelho médio, perto de 10 µm (lei de Wien: λ ≈ 2.898 µm·K ÷ T). Poeira morna e galáxias empoeiradas brilham nessa mesma faixa, daí tanto falso positivo.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-dyson-sphere-candidates-unexplained-infrared.html"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "squadron-42-30-junho-2027",
+   "categoria": "games",
+   "data": "2026-12-16",
+   "simbolo": "Sq",
+   "nome": "Squadron 42",
+   "titulo": "Squadron 42 ganha data: 30 de junho de 2027, 15 anos depois do anúncio",
+   "resumo": "A Cloud Imperium, estúdio de Chris Roberts, cravou na quarta (16) o lançamento de Squadron 42, a campanha single-player do universo de Star Citizen: 30 de junho de 2027, só no PC (Steam e launcher da RSI), com suporte completo a realidade virtual desde o primeiro dia. Você é um recruta da Marinha da UEE em 2945, entre pilotar caça, combate a pé e cenas cinematográficas, com um elenco de captura de performance que parece de filme: Mark Hamill, Gary Oldman, Gillian Anderson, Henry Cavill, Andy Serkis e John Rhys-Davies, entre outros. O jogo foi anunciado em 2012, no Kickstarter de Star Citizen, e em agosto já tinha sido empurrado para o 2º trimestre de 2027 justamente para fugir do GTA VI. Preço ainda não saiu, e segundo a PC Gamer, citada pela Inven Global, a vaquinha de Star Citizen já beira US$ 1,1 bilhão.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Games Press (comunicado da Cloud Imperium)",
+     "url": "https://www.gamespress.com/PREPARE-FOR-LAUNCH-SQUADRON-42-SETS-COURSE-FOR-JUNE-30-2027-RELEASE"
+    },
+    {
+     "nome": "Inven Global",
+     "url": "https://www.invenglobal.com/articles/30089/squadron-42-gets-a-june-30-2027-release-date"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "ea-savvy-entertainment-wilson",
+   "categoria": "games",
+   "data": "2026-12-16",
+   "simbolo": "EA",
+   "nome": "EA e Savvy",
+   "titulo": "EA entra na Savvy Entertainment, o conglomerado de games da Arábia Saudita",
+   "resumo": "O fundo soberano saudita (PIF) anunciou na quarta (16) que a Savvy Games Group vira Savvy Entertainment e passa a juntar a Electronic Arts, a Scopely (de Monopoly Go! e Pokémon Go) e a ESL FACEIT Group, dos eSports. Andrew Wilson, chefe da EA desde 2013, vira CEO do conglomerado sem largar a EA, e o diretor financeiro Stuart Canfield acumula o mesmo cargo nos dois lugares; segundo o comunicado, cada empresa mantém identidade e autonomia, e a EA segue como empresa e marca próprias. É o passo seguinte da compra de US$ 55 bilhões que fechou o capital da EA neste ano (PIF, o fundo Silver Lake e a Affinity Partners, de Jared Kushner), depois da qual vieram o fechamento da BioWare, de Mass Effect e Dragon Age, e cerca de 400 demissões, segundo o TheWrap.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "TheWrap",
+     "url": "https://www.thewrap.com/industry-news/tech/electronic-arts-joins-saudi-arabias-expanded-savvy-entertainment-andrew-wilson-named-ceo/"
+    },
+    {
+     "nome": "Shacknews",
+     "url": "https://shacknews.com/article/151704/ea-savvy-games-group-savvy-entertainment-saudi-arabia"
+    },
+    {
+     "nome": "PC Gamer",
+     "url": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "kotor-remake-keighley-bloomberg",
+   "categoria": "games",
+   "data": "2026-12-16",
+   "simbolo": "Kt",
+   "nome": "KOTOR Remake",
+   "titulo": "Bloomberg: Keighley quase tirou o remake de KOTOR do Game Awards após vazamento",
+   "resumo": "Segundo reportagem da Bloomberg de quarta (16), repercutida pela Nintendo Life, o trailer do remake de Star Wars: Knights of the Old Republic seria o grande final do Game Awards, logo antes do Jogo do Ano, mas vazou antes do show, e Geoff Keighley avisou o marketing da Saber Interactive que ia tirá-lo da transmissão. Depois de um vai e vem, ele teria pedido que a Saber pagasse para recolocar o trailer num horário anterior, já que a vaga tinha sido cedida de graça; o encerramento acabou ficando com Ace Attorney: Next Chapter. O CEO da Saber, Matt Karch, confirmou que ouviu falar da ameaça, disse que isso 'teria sido um problema sério', que a empresa não pagou nada e que confia num acordo; Keighley não comentou. O remake, da Saber com a Lucasfilm Games, segue sem data.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Nintendo Life (citando a Bloomberg)",
+     "url": "https://www.nintendolife.com/news/2026/12/report-claims-geoff-keighley-almost-pulled-star-wars-kotor-remake-from-the-game-awards"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "estados-processam-ia-alto-risco",
+   "categoria": "tecnologia",
+   "data": "2026-12-16",
+   "simbolo": "Ju",
+   "nome": "Processo contra IAs",
+   "titulo": "Quatro estados dos EUA vão à Justiça para pausar as IAs mais avançadas",
+   "resumo": "Quatro estados americanos, entre eles o Novo México, do procurador-geral Raúl Torrez, Rhode Island e Kentucky (a Source NM completa a lista com New Hampshire), processaram na quarta (16), na Justiça Federal de Rhode Island, OpenAI, Anthropic, Google, Meta, SpaceX e as chinesas Alibaba, DeepSeek, Moonshot AI e Z.ai. A tese é que as empresas praticam 'atividade anormalmente perigosa' ao desenvolver ferramentas que poderiam ajudar a criar armas biológicas ou ataques cibernéticos, e eles pedem uma liminar que pause o treino e o lançamento de modelos avançados novos até uma avaliação independente atestar que são seguros, além da comunicação de todos os incidentes de segurança ao avaliador, do fim dos acordos que impedem delatores de falar e de ao menos 10% da computação dedicada a pesquisa de segurança, segundo o The Record. A Anthropic disse concordar que a IA precisa de supervisão forte do governo e que avaliações independentes dos modelos mais avançados deveriam ser obrigatórias por lei, mas discorda das acusações do processo; o juiz ainda não decidiu nada.",
+   "angulo_quimico": "A doutrina da 'atividade anormalmente perigosa' vem do direito inglês (caso Rylands v. Fletcher, de 1868) e é a mesma usada nos EUA contra quem lida com explosivos ou estoca produtos químicos tóxicos: quem exerce a atividade responde pelo dano mesmo sem ter tido culpa.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "The Record",
+     "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models"
+    },
+    {
+     "nome": "Source NM (News From The States)",
+     "url": "https://www.newsfromthestates.com/article/new-mexico-leads-lawsuit-against-major-ai-companies-developing-high-risk-models"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "doj-alertas-invadido-artex-nemesiis",
+   "categoria": "tecnologia",
+   "data": "2026-12-16",
+   "simbolo": "Dj",
+   "nome": "Ataque ao DOJ",
+   "titulo": "Hackers com IA invadem o sistema de alertas do Departamento de Justiça dos EUA",
+   "resumo": "A Forbes revelou na quarta (16) que a onda de ataques que explora a falha NemesIIS, do servidor IIS da Microsoft, chegou ao Departamento de Justiça dos EUA: o alvo foi o sistema de notificações de emergência que manda alertas a funcionários federais, hospedado na nuvem de governo da Amazon e tirado do ar depois do ataque. Quem achou foi Eyal Sela, da Gambit Security, porque os invasores deixaram os próprios registros num servidor que rodava o Artex, ferramenta que combina vários modelos de IA para atacar; os logs indicam acesso a bancos de dados com telefones e mensagens de servidores. O departamento diz que ainda investiga e não confirmou se algum dado foi levado. Na véspera, a Microsoft já tinha atualizado o alerta para avisar que um worm explora a falha e que aplicar o patch não expulsa quem já entrou.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Security Affairs",
+     "url": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html"
+    },
+    {
+     "nome": "Ticker News",
+     "url": "https://tickernews.co/u-s-justice-department-hit-by-ai-powered-cyberattack-targeting-microsoft-flaw/"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "tsmc-texas-brazos-2nm",
+   "categoria": "tecnologia",
+   "data": "2026-12-15",
+   "simbolo": "Ts",
+   "nome": "TSMC no Texas",
+   "titulo": "TSMC escolhe o Texas para uma fábrica de chips de 2 nm de US$ 22,6 bilhões",
+   "resumo": "O governador do Texas, Greg Abbott, anunciou na noite de terça (15) que a TSMC escolheu o condado de Brazos, perto de College Station, para um novo campus de fabricação de chips: US$ 22,6 bilhões de investimento, 2.099 empregos na primeira fase e US$ 261,5 milhões em verbas do estado. Segundo a rádio local WTAW, a própria TSMC confirmou o plano e disse que a fábrica vai usar seu processo de ponta, de 2 nanômetros; o presidente C.C. Wei falou em crescer ali 'de forma responsável e sustentável'. As ações da TSMC em Nova York subiram 3,79% na quarta (16), segundo a GuruFocus no Yahoo Finance. Ainda faltam acertos de impostos locais, e a Reuters, citada no mesmo texto, já tinha contado em novembro que a isenção do imposto predial decide se a obra sai.",
+   "angulo_quimico": "O nó de 2 nm da TSMC é o primeiro da empresa com transistores 'gate-all-around', em que finas folhas de silício empilhadas ficam totalmente envolvidas pela porta; uma fábrica dessas gasta muita água ultrapura e gases como o trifluoreto de nitrogênio (NF3), usado para limpar as câmaras de deposição.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Governo do Texas",
+     "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county"
+    },
+    {
+     "nome": "WTAW",
+     "url": "https://wtaw.com/governor-abbott-says-tsmc-is-coming-to-brazos-county-announces-more-than-261-million-in-grants/"
+    },
+    {
+     "nome": "Yahoo Finance (GuruFocus)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-climb-3-79-185310642.html"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "lutnick-vespera-senado-titanic",
+   "categoria": "tecnologia",
+   "data": "2026-12-16",
+   "simbolo": "Lt",
+   "nome": "Lutnick e Nvidia",
+   "titulo": "Lutnick chega ao Senado atirando no X, e senador diz que controle 'vaza'",
+   "resumo": "O secretário de Comércio dos EUA, Howard Lutnick, depõe nesta quinta (17), às 9h de Washington (11h em Brasília), na Comissão Bancária do Senado sobre como chips de IA da Nvidia chegaram à China, depois de o presidente da comissão, Tim Scott, ameaçar obrigá-lo a ir. Segundo a CNBC, ele fez 16 posts no X só em dezembro (contra 5 em novembro), escreveu 'Não tenho nada a esconder', chamou de 'Fake News' uma reportagem da CBS e diz que as multas por exportação irregular somaram US$ 324 milhões em 2025, contra US$ 16 milhões em 2024; a CNBC lembra que a conta omite mais de US$ 300 milhões cobrados em 2023, ainda no governo Biden. Do outro lado, o republicano John Kennedy resumiu, segundo a AP: 'nossos controles de exportação estão vazando feito o Titanic'. No centro da história está a Megaspeed, de Singapura, que comprava chips da Nvidia até entrar na lista de bloqueio da própria Nvidia.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html"
+    },
+    {
+     "nome": "KSAT (AP)",
+     "url": "https://www.ksat.com/business/2026/12/17/commerce-secretary-lutnick-is-testifying-to-a-hostile-senate-seeking-answers-on-nvidia/"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "slayer-vespera-sinalizadores-sp",
+   "categoria": "rock",
+   "data": "2026-12-16",
+   "simbolo": "Sl",
+   "nome": "Slayer em SP",
+   "titulo": "Véspera do Slayer em SP: sinalizador proibido e loja pop-up na Palestra Itália",
+   "resumo": "É hoje: o Slayer toca 'Reign in Blood' inteiro no Nubank Parque, pelos 40 anos do disco, com portões às 17h, Korzus às 19h, Kreator às 19h50 e Slayer às 21h05, segundo o Live Hoje. Na quarta (16), a produtora Move Concerts pediu que ninguém leve sinalizador, citando risco de incêndio e queimaduras graves, e avisou que quem estiver com um não entra; o assunto esquentou porque rolaram sinalizadores no show de Santiago, no dia 10, inclusive em 'Raining Blood'. Também na quarta, a W A Sport, que tem a licença de artigos esportivos do Slayer, abriu uma loja temporária na Rua Palestra Itália, 445, com camisas de futebol, regatas de basquete e shorts da banda. Ainda havia ingresso à venda pela Livepass.",
+   "ouvir": "Slayer – 'Reign in Blood' (1986), faixa 'Raining Blood'",
+   "angulo_quimico": "O vermelho do sinalizador vem de sais de estrôncio, que emitem essa cor no calor da queima (bem acima de 1.000 °C); como a mistura traz o próprio oxidante, tipo nitrato ou perclorato de potássio, ela queima sem precisar do oxigênio do ar e nem adianta abafar.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Igor Miranda",
+     "url": "https://igormiranda.com.br/2026/12/slayer-produtora-pede-sem-sinalizadores-sao-paulo/"
+    },
+    {
+     "nome": "89 A Rádio Rock",
+     "url": "https://radiorock.com.br/noticias/slayer-pop-up-store-w-a-sport-sao-paulo-16-dezembro"
+    },
+    {
+     "nome": "Live Hoje",
+     "url": "https://livehoje.com.br/noticias/slayer-sao-paulo-17-dezembro-2026-horario-nubank-parque-reign-in-blood"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "paradise-lost-nao-vai-parar-2027",
+   "categoria": "rock",
+   "data": "2026-12-16",
+   "simbolo": "PL",
+   "nome": "Paradise Lost",
+   "titulo": "Paradise Lost não vai se aposentar: o '1988-2027' pegou até o vocalista de surpresa",
+   "resumo": "Lembra do post '1988-2027' e da turnê 'The Final Ascension', que fizeram meio mundo achar que o Paradise Lost ia acabar? Nick Holmes disse à Metal Hammer, segundo o Blabbermouth na quarta (16), que não é aposentadoria e que o jeito do anúncio 'me derrubou tanto quanto a qualquer um'. Segundo a revista, as datas se referem a um repertório que cobre a carreira toda, e a banda pensa em tocar músicas do disco de estreia, 'Lost Paradise' (1990), que não aparecem ao vivo há mais de uma década. A turnê tem 11 datas na Europa em novembro de 2027, com Voivod e Dool, e Holmes promete um palco com mais coisa para ver do que só os caras tocando.",
+   "ouvir": "Paradise Lost – 'Draconian Times' (1995), faixa 'The Last Time'",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/paradise-losts-nick-holmes-confirms-band-will-not-retire-in-2027"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "troca-presos-502-homel-2a-etapa",
+   "categoria": "mundo",
+   "data": "2026-12-16",
+   "simbolo": "Tr",
+   "nome": "Troca de presos",
+   "titulo": "Segunda etapa da troca devolve mais 502 de cada lado, e Rússia fala em mais 700",
+   "resumo": "A maior troca de prisioneiros da guerra teve a segunda etapa nesta quarta (16), na fronteira de Belarus com a Ucrânia: cada lado soltou 502 pessoas, segundo a PBS, e Zelensky confirmou no Telegram que '502 dos nossos defensores já estão na Ucrânia', alguns presos desde 2022, entre eles defensores de Mariupol e da Azovstal, segundo a Ukrinform. Somando os 500 de terça, são cerca de mil de cada lado, ainda abaixo dos 1.702 por lado anunciados por Trump, ou seja, a troca não acabou: o embaixador russo em Belarus, Boris Gryzlov, disse que mais 700 soldados devem ser trocados até o fim do ano, e Zelensky prometeu 'novas etapas'. Os enviados Steve Witkoff e Jared Kushner foram a uma Belarus coberta de neve acompanhar a troca: Witkoff disse esperar que as trocas ajudem a 'construir confiança' entre Moscou e Kiev, e Kushner, no aeroporto de Homel, que Trump queria os dois lá 'para garantir que tudo corresse bem'.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch"
+    },
+    {
+     "nome": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-society/4195948-second-stage-of-major-swap-brings-502-more-ukrainian-pows-home.html"
+    },
+    {
+     "nome": "The Tribune (ANI)",
+     "url": "https://www.tribuneindia.com/news/world/ukraine-russia-complete-2nd-stage-of-prisoner-exchange-502-ukrainian-soldiers-return-home"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "conselho-europeu-de-cos-ucrania-janeiro",
+   "categoria": "mundo",
+   "data": "2026-12-16",
+   "simbolo": "UE",
+   "nome": "Conselho Europeu",
+   "titulo": "UE põe De Cos no BCE e assina com a Índia, mas deixa a Ucrânia para janeiro",
+   "resumo": "O último Conselho Europeu de 2026 foi nesta quarta (16), em Bruxelas, num formato enxuto: o dinheiro novo para a Ucrânia e o orçamento de longo prazo do bloco ficaram para uma cúpula em 21 de janeiro, a pedido da Espanha, que está trocando de governo, e Eslováquia, Tchéquia, Hungria e Bulgária dizem que não vão participar do empréstimo de € 45 bilhões, que precisa de unanimidade, segundo a Euronews e a Interfax-Ucrânia. Os líderes deram o aval final ao espanhol Pablo Hernández de Cos, ex-presidente do Banco da Espanha, que assume o BCE em fevereiro no lugar de Christine Lagarde, para um mandato de oito anos. No mesmo dia, Índia e UE assinaram o acordo de livre comércio: 99,5% das exportações indianas ganham acesso preferencial, e mais de 90% das europeias terão tarifas cortadas ou zeradas, segundo a The Wire. Zelensky, que chegou atrasado, chamou de 'bobagem' a fala de Trump de que a Rússia quer mais a paz do que a Ucrânia, e António Costa rebateu: 'ninguém quer mais a paz do que o povo ucraniano'.",
+   "angulo_quimico": "No acordo com a Índia, máquinas, plásticos, químicos e fármacos europeus, que hoje pagam tarifas indianas de até 44%, passam a entrar quase todos com tarifa zero, e os dois lados abrem um diálogo sobre a taxa de carbono na fronteira europeia (CBAM), segundo a The Wire.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature"
+    },
+    {
+     "nome": "Euronews",
+     "url": "https://www.euronews.com/2026/12/17/eu-leaders-confirm-pablo-hernandez-de-cos-as-next-ecb-president"
+    },
+    {
+     "nome": "Interfax-Ucrânia",
+     "url": "https://en.interfax.com.ua/news/general/1253708.html"
+    },
+    {
+     "nome": "The Wire",
+     "url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "psg-2x0-sundowns-bicampeao-intercontinental",
+   "categoria": "mundo",
+   "data": "2026-12-16",
+   "simbolo": "PS",
+   "nome": "Intercontinental",
+   "titulo": "PSG bate o Sundowns por 2 a 0 em Doha e é bicampeão da Copa Intercontinental",
+   "resumo": "O Mamelodi Sundowns, que tinha eliminado o Palmeiras nos pênaltis, segurou o PSG por quase todo o primeiro tempo da final desta quarta (16), no estádio Ahmad bin Ali, mas Ferran Torres abriu o placar aos 44 minutos, e Quentin Ndjantou, de 19 anos, que saiu do banco, fechou em 2 a 0 nos minutos finais com um chute rasteiro no primeiro pau de Ronwen Williams, segundo o Express Tribune. É o segundo título seguido do PSG no torneio; João Neves ainda acertou a trave, e o goleiro Safonov, herói dos pênaltis contra o Flamengo na final de 2025, salvou um chute de longe de Thabang Matuludi no fim. Os sul-africanos foram os primeiros africanos numa final desde o Raja Casablanca, em 2013.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2646005/psg-see-off-sundowns-to-retain-intercontinental-cup"
+    },
+    {
+     "nome": "Pretoria News (IOL)",
+     "url": "https://iol.co.za/pretoria-news/sport/2026-12-17-sundowns-beaten-2-0-by-psg-in-intercontinental-cup-final-after-brave-showing-in-doha/"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2025/12/17/psg-beat-flamengo-on-penalties-to-win-fifa-intercontinental-cup"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "ira-ataque-preventivo-navios-eua-eisenkot",
+   "categoria": "mundo",
+   "data": "2026-12-16",
+   "simbolo": "Ir",
+   "nome": "Irã e bloqueio",
+   "titulo": "Irã fala em atacar 'em breve' os navios dos EUA que bloqueiam seus portos",
+   "resumo": "O general Ahmad-Reza Pourdastan, chefe do centro de estudos estratégicos do Exército iraniano, disse nesta quarta (16) que 'é possível que uma operação preventiva contra navios americanos seja feita em breve' e que, se o bloqueio naval aos portos do sul continuar, o Irã vai 'com certeza' partir para operações ofensivas; segundo a TASS, ele também afirmou que nenhum navio vai passar por Ormuz sem autorização de Teerã. Mohsen Rezaei, do Conselho Supremo de Segurança Nacional, já tinha dito que os passos para romper o bloqueio estavam 'em andamento', e autoridades americanas dizem que o Irã não terá receita de petróleo até o fim do ano, segundo a Arab News. Em Israel, o partido Yashar, do premiê Gadi Eisenkot, chamou de 'campanha de mentiras e incitação' a acusação dos ex-ministros Israel Katz e Bezalel Smotrich de que Eisenkot teria barrado um ataque conjunto de Israel e EUA ao Irã antes de assumir; o partido diz que ele avisou Netanyahu, e Trump numa conversa, que apoiaria a ação, segundo a i24NEWS e a Anadolu.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "TASS",
+     "url": "https://tass.com/world/2236071"
+    },
+    {
+     "nome": "Arab News",
+     "url": "https://www.arabnews.jp/en/middle-east/iranian-army-official-warns-of-attacks-on-us-ships-enforcing-blockade-3001932"
+    },
+    {
+     "nome": "i24NEWS",
+     "url": "https://www.i24news.tv/en/news/israel/politics/artc-yashar-accuses-katz-smotrich-of-campaign-of-lies-says-eisenkot-backed-joint-israel-us-action-against-iran"
+    },
+    {
+     "nome": "Anadolu",
+     "url": "https://aa.com.tr/en/middle-east/israel-s-yashar-party-accuses-former-ministers-of-spreading-lies-about-eisenkot-s-stance-on-iran-strike/4162102"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "jornada-42h-1o-dia-marinho-hora-extra",
+   "categoria": "brasil",
+   "data": "2026-12-16",
+   "simbolo": "Jn",
+   "nome": "Jornada de 42h",
+   "titulo": "No 1º dia das 42 horas, Marinho avisa: passou disso, é hora extra",
+   "resumo": "A jornada máxima caiu de 44 para 42 horas semanais nesta quarta (16), com a segunda folga remunerada e sem corte de salário, e o ministro do Trabalho, Luiz Marinho, foi direto: 'É evidente que além de 42 horas a partir de hoje vira hora extraordinária', disse ao O Povo, explicando que os 90 dias dados pelo STF são de ajuste, com fiscalização de 'dupla visita', que orienta antes de multar. Numa entrevista em Brasília, ele avisou que a empresa que demitir alguém da CLT para recontratar como MEI 'será pega porque isso é fraude trabalhista' e chamou de 'mesquinharia' cortar vale-alimentação por causa do dia a menos, segundo O Tempo. Pelo levantamento do ministério citado pelo jornal, 46,4% dos acordos e convenções coletivas ainda não tinham se adaptado, e cerca de 36,5 milhões de trabalhadores podem ganhar com a mudança: 14,8 milhões na escala 6x1 e 21,7 milhões que já folgavam dois dias, mas faziam 44 horas.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "O Povo",
+     "url": "https://mais.opovo.com.br/jornal/economia/2026/12/16/escala-5x2-luiz-marinho-defende-negociacao-entre-sindicatos-para-alinhar-entendimentos-sobre-a-lei.html"
+    },
+    {
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/politica/governo/2026/12/16/empresa-que-transformar-clt-em-mei-apos-escala-5x2-sera-pega-por-fraude-diz-ministro-do-trabalho"
+    },
+    {
+     "nome": "Agência Senado",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/14/semana-de-42-horas-e-dois-dias-de-folga-comeca-a-valer-nesta-quarta-feira"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "lei-15588-cide-digital-sancionada",
+   "categoria": "brasil",
+   "data": "2026-12-16",
+   "simbolo": "Cd",
+   "nome": "Taxa big techs",
+   "titulo": "Alckmin sanciona sem vetos a taxa de big techs e bancos, já no Diário Oficial",
+   "resumo": "Com Lula fora do país, o vice Geraldo Alckmin sancionou sem vetos a Lei 15.588/26, publicada no Diário Oficial desta quarta (16), segundo o Migalhas. Ela cria a Cide-Digital, de 5% sobre a receita bruta mensal de publicidade, intermediação e exploração de dados das grandes empresas digitais, e sobe a CSLL dos bancos de 20% para 25%, as duas a partir de 1º de abril de 2027; o governo pode reduzir a Cide, que cai até 1,25% para quem emprega muita gente com carteira assinada no Brasil, e o Imposto Seletivo começa a ser cobrado em 2 de fevereiro. Pelo Diário do Povo, a Cide vale para quem fatura pelo menos € 750 milhões no mundo e R$ 100 milhões por ano no Brasil com as atividades taxadas, ainda depende de regulamentação, e o pacote, que também cobra 5% de IR sobre LCI, LCA, CRI e CRA, deve render R$ 22 bilhões em 2027.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Migalhas",
+     "url": "https://www.migalhas.com.br/quentes/470690/lei-que-taxa-big-techs-e-aumenta-tributacao-de-bancos-e-sancionada"
+    },
+    {
+     "nome": "Diário do Povo",
+     "url": "https://diario.dopovo.com.br/2026/12/16/lei-cria-cide-de-5-para-big-techs-e-eleva-tributo-de-bancos/"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "senado-economia-circular-sancao",
+   "categoria": "brasil",
+   "data": "2026-12-16",
+   "simbolo": "Ec",
+   "nome": "Economia circular",
+   "titulo": "Senado aprova a Política Nacional de Economia Circular, que vai à sanção",
+   "resumo": "O Senado concluiu nesta quarta (16) a votação do PL 1.874/2022, que cria a Política Nacional de Economia Circular: o relator Jaques Wagner (PT-BA) manteve quase todo o texto que os senadores tinham aprovado em 2024, antes das mudanças da Câmara, e o projeto segue para sanção, segundo a Agência Brasil. A lei define economia circular como a que conserva o valor dos recursos 'mantendo-os em circulação por meio de cadeias produtivas integradas' (reciclagem, reparo, reuso, remanufatura) e cria um Fórum Nacional de Economia Circular, incentivos fiscais, apoio à inovação e compras públicas sustentáveis, com margem de preferência em licitações para bens reutilizados, remanufaturados, reciclados ou recicláveis. A CNI chamou a aprovação de passo histórico e lembrou um estudo apresentado na COP31: dos R$ 884 bilhões estimados em finanças sustentáveis no Brasil, só 3,5% (R$ 31 bilhões) chegam à economia circular.",
+   "angulo_quimico": "Um dos objetivos da lei é mapear e rastrear os estoques e fluxos de recursos no território nacional, que na prática é um balanço de massa do país inteiro, a base para saber quanto plástico, metal e químico volta para a cadeia e quanto vira resíduo.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-politica-nacional-de-economia-circular"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "biblioteca-nacional-ia-brasileira-abin-lncc",
+   "categoria": "brasil",
+   "data": "2026-12-16",
+   "simbolo": "BN",
+   "nome": "IA brasileira",
+   "titulo": "Acervo da Biblioteca Nacional vai alimentar uma IA brasileira, com Abin e LNCC",
+   "resumo": "A Fundação Biblioteca Nacional, a Abin e o Laboratório Nacional de Computação Científica (LNCC) assinaram em Brasília, nesta semana, um protocolo de intenções para usar o acervo da biblioteca na criação de uma inteligência artificial brasileira, informou a Agência Brasil nesta quarta (16). Entram mais de 3 milhões de documentos de acesso livre, com mais de 8 mil títulos de periódicos digitalizados, de um acervo de mais de 10 milhões de itens, e LNCC e Abin vão desenvolver juntos software e hardware para modelos de linguagem. A ministra da Cultura, Margareth Menezes, falou num 'importante reforço à nossa soberania digital'; prazo, orçamento e detalhes técnicos não foram divulgados.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/acervo-da-biblioteca-nacional-sera-usado-para-criar-ia-brasileira"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "scu-material-1-aminoacidos-d",
+   "categoria": "misterios",
+   "data": "2026-12-15",
+   "simbolo": "Ma",
+   "nome": "Material-1",
+   "titulo": "Cientistas de OVNI pedem os dados brutos do 'Material-1' antes de qualquer festa",
+   "resumo": "A Scientific Coalition for UAP Studies (SCU), grupo de cientistas que estuda OVNIs, publicou nesta terça (15) nove perguntas sobre os supostos 'Material-1' e 'Material-2' anunciados por um assessor do deputado americano Eric Burlison e se ofereceu para analisar amostras em laboratórios independentes, com cadeia de custódia documentada.",
+   "teoria": "Segundo Jake Barber, assessor de Burlison, o Material-1 seriam pequenos objetos esféricos ou em forma de ovo e espécimes com características biológicas e químicas incomuns, sem DNA nem RNA e com mais de 70% de aminoácidos do tipo D; o Material-2 seria um líquido refrigerado em frascos de vidro que teria feito os 'ovos' levitarem e se mexerem sozinhos em testes com roedores e humanos.",
+   "fatos": "A SCU diz que o anúncio 'não estabelece a existência, as propriedades nem a origem' dos materiais e não toma posição até haver validação independente: pede dados analíticos brutos, procedência das amostras, medições com controles que descartem explicações comuns para a 'levitação', réplica às cegas em outros laboratórios e, se houve testes com animais ou pessoas, protocolos e aprovações éticas. Segundo a Fox News, nem o Congresso nem o gabinete de Burlison confirmaram de forma independente que as substâncias existem.",
+   "angulo_quimico": "A vida na Terra usa quase só aminoácidos L (os D aparecem em casos como a parede celular de bactérias), e o envelhecimento por racemização leva no máximo a uma mistura meio a meio; mais de 70% de D não se explica por amostra velha, e uma cromatografia quiral tira a dúvida rápido, por isso a SCU quer os dados brutos.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Scientific Coalition for UAP Studies",
+     "url": "https://www.explorescu.org/post/statement-from-the-scientific-coalition-for-uap-studies-regarding-the-congressional-investigation-in"
+    },
+    {
+     "nome": "Fox News",
+     "url": "https://www.foxnews.com/us/lawmakers-launch-ufo-probe-demand-answers-egg-shaped-objects-levitating-materials-amid-pentagon-docs"
+    },
+    {
+     "nome": "New Space Economy",
+     "url": "https://newspaceeconomy.ca/2026/12/16/ufo-uap-news-december-16-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "zelensky-weinstein-page-six-falso",
+   "categoria": "misterios",
+   "data": "2026-12-16",
+   "simbolo": "Fk",
+   "nome": "Site clonado",
+   "titulo": "Não, Zelensky não comprou a casa de Weinstein: o 'Page Six' era um clone",
+   "resumo": "Um vídeo com a marca do Page Six espalhou nesta quarta (16) que Zelensky teria comprado por US$ 37 milhões a antiga casa de Harvey Weinstein em Manhattan, mas o link levava a um site falso, checou o Lead Stories.",
+   "teoria": "Pela 'reportagem', intitulada 'De Weinstein a Zelensky: casa de US$ 37 milhões em Manhattan muda de mãos', o presidente ucraniano teria fechado a compra por meio de empresas citadas no texto; o vídeo circulou em várias contas do X, como a @Guesswithme12.",
+   "fatos": "O endereço era page-six.us, registrado em 14 de dezembro, dois dias antes da publicação, imitando o pagesix.com de verdade, onde buscas por 'Zelensky', 'Weinstein' e 'townhouse' não acham nada. O detector Hiya, do plugin InVid, classificou o áudio do vídeo como 'muito provavelmente gerado por IA', e o Lead Stories pediu um comentário ao Page Six.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-zelensky-weinstein-townhouse-page-six.html"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "trump-xi-bolo-g20-gravata-video",
+   "categoria": "misterios",
+   "data": "2026-12-16",
+   "simbolo": "Vx",
+   "nome": "Vídeo alterado",
+   "titulo": "Não, Trump não deu bolo na boca de Xi no G20: a cor da gravata entrega",
+   "resumo": "Um vídeo postado no X nesta quarta (16) mostraria Trump dando um pedaço de bolo na boca de Xi Jinping no jantar do G20, mas é uma versão modificada da gravação original, checou o Lead Stories.",
+   "teoria": "O post, em chinês, dizia 'Trump alimenta o presidente Xi', como sinal de que as relações entre EUA e China estariam melhorando; no áudio do vídeo alterado, alguém diz 'aqui está... um gostinho', seguido de risadas.",
+   "fatos": "Na gravação original do jantar de terça (15), a gravata de Trump é azul-clara com branco; no vídeo viral, ela aparece vermelha, enquanto a de Xi e as roupas dos outros líderes batem com o original. Quase 12 horas de transmissão ao vivo da CNBC não mostram a cena, que também não aparece em nenhum veículo estabelecido.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-clip-in-video-shows-trump-feeding-xi-at-g20-summit-no-evidence-it-happened.html"
+    }
+   ],
+   "adicionado_em": "2026-12-17"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-16",
-   "titulo": "BepiColombo: MPO solta o escudo solar MOSIF",
-   "descricao": "Se a separação de 9–10/12 der certo, a europeia MPO solta a MOSIF, a estrutura-escudo que protegia a japonesa Mio, e fica livre para seguir rumo à própria órbita científica em Mercúrio.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "ESA",
-    "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
-   }
-  },
-  {
-   "data": "2026-12-16",
-   "titulo": "Final da Copa Intercontinental: PSG x Mamelodi Sundowns",
-   "descricao": "Os sul-africanos, que eliminaram o Palmeiras nos pênaltis, decidem o título com o PSG em Doha.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "TSN",
-    "url": "https://www.tsn.ca/soccer/article/mamelodi-beats-palmeiras-on-penalties-to-face-psg-in-intercontinental-cup-final/"
-   }
-  },
-  {
-   "data": "2026-12-16",
-   "titulo": "Jornada máxima cai para 42 horas semanais",
-   "descricao": "Começa a 1ª etapa da troca da escala 6x1 pela 5x2, mantida pelo STF por 8 a 2; as 40 horas vêm em dezembro de 2027.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "O Tempo",
-    "url": "https://www.otempo.com.br/politica/judiciario/2026/12/15/stf-rejeita-adiar-fim-da-escala-6x1-por-8-a-2-e-jornada-de-42-horas-comeca-nesta-quarta"
-   }
-  },
   {
    "data": "2026-12-17",
    "titulo": "Começa a Steam Winter Sale",
@@ -14792,16 +15393,6 @@
    "fonte": {
     "nome": "Digital Citizen",
     "url": "https://www.digitalcitizen.life/steam-autumn-sale-2026-over-winter-sale-december-17-black-friday/"
-   }
-  },
-  {
-   "data": "2026-12-17",
-   "titulo": "UE tenta de novo o empréstimo de € 45 bi à Ucrânia",
-   "descricao": "O Conselho Europeu de 17 e 18 de dezembro volta ao empréstimo e ao orçamento 2028–2034, que travaram na cúpula de novembro.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "bne IntelliNews (via Yahoo)",
-    "url": "https://www.yahoo.com/news/politics/articles/eu-summit-breaks-without-budget-103628690.html"
    }
   },
   {
@@ -14845,6 +15436,26 @@
    }
   },
   {
+   "data": "2026-12-17",
+   "titulo": "Congresso vota o Orçamento de 2027",
+   "descricao": "Sessão conjunta marcada para o meio-dia analisa a LOA de quase R$ 7,5 trilhões, a LDO com meta de superávit de R$ 73,22 bilhões e 36 vetos, entre eles os de reajustes a servidores.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "TV Sim Brasil",
+    "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/16/congresso-vota-orcamento-2027-36-vetos-servidores-quinta"
+   }
+  },
+  {
+   "data": "2026-12-18",
+   "titulo": "Kreator toca em Curitiba",
+   "descricao": "Um dia depois de abrir para o Slayer em São Paulo, o Kreator faz show no Tork n' Roll, em Curitiba, com portões às 19h.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Rato de Show",
+    "url": "https://www.ratodeshow.com.br/kreator-se-apresenta-em-curitiba-nesta-sexta-um-dia-depois-de-abrir-para-o-slayer-em-sao-paulo"
+   }
+  },
+  {
    "data": "2026-12-20",
    "titulo": "Starship tenta o voo 16 e a captura dos dois estágios",
    "descricao": "Janela de 75 minutos a partir das 18h de Brasília, em Starbase, pendente de liberação regulatória, com 21 e 22 de reserva.",
@@ -14872,6 +15483,16 @@
    "fonte": {
     "nome": "Royal Museums Greenwich",
     "url": "https://www.rmg.co.uk/stories/time/when-winter-solstice-shortest-day"
+   }
+  },
+  {
+   "data": "2026-12-21",
+   "titulo": "Dragon da Crew-13 troca de porta na ISS",
+   "descricao": "Às 6h20 (horário da costa leste dos EUA; 8h20 em Brasília) a Dragon com Jessica Watkins, Luke Delaney, Joshua Kutryk e Sergey Teteryatnikov desacopla da porta frontal do módulo Harmony e reacopla na porta voltada para o espaço, abrindo lugar para a Starliner-1.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "NASA",
+    "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/"
    }
   },
   {
@@ -15015,6 +15636,16 @@
    }
   },
   {
+   "data": "2027-01-21",
+   "titulo": "Cúpula da UE tenta fechar orçamento e dinheiro da Ucrânia",
+   "descricao": "Líderes europeus voltam a Bruxelas para o orçamento de longo prazo e o empréstimo de € 45 bilhões à Ucrânia, adiados no Conselho de 16 de dezembro.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "Euronews",
+    "url": "https://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature"
+   }
+  },
+  {
    "data": "2027-01-22",
    "titulo": "Sai 'Animals 50', do Pink Floyd",
    "descricao": "Edição de 50 anos do 'Animals', com o áudio restaurado de um show da turnê de 1977 em Oakland.",
@@ -15142,6 +15773,16 @@
    "fonte": {
     "nome": "Wikimetal",
     "url": "https://www.wikimetal.com.br/children-of-bodom-nao-gravara-musicas-ineditas-sem-alexi-laiho/"
+   }
+  },
+  {
+   "data": "2027-06-30",
+   "titulo": "Sai Squadron 42",
+   "descricao": "A campanha single-player do universo de Star Citizen chega ao PC, pela Steam e pelo launcher da RSI, com suporte a realidade virtual.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "Games Press (comunicado da Cloud Imperium)",
+    "url": "https://www.gamespress.com/PREPARE-FOR-LAUNCH-SQUADRON-42-SETS-COURSE-FOR-JUNE-30-2027-RELEASE"
    }
   },
   {
@@ -16012,6 +16653,39 @@
    ],
    "certa": 0,
    "id": "brasil-fora-declaracao-doral-clima"
+  },
+  {
+   "pergunta": "Em que condições o compósito de ftalocianina de ferro e grafite produziu amônia?",
+   "opcoes": [
+    "Cerca de 65 °C e 30 bar",
+    "Até 500 °C e 300 bar",
+    "Cerca de 270 K e 250 GPa",
+    "750 °C e pressão ambiente"
+   ],
+   "certa": 0,
+   "id": "ftalocianina-ferro-grafite-amonia"
+  },
+  {
+   "pergunta": "O que os quatro estados americanos pedem na liminar contra as empresas de IA?",
+   "opcoes": [
+    "Pausar o treino e o lançamento de modelos novos até um avaliador independente atestar a segurança",
+    "Uma multa de US$ 1 bilhão para cada empresa processada",
+    "Proibir o uso de chatbots em escolas e universidades",
+    "Banir as empresas chinesas de IA do mercado americano"
+   ],
+   "certa": 0,
+   "id": "estados-processam-ia-alto-risco"
+  },
+  {
+   "pergunta": "Segundo o ministro Luiz Marinho, o que acontece com o trabalho acima de 42 horas semanais a partir de 16 de dezembro?",
+   "opcoes": [
+    "Vira hora extra",
+    "Fica liberado até dezembro de 2027",
+    "Vai automaticamente para o banco de horas",
+    "Só conta se houver acordo sindical"
+   ],
+   "certa": 0,
+   "id": "jornada-42h-1o-dia-marinho-hora-extra"
   }
  ]
 }
