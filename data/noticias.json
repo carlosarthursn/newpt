@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-17",
+ "atualizado_em": "2026-12-18",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-16"
+  "fim": "2026-12-17"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "la-sc-h-supercondutor-270k",
-  "osiris-apex-brilho-oceanos-terra",
-  "squadron-42-30-junho-2027",
-  "estados-processam-ia-alto-risco",
-  "slayer-vespera-sinalizadores-sp",
-  "jornada-42h-1o-dia-marinho-hora-extra"
+  "plastico-co2-ar-riken-guanidina",
+  "starship-b24-rola-pad-39a",
+  "cs2-major-las-vegas-2028-estadio-as",
+  "lutnick-senado-audiencia-nvidia-dispara",
+  "slayer-sp-reign-in-blood-setlist",
+  "epstein-veto-derrubado-415-5"
  ],
  "categorias": [
   {
@@ -15382,69 +15382,635 @@
     }
    ],
    "adicionado_em": "2026-12-17"
+  },
+  {
+   "id": "ariane6-va272-metop-sgb1-adiado",
+   "categoria": "espaco",
+   "data": "2026-12-17",
+   "simbolo": "A6",
+   "nome": "Ariane 6",
+   "corpo": "Terra",
+   "titulo": "Ariane 6 para a um minuto da decolagem e o Metop-SG B1 fica no chão",
+   "resumo": "A contagem do voo VA272, que levaria o satélite meteorológico europeu Metop-SG B1 (construído pela Airbus para a ESA e operado pela EUMETSAT) a uma órbita polar a uns 800 km, parou a cerca de um minuto da decolagem, marcada para 21h36 de quinta (17) em Kourou, mesmo horário de Brasília. Segundo o francês Clubic, ficaram vermelhos o indicador do 'conjunto de lançamento', a parte de solo, e a luz de autorização de lançamento, enquanto foguete, satélite, meteorologia, telemetria e segurança de voo estavam verdes. A Spaceflight Now diz que a Arianespace citou um problema nos sistemas de solo; a Space.com falou em problema na base. Como a janela era de um instante só (a órbita sol-síncrona exige horário exato), não deu para tentar de novo, e a EUMETSAT diz que divulga a nova data assim que a Arianespace confirmar.",
+   "angulo_quimico": "O núcleo do Ariane 6 queima hidrogênio e oxigênio líquidos no motor Vulcain, que, segundo o Clubic, devia acender 7 s antes da decolagem, e os dois P120C laterais são de propelente sólido. No satélite, o radiômetro MWI usa diodos Schottky feitos na sala limpa da Chalmers, na Suécia, e, segundo a Chalmers, o Ice Cloud Imager tem 11 canais de 183 a 664 GHz para enxergar nuvens de gelo.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Clubic",
+     "url": "https://clubic.com/actualite-645025-ariane-6-et-metop-sgb1-restent-au-sol-le-lancement-est-reporte-apres-une-alerte-de-derniere-seconde.html"
+    },
+    {
+     "nome": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite"
+    },
+    {
+     "nome": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite"
+    },
+    {
+     "nome": "EUMETSAT (X)",
+     "url": "https://x.com/eumetsat/status/2133726802950635758"
+    },
+    {
+     "nome": "Phys.org (Chalmers)",
+     "url": "https://phys.org/news/2026-12-semiconductor-technology-space-aboard-european.html"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "starship-b24-rola-pad-39a",
+   "categoria": "espaco",
+   "data": "2026-12-17",
+   "simbolo": "SH",
+   "nome": "Booster 24",
+   "titulo": "Primeiro Super Heavy da Flórida vai à plataforma 39A para testar o abastecimento",
+   "resumo": "Na madrugada de quinta (17), o Booster 24 saiu de pé do Gigabay e rodou até o Complexo 39A do Kennedy, o mesmo de onde partiram a Apollo 11 e o último ônibus espacial (a plataforma da Starship é uma estrutura nova ali dentro). Ele foi sem os 33 motores Raptor 3: a ideia é testar a plataforma, não o foguete, e segundo a Teslarati ficou posicionado entre os 'pauzinhos' da torre para ser erguido até a mesa de lançamento. A SpaceX diz que, depois das verificações iniciais, vem a primeira carga de propelente no pad recém-construído, prevista para sexta (18), segundo a Teslanorth. Depois ele volta ao Gigabay para receber os motores e retorna ao 39A para o teste estático; o primeiro lançamento de Starship da Flórida (voo 17) é esperado para janeiro, sem data oficial.",
+   "angulo_quimico": "O teste é de criogenia: oxigênio líquido (ferve a -183 °C) e metano líquido (ferve a -162 °C) correndo por tubulações novas pela primeira vez. A SpaceX usa metano porque, em tese, dá para fabricá-lo em Marte pela reação de Sabatier, CO₂ + 4 H₂ → CH₄ + 2 H₂O.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Teslarati",
+     "url": "https://www.teslarati.com/spacex-starship-booster-24-florida-39a/"
+    },
+    {
+     "nome": "Spectrum News 13",
+     "url": "https://mynews13.com/fl/orlando/space/2026/12/16/spacex-starship-first-rollout"
+    },
+    {
+     "nome": "Teslanorth",
+     "url": "https://teslanorth.com/2026/12/17/spacex-florida-starship-booster-24-pad-39a/"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "lua-zinco-kreep-llnl",
+   "categoria": "espaco",
+   "data": "2026-12-17",
+   "simbolo": "Zn",
+   "nome": "Zinco lunar",
+   "corpo": "Lua",
+   "titulo": "Zinco 'pesado' da Lua não veio do impacto gigante, diz estudo do Livermore",
+   "resumo": "As amostras da Apollo têm mais isótopos pesados de zinco que a Terra e os meteoritos primitivos, sinal de que voláteis escaparam, e isso costumava entrar na conta do impacto gigante que formou a Lua. Josh Wimpenny e colegas do Lawrence Livermore mostram na PNAS que essa assinatura acompanha a quantidade de KREEP, o resíduo final do oceano de magma lunar: a perda teria acontecido depois da formação, e a Lua pode ter nascido de blocos já pobres em voláteis. 'Você não precisa de um impacto gigante para explicar a perda desses elementos leves', diz Wimpenny. O teste decisivo seria uma rocha sem KREEP, coisa que nenhuma amostra da Apollo é, e que as missões Artemis podem trazer de regiões nunca visitadas.",
+   "angulo_quimico": "Na evaporação, o isótopo leve (⁶⁴Zn) escapa primeiro e o que fica se enriquece em ⁶⁶Zn e ⁶⁸Zn: fracionamento isotópico, por isso uma rocha 'pesada' denuncia perda de voláteis. KREEP vem de K, REE (terras-raras) e P, elementos incompatíveis que sobram no último líquido quando o magma cristaliza.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org (LLNL)",
+     "url": "https://phys.org/news/2026-12-zinc-moon-lost-elements-giant.html"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "hera-caracterizacao-17km-cubesats",
+   "categoria": "espaco",
+   "data": "2026-12-17",
+   "simbolo": "He",
+   "nome": "Hera",
+   "corpo": "Didymos",
+   "titulo": "Hera chega a 17 km de Didymos e vê uma crista afiada no equador do asteroide",
+   "resumo": "A ESA divulgou uma imagem da câmera AFC (Asteroid Framing Camera) da Hera feita em 13/12, a uns 17 km do sistema, com cerca de 1,7 m por pixel. Ela mostra material que parece escorrer para uma crista afiada no equador de Didymos (730 m, uma volta a cada 2,2 horas) e mais pedregulhos perto dos polos, o que combina com uma pilha de entulho girando rápido; a cratera do DART em Dimorphos aparece, mas meio escondida na sombra. A sonda entrou na fase de caracterização detalhada: como a gravidade é fraca demais para uma órbita, ela voa arcos hiperbólicos entre 13 e 25 km, a uns 12 cm/s, com queimas a cada três ou quatro dias. Em janeiro de 2027 ela solta dois CubeSats do tamanho de uma caixa de sapato para chegar ainda mais perto.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (ESA)",
+     "url": "https://phys.org/news/2026-12-hera-worldlet-motion.html"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "plastico-co2-ar-riken-guanidina",
+   "categoria": "quimica",
+   "data": "2026-12-17",
+   "simbolo": "CO",
+   "nome": "Plástico de CO₂",
+   "titulo": "Plástico feito com o CO₂ do ar, em temperatura ambiente, endurece com pancada",
+   "resumo": "O grupo de Takuzo Aida, do RIKEN, publicou na Science uma mistura de aminas e guanidinas que, em temperatura ambiente, captura até o CO₂ diluído do ar e vira plástico: em segundos com CO₂ puro, em várias horas com ar comum (uns 0,045% de CO₂). O resultado é um poli(carbamato de guanidínio) supramolecular, que aguentou até 140 °C. Uma das formulações é mole em repouso e endurece com impacto: comparada a um material comercial do tipo, ficou seis vezes mais rígida sob compressão lenta e respondeu seis vezes mais à deformação rápida. Para reciclar, uma solução de hidróxido de cálcio desmancha o plástico, devolve amina e guanidina para reuso e prende o CO₂ como carbonato de cálcio.",
+   "angulo_quimico": "A amina ataca o CO₂ e forma ácido carbâmico, que entrega o próton à guanidina, uma das bases orgânicas mais fortes (o guanidínio tem pKa perto de 13,6). Carbamato (–) e guanidínio (+) se seguram por pontes salinas com ligações N–H···O: ligações reversíveis, não covalentes, e é por isso que o material é um polímero supramolecular.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "RIKEN",
+     "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2026/20261218_1/index.html"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-scientists-thin-air-plastic-stiffens.html"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "thcl4-sal-fundido-ornl",
+   "categoria": "quimica",
+   "data": "2026-12-17",
+   "simbolo": "Th",
+   "nome": "ThCl₄ fundido",
+   "titulo": "ThCl₄ fundido é uma rede 3D, e o tório tem 7 cloretos em volta, não 6",
+   "resumo": "Pesquisadores do Oak Ridge National Laboratory publicaram na Communications Chemistry a estrutura do tetracloreto de tório fundido, sal de interesse para reatores nucleares avançados. Com dinâmica molecular por DFT, mais modelos de aprendizado de máquina treinados nela para rodar trajetórias de vários nanossegundos no supercomputador Frontier, e conferindo os espectros Raman simulados com os medidos, eles viram uma rede tridimensional interligada, e não as cadeias curtas e separadas propostas antes. 'O número de coordenação do tetracloreto de tório é perto de sete, não seis, e não vemos cadeias', resume Bryantsev, do ORNL. A ideia agora é aplicar o método a urânio e plutônio no estado +4, que não têm dados estruturais diretos.",
+   "angulo_quimico": "Se cada Th⁴⁺ tem uns 7 Cl⁻ em volta e a fórmula só tem 4 por tório, parte dos cloretos precisa fazer ponte entre tórios vizinhos (Th–Cl–Th), e é isso que costura a rede. O Raman funciona como impressão digital das vibrações Th–Cl para validar a simulação.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (ORNL)",
+     "url": "https://phys.org/news/2026-12-simulations-reveal-molten-salt-advanced.html"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "olpl-brilho-no-escuro-oist",
+   "categoria": "quimica",
+   "data": "2026-12-17",
+   "simbolo": "OL",
+   "nome": "Brilho orgânico",
+   "titulo": "OIST publica a receita de um 'brilha no escuro' orgânico mais eficiente",
+   "resumo": "O grupo de Ryota Kabe, do OIST, no Japão, trabalha desde 2017 com luminescência persistente orgânica (OLPL), materiais que guardam a luz absorvida e a soltam devagar. Na Nature Communications, eles explicam como desenhar o sistema: a luz cria estados de transferência de carga (o elétron passa do doador para o aceptor), as cargas ficam presas em armadilhas e brilham quando se recombinam. O pulo do gato é usar fluorescência atrasada ativada termicamente (TADF) para levar a energia dos estados de transferência de carga, que emitem mal, a estados localmente excitados, que emitem bem; transportar buracos em vez de elétrons deixa o material mais tolerante ao oxigênio do ar, e passar energia a outros emissores ajusta a cor. O par usado foi o doador PO9 com o aceptor CF3-4CzIPN; a divulgação não diz quanto tempo nem com que eficiência o material brilha.",
+   "angulo_quimico": "No TADF, singleto e tripleto ficam tão próximos em energia que o calor ambiente devolve o tripleto ao singleto (cruzamento intersistemas reverso) e quase todo éxciton vira luz. O 4CzIPN, quatro carbazóis em volta de um anel de dicianobenzeno, é a molécula-símbolo dessa família.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (OIST)",
+     "url": "https://phys.org/news/2026-12-blueprint-efficient-dark-materials.html"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "mof-cobre-cu1-amidas-dgist",
+   "categoria": "quimica",
+   "data": "2026-12-16",
+   "simbolo": "Cu",
+   "nome": "MOF de cobre",
+   "titulo": "Hidroquinona vira 1/3 do Cu²⁺ de um MOF em Cu⁺ e cria catalisador reciclável",
+   "resumo": "O grupo de Nak Cheon Jeong, do DGIST, na Coreia do Sul, publicou no JACS um jeito de 'editar' os nós de um MOF de cobre com sítios metálicos abertos. Comparando potenciais de redução, escolheram a hidroquinona, um redutor fenólico na medida para levar cerca de um terço do Cu²⁺ a Cu⁺, a forma cataliticamente ativa, sem passar do ponto: redução demais gera Cu⁰ metálico, que se solta da rede. O material catalisa síntese de amidas com alto rendimento em temperatura ambiente, inclusive em água, manteve a estrutura cristalina sob calor e umidade altos e aguentou cinco ciclos de reuso sem perder desempenho.",
+   "angulo_quimico": "É a 'janela redox' do título do artigo: o redutor precisa ter força para Cu²⁺→Cu⁺, mas não para Cu⁺→Cu⁰. A hidroquinona vira benzoquinona doando 2 elétrons e 2 prótons, e amida é a ligação mais comum dos fármacos.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (DGIST)",
+     "url": "https://phys.org/news/2026-12-adding-electron-copper-ions-versatile.html"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "cs2-major-las-vegas-2028-estadio-as",
+   "categoria": "games",
+   "data": "2026-12-17",
+   "simbolo": "CS",
+   "nome": "Major de CS2",
+   "titulo": "Major de CS2 de 2028 vai para Las Vegas, com finais num estádio de beisebol",
+   "resumo": "Quatro dias depois do título da FURIA, a BLAST anunciou na quinta (17), num evento no MGM Grand, um Major de Counter-Strike em Las Vegas de 17 de novembro a 3 de dezembro de 2028, com as finais (30/11 a 3/12) no estádio novo do Athletics, na Strip: 30 mil lugares sentados e mais 3 mil em pé. A organizadora espera mais de 100 mil pessoas no total, cerca de 25 mil por dia nas finais, e premiação de US$ 1,25 milhão; a agência de turismo da cidade (LVCVA) entrou com patrocínio de US$ 2 milhões, e a projeção é de mais de US$ 125 milhões de impacto na economia local. A divulgação vende o evento como o maior de eSports da história da América do Norte. Formato e ingressos só em 2027, e o comunicado da BLAST não menciona a Valve, que é quem chancela os Majors.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "BLAST.tv",
+     "url": "https://blast.tv/cs/news/blast-to-host-major-in-las-vegas-2028"
+    },
+    {
+     "nome": "KSNV News 3 Las Vegas",
+     "url": "https://news3lv.com/news/local/lvcva-mgm-esports-and-blast-announce-2028-counter-strike-major-at-as-ballpark"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "ps5-100-milhoes-totoki-ps6",
+   "categoria": "games",
+   "data": "2026-12-17",
+   "simbolo": "PS",
+   "nome": "PS5",
+   "titulo": "Chefe da Sony: PS5 chegou a 100 milhões e não há pressa para o PS6",
+   "resumo": "Numa entrevista publicada no site de investidores da Sony e repercutida pelo Kotaku na quinta (17), o presidente-executivo Hiroki Totoki disse que o PS5 'está indo muito bem', com 100 milhões de unidades vendidas até agora e engajamento muito alto, e que a Sony não está numa situação em que precise 'empurrar agressivamente' a troca de geração. Ele lembrou que o público continuou comprando o console mesmo depois dos aumentos de preço, mas disse que vai acompanhar se esse fôlego se mantém. Do PS6, nada de data: a Sony só diz que o desenvolvimento segue 'conforme o cronograma'. Os boatos falavam em fim de 2027, mas o Kotaku vê no fim dos jogos novos em disco e na falta de memória RAM no mercado sinais de que ele pode ficar para depois.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Kotaku",
+     "url": "https://kotaku.com/sony-says-ps5-is-doing-so-well-it-doesnt-need-to-aggressively-push-a-generational-transition-ahead-of-ps6-2001010413"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "steam-winter-sale-steam-awards-finalistas",
+   "categoria": "games",
+   "data": "2026-12-17",
+   "simbolo": "St",
+   "nome": "Steam",
+   "titulo": "Winter Sale começa, e o GTA V disputa o jogo da década no Steam Awards",
+   "resumo": "A liquidação de inverno da Steam começou na quinta (17), às 15h de Brasília, e vai até 4 de janeiro, com descontos de até 90% em jogos como Elden Ring, Baldur's Gate 3, Hollow Knight: Silksong e Clair Obscur: Expedition 33, segundo o VGTimes. Junto abriu a votação final do Steam Awards, que vai até 2 de janeiro: os finalistas a Jogo do Ano são 007 First Light, Crimson Desert Enhanced, Forza Horizon 6, Phantom Blade Zero e Resident Evil Requiem. No Hall da Fama, a categoria nova que elege o melhor da década, brigam The Witcher 3, Baldur's Gate 3, Red Dead Redemption 2, Elden Ring e GTA V Enhanced. O GTA VI, que não tem versão de PC, não aparece em nenhuma categoria.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "AllKeyShop",
+     "url": "https://www.allkeyshop.com/blog/steam-awards-2026-voting-is-now-live-here-are-all-the-nominees/"
+    },
+    {
+     "nome": "VGTimes",
+     "url": "https://vgtimes.com/gaming-news/178122-steam-winter-sale-is-live-the-steam-awards-2026-nominees-revealed.html"
+    },
+    {
+     "nome": "Steamworks (Valve)",
+     "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "stranger-than-heaven-demo-snoop-ado",
+   "categoria": "games",
+   "data": "2026-12-17",
+   "simbolo": "SH",
+   "nome": "Stranger Than Heaven",
+   "titulo": "Stranger Than Heaven ganha demo grátis e tema com Snoop Dogg e Ado",
+   "resumo": "A Sega e o RGG Studio, o estúdio de Like a Dragon, soltaram na quinta (17) uma demo grátis do prólogo de Stranger Than Heaven para PS5 e Xbox Series X|S (no PC, só no lançamento, em 15 de janeiro). Ela cobre o começo da história, em Kokura, no Japão de 1915, quando o protagonista Makoto Daito chega clandestino num navio, e mostra o combate em que você controla separadamente o lado esquerdo e o direito do corpo dele; o save passa para o jogo completo e dá de brinde a arma Bamboo Bokuto. O jogo atravessa cinco cidades japonesas e cinco épocas, de 1915 a 1965, e o tema oficial junta Snoop Dogg, Tori Kelly, Satoshi Fujihara e Ado, que também aparecem como personagens. Tem até Tupac: ele vira o personagem Amaru, feito com permissão e supervisão do espólio a partir de fotos e vídeos de arquivo, com voz do ator Jay Pharoah, e segundo a Worthplaying nada disso usou IA.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "SEGA (comunicado)",
+     "url": "https://sega.prezly.com/stranger-than-heaven-free-prologue-demo-now-available"
+    },
+    {
+     "nome": "Worthplaying",
+     "url": "https://worthplaying.com/article/2026/12/17/news/151686-stranger-than-heaven-theme-song-ft-snoop-doggtori-kelly-playable-ps5-and-xbox-series-xs-demo-introduces-jay-pharoah-as-tupac-voice-trailer/"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "lutnick-senado-audiencia-nvidia-dispara",
+   "categoria": "tecnologia",
+   "data": "2026-12-17",
+   "simbolo": "Lt",
+   "nome": "Lutnick e Nvidia",
+   "titulo": "Lutnick culpa Bessent e Greer no Senado, e a Nvidia sobe 12% no mesmo dia",
+   "resumo": "Na audiência de quinta (17) na Comissão Bancária do Senado, Howard Lutnick defendeu que a lista interna de 'não vender' da Nvidia, onde a Megaspeed de Singapura entrou em junho de 2025, fazia 'efetivamente o mesmo' que a lista oficial de bloqueio do governo, que só incluiu a empresa em novembro; senadores dos dois partidos discordaram, e o republicano John Kennedy disparou: 'acho que você está prejudicando o seu país'. Lutnick jogou a demora no colo do secretário do Tesouro, Scott Bessent, e do representante comercial Jamieson Greer, disse achar que Jensen Huang não sabia do contrabando (mas que 'deveríamos investigá-lo') e previu que a ex-executiva da Megaspeed Alice Huang será indiciada 'muito em breve'; o procurador-geral, Todd Blanche, reagiu dizendo que não autorizou ninguém a falar de possíveis acusações. Segundo o Engadget, ele respondeu 'não' quando perguntado se sabia que Trump tem entre US$ 27 milhões e US$ 97 milhões em ações da Nvidia. Wall Street gostou: segundo a NBC News, a Nvidia fechou em alta de 12% e a Nasdaq, de 4%, o 2º maior pulo do ano para as duas, e a Casa Branca disse que Trump segue com 'total confiança' no secretário.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NBC News",
+     "url": "https://www.nbcnews.com/business/economy/lutnick-senate-nvidia-bessent-greer-wall-street-rcna615190"
+    },
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+    },
+    {
+     "nome": "Engadget",
+     "url": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "micron-recorde-63-bi-hbm-esgotada",
+   "categoria": "tecnologia",
+   "data": "2026-12-17",
+   "simbolo": "Mu",
+   "nome": "Micron",
+   "titulo": "Micron fatura US$ 63,6 bi num trimestre, e a memória para IA de 2027 já esgotou",
+   "resumo": "A Micron, uma das três grandes fabricantes de memória do mundo, divulgou na quinta (17) o 1º trimestre do seu ano fiscal de 2027, fechado em 3 de dezembro: receita de US$ 63,61 bilhões, contra US$ 13,64 bilhões um ano antes, lucro de US$ 47,2 bilhões e margem bruta de 86,7%. Para o trimestre seguinte, a empresa promete US$ 68 bilhões, e o presidente-executivo Sanjay Mehrotra disse que toda a memória HBM (a de alta largura de banda, que vai colada nos chips de IA) de 2027 já está vendida e que a oferta deve seguir apertada por pelo menos dois anos, segundo o Yahoo Finance. A Micron ainda ampliou a recompra de ações em US$ 36 bilhões. Mesmo batendo as previsões, a ação caía 6% no pré-mercado de sexta, depois de subir 7% na quinta, e o Wells Fargo rebaixou a recomendação.",
+   "angulo_quimico": "A HBM é um prédio de pastilhas de DRAM empilhadas e ligadas por milhares de vias de cobre que atravessam o silício (os TSVs); cada pastilha precisa ser afinada e soldada sem empenar, e é essa química de materiais que deixa a memória colada no processador.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Micron (comunicado à SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+    },
+    {
+     "nome": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "google-modelo-ciberdefesa-140-falhas-chrome",
+   "categoria": "tecnologia",
+   "data": "2026-12-16",
+   "simbolo": "Go",
+   "nome": "Google ciberdefesa",
+   "titulo": "Google lança IA de ciberdefesa que achou 140 falhas inéditas no Chrome",
+   "resumo": "Em plena onda de ataques feitos com IA, o Google apresentou na quarta (16) um modelo dedicado à cibersegurança, voltado para a defesa: ele caça vulnerabilidades, escreve correções, faz testes de invasão, analisa malware e simula ataques para quem precisa testar as próprias proteções. Segundo o Google, no código do Chrome ele achou cinco vezes mais falhas verificadas que modelos concorrentes, 140 delas desconhecidas até então, e num teste da Wiz foi de uma pista inicial a burlar a autenticação em 15 minutos, num tipo de alvo em que agentes anteriores tinham gastado mais de 370 horas sem achar nada crítico. O acesso é restrito a operadores de infraestrutura crítica, governos aliados e equipes de segurança autorizadas, num programa com triagem rígida, e os primeiros parceiros incluem CrowdStrike, Palo Alto Networks e Zscaler.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Google (blog)",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "slayer-sp-reign-in-blood-setlist",
+   "categoria": "rock",
+   "data": "2026-12-17",
+   "simbolo": "Sl",
+   "nome": "Slayer em SP",
+   "titulo": "Slayer toca 23 músicas em SP e fecha 'Reign in Blood' com 'Raining Blood'",
+   "resumo": "Segundo a 89 A Rádio Rock, que se baseou no setlist.fm, o Slayer subiu ao palco do Nubank Parque na quinta (17) às 21h15, depois de uma intro gravada, e tocou 23 músicas: 13 clássicos, abrindo com 'South of Heaven' e passando por 'War Ensemble', 'Seasons in the Abyss', 'Dead Skin Mask' e 'Hell Awaits', e depois 'Reign in Blood' inteiro, na ordem, de 'Angel of Death' até 'Raining Blood', que fechou a noite. No palco, a mesma formação da turnê de despedida de 2019: Tom Araya, Kerry King, Gary Holt e Paul Bostaph. Antes, o Korzus abriu às 19h com sete músicas, terminando em 'Agony', e o Kreator entrou às 19h55 com oito, de 'Seven Serpents' a 'Pleasure to Kill'. O texto não informa o tamanho do público, e hoje (18) o Kreator toca em Curitiba.",
+   "ouvir": "Slayer – 'Reign in Blood' (1986), faixa 'Angel of Death'",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "89 A Rádio Rock",
+     "url": "https://www.radiorock.com.br/en/news/slayer-sao-paulo-show-recap-reign-in-blood-setlist"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "wildhearts-northern-spirit-sao-paulo",
+   "categoria": "rock",
+   "data": "2026-12-17",
+   "simbolo": "Wh",
+   "nome": "The Wildhearts",
+   "titulo": "The Wildhearts anunciam disco novo e o 1º show no Brasil, em SP, em abril",
+   "resumo": "Os ingleses do The Wildhearts anunciaram na quinta (17) 'Northern Spirit', 12º disco de estúdio, com 11 faixas e lançamento previsto para a primavera do hemisfério norte de 2027 (data ainda a confirmar), e soltaram o primeiro single, com um título que pede asterisco: 'Motherf**ker In The Sky'. O vocalista e guitarrista Ginger explicou a letra assim: 'Deus não está no céu, Deus está em todo lugar: você é Deus', e completou que 'tudo o que te disseram desde a escola foi mentira'. Segundo a Louder, a banda também marcou a primeira passagem pela América do Sul: Buenos Aires em 16 de abril e São Paulo em 17 de abril; local e ingressos ainda não saíram.",
+   "ouvir": "The Wildhearts – 'Motherf**ker In The Sky' (single novo) e o clássico 'Earth vs the Wildhearts' (1993)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Louder",
+     "url": "https://www.loudersound.com/bands-artists/the-wildhearts-announce-new-album-northern-spirit-new-single-motherf-ker-in-the-sky-live-plans"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "axl-rose-fa-sydney-gnr-fecha-2026",
+   "categoria": "rock",
+   "data": "2026-12-17",
+   "simbolo": "GN",
+   "nome": "Guns N' Roses",
+   "titulo": "Axl se explica após bronca em fã em Sydney, e o Guns fecha 2026 em Auckland",
+   "resumo": "Um vídeo divulgado pelo TMZ na terça (15) mostra Axl Rose posando para foto com um fã no saguão de um hotel em Sydney e, de repente, soltando um 'não faz essa merda'; quando o fã perguntou o que tinha feito, Axl respondeu 'você sabe o que estava fazendo' e foi embora. Um representante do cantor disse à People que o fã 'agarrou e apertou as costas do Axl para provocar uma reação', que ele gosta de tirar foto com quem chega com respeito e que 'ser figura pública não dá a ninguém permissão para pôr as mãos em outra pessoa'. Segundo a Loudwire, o Guns N' Roses fez na quinta (17), em Auckland, o último show de 2026 e vai tirar 2027 de folga das turnês, enquanto Slash sai na estrada com Myles Kennedy and the Conspirators para divulgar o disco 'Flying Blind'.",
+   "ouvir": "Guns N' Roses – 'Appetite for Destruction' (1987), faixa 'Nightrain'",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Loudwire",
+     "url": "https://loudwire.com/axl-rose-rep-fan-photo-op-australia/"
+    },
+    {
+     "nome": "Yahoo (People)",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/axl-rose-rep-speaks-fan-182943959.html"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "ira-nova-fase-ormuz-brent-89",
+   "categoria": "mundo",
+   "data": "2026-12-17",
+   "simbolo": "Hz",
+   "nome": "Ormuz",
+   "titulo": "Irã declara 'nova fase' em Ormuz, petroleiros são atingidos e o Brent sobe 4%",
+   "resumo": "A Marinha da Guarda Revolucionária anunciou na quarta (16) uma 'nova fase de gestão, monitoramento inteligente e controle do tráfego marítimo' em Ormuz e disse que quatro petroleiros pegaram fogo, dois em explosões durante transferências de óleo de navio para navio e dois depois de baterem em minas, algo que a Reuters não conseguiu confirmar. Na quinta (17), fontes de segurança relataram navios atingidos também perto de Basra, no Iraque, e de Fujairah, nos Emirados, segundo a Upstream, e os relatórios da UKMTO, a central britânica de segurança marítima, contam pelo menos cinco petroleiros atacados em um dia, segundo a CNBC. Resultado: o Brent subiu 4%, para US$ 89,66 o barril, e o WTI foi a US$ 81,51; para o analista Homayoun Falakshahi, da Kpler, o bloqueio americano empurra Teerã a escalar 'para aumentar o custo'. Antes, na terça (15), o Irã tinha pedido à Organização Marítima Internacional que intervenha contra o bloqueio, citando 15 casos de navios apreendidos, atacados ou desviados, e os EUA responderam que agem porque o Irã fechou o estreito, segundo a Baird Maritime.",
+   "angulo_quimico": "Petroleiro de óleo cru enche os tanques com gás inerte, pobre em oxigênio (a regra internacional pede no máximo 8%), justamente para os vapores de hidrocarboneto não ficarem na faixa em que explodem; um rombo que deixa o ar entrar desfaz essa proteção.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Korea Times (Reuters)",
+     "url": "https://koreatimes.co.kr/world/20261217/iran-says-oil-tankers-on-fire-in-hormuz-announces-new-phase-of-management"
+    },
+    {
+     "nome": "Upstream",
+     "url": "https://www.upstreamonline.com/rigs-and-vessels/tankers-burn-as-iran-claims-tighter-grip-on-strait-of-hormuz-traffic/2-1-2090294"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+    },
+    {
+     "nome": "Baird Maritime",
+     "url": "https://www.bairdmaritime.com/security/naval/iran-imo-us-naval-blockade"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "knesset-revoga-lei-midia-58-42",
+   "categoria": "mundo",
+   "data": "2026-12-17",
+   "simbolo": "Kn",
+   "nome": "Knesset",
+   "titulo": "Knesset revoga por 58 a 42 a lei de mídia da era Netanyahu",
+   "resumo": "Depois de umas quatro horas de obstrução do Likud, o Knesset revogou na manhã de quinta (17), por 58 a 42, a lei de radiodifusão aprovada em julho pelo então ministro Shlomo Karhi, que tirava mecanismos de fiscalização e padrões jornalísticos mínimos e dava ao governo mais poder sobre a medição de audiência e a verba de publicidade estatal; partes dela já estavam congeladas pela Suprema Corte, segundo o Times of Israel. 'A tentativa de subjugar a imprensa livre em Israel fracassou', disse a ministra das Comunicações, Efrat Rayten, e Karhi rebateu no X: 'Dá para revogar uma lei. Não dá para revogar a voz da nação'. O Yashar, partido do premiê Gadi Eisenkot, comemorou o fim da revogação das 'três principais leis do golpe de regime': a que mudou a comissão que escolhe juízes, a que enfraquecia a procuradoria-geral, derrubada na terça, e esta. Na rua, protestos da direita contra o novo governo terminaram com presos em Tel Aviv e Jerusalém, e Netanyahu condenou a violência pela primeira vez e convocou um ato para sábado; Eisenkot encontra Trump em Mar-a-Lago na terça (22).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Times of Israel",
+     "url": "https://www.timesofisrael.com/knesset-repeals-legislation-expanding-government-control-over-broadcast-media/"
+    },
+    {
+     "nome": "Times of Israel (ao vivo, 17/12)",
+     "url": "https://www.timesofisrael.com/liveblog-december-17-2026/"
+    },
+    {
+     "nome": "ANI",
+     "url": "https://www.aninews.in/news/world/middle-east/eisenkot-trump-to-hold-first-face-to-face-meeting-at-mar-a-lago-on-dec-22-iran-gaza-regional-security-on-agenda20261217221503/"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "bce-sobe-juros-2-75-boe-5x4",
+   "categoria": "mundo",
+   "data": "2026-12-17",
+   "simbolo": "Ju",
+   "nome": "Juros na Europa",
+   "titulo": "BCE sobe os juros pela 3ª vez no ano, e o Banco da Inglaterra segura por 5 a 4",
+   "resumo": "Na última reunião de Christine Lagarde, o Banco Central Europeu subiu os juros em 0,25 ponto nesta quinta (17), e a taxa de depósito vai a 2,75% a partir do dia 23: é a terceira alta de 2026, depois de junho e setembro, por causa do choque de energia que pesa no bolso das famílias desde março, segundo a Euronews. A inflação da zona do euro caiu para 3,7% em novembro, mas o BCE projeta 3,1% em 2027 e só vê a volta aos 2% em 2029; 'estamos realmente sob uma nuvem de incerteza', disse Lagarde, que sai em 7 de fevereiro e deixa a decisão sobre novas altas para o espanhol Pablo Hernández de Cos. No mesmo dia, o Banco da Inglaterra anunciou a taxa mantida em 4% por 5 votos a 4: os quatro dissidentes queriam subir para 4,25%, e a ata diz que quase 1 dos 1,6 ponto que separam a inflação britânica de novembro (3,6%) da meta de 2% vem da energia.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty"
+    },
+    {
+     "nome": "EU Perspectives",
+     "url": "https://euperspectives.eu/2026/12/higher-prices-dearer-loans-ecb-raises-key-rate-to-2-75-per-cent/"
+    },
+    {
+     "nome": "Bank of England",
+     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "congresso-aprova-orcamento-2027-7-5-tri",
+   "categoria": "brasil",
+   "data": "2026-12-17",
+   "simbolo": "Lo",
+   "nome": "Orçamento 2027",
+   "titulo": "Congresso aprova o Orçamento de 2027: R$ 7,5 trilhões e R$ 68,7 bi em emendas",
+   "resumo": "Na noite de quinta (17), em sessão conjunta, o Congresso aprovou a LOA de 2027, relatada pelo senador Eduardo Braga (MDB-AM), com despesas de R$ 7,5 trilhões, dos quais R$ 2,2 trilhões são títulos emitidos para rolar a dívida, e a LDO, que fixa a meta de superávit primário em R$ 73,22 bilhões (0,5% do PIB), com tolerância de R$ 36,61 bilhões para cima ou para baixo; os dois textos vão à sanção. As emendas parlamentares somam R$ 57,4 bilhões, mais R$ 11,3 bilhões em ações controladas pelo Executivo, e o corte de 10% previsto no ajuste fiscal será aplicado na hora de executar, segundo a Agência Senado. A conta prevê superávit primário de R$ 43,8 bilhões, que vira R$ 108,5 bilhões no cálculo da meta depois de descontados gastos como precatórios; o salário mínimo usado é de R$ 1.743, e há R$ 5 bilhões para uma nova etapa do Desenrola, segundo a Agência Brasil.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes"
+    },
+    {
+     "nome": "Senado Federal",
+     "url": "https://www12.senado.leg.br/institucional/presidencia/destaque-noticia/congresso-nacional-aprova-orcamento-de-2027-e-analisa-vetos-presidenciais"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "congresso-derruba-18-vetos-reajustes",
+   "categoria": "brasil",
+   "data": "2026-12-17",
+   "simbolo": "Ve",
+   "nome": "Vetos",
+   "titulo": "Congresso derruba 18 vetos de Lula e devolve reajustes a servidores do Judiciário",
+   "resumo": "Na mesma sessão de quinta (17), o Congresso manteve 23 vetos e derrubou 18, seis deles por inteiro, segundo a Agência Brasil (o A Crítica fala em 17 derrubados). Voltam a valer os reajustes de 8% em julho de 2027 e mais 8% em julho de 2028 para servidores do Judiciário e do Ministério Público da União, e os aumentos escalonados de 2027 a 2029 no Senado e no TCU, mas sem o efeito retroativo a 2026, que continuou vetado; o governo tinha vetado dizendo que a despesa passaria do mandato e contrariaria a Lei de Responsabilidade Fiscal, segundo a Agência Senado. Também caíram os vetos à idade máxima de 35 anos nos concursos de PMs e bombeiros (40 para oficiais de áreas especializadas), ao Programa Contrato de Primeiro Emprego e ao uso do vale-cultura em eventos esportivos, e os trechos restabelecidos seguem para promulgação.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Agência Brasil (via Acessa.com)",
+     "url": "https://www.acessa.com/politica/2026/12/346523-congresso-derruba-18-vetos-e-restabelece-reajustes-de-servidores.html"
+    },
+    {
+     "nome": "Agência Senado",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-derruba-vetos-a-reajustes-de-servidores-da-justica-mpu-senado-e-tcu"
+    },
+    {
+     "nome": "A Crítica",
+     "url": "https://acritica.net/noticias/congresso-derruba-17-vetos-e-restabelece-reajustes-salariais-e-beneficios-para-municipios"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "lula-elias-rosa-defesa-padilha-fica",
+   "categoria": "brasil",
+   "data": "2026-12-17",
+   "simbolo": "Mi",
+   "nome": "Ministros",
+   "titulo": "Lula põe Elias Rosa na Defesa, mantém Padilha e diz ter equipe '99% pronta'",
+   "resumo": "Lula confirmou na quinta (17) mais dois nomes do quarto mandato: Márcio Elias Rosa, hoje ministro do Desenvolvimento, Indústria, Comércio e Serviços, ex-procurador-geral de Justiça de São Paulo e aliado de Alckmin, assume a Defesa em janeiro no lugar de José Múcio, conforme nota do Planalto, e Alexandre Padilha fica na Saúde ('eu não preciso dizer para você que o Padilha vai continuar sendo o ministro da Saúde', disse Lula). Com Luiz Carlos Trabuco na Fazenda e Alckmin no novo Ministério da Segurança Pública, são quatro nomes confirmados, e Lula disse que a equipe está '99% pronta', sem prazo para anunciar o resto. A saída de Rosa abre o MDIC para o PP, a quem a pasta foi prometida, e o deputado Aguinaldo Ribeiro (PP-PB) está entre os mais cotados, segundo o Correio Braziliense; Camilo Santana na Casa Civil e Leonardo Barchini na Educação aparecem como prováveis, mas ainda sem confirmação.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Correio Braziliense",
+     "url": "https://www.correiobraziliense.com.br/politica/2026/12/7556427-lula-confirma-dois-ministros-e-avanca-na-montagem-da-equipe.html"
+    },
+    {
+     "nome": "Portal AZ",
+     "url": "https://www.portalaz.com.br/noticia/politica/100783/lula-anuncia-marcio-elias-rosa-como-novo-ministro-da-defesa-a-partir-de-2027/"
+    },
+    {
+     "nome": "O Povo",
+     "url": "https://mais.opovo.com.br/jornal/politica/2026/12/18/lula-confirma-aliado-de-alckmin-na-defesa-e-mantem-petista-na-saude.html"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "bc-rpm-pib-2027-0-7-dolar-5-67",
+   "categoria": "brasil",
+   "data": "2026-12-17",
+   "simbolo": "Bc",
+   "nome": "Banco Central",
+   "titulo": "BC corta pela metade a previsão do PIB de 2027, para 0,7%, e o dólar cai 1,7%",
+   "resumo": "No Relatório de Política Monetária desta quinta (17), o Banco Central baixou a previsão de crescimento de 2027 de 1,4% para 0,7% e a de 2026 de 1,8% para 1,7%, com a Selic parada em 13,75% pela segunda reunião seguida, segundo a Bloomberg Línea. A inflação deve ficar acima do teto da meta até o fim de 2027 e, no horizonte que o BC usa para decidir (2º trimestre de 2028), a projeção é de 3,6%, ainda acima da meta de 3%; a CNN Brasil fala em 3,4% para 2028, ante 3,1% em setembro, e as fontes não batem nesse número. Galípolo disse que as medidas fiscais recentes vão na direção certa, mas que o desafio fiscal é 'muito difícil'. Com o dólar perdendo força no mundo, a moeda caiu cerca de 1,7% aqui, a R$ 5,677, e o Ibovespa subiu 0,87%, aos 165.026 pontos.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Bloomberg Línea",
+     "url": "https://www.bloomberglinea.com.br/brasil/bc-reduz-pela-metade-projecao-para-o-pib-de-2027-e-preve-inflacao-acima-da-meta/"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-17-dezembro-2026/"
+    },
+    {
+     "nome": "Campo Grande News",
+     "url": "https://www.campograndenews.com.br/economia/dolar-perde-forca-no-exterior-e-fecha-a-r-5-68-no-brasil"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "ramla-tigelas-estreia-armadilhas-demonios",
+   "categoria": "misterios",
+   "data": "2026-12-17",
+   "simbolo": "Tg",
+   "nome": "Tigelas de Ramla",
+   "titulo": "As 'tigelas mágicas' de Ramla estreiam em público, e ninguém sabe de quem eram",
+   "resumo": "As duas tigelas abássidas (séculos 8 a 10) achadas em Ramla foram mostradas ao público pela primeira vez nesta quinta (17), num congresso do Instituto de Arqueologia da Universidade Hebraica, no Monte Scopus, em Jerusalém, e a conservação no laboratório, liderada por Mimi Lavie, revelou muito mais da escrita em espiral, segundo o Times of Israel.",
+   "teoria": "Eram 'armadilhas de demônios': as tigelas ficavam em casa, muitas vezes perto da porta e geralmente de boca para baixo, para prender espíritos, e o arqueólogo Oren Gutfeld conta que às vezes se bebia água delas em busca de proteção. Para os pesquisadores, elas podem ser o elo perdido entre as tigelas de encantamento da Mesopotâmia (séculos 4 a 8) e as tigelas mágicas de metal do Egito e do Levante (a partir do século 12).",
+   "fatos": "O uso contra demônios é interpretação ('podem ter sido usadas', diz a reportagem), e o texto mistura palavras reconhecíveis, como 'hawt' ('proteção'), com sequências de letras sem sentido, que o professor Robert Hoyland, da NYU, compara ao 'abracadabra' romano. Quem eram os donos segue em aberto: Gutfeld acha mais provável uma família muçulmana de Ramla, mas não dá para confirmar, e há outras hipóteses, como uma família judia que adotou o costume ou peças importadas do Iraque; das cerca de 3.000 tigelas conhecidas da época, a maioria é judaica e poucas são em árabe.",
+   "angulo_quimico": "Foi o trabalho de conservação no laboratório da Universidade Hebraica que trouxe de volta boa parte da escrita: limpar uma cerâmica de mil anos sem arrancar a tinta junto é química de restauro de alta precisão.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Times of Israel",
+     "url": "https://www.timesofisrael.com/first-ever-demon-traps-unearthed-in-israel-could-be-missing-link-in-spread-of-ancient-magic/"
+    },
+    {
+     "nome": "Jerusalem Post",
+     "url": "https://www.jpost.com/archaeology/article-917365"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "lula-video-espelhado-cinco-dedos",
+   "categoria": "misterios",
+   "data": "2026-12-17",
+   "simbolo": "Dd",
+   "nome": "Dedos de Lula",
+   "titulo": "Não, Lula não apareceu com cinco dedos na mão esquerda: o vídeo foi espelhado",
+   "resumo": "Posts no Facebook, no Instagram e no TikTok mostram Lula com cinco dedos na mão esquerda, e um deles, com mais de mil compartilhamentos, pergunta 'é impressão minha?'; nesta quinta (17), a Lupa classificou o conteúdo como falso.",
+   "teoria": "Para quem acredita que o Lula de hoje seria um sósia, a imagem seria a prova: como o presidente tem quatro dedos na mão esquerda, um Lula com cinco seria outra pessoa.",
+   "fatos": "O vídeo foi espelhado. A Lupa achou a gravação original, publicada em 28 de novembro nas redes da primeira-dama Janja, durante a live de Lula com o deputado André Janones (Rede-MG), e nela os cinco dedos que aparecem são os da mão direita. Em setembro, a Lupa, a AFP Checamos e o Aos Fatos já tinham desmentido uma foto do 7 de Setembro montada para parecer que ele tinha um quinto dedo.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Lupa",
+     "url": "https://www.agencialupa.org/verificacao/2026/12/17/video-de-lula-e-editado-para-simular-cinco-dedos-na-mao-esquerda/"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "epstein-veto-derrubado-415-5",
+   "categoria": "misterios",
+   "data": "2026-12-17",
+   "simbolo": "Ep",
+   "nome": "Arquivos Epstein",
+   "titulo": "Congresso dos EUA derruba o veto de Trump à nova lei dos arquivos de Epstein",
+   "resumo": "Trump vetou na noite de quarta (16), menos de uma hora antes de o projeto virar lei sozinho, a Lei de Transparência dos Arquivos Epstein II, e na quinta (17) a Câmara derrubou o veto por 415 a 5 e o Senado, por 98 a 1, segundo a CBS News; é só a segunda vez que o Congresso derruba um veto de Trump somando os dois mandatos, diz a CNBC.",
+   "teoria": "Quem acredita que o governo esconde nomes de gente poderosa nos arquivos viu no veto quase uma confissão: por que barrar uma lei que deixa congressistas, procuradores estaduais e vítimas processarem o Departamento de Justiça se ele descumprir a lei de 2025, que o próprio Trump assinou?",
+   "fatos": "Trump chamou o projeto de 'desastre' e de 'distração' dos democratas, disse que o Departamento de Justiça já liberou tudo o que a lei permite e que vetaria 'de novo e de novo', mas, com dois terços nas duas Casas, a lei entra em vigor e não pode ser vetada outra vez; só seis republicanos votaram para manter o veto. O procurador-geral Todd Blanche diz que vai contestar partes da lei na Justiça, alegando que ela torna promotores e agentes do FBI 'criminalmente responsáveis por um erro' e forçaria a divulgação de dados pessoais; segundo o Departamento, a busca achou cerca de 6 milhões de páginas, e umas 3 milhões ficaram de fora por duplicação, sigilo legal ou falta de relevância.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+    }
+   ],
+   "adicionado_em": "2026-12-18"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-17",
-   "titulo": "Começa a Steam Winter Sale",
-   "descricao": "A próxima grande promoção da Steam começa em 17/12, já que a de outono rolou em outubro.",
-   "categoria": "games",
-   "fonte": {
-    "nome": "Digital Citizen",
-    "url": "https://www.digitalcitizen.life/steam-autumn-sale-2026-over-winter-sale-december-17-black-friday/"
-   }
-  },
-  {
-   "data": "2026-12-17",
-   "titulo": "Tigelas mágicas de Ramla vão a público",
-   "descricao": "As duas tigelas abássidas são mostradas pela primeira vez num congresso do Instituto de Arqueologia da Universidade Hebraica, em Jerusalém.",
-   "categoria": "misterios",
-   "fonte": {
-    "nome": "Universidade Hebraica (via GlobeNewswire/Manila Times)",
-    "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/globenewswire/rare-1000-year-old-magic-bowls-unearthed-in-ramla-in-central-israel/2481519"
-   }
-  },
-  {
-   "data": "2026-12-17",
-   "titulo": "Slayer toca 'Reign in Blood' inteiro em São Paulo",
-   "descricao": "Show único no Nubank Parque (ex-Allianz Parque) pelos 40 anos do disco, com Kreator e Korzus na abertura.",
-   "categoria": "rock",
-   "fonte": {
-    "nome": "Billboard Brasil",
-    "url": "https://billboard.com.br/slayer-confirma-show-em-sp-com-kreator-e-korzus-veja-detalhes/"
-   }
-  },
-  {
-   "data": "2026-12-17",
-   "titulo": "Ariane 6 lança o satélite meteorológico europeu Metop-SG B1",
-   "descricao": "Segundo o CNES, o voo VA272 decola de Kourou às 21h36 locais (mesmo horário de Brasília) para pôr o Metop-SG B1 numa órbita polar a uns 800 km.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "CNES",
-    "url": "https://cnes.fr/evenements/va272-suivez-lancement-dariane-6-satellite-europeen-metop-sgb1"
-   }
-  },
-  {
-   "data": "2026-12-17",
-   "titulo": "Lutnick depõe no Senado sobre os chips da Nvidia",
-   "descricao": "O secretário de Comércio dos EUA, Howard Lutnick, vai ao Comitê Bancário do Senado explicar como chips avançados da Nvidia chegaram à China, com senadores pedindo a revogação das licenças de exportação.",
-   "categoria": "tecnologia",
-   "fonte": {
-    "nome": "Breitbart News",
-    "url": "https://www.breitbart.com/tech/2026/12/14/senators-call-on-howard-lutnick-to-crack-down-on-nvidia-chip-exports-to-china-southeast-asia/"
-   }
-  },
-  {
-   "data": "2026-12-17",
-   "titulo": "Congresso vota o Orçamento de 2027",
-   "descricao": "Sessão conjunta marcada para o meio-dia analisa a LOA de quase R$ 7,5 trilhões, a LDO com meta de superávit de R$ 73,22 bilhões e 36 vetos, entre eles os de reajustes a servidores.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "TV Sim Brasil",
-    "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/16/congresso-vota-orcamento-2027-36-vetos-servidores-quinta"
-   }
-  },
   {
    "data": "2026-12-18",
    "titulo": "Kreator toca em Curitiba",
@@ -15493,6 +16059,16 @@
    "fonte": {
     "nome": "NASA",
     "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/"
+   }
+  },
+  {
+   "data": "2026-12-22",
+   "titulo": "Eisenkot encontra Trump em Mar-a-Lago",
+   "descricao": "Primeiro encontro cara a cara do novo premiê de Israel com Trump, às 16h (hora da Flórida), com Irã, Gaza e segurança regional na pauta.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "ANI",
+    "url": "https://www.aninews.in/news/world/middle-east/eisenkot-trump-to-hold-first-face-to-face-meeting-at-mar-a-lago-on-dec-22-iran-gaza-regional-security-on-agenda20261217221503/"
    }
   },
   {
@@ -15626,6 +16202,16 @@
    }
   },
   {
+   "data": "2027-01-15",
+   "titulo": "Sai Stranger Than Heaven",
+   "descricao": "O jogo do RGG Studio, com tema de Snoop Dogg e Ado, chega a PS5, Xbox Series X|S, Game Pass e Steam.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "SEGA (comunicado)",
+    "url": "https://sega.prezly.com/stranger-than-heaven-free-prologue-demo-now-available"
+   }
+  },
+  {
    "data": "2027-01-20",
    "titulo": "Apresentação de gameplay de Marvel's Iron Man",
    "descricao": "A EA mostra combate, voo e customização do jogo do Motive, com transmissão no YouTube e no Disney+.",
@@ -15753,6 +16339,16 @@
    "fonte": {
     "nome": "FemMetal",
     "url": "https://femmetal.rocks/2026/12/09/delain-announce-new-album-lyra-for-april-9-2027/"
+   }
+  },
+  {
+   "data": "2027-04-17",
+   "titulo": "The Wildhearts tocam em São Paulo",
+   "descricao": "Primeiro show da banda inglesa no Brasil, um dia depois de Buenos Aires, na turnê de 'Northern Spirit'.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Louder",
+    "url": "https://www.loudersound.com/bands-artists/the-wildhearts-announce-new-album-northern-spirit-new-single-motherf-ker-in-the-sky-live-plans"
    }
   },
   {
@@ -16686,6 +17282,39 @@
    ],
    "certa": 0,
    "id": "jornada-42h-1o-dia-marinho-hora-extra"
+  },
+  {
+   "pergunta": "Como o plástico de CO₂ do RIKEN é reciclado?",
+   "opcoes": [
+    "Aquecido a 140 °C, ele solta o CO₂ de volta",
+    "Uma enzima quebra as cadeias do polímero",
+    "Uma solução de hidróxido de cálcio libera amina e guanidina e prende o CO₂ como carbonato de cálcio",
+    "Ácido sulfúrico concentrado dissolve tudo e regenera o CO₂"
+   ],
+   "certa": 2,
+   "id": "plastico-co2-ar-riken-guanidina"
+  },
+  {
+   "pergunta": "Qual música fechou o show do Slayer no Nubank Parque, segundo a 89 A Rádio Rock?",
+   "opcoes": [
+    "Raining Blood",
+    "South of Heaven",
+    "Angel of Death",
+    "Seasons in the Abyss"
+   ],
+   "certa": 0,
+   "id": "slayer-sp-reign-in-blood-setlist"
+  },
+  {
+   "pergunta": "Por qual placar a Câmara dos EUA derrubou o veto de Trump à nova lei dos arquivos de Epstein?",
+   "opcoes": [
+    "415 a 5",
+    "98 a 1",
+    "58 a 42",
+    "218 a 214"
+   ],
+   "certa": 0,
+   "id": "epstein-veto-derrubado-415-5"
   }
  ]
 }
