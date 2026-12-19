@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-18",
+ "atualizado_em": "2026-12-19",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-17"
+  "fim": "2026-12-18"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "plastico-co2-ar-riken-guanidina",
-  "starship-b24-rola-pad-39a",
-  "cs2-major-las-vegas-2028-estadio-as",
-  "lutnick-senado-audiencia-nvidia-dispara",
-  "slayer-sp-reign-in-blood-setlist",
-  "epstein-veto-derrubado-415-5"
+  "madeira-luminosa-fungo-empa",
+  "niac-2027-fase2-venus-encelado",
+  "trails-beyond-horizon-2-remakes-zero-sky-3rd",
+  "anthropic-conjectures-270-biologia",
+  "the-warning-kerosene-melhor-rock-loudwire",
+  "delta-dl500-luzes-oklahoma-starlink"
  ],
  "categorias": [
   {
@@ -16008,17 +16008,653 @@
     }
    ],
    "adicionado_em": "2026-12-18"
+  },
+  {
+   "id": "ariane6-va272-nova-data-19dez",
+   "categoria": "espaco",
+   "data": "2026-12-18",
+   "simbolo": "A6",
+   "nome": "Ariane 6",
+   "corpo": "Terra",
+   "titulo": "Ariane 6 tenta de novo neste sábado (19), às 21h36, levar o Metop-SG B1",
+   "resumo": "Depois de parar a contagem na quinta (17), a Arianespace anunciou na sexta (18) que o voo VA272 tenta de novo neste sábado (19), às 21h36 em Kourou, mesmo horário de Brasília (00h36 UTC de domingo). Em comunicado, a empresa atribuiu a parada a um 'evento técnico' que obrigou a interromper a sequência síncrona da contagem, e diz que as equipes fizeram análises e verificações antes de retomar as operações; foguete e satélite estão 'em condições estáveis e seguras'. A separação do satélite meteorológico europeu está prevista para cerca de 1h05 depois da decolagem.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Arianespace",
+     "url": "https://newsroom.arianespace.com/mission-va272-ariane-6-launch-rescheduled-for-december-19-2026/"
+    },
+    {
+     "nome": "Arianespace (atualização do voo)",
+     "url": "https://newsroom.arianespace.com/flight-va272-launch-update/"
+    },
+    {
+     "nome": "EUMETSAT",
+     "url": "https://www.eumetsat.int/metop-sgb1/launch"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "starship-b24-1o-abastecimento-39a",
+   "categoria": "espaco",
+   "data": "2026-12-18",
+   "simbolo": "SH",
+   "nome": "Super Heavy",
+   "titulo": "Flórida faz o 1º abastecimento de um Super Heavy; Texas leva o do voo 16 ao pad",
+   "resumo": "Na manhã de sexta (18), a SpaceX começou a carregar parcialmente metano e oxigênio líquidos no Booster 24, montado na nova plataforma da Starship no Complexo 39A do Kennedy, segundo a Orbital Wire; o Basenor, citando o NASASpaceflight, deu o teste como concluído, mas a SpaceX não divulgou resultados. O alvo era a tubulação e os sistemas de pressão do pad, não o foguete, que segue sem os 33 Raptor: agora ele volta ao Gigabay para receber os motores e depois retorna para o teste estático. No mesmo dia, no Texas, a SpaceX postou que o Super Heavy do voo 16 foi para a plataforma em Starbase; a decolagem segue marcada para domingo (20), às 18h de Brasília.",
+   "angulo_quimico": "É um teste de engenharia criogênica: encher pela primeira vez linhas e tanques novos com fluidos muito abaixo de zero. Segundo a Kantan.News, a etapa seguinte prevê carregar cerca de 3,6 mil toneladas (8 milhões de libras) de propelente super-resfriado.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Orbital Wire",
+     "url": "https://orbital-wire.com/commercial-spaceflight/spacex-starship-booster-24-florida-pad-rollout/"
+    },
+    {
+     "nome": "Basenor",
+     "url": "https://www.basenor.com/blogs/news/spacex-completes-first-tanking-test-of-florida-starship-booster-at-lc-39a"
+    },
+    {
+     "nome": "WKMG News 6",
+     "url": "https://www.clickorlando.com/news/local/2026/12/17/spacex-fuels-up-starship-booster-set-for-first-propellant-test-at-kennedy-space-center-friday/"
+    },
+    {
+     "nome": "Kantan.News",
+     "url": "https://kantan.news/news/spacex-conducts-first-fuel-test-at-starship-launch-pad-in-florida"
+    },
+    {
+     "nome": "SpaceX (X)",
+     "url": "https://x.com/SpaceX/status/2133995501670592889"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "niac-2027-fase2-venus-encelado",
+   "categoria": "espaco",
+   "data": "2026-12-18",
+   "simbolo": "NI",
+   "nome": "NIAC",
+   "corpo": "Vênus",
+   "titulo": "NASA banca balão que se reabastece em Vênus e robôs saltadores para Encélado",
+   "resumo": "A NASA anunciou na sexta (18) as 11 propostas que passam para a fase II do NIAC, seu programa de conceitos inovadores, cada uma com até US$ 750 mil por dois anos. Mais da metade mira o sistema solar: a Georgia Tech quer trazer para a Terra partículas das nuvens de ácido sulfúrico de Vênus, com um foguete que decola da própria atmosfera e encontra um orbitador, e o Planetary Science Institute quer balões venusianos que repõem o gás que vaza e geram energia à noite. Tem ainda o LEAP, com pequenos robôs saltadores para amostrar as plumas de Encélado, o MAGGIE, um avião solar de decolagem vertical que voaria mais de 40 mil km em um ano marciano, uma vela solar ultrafina para chegar aos polos do Sol e um detector de polímeros genéticos que não sejam DNA nem RNA em gelo de Marte.",
+   "angulo_quimico": "No balão do EVE, uma pilha de eletrólise de óxido sólido repõe o gás de flutuação e, à noite, roda ao contrário como célula a combustível; o desafio é aguentar o SO₂ do ar venusiano. Já a Georgia Tech diz ter construído e testado um sistema para manusear ácido sulfúrico concentrado, para medir o 'fundo' químico abiótico das nuvens antes de qualquer conversa sobre vida.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASA",
+     "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
+    },
+    {
+     "nome": "NASA (EVE)",
+     "url": "https://www.nasa.gov/directorates/stmd/niac/exploring-venus-with-electrolysis-eve-2/"
+    },
+    {
+     "nome": "NASA (amostras de Vênus)",
+     "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "dragonfly-dragns-espectrometro-tita",
+   "categoria": "espaco",
+   "data": "2026-12-18",
+   "simbolo": "Df",
+   "nome": "Dragonfly",
+   "corpo": "Titã",
+   "titulo": "Dragonfly recebe o DraGNS, que vai ler os elementos do chão de Titã",
+   "resumo": "A NASA contou na sexta (18) que o DraGNS, espectrômetro de raios gama e nêutrons do Dragonfly, foi integrado ao helicóptero no fim de novembro, no Laboratório de Física Aplicada (APL) da Johns Hopkins, em Maryland. O sensor de raios gama fica num dos esquis de pouso, exposto ao ar de Titã, e o de nêutrons vai dentro do veículo; juntos, dão a composição elementar do chão a cada pouso e ajudam a escolher onde fazer análises químicas detalhadas, como medir a profundidade de uma camada de gelo de água perto da superfície. O instrumento foi feito pelo APL com o Laboratório Nacional Lawrence Livermore e descende de sensores que voaram na MESSENGER e na Psyche. O Dragonfly deve ser lançado em julho de 2028 e chegar a Titã no fim de 2034.",
+   "angulo_quimico": "Como a atmosfera grossa de Titã barra os raios cósmicos, o Dragonfly leva a própria fonte de nêutrons, a FIRE, de amerício-berílio (as partículas alfa do amerício arrancam nêutrons do berílio), a ser instalada na primavera de 2027 do hemisfério norte. E os detectores de germânio de alta pureza dispensam criorresfriador: a cerca de −179 °C, a convecção do próprio ar de Titã basta.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASA Science",
+     "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "loxsat-oxigenio-liquido-orbita",
+   "categoria": "espaco",
+   "data": "2026-12-18",
+   "simbolo": "LX",
+   "nome": "LOXSAT",
+   "titulo": "LOXSAT vai testar por 9 meses como guardar e bombear oxigênio líquido em órbita",
+   "resumo": "A NASA detalhou na sexta (18) o LOXSAT, demonstração da Eta Space que deve subir no fim de dezembro num Electron da Rocket Lab, do Complexo 1, na península de Mahia (Nova Zelândia), montado num satélite Photon. Durante nove meses em órbita baixa, ele vai testar como reduzir a evaporação do oxigênio líquido, com um criorresfriador e várias camadas de isolamento refletivo, e como transferi-lo entre dois tanques internos de três jeitos: bomba mecânica, pressurização com hélio e aquecimento do tanque. Uma câmera interna vai filmar o comportamento do líquido sem gravidade. Para a NASA, dominar isso em órbita é 'um passo crucial' para as próximas etapas da exploração espacial.",
+   "angulo_quimico": "O LOX fica a uns −184 °C (cerca de −300 °F, segundo a NASA) e ferve com qualquer calor que vaze para dentro do tanque. Em microgravidade o líquido não fica no fundo, e separar líquido de vapor para bombear ou ventilar vira problema de engenharia: 'sem gravidade, os fluidos se comportam de jeitos que desafiam cada parte do sistema', diz o gerente do projeto na NASA.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "NASA",
+     "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
+    },
+    {
+     "nome": "Rocket Lab",
+     "url": "https://rocketlabcorp.com/missions/launches/loxsat/"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "methanoliparum-metano-isotopo-pesado",
+   "categoria": "quimica",
+   "data": "2026-12-17",
+   "simbolo": "CH",
+   "nome": "Metano",
+   "titulo": "Arqueia de campo de petróleo faz metano com 'assinatura' de gás geológico",
+   "resumo": "Um estudo publicado na Science na quinta (17), liderado por Lei Cheng (Chengdu) e Gunter Wegener (MARUM, Universidade de Bremen), mostra que a arqueia Methanoliparum, que vive no fundo do mar e em campos de petróleo, transforma sozinha compostos complexos do petróleo direto em metano e CO₂. O metano que ela faz é rico em ¹³C, numa faixa que se considerava típica de gás formado geologicamente; segundo o resumo do artigo, chega a δ¹³C de −41‰. Ou seja, a medida isotópica clássica pode confundir metano microbiano com geológico, e a produção microbiana em reservatórios pode estar subestimada. A Shengli Oilfield, da Sinopec, está entre as instituições do estudo.",
+   "angulo_quimico": "Micróbios que fazem metano costumam preferir o ¹²C, mais leve (efeito isotópico cinético), por isso o gás biológico sai 'leve'; a Methanoliparum quase não fraciona o carbono. Os autores alertam que, como o metano é mais volátil que o óleo, a injeção de água em campos antigos pode levar micróbios produtores de gás e criar risco de escapes descontrolados.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "EurekAlert! (MARUM)",
+     "url": "https://www.eurekalert.org/news-releases/1156677"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-oil-field-microbes-methane-chemical.html"
+    },
+    {
+     "nome": "Science",
+     "url": "https://www.science.org/doi/10.1126/science.adz3871"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "madeira-luminosa-fungo-empa",
+   "categoria": "quimica",
+   "data": "2026-12-18",
+   "simbolo": "Bl",
+   "nome": "Madeira viva",
+   "titulo": "Fungo faz madeira brilhar no escuro por mais de dois anos, mostra a Empa",
+   "resumo": "Pesquisadores da Empa, na Suíça, liderados pelo micologista Francis Schwarze, publicaram na sexta (18), na revista Matter & Light, 'princípios de projeto' para madeira luminosa viva. Blocos de freixo, faia, bordo e pinho, encharcados num meio de água, extrato de malte e fibras finas de celulose, foram infectados com o fungo Desarmillaria tabescens, que em alguns meses cresceu para dentro da madeira e abriu canais tipo 'snorkel' para levar oxigênio. As quatro espécies chegaram ao brilho máximo em 3 a 4 meses, e Schwarze mantém peças brilhando há mais de dois anos, alternando-as dentro e fora do líquido; se secam de vez, o fungo morre e a luz apaga. A faia perdeu mais massa, o pinho se manteve resistente, e o grupo já fez um colar de bordo que brilha.",
+   "angulo_quimico": "A luz verde-azulada vem de uma reação enzimática do fungo com a luciferina, disparada pelo contato com o ar. No trabalho anterior, de 2024, com madeira de balsa, a Empa mediu luz verde de 560 nm, e o efeito durava cerca de dez dias.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org (Cell Press)",
+     "url": "https://phys.org/news/2026-12-lab-grown-foxfire-wood-years.html"
+    },
+    {
+     "nome": "EurekAlert! (Empa, 2024)",
+     "url": "https://www.eurekalert.org/news-releases/1066471"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "cobalto-en3-fotoaquacao-hzb",
+   "categoria": "quimica",
+   "data": "2026-12-18",
+   "simbolo": "Co",
+   "nome": "Cobalto",
+   "titulo": "Pulso de laser abre a 'gaiola' de um complexo de cobalto tido como inerte",
+   "resumo": "Um grupo do Helmholtz-Zentrum Berlin liderado por Alexander Föhlisch mostrou no JACS que o [Co(en)₃]³⁺, um cobalto(III) abraçado por três etilenodiaminas e considerado inerte em água, reage quando atingido por pulsos intensos de laser UV. Com espectroscopia de raios X resolvida no tempo, na fonte síncrotron BESSY II, e cálculos de primeiros princípios, a equipe viu que o pulso leva o complexo a um estado excitado tripleto em que uma ligação Co–N no plano se estica 0,14 Å; em alguns picossegundos, a ponta nitrogenada de um ligante se solta e uma molécula de água se liga ao cobalto. A divulgação saiu na sexta (18).",
+   "angulo_quimico": "O título do artigo fala em fotoaquação via alongamento de ligação no estado ³T₁g, que no Co(III) d⁶ de spin baixo põe um elétron num orbital eg antiligante. Föhlisch diz que é preciso reavaliar a fotoquímica de uma classe ampla de compostos de coordenação, mas a intensidade de laser exigida é alta, e o trabalho não indica que quelatos usados para tratar resíduos tóxicos sejam inseguros.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (Helmholtz)",
+     "url": "https://phys.org/news/2026-12-uv-laser-pulses-cobalt-cage.html"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "zno-ultrassom-zinco-agua-tohoku",
+   "categoria": "quimica",
+   "data": "2026-12-18",
+   "simbolo": "Zn",
+   "nome": "Óxido de zinco",
+   "titulo": "Só zinco, água e ultrassom: Tohoku faz nanopó de ZnO sem nenhum reagente",
+   "resumo": "Pesquisadores da Universidade Tohoku, no Japão, mostraram na revista Ultrasonics Sonochemistry que dá para transformar pó de zinco metálico direto em nanopó de óxido de zinco usando só água pura e ultrassom de 45 kHz, sem precipitantes, dispersantes nem lavagem. O ultrassom sozinho converteu cerca de 50% do zinco em 24 horas; com moagem por bolinhas de zircônia, uma carga de 10 g/L ficou sem zinco metálico detectável por difração de raios X a partir de 12 horas. Na versão concentrada, 8,1 g de zinco em 50 mL de água, o equivalente a uns 200 g de ZnO por litro em conversão total, virou nanopó em 24 horas. A divulgação saiu na sexta (18).",
+   "angulo_quimico": "A moagem arranca a camada de óxido que passivaria o metal e expõe zinco novo, e o ultrassom mantém as partículas dispersas e longe das paredes do frasco; de onde vem exatamente o oxigênio é uma das perguntas que o grupo ainda quer responder. A área específica foi de 46,8 m²/g no ensaio diluído e 23,6 m²/g no concentrado.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-milling-zinc-nanoparticles-ultra-high.html"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "007-first-light-sequencia-io-amazon",
+   "categoria": "games",
+   "data": "2026-12-18",
+   "simbolo": "Bd",
+   "nome": "007 First Light",
+   "titulo": "007 First Light vai ter sequência, e Patrick Gibson volta a ser o Bond",
+   "resumo": "A IO Interactive, do Hitman, e a Amazon MGM Studios anunciaram na sexta (18) que já começaram a fazer a continuação de 007 First Light, que passou de 5 milhões de cópias vendidas e concorreu em quatro categorias do Game Awards. Segundo a Game Informer, o presidente-executivo da IO, Hakan Abrak, confirmou à IGN que Patrick Gibson segue no papel, e o comunicado promete uma aventura cinematográfica rodando o mundo, ainda sem data nem plataformas. Segundo a Variety, a história do jogo vai ser 'completamente diferente' da do filme do Bond com Robert Pattinson, que a Amazon também produz.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Game Informer",
+     "url": "https://gameinformer.com/2026/12/18/007-first-light-is-officially-getting-a-sequel-from-io-interactive"
+    },
+    {
+     "nome": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/"
+    },
+    {
+     "nome": "Variety",
+     "url": "https://variety.com/2026/gaming/news/007-first-light-sequel-storyline-details-1236978766/"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "valve-veta-demos-next-fest-34-mil-jogos",
+   "categoria": "games",
+   "data": "2026-12-18",
+   "simbolo": "St",
+   "nome": "Steam Next Fest",
+   "titulo": "Valve barra eventos de demos que tentavam tapar o buraco do Next Fest cancelado",
+   "resumo": "A Valve, que cancelou há cerca de um mês o Steam Next Fest de fevereiro de 2027, avisou num post na sexta (18) que não vai aceitar na Steam eventos de terceiros 'centrados em demos' para ocupar o lugar dele. O motivo é o mesmo do cancelamento: a fila de revisão de builds, por onde todo jogo passa antes de ser vendido, está entupida com um volume de envios que a empresa diz nunca ter visto. Segundo o Kotaku, mais de 34 mil jogos entraram na Steam em 2026, contra uns 14 mil em 2023, com recorde de títulos que declaram uso de IA. O Demo Derby, festival indie que queria preencher a lacuna, vai acontecer fora da Steam, dentro do Discovery Days.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Kotaku",
+     "url": "https://kotaku.com/valve-says-demo-focused-steam-events-trying-to-fill-the-gap-left-by-the-next-fest-cancellation-wont-be-approved-2001010833"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "trails-beyond-horizon-2-remakes-zero-sky-3rd",
+   "categoria": "games",
+   "data": "2026-12-17",
+   "simbolo": "Tr",
+   "nome": "Trails",
+   "titulo": "Falcom anuncia Trails beyond the Horizon II e remakes de Sky the 3rd e Zero",
+   "resumo": "A Nihon Falcom anunciou na quinta (17), em material para investidores, The Legend of Heroes: Trails beyond the Horizon II, que fecha o arco da República de Calvard e a história de Van Arkride, para PS5, Switch 2 e PC em 2027 no Japão (a Push Square fala em outono de lá; versão ocidental ainda sem data). O estúdio também deu sinal verde para remakes completos de Trails in the Sky the 3rd e Trails from Zero, embalado pelos remakes de Sky 1st e 2nd Chapter, mas sem plataformas nem datas; a série já passou de 10 milhões de cópias, segundo a Gematsu. A Push Square chegou a listar também um remake de Trails to Azure, mas a Gematsu só cita dois, então esse terceiro ainda é boato.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-beyond-the-horizon-ii-announced-for-ps5-switch-2-and-pc"
+    },
+    {
+     "nome": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-in-the-sky-the-3rd-and-the-legend-of-heroes-trails-from-zero-remakes-announced"
+    },
+    {
+     "nome": "Push Square",
+     "url": "https://www.pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "gta-vi-ps-blog-goty-9-platinas",
+   "categoria": "games",
+   "data": "2026-12-18",
+   "simbolo": "Gt",
+   "nome": "GTA VI",
+   "titulo": "GTA VI leva 9 das 19 platinas na votação de jogo do ano do PlayStation Blog",
+   "resumo": "Na votação dos leitores do PlayStation Blog, divulgada na sexta (18), GTA VI ficou com a platina em 9 das 19 categorias, entre elas melhor jogo de PS5, história, trilha sonora, direção de arte e uso do DualSense, e a Lucia Caminos bateu o Jason Duval por pouco como melhor personagem novo. A Rockstar ainda levou estúdio do ano, e o GTA Online venceu como melhor jogo em andamento. Fora do furacão, Hades II foi o melhor independente, Call of Duty: Modern Warfare 4 o melhor multiplayer e The Witcher 4 o mais aguardado de 2027 em diante, enquanto Resident Evil Requiem colecionou quatro ouros, todos atrás do GTA.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "PlayStation Blog",
+     "url": "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/"
+    },
+    {
+     "nome": "Inven Global",
+     "url": "https://www.invenglobal.com/articles/30225/grand-theft-auto-vi-sweeps-playstation-blog-game-of-the-year-2026-awards-with-nine-platinum-trophies"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "nvidia-conselho-carta-booker-volta-huang",
+   "categoria": "tecnologia",
+   "data": "2026-12-18",
+   "simbolo": "Nv",
+   "nome": "Nvidia",
+   "titulo": "Conselho da Nvidia diz que só trouxe Huang de volta após aval do governo Trump",
+   "resumo": "Numa carta de 16/12 ao senador democrata Cory Booker, revelada na sexta (18) pelo New York Times e obtida pela Reuters e pela NBC News, o conselho da Nvidia conta que membros e representantes conversaram entre 12 e 16 de novembro com o diretor de Inteligência Nacional, Jay Clayton, e o secretário do Tesouro, Scott Bessent, e que em 22/11 Cliff Sims, assessor de segurança nacional do vice JD Vance, garantiu que a volta de Jensen Huang não trazia risco à segurança nacional; no dia seguinte, Huang foi reconduzido. Segundo a NBC, a Nvidia diz que as conversas com Clayton e Bessent foram a pedido deles e não trataram da volta do Huang. A carta não cita Trump, que já disse ter 'fechado o acordo', e Booker reclamou disso e cobra respostas a 17 perguntas até 3 de janeiro. Na Comissão Bancária do Senado, o republicano Tim Scott ameaça obrigar o presidente do conselho, Harvey Jones, e o diretor jurídico, Tim Teter, a depor, e pediu à CIA e aos departamentos de Justiça, Tesouro e Estado que guardem documentos sobre a Nvidia e a Megaspeed.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Reuters (via Investing.com)",
+     "url": "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899"
+    },
+    {
+     "nome": "NBC News",
+     "url": "https://nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "departamento-estado-sistemas-fora-do-ar",
+   "categoria": "tecnologia",
+   "data": "2026-12-17",
+   "simbolo": "DE",
+   "nome": "Ciberataques",
+   "titulo": "Departamento de Estado dos EUA tira sistemas do ar após 'possível incidente'",
+   "resumo": "Um memorando interno revelado pela Reuters na quinta (17) mostra que o Departamento de Estado americano desligou alguns sistemas por causa de um 'possível incidente de segurança', que a equipe de resposta a ciberincidentes investiga; o texto não diz quais sistemas nem se algo vazou. O órgão não falou em invasão e disse ter sido 'extremamente agressivo' ao aplicar a correção da falha no servidor IIS da Microsoft, que a Wiz chama de 'uma das mais exploradas em memória recente'. Ainda não se sabe se o caso tem a ver com a onda de ataques com IA que já atingiu a NASA e os departamentos de Energia e de Justiça; se for invasão mesmo, será a segunda no órgão em duas semanas, depois da ferramenta de pagamentos das embaixadas, revelada pela NBC News.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Reuters (via The Star)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/18/exclusive-us-state-department-takes-some-systems-offline-following-039potential-security-incident039-internal-memo-shows"
+    },
+    {
+     "nome": "Reuters",
+     "url": "https://www.reuters.com/world/us/us-state-department-takes-some-systems-offline-following-potential-security-2026-12-17/"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "chatgpt-video-ao-vivo-15-vozes",
+   "categoria": "tecnologia",
+   "data": "2026-12-18",
+   "simbolo": "Cg",
+   "nome": "ChatGPT",
+   "titulo": "ChatGPT ganha vídeo ao vivo: aponte a câmera e converse sobre o que ela vê",
+   "resumo": "A OpenAI lançou na sexta (18) um novo modelo de voz para o ChatGPT que também enxerga: dá para apontar a câmera do celular para um cardápio em outra língua, uma peça de eletrodoméstico ou um móvel para montar e conversar sobre aquilo, ou compartilhar a tela. Segundo o TechCrunch, nos planos pagos (Plus, Pro, Business e Enterprise) ele vira o padrão com vídeo e tela, o grátis e o Go ganham uma versão mais leve, e chegam 15 vozes novas, com sotaques como inglês da Índia e da Irlanda, árabe egípcio, mandarim e turco. Segundo o Gizmodo, o próprio relatório de segurança admite um efeito colateral curioso: em testes feitos para provocar o modelo, ficou mais fácil arrancar gritos realistas dele, e a OpenAI promete ajuste no começo de janeiro.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    },
+    {
+     "nome": "Gizmodo",
+     "url": "https://gizmodo.com/openais-latest-model-sees-the-world-around-you-screams-2000854420"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "anthropic-conjectures-270-biologia",
+   "categoria": "tecnologia",
+   "data": "2026-12-17",
+   "simbolo": "Cj",
+   "nome": "Conjectures",
+   "titulo": "IA da Anthropic propõe 270 descobertas em biologia, e há US$ 100 mi para testar",
+   "resumo": "A Anthropic lançou na quinta (17) o Conjectures, um catálogo aberto com 270 hipóteses de biologia levantadas por milhares de agentes de IA que passaram dois meses vasculhando dados públicos de genomas e estruturas de proteínas; segundo o SiliconANGLE, saíram dezenas de milhares de candidatas, filtradas por outros agentes e pelos cientistas da empresa. Entre elas: vírus que podem ler o código genético em blocos de oito letras em vez de três, um gene ignorado que funciona no cérebro humano e uma família nova de receptores de olfato em tubarões, e o laboratório da Anthropic diz ter evidência preliminar para quatro, como uma família de enzimas guiadas por RNA que cortam DNA. Nada passou por revisão por pares e a empresa admite que algumas vão se mostrar falsas ou já conhecidas, por isso oferece até US$ 100 milhões em bolsas (US$ 120 mil em dinheiro e US$ 100 mil em créditos de uso por hipótese) para pesquisadores acadêmicos e de instituições sem fins lucrativos testarem, que são convidados a divulgar em até seis meses inclusive os resultados negativos.",
+   "angulo_quimico": "Enzimas guiadas por RNA que cortam DNA seguem a lógica do CRISPR-Cas9: a fita de RNA acha o alvo por pareamento de bases (ligações de hidrogênio A-T e G-C), e o sítio ativo da proteína hidrolisa a ligação fosfodiéster do esqueleto do DNA.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/"
+    },
+    {
+     "nome": "The Neuron",
+     "url": "https://www.theneuron.ai/news/anthropic-claude-conjectures-biology-grants/"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "pat-vegas-redbone-morre",
+   "categoria": "rock",
+   "data": "2026-12-17",
+   "simbolo": "Rb",
+   "nome": "Pat Vegas",
+   "titulo": "Morre Pat Vegas, do Redbone, a voz de 'Come and Get Your Love', aos 85",
+   "resumo": "Pat Vegas, baixista, vocalista e cofundador do Redbone, morreu na quinta (17), aos 85 anos, em Los Angeles; quem confirmou foi o baterista original, Peter DePoe, e os dois eram os últimos vivos da formação clássica. Lançada em 1974, 'Come and Get Your Love' chegou ao 5º lugar da Billboard Hot 100 e fez do Redbone a primeira banda de nativos americanos no top 5, e décadas depois ganhou vida nova na cena de abertura de 'Guardiões da Galáxia' (2014), voltando em 'Vingadores: Ultimato' e em 'Guardiões da Galáxia Vol. 3'. A banda entrou no Hall da Fama da Associação de Música Nativo-Americana em 2008, e Vegas ganhou um prêmio pelo conjunto da obra no Indigenous Music Awards em 2018, segundo a Rock Cellar.",
+   "ouvir": "'Come and Get Your Love' (Redbone, 1974)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Rock Cellar",
+     "url": "https://rockcellarmagazine.com/pat-vegas-redbone-dies-obituary-come-and-get-your-love/"
+    },
+    {
+     "nome": "TMZ",
+     "url": "https://www.tmz.com/2026/12/17/pat-vegas-dead/"
+    },
+    {
+     "nome": "GV Wire",
+     "url": "https://gvwire.com/2026/12/18/pat-vegas-redbone-vocalist-and-fresno-music-legend-dies-at-85/"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "the-warning-kerosene-melhor-rock-loudwire",
+   "categoria": "rock",
+   "data": "2026-12-18",
+   "simbolo": "Tw",
+   "nome": "The Warning",
+   "titulo": "Loudwire elege 'Kerosene', do The Warning, a melhor música de rock de 2026",
+   "resumo": "A Loudwire escolheu na sexta (18) 'Kerosene', das irmãs mexicanas Daniela, Paulina e Alejandra Villarreal, como a melhor música de rock de 2026, pelo ritmo pop e divertido e pela letra sobre seguir o próprio caminho e encarar os imitadores. Primeiro single do disco 'Everything's Falling', lançado em 6 de março, a faixa deu ao trio o primeiro nº 1 na parada Mainstream Rock da Billboard, e em setembro o The Warning virou a primeira banda mexicana e a primeira formada só por mulheres a chegar ao topo dessa parada. O disco foi ao 17º lugar da Billboard 200 (o anterior, 'Keep Me Fed', parou no 59º), e a turnê de 2027 começa em 5 de fevereiro, na Cidade do México.",
+   "ouvir": "'Kerosene' (The Warning, do disco 'Everything's Falling', 2026)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Loudwire",
+     "url": "https://loudwire.com/best-rock-song-2026-the-warning-kerosene/"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "ormuz-quatro-minas-e4r4-berlim",
+   "categoria": "mundo",
+   "data": "2026-12-18",
+   "simbolo": "Oz",
+   "nome": "Ormuz",
+   "titulo": "UE chama ataques do Irã de 'inaceitáveis', e o Brent fecha a semana em US$ 90",
+   "resumo": "A Guarda Revolucionária anunciou, pela agência estatal Irna, que quatro petroleiros bateram em minas na quinta (17) no Estreito de Ormuz, dois deles com explosões e incêndios ao norte do porto de Khasab, em Omã; é a versão de Teerã, segundo o Observador. Na sexta (18), o porta-voz da chefe da diplomacia europeia, Kaja Kallas, chamou de 'inaceitáveis' os ataques a navios mercantes (os relatos falam em pelo menos oito num só dia), e em Berlim os ministros de Alemanha, França, Itália, Reino Unido, Turquia, Arábia Saudita, Egito e Paquistão, o grupo E4+R4, pediram navegação 'livre, desimpedida e segura' no estreito; o alemão Johann Wadephul disse que não há solução militar e marcou a próxima reunião para o Cairo no início de 2027, segundo a EFE. O Brent para fevereiro fechou a US$ 90,02, com alta de 6,2% na semana, segundo a Nation Thailand.",
+   "angulo_quimico": "O Brent é a referência do petróleo 'leve e doce' do Mar do Norte: leve por ser pouco denso, doce por ter pouco enxofre, o que barateia o refino.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Gazeta do Povo (EFE)",
+     "url": "https://www.gazetadopovo.com.br/mundo/ue-chama-ataques-do-ira-a-navios-de-inaceitaveis-e-oito-paises-pedem-reabrir-ormuz/"
+    },
+    {
+     "nome": "Observador",
+     "url": "https://observador.pt/2026/12/18/irao-anuncia-que-quatro-petroleiros-atingiram-minas-no-estreito-de-ormuz"
+    },
+    {
+     "nome": "Nation Thailand",
+     "url": "https://www.nationthailand.com/news/world/40074805"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "ucrania-clusters-ue-zelensky-tregua",
+   "categoria": "mundo",
+   "data": "2026-12-18",
+   "simbolo": "Uc",
+   "nome": "Ucrânia na UE",
+   "titulo": "UE abre todos os capítulos com a Ucrânia, e Zelensky vê 'três chances' de trégua",
+   "resumo": "Nas conferências intergovernamentais desta sexta (18), presididas pelo ministro irlandês Thomas Byrne, a UE abriu com a Ucrânia e a Moldávia os clusters 4 (agenda verde e conectividade) e 5 (recursos, agricultura e coesão), e agora as seis áreas e os 33 capítulos de negociação estão abertos, segundo o Conselho da UE; a Hungria liberou na véspera e a Eslováquia retirou a objeção ao cluster 5, segundo o LB.ua. Abrir capítulos não é entrar no bloco: a adesão ainda deve levar anos. No mesmo dia, Zelensky disse que as tréguas de Natal, Ano-Novo e Natal ortodoxo mediadas pelos EUA são 'três oportunidades de entrar num cessar-fogo e ficar nele', desde que a Rússia também queira, segundo a France 24; a TRT World diz que ele pediu a Trump que tente estender a pausa além de 8 de janeiro.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Conselho da UE",
+     "url": "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/"
+    },
+    {
+     "nome": "LB.ua",
+     "url": "https://en.lb.ua/news/2026/12/17/55026_eu_countries_agree_open_final.html"
+    },
+    {
+     "nome": "France 24",
+     "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+    },
+    {
+     "nome": "TRT World",
+     "url": "https://www.trtworld.com/article/c16e1c59780c"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "boj-juros-1-5-maior-desde-1995",
+   "categoria": "mundo",
+   "data": "2026-12-18",
+   "simbolo": "Bj",
+   "nome": "Banco do Japão",
+   "titulo": "Banco do Japão sobe os juros para 1,5%, o maior nível desde 1995",
+   "resumo": "O Banco do Japão subiu a taxa básica de 1,25% para 1,5% nesta sexta (18), com dois votos contra no conselho de nove (Toichiro Asada e Ayano Sato queriam esperar o efeito das altas anteriores), na terceira alta de 2026, depois de junho e setembro: é a primeira vez desde 1989 que o banco sobe os juros três vezes no mesmo ano, segundo a UPI. Pesaram o iene fraco, que chegou a 162 por dólar em meados de dezembro, e o petróleo caro com a guerra no Oriente Médio; o banco estima o juro neutro entre 1,1% e 2,5% e sinaliza novas altas em 2027.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/18/japan-Bank-of-Japan-interest-rates/1411797623571/"
+    },
+    {
+     "nome": "Stock Analysis",
+     "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "lula-emendas-quase-assalto",
+   "categoria": "brasil",
+   "data": "2026-12-18",
+   "simbolo": "Em",
+   "nome": "Emendas",
+   "titulo": "Lula chama os R$ 68 bi em emendas de 'quase um assalto' e promete briga",
+   "resumo": "Num evento de filiação ao PT no Sindicato dos Metalúrgicos de São Bernardo, nesta sexta (18), Lula reagiu ao Orçamento de 2027 aprovado na quinta: 'Como é possível governar esse país? É o Congresso ter mais dinheiro do que o governo', disse, e completou: 'É quase que um assalto'. Ele avisou que essa 'pode ser a primeira briga nossa no novo mandato', que vai conversar com a liderança do PT ao voltar a Brasília e que agora é contra os fundos partidário e eleitoral, 'porque isso está promiscuindo os partidos'. Pela conta da Agência Brasil, são R$ 68,7 bilhões em emendas, R$ 57,4 bi delas individuais.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "audo-faleiro-itamaraty",
+   "categoria": "brasil",
+   "data": "2026-12-18",
+   "simbolo": "It",
+   "nome": "Itamaraty",
+   "titulo": "Lula escolhe Audo Faleiro, braço direito de Celso Amorim, para o Itamaraty",
+   "resumo": "Segundo o Metrópoles e a CNN Brasil, Lula bateu o martelo pelo diplomata Audo Faleiro para o lugar de Mauro Vieira no Itamaraty a partir de 2027, mas o anúncio oficial ainda não tinha saído na sexta (18), segundo a NSC Total. Formado em agronomia pela UFPR e diplomata desde 1996, ele é assessor-chefe adjunto da Assessoria Especial da Presidência, ao lado de Amorim, e serviu em Paris, Caracas, Quito e Genebra. A CNN relata que Faleiro defendeu que o Brasil não assinasse a declaração final do G20, enquanto Vieira, no cargo desde 2023 e avisado da troca durante a viagem ao G20, segundo o Metrópoles, preferia outras formas de protesto.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/lula-deve-anunciar-audo-faleiro-assessor-de-celso-amorim-como-chanceler"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/politica/quem-e-o-diplomata-audo-faleiro-futuro-chefe-do-itamaraty/"
+    },
+    {
+     "nome": "NSC Total",
+     "url": "https://www.nsctotal.com.br/politica/lula-muda-de-ideia-e-escolhe-diplomata-afastado-por-bolsonaro-para-comandar-o-itamaraty"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "fux-homologa-acordo-brb",
+   "categoria": "brasil",
+   "data": "2026-12-18",
+   "simbolo": "Br",
+   "nome": "BRB",
+   "titulo": "Fux homologa acordo que salva o BRB e põe o rombo do Master numa nova estatal",
+   "resumo": "O ministro Luiz Fux, do STF, homologou nesta sexta (18) o acordo entre o governo do Distrito Federal e a União para reestruturar o Banco de Brasília: o BRB segue público e sob controle do GDF, e as obrigações e ativos ligados ao Banco Master saem do balanço e vão para uma nova estatal não financeira, que assume R$ 24 bilhões em compromissos como depósitos judiciais e precatórios, segundo a Agência Brasil. A Caixa empresta R$ 3 bilhões ao BRB por 10 anos, com juros de até 100% do CDI, mas o acordo ainda depende dos Tribunais de Justiça de DF, AL, BA, MA e PB: AL, MA e PB toparam, a Bahia pediu mais prazo e o TJDFT não respondeu. A Fazenda estima o rombo do BRB em cerca de R$ 30 bilhões.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "esalq-mares-atmosfericas-insetos",
+   "categoria": "brasil",
+   "data": "2026-12-18",
+   "simbolo": "Ma",
+   "nome": "Marés do ar",
+   "titulo": "Marés da atmosfera ajudam a acertar o relógio dos insetos, mostra a Esalq",
+   "resumo": "A pressão do ar sobe e desce todo dia, como uma maré: nos trópicos a oscilação é de 3 a 4 hPa, e perto dos polos cai para 0,3 a 0,4 hPa. Pesquisadores da Esalq-USP, liderados por José Maurício Simões Bento, usaram uma câmara que mantém a pressão constante e viram que, sem a maré, a lagarta-do-cartucho antecipa em cerca de duas horas o pico em que vira adulta e a broca-da-cana passa a emergir em horários diurnos incomuns, enquanto a mosca-doméstica quase não reagiu. Nas seis espécies testadas a luz continua mandando, e a maré funciona como pista extra; o estudo saiu na Animal Behaviour, segundo a Agência FAPESP.",
+   "angulo_quimico": "O grupo é do INCT de Semioquímicos na Agricultura: no percevejo-marrom-da-soja, a maré aumentou a emissão de feromônios, as moléculas voláteis que os insetos usam para se encontrar.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Agência FAPESP",
+     "url": "https://agencia.fapesp.br/mares-atmosfericas-influenciam-o-relogio-biologico-e-o-comportamento-de-insetos/59853"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "epstein-oklahoma-processa-doj",
+   "categoria": "misterios",
+   "data": "2026-12-18",
+   "simbolo": "Ep",
+   "nome": "Epstein",
+   "titulo": "Oklahoma é o 1º estado a processar o governo Trump pela nova lei de Epstein",
+   "resumo": "Um dia depois de o Congresso derrubar o veto de Trump, o procurador-geral republicano de Oklahoma, Gentner Drummond, processou nesta sexta (18) o Departamento de Justiça na corte federal de Tulsa, pedindo que o governo liste em 14 dias e libere em 30 os registros retidos que envolvam o estado; na véspera, sobreviventes já tinham aberto duas ações, em Washington e Nova York (CBS News, KXII).",
+   "teoria": "Para quem desconfia do governo, o Departamento de Justiça segura páginas e põe tarjas nos arquivos de Epstein para proteger gente poderosa.",
+   "fatos": "O DOJ diz ter achado mais de 6 milhões de páginas e liberado cerca de 3,5 milhões, retendo o resto por dados de vítimas, duplicatas ou sigilo legal. O processo de Oklahoma parte de uma denúncia de 2020 ao FBI, e Drummond diz que não tem como saber se é verdade enquanto os nomes de testemunhas seguem escondidos; segundo a CBS, a denúncia cita Trump, e o DOJ chama de 'infundadas e falsas' as acusações contra o presidente nos arquivos. O procurador-geral Todd Blanche promete contestar partes da lei na Justiça.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/"
+    },
+    {
+     "nome": "KXII",
+     "url": "https://www.kxii.com/2026/12/18/oklahoma-ag-sues-justice-department-over-withheld-epstein-files/"
+    },
+    {
+     "nome": "Yahoo News (Newsmax)",
+     "url": "https://www.yahoo.com/news/us/articles/epstein-files-law-sparks-first-222337960.html"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "delta-dl500-luzes-oklahoma-starlink",
+   "categoria": "misterios",
+   "data": "2026-12-17",
+   "simbolo": "Dl",
+   "nome": "Voo DL500",
+   "titulo": "Pilotos da Delta veem luzes 'rápidas demais' em Oklahoma; fórum aponta Starlink",
+   "resumo": "Num áudio de controle de tráfego aéreo divulgado pelo perfil Flightdrama, a tripulação do voo DL500 da Delta (Atlanta–Los Angeles, um Airbus A350) relata na noite de 15/12, sobre o oeste de Oklahoma, 'vários contatos à frente, bem acima da nossa altitude, que parecem voar em círculos', e alguém diz que a velocidade é 'bem maior que a de qualquer avião' (IBTimes UK).",
+   "teoria": "Seriam objetos não identificados manobrando em padrões impossíveis para aviões, talvez ligados a testes militares, como a própria tripulação perguntou no rádio.",
+   "fatos": "O vídeo que circula é uma reconstrução do voo feita com dados de rastreamento, não imagem das luzes, e o áudio foi editado (uns três minutos viraram pouco mais de 30 segundos); Delta e FAA não comentaram, e sem distância medida não dá para calcular velocidade. No fórum Metabunk, o investigador 'flarkey' refez a geometria e concluiu que o avião voava na direção de onde aparecem reflexos de satélites Starlink, explicação provável mas não confirmada.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/delta-pilots-unexplained-lights-over-oklahoma-1839228"
+    },
+    {
+     "nome": "Vigília",
+     "url": "https://vigilia.com.br/pilotos-delta-ovnis-oklahoma-starlink/"
+    },
+    {
+     "nome": "New Space Economy",
+     "url": "https://newspaceeconomy.ca/2026/12/18/delta-flight-500-oklahoma-lights-flightdeck-reconstruction/"
+    }
+   ],
+   "adicionado_em": "2026-12-19"
   }
  ],
  "agenda": [
   {
-   "data": "2026-12-18",
-   "titulo": "Kreator toca em Curitiba",
-   "descricao": "Um dia depois de abrir para o Slayer em São Paulo, o Kreator faz show no Tork n' Roll, em Curitiba, com portões às 19h.",
-   "categoria": "rock",
+   "data": "2026-12-19",
+   "titulo": "Ariane 6 tenta de novo lançar o Metop-SG B1",
+   "descricao": "Nova tentativa do voo VA272 às 21h36 de Brasília (mesmo horário de Kourou), com o satélite meteorológico europeu.",
+   "categoria": "espaco",
    "fonte": {
-    "nome": "Rato de Show",
-    "url": "https://www.ratodeshow.com.br/kreator-se-apresenta-em-curitiba-nesta-sexta-um-dia-depois-de-abrir-para-o-slayer-em-sao-paulo"
+    "nome": "Arianespace",
+    "url": "https://newsroom.arianespace.com/mission-va272-ariane-6-launch-rescheduled-for-december-19-2026/"
    }
   },
   {
@@ -16069,6 +16705,16 @@
    "fonte": {
     "nome": "ANI",
     "url": "https://www.aninews.in/news/world/middle-east/eisenkot-trump-to-hold-first-face-to-face-meeting-at-mar-a-lago-on-dec-22-iran-gaza-regional-security-on-agenda20261217221503/"
+   }
+  },
+  {
+   "data": "2026-12-22",
+   "titulo": "Nintendo Direct do filme de Zelda",
+   "descricao": "Às 11h de Brasília, a Nintendo mostra as primeiras imagens do filme live-action de The Legend of Zelda, que estreia em 30 de abril de 2027 (sem notícias de jogos).",
+   "categoria": "games",
+   "fonte": {
+    "nome": "Nintendo Life",
+    "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december"
    }
   },
   {
@@ -16142,6 +16788,16 @@
    }
   },
   {
+   "data": "2027-01-03",
+   "titulo": "Prazo de Booker para o conselho da Nvidia",
+   "descricao": "Vence o prazo do senador Cory Booker para a Nvidia responder 17 perguntas sobre a volta de Jensen Huang, incluindo se o governo sugeriu que ele não seria processado.",
+   "categoria": "tecnologia",
+   "fonte": {
+    "nome": "NBC News",
+    "url": "https://nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421"
+   }
+  },
+  {
    "data": "2027-01-05",
    "titulo": "Posse de Lula para o quarto mandato",
    "descricao": "A posse do presidente reeleito está marcada para 5 de janeiro de 2027.",
@@ -16149,6 +16805,16 @@
    "fonte": {
     "nome": "CartaCapital",
     "url": "https://www.cartacapital.com.br/politica/em-nova-carta-ao-povo-brasileiro-pt-diz-que-interesses-economicos-urnas/"
+   }
+  },
+  {
+   "data": "2027-01-06",
+   "titulo": "Começa a trégua do Natal ortodoxo na Ucrânia",
+   "descricao": "Terceira pausa anunciada pela Rússia, de 6 a 8 de janeiro, que Zelensky quer estender além do dia 8.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "Kyiv Independent",
+    "url": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/"
    }
   },
   {
@@ -17315,6 +17981,39 @@
    ],
    "certa": 0,
    "id": "epstein-veto-derrubado-415-5"
+  },
+  {
+   "pergunta": "O que surpreendeu no metano produzido pela arqueia Methanoliparum, segundo o estudo na Science?",
+   "opcoes": [
+    "Ele é rico em ¹³C e parece gás de origem geológica",
+    "Ele não tem nenhum átomo de ¹³C",
+    "Ele só se forma acima de 500 °C",
+    "Ele sai misturado com hidrogênio puro"
+   ],
+   "certa": 0,
+   "id": "methanoliparum-metano-isotopo-pesado"
+  },
+  {
+   "pergunta": "Segundo a carta do conselho da Nvidia, quem garantiu em 22/11 que a volta de Jensen Huang não trazia risco à segurança nacional?",
+   "opcoes": [
+    "Cliff Sims, assessor do vice JD Vance",
+    "Howard Lutnick, secretário de Comércio",
+    "Cory Booker, senador democrata",
+    "Tim Scott, presidente da Comissão Bancária"
+   ],
+   "certa": 0,
+   "id": "nvidia-conselho-carta-booker-volta-huang"
+  },
+  {
+   "pergunta": "Quanto a pressão do ar sobe e desce por dia nos trópicos com as 'marés atmosféricas'?",
+   "opcoes": [
+    "0,3 a 0,4 hPa",
+    "3 a 4 hPa",
+    "30 a 40 hPa",
+    "300 a 400 hPa"
+   ],
+   "certa": 1,
+   "id": "esalq-mares-atmosfericas-insetos"
   }
  ]
 }
