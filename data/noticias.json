@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-19",
+ "atualizado_em": "2026-12-20",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-18"
+  "fim": "2026-12-19"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "madeira-luminosa-fungo-empa",
-  "niac-2027-fase2-venus-encelado",
-  "trails-beyond-horizon-2-remakes-zero-sky-3rd",
-  "anthropic-conjectures-270-biologia",
-  "the-warning-kerosene-melhor-rock-loudwire",
-  "delta-dl500-luzes-oklahoma-starlink"
+  "starship-voo16-empilhada-pad2",
+  "medina-tetracampeao-pipeline",
+  "faith-no-more-oakland-volta-2016",
+  "raft-the-deep-sino-de-mergulho",
+  "anthropic-trava-pesquisa-pre-treino",
+  "eletron-hidratado-protons-lmu"
  ],
  "categorias": [
   {
@@ -16644,19 +16644,552 @@
     }
    ],
    "adicionado_em": "2026-12-19"
+  },
+  {
+   "id": "ariane6-va272-ventos-21dez",
+   "categoria": "espaco",
+   "data": "2026-12-19",
+   "simbolo": "A6",
+   "nome": "Ariane 6",
+   "corpo": "Terra",
+   "titulo": "Vento em altitude segura o Ariane 6 de novo; nova tentativa é na segunda (21)",
+   "resumo": "A segunda tentativa de lançar o Metop-SG B1 também ficou no chão: a ESA informou que o voo VA272, marcado para as 21h36 de sábado (19) em Kourou (mesmo horário de Brasília), foi remarcado por causa de ventos desfavoráveis em grande altitude. A nova data é segunda (21), de novo às 21h36 locais, ou 00h36 UTC de terça (22). Segundo a atualização da Arianespace citada pela 3News, foguete e satélite seguem 'em condições estáveis e seguras'. É o 11º voo do Ariane 6, na versão Ariane 62, com dois boosters; a primeira tentativa, na quinta (17), tinha parado por um 'evento técnico'.",
+   "angulo_quimico": "O estágio central do Ariane 6 queima hidrogênio e oxigênio líquidos no motor Vulcain 2.1 (2 H₂ + O₂ → 2 H₂O), e os boosters P120C usam propelente sólido: perclorato de amônio com alumínio em pó, preso num aglutinante de polibutadieno (HTPB).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "ESA",
+     "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6"
+    },
+    {
+     "nome": "3News",
+     "url": "https://3news.com/tech/ariane-6-metop-sgb1-launch-scrubbed-winds"
+    },
+    {
+     "nome": "Cosmic Herald",
+     "url": "https://cosmicherald.com/article/ariane-6-second-scrub-metop-sgb1-new-launch-date-december-2026"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "starship-voo16-empilhada-pad2",
+   "categoria": "espaco",
+   "data": "2026-12-19",
+   "simbolo": "St",
+   "nome": "Starship",
+   "titulo": "Starship do voo 16 já está montada na torre: a janela abre às 18h deste domingo",
+   "resumo": "A SpaceX empilhou no sábado (19) a nave Ship 43 sobre o Super Heavy Booster 23 em Starbase, no Texas (no Pad 2, segundo a Space.com), e o conjunto chegou aos 124 m de altura. A janela de 75 minutos abre às 15h do horário central dos EUA neste domingo (20), 18h em Brasília, com a transmissão começando uns 30 minutos antes; 21 e 22 são datas reserva e, se nada der certo, a SpaceX para no fim de ano e volta em 4 de janeiro. Segundo a Teslarati, o plano é pegar o booster na torre cerca de 6,5 minutos após a decolagem e, se reentrada, queima de pouso e aproximação estiverem saudáveis, a nave cerca de 22h32 depois: seria a primeira vez que os dois estágios voltam à torre no mesmo voo. A nave leva 24 satélites Starlink V3.",
+   "angulo_quimico": "Booster e nave queimam metano com oxigênio líquido nos motores Raptor (CH₄ + 2 O₂ → CO₂ + 2 H₂O). Depois do voo 15, em que o booster teve de descer no mar por falta de propelente, a SpaceX aumentou a reserva para a queima de retorno e o pouso, segundo a Teslarati.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Starlust",
+     "url": "https://starlust.org/spacex-stacks-starship-flight-16-at-starbase-ahead-of-double-catch-attempt-how-to-watch-live/"
+    },
+    {
+     "nome": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos"
+    },
+    {
+     "nome": "Teslarati",
+     "url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "falcon9-amazon-leo-lf04-yaogan50",
+   "categoria": "espaco",
+   "data": "2026-12-19",
+   "simbolo": "F9",
+   "nome": "Falcon 9",
+   "titulo": "Sábado de foguetes: Falcon 9 leva 24 satélites da Amazon e China lança Yaogan",
+   "resumo": "Às 6h18 do horário da Flórida (8h18 em Brasília) deste sábado (19), no fim da janela, um Falcon 9 decolou do SLC-40, em Cabo Canaveral, com 24 satélites Amazon Leo (missão LF-04), e a SpaceX confirmou a liberação de todos. O primeiro estágio B1080, que já levou a Ax-2, o telescópio Euclid e a CRS-30, fez seu 30º voo e pousou no navio-drone A Shortfall of Gravitas. Foi a 4ª das 13 missões que a Amazon comprou no Falcon 9; segundo a Spectrum News 13, havia 432 satélites Leo em órbita antes dela, e foi o último lançamento da Flórida em 2026, o 64º do ano. Na véspera, à 1h12 de sábado em Pequim (14h12 de sexta em Brasília), um Longa Marcha 6 modificado lançou de Taiyuan o satélite de sensoriamento remoto Yaogan-50 05, no 687º voo da família Longa Marcha, segundo a Xinhua.",
+   "angulo_quimico": "Os dois foguetes queimam querosene com oxigênio líquido. A família Longa Marcha 6 é da nova geração chinesa, que trocou a dupla tóxica dos modelos antigos, dimetil-hidrazina assimétrica (UDMH) com tetróxido de nitrogênio, por querosene e LOX.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Spectrum News 13",
+     "url": "https://mynews13.com/fl/orlando/space/2026/12/18/spacex-amazon-leo-4"
+    },
+    {
+     "nome": "Tesla North",
+     "url": "https://teslanorth.com/2026/12/19/spacex-amazon-leo-lf04-launch-24-satellites/"
+    },
+    {
+     "nome": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
+    },
+    {
+     "nome": "Xinhua",
+     "url": "https://english.news.cn/20261219/347c343524f1481ea0792d8fa7777d39/c.html"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "soho-ovni-detrito-lasco",
+   "categoria": "espaco",
+   "data": "2026-12-19",
+   "simbolo": "SO",
+   "nome": "SOHO",
+   "corpo": "Sol",
+   "titulo": "O 'OVNI' que fez curva perto do Sol no vídeo do SOHO é sujeira perto da câmera",
+   "resumo": "Viralizou um vídeo da câmera LASCO C3 do observatório SOHO em que um ponto brilhante com 'asas' parece chegar perto do Sol, fazer uma curva e sumir. A EarthSky destrinchou os dados originais com o heliofísico C. Alex Young e publicou a análise no sábado (19): o ponto aparece em nove imagens feitas entre 20h18 e 22h06 UTC de 15/12 (108 minutos espremidos em 1,5 segundo de vídeo) e perde brilho até uns 2% do inicial, como um objeto pequeno iluminado pelo Sol se afastando; a exposição logo antes mostra 24 riscos de detritos. As 'asas' são da câmera, não do objeto: o ponto satura o sensor e a carga vaza pela fileira de pixels, como acontece quando Vênus ou Mercúrio entram no campo. 'Nada nessas imagens aponta para uma manobra controlada', diz o texto, que admite que a origem dos detritos segue incerta e que os dados de apontamento do SOHO não mostram sinal claro de impacto de micrometeoroide. Segundo a Cosmic Herald, algo parecido apareceu em 20/12/2022, e a equipe do SOHO concluiu na época que era um cisco a poucos metros da nave.",
+   "angulo_quimico": "As 'asas' são o chamado blooming: num sensor CCD, cada fóton solta elétrons no silício, e quando um pixel enche além da capacidade a carga extra transborda para os vizinhos e vira um traço que não existe no céu.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "EarthSky",
+     "url": "https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/"
+    },
+    {
+     "nome": "Cosmic Herald",
+     "url": "https://cosmicherald.com/article/soho-lasco-ufo-debris-near-camera-december-2026"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "eletron-hidratado-protons-lmu",
+   "categoria": "quimica",
+   "data": "2026-12-18",
+   "simbolo": "El",
+   "nome": "Elétron hidratado",
+   "titulo": "Pulsos de prótons de picossegundos flagram o elétron hidratado nascendo na água",
+   "resumo": "Um time da LMU de Munique, liderado por Jörg Schreiber, com a Queen's University Belfast, usou o laser de alta potência ATLAS-3000 para gerar pulsos de prótons de poucos picossegundos e acompanhar em tempo real o que eles fazem na água líquida. Com uma sonda de laser sincronizada, de resolução de cerca de 0,7 ps, eles viram que, com taxas de dose de até 10¹³ Gy/s (muito acima das de aceleradores convencionais), a hidratação dos elétrons arrancados atrasa até 173 ps, o rendimento de elétrons hidratados cai bastante e a meia-vida da componente lenta de decaimento despenca para uns 21 ns, contra centenas de nanossegundos ou mais em doses baixas. Nas doses mais altas aparece ainda um decaimento extra, logo depois da irradiação. O trabalho saiu na Nature Communications e foi divulgado na sexta (18).",
+   "angulo_quimico": "O elétron hidratado, e⁻(aq), é um elétron preso numa cavidade de moléculas de água com os hidrogênios virados para ele, e é um dos redutores mais fortes da química aquosa (E° ≈ −2,9 V). Na radiólise da água, ele é uma das primeiras espécies a se formar, junto com o radical OH•.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "EurekAlert! (LMU)",
+     "url": "https://www.eurekalert.org/news-releases/1156686"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-ultrashort-proton-pulses-reveal-electrons.html"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "pet-tecido-titanio-tmu",
+   "categoria": "quimica",
+   "data": "2026-12-19",
+   "simbolo": "Ti",
+   "nome": "Titânio",
+   "titulo": "Catalisador de titânio desmonta PET de garrafa e de tecido, sem ácido nem base",
+   "resumo": "O grupo de Kotohiro Nomura, da Universidade Metropolitana de Tóquio, com o Instituto de Pesquisa em Ciência e Tecnologia Industrial de Osaka, mostrou na JACS Au que catalisadores homogêneos de titânio do tipo Cp′TiCl₃ (tricloretos de ciclopentadienil-titânio) despolimerizam poliésteres por transesterificação com vários álcoois, sem ácido nem base. Com garrafas de PET e misturas de resíduo têxtil (PET com algodão, aditivos e corantes), a reação deu tereftalato e etilenoglicol com seletividade quantitativa e recuperou o algodão também de forma quantitativa; o grupo diz ainda ter convertido o resíduo têxtil em materiais poliméricos avançados. O artigo saiu on-line em 12/12 e a divulgação, em 19/12; a nota não traz temperatura, tempo nem carga de catalisador.",
+   "angulo_quimico": "Na transesterificação, o álcool (ROH) ataca a carbonila do éster e toma o lugar do etilenoglicol na cadeia: o PET vira um diéster tereftálico (ROOC–C₆H₄–COOR) mais etilenoglicol livre, os dois monômeros de volta. O mesmo grupo já tinha despolimerizado PET com etanol e um catalisador barato de ferro em 2024.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "EurekAlert! (Universidade Metropolitana de Tóquio)",
+     "url": "https://www.eurekalert.org/news-releases/1156000"
+    },
+    {
+     "nome": "Texfash (trabalho de 2024)",
+     "url": "https://texfash.com/research/japanese-researchers-find-novel-solution-to-depolymerise-pet-with-ethanol-and-inexpensive-catalyst"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "vampire-party-poncle-gratis-steam",
+   "categoria": "games",
+   "data": "2026-12-18",
+   "simbolo": "Vp",
+   "nome": "Vampire Party",
+   "titulo": "Criadores de Vampire Survivors soltam Vampire Party, grátis até este domingo",
+   "resumo": "A poncle, estúdio do Vampire Survivors, lançou sem aviso na sexta (18) o Vampire Party, um jogo de festa para até quatro pessoas, local ou online (dá para jogar sozinho também), em que a graça é arremessar objetos e até os próprios adversários uns nos outros. Na Steam, só para Windows, quem clicar em 'Add to Account' até as 13h de Brasília deste domingo (20) fica com ele de graça para sempre, segundo o Comic Bastards; depois ele passa a custar uns US$ 2. Tem 18 personagens tirados de Vampire Survivors e do spin-off Vampire Crawlers, a inspiração assumida são jogos de festa do PS1 como Crash Bash e Poy Poy, e o ComicBook avisa que dá para ver todo o conteúdo em duas ou três horas.",
+   "angulo_quimico": "O alho, a arma-símbolo da série contra os bichos da noite, só fica 'armado' quando é amassado: a enzima aliinase transforma a aliina em alicina, a molécula do cheiro forte.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/"
+    },
+    {
+     "nome": "ComicBook.com",
+     "url": "https://comicbook.com/gaming/news/steam-new-free-pc-game-vampire-survivors/"
+    },
+    {
+     "nome": "Comic Bastards",
+     "url": "https://comicbastards.com/comics/vampire-survivors-studio-drops-vampire-party-free-to-keep-this-weekend"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "raft-the-deep-sino-de-mergulho",
+   "categoria": "games",
+   "data": "2026-12-18",
+   "simbolo": "Rf",
+   "nome": "Raft: The Deep",
+   "titulo": "Raft ganha a 1ª expansão, The Deep, que desce ao fundo do mar num sino de mergulho",
+   "resumo": "Quatro anos depois de sair do acesso antecipado, o Raft, aquele survival de náufrago numa jangada, vai ganhar sua primeira expansão. A Redbeet Interactive anunciou na sexta (18) o Raft: The Deep, que troca a superfície pelas profundezas: a novidade central é um sino de mergulho para chegar a lugares até então inalcançáveis, com ruínas submersas de 'um passado esperançoso' e quebra-cabeças perigosos. A janela é o início de 2027, ainda sem data exata nem preço confirmados. Quando saiu a versão 1.0, em junho de 2022, o jogo passou de 100 mil pessoas jogando ao mesmo tempo, segundo o VGTimes.",
+   "angulo_quimico": "Sino de mergulho é a lei de Boyle na prática: a cada 10 m de água a pressão sobe cerca de 1 atm, e o ar preso lá dentro se comprime; a 10 m de profundidade ele já ocupa só metade do volume.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/"
+    },
+    {
+     "nome": "VGTimes",
+     "url": "https://vgtimes.com/news/178206-raft-the-deep-trailer-reveals-an-ocean-depth-expansion-coming-in-2027.html"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "australia-kmart-aldi-home-affairs",
+   "categoria": "tecnologia",
+   "data": "2026-12-19",
+   "simbolo": "Ka",
+   "nome": "Kmart e Aldi",
+   "titulo": "Austrália: Aldi e Kmart são atacadas, e Home Affairs tira portais do ar",
+   "resumo": "A onda de ataques na Austrália seguiu no sábado (19): a Aldi admitiu um 'incidente de segurança' em aplicativos internos e em sistemas de fornecedores, mas diz que a cadeia de abastecimento e os dados de clientes ficaram de fora, e a Kmart confirmou que foi atingida pela invasão de sexta à Yotpo, plataforma de marketing usada por mais de 35 mil marcas, que expôs nome, e-mail, número do pedido e o que cada cliente comprou (telefone, endereço, senha e dados de pagamento não vazaram), segundo o Yahoo News Australia. Não há indício de que os dois casos estejam ligados. No domingo (20), no horário australiano, foi a vez do Departamento de Assuntos Internos (Home Affairs), que tirou alguns formulários e portais do ar por precaução após um incidente num 'sistema voltado ao público', sem dizer se houve roubo de dados. Pela conta da ABC, já são mais de 60 organizações australianas atingidas nas últimas semanas, e o ministro Tony Burke pediu que ninguém saia estocando compras de Natal.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Yahoo News Australia",
+     "url": "https://au.news.yahoo.com/aldi-security-incident-and-kmart-hack-add-to-wave-of-cyber-attacks-targeting-major-retailers-223720680.html"
+    },
+    {
+     "nome": "ABC News (Austrália)",
+     "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"
+    },
+    {
+     "nome": "Free Malaysia Today (Bloomberg)",
+     "url": "https://freemalaysiatoday.com/category/world/2026/12/20/australia-s-home-affairs-unit-hacked-amid-wave-of-cyberattacks"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "anthropic-trava-pesquisa-pre-treino",
+   "categoria": "tecnologia",
+   "data": "2026-12-18",
+   "simbolo": "Pt",
+   "nome": "Pré-treino",
+   "titulo": "Anthropic vai travar pesquisa de pré-treino de IA no seu próximo modelo de ponta",
+   "resumo": "Na sexta (18), a Anthropic anunciou que o seu próximo modelo topo de linha vai recusar, por padrão para usuários externos, pesquisa sobre o pré-treino de grandes modelos de linguagem, a primeira etapa para construir uma IA desse tipo: dados de treino, tokenizadores, arquiteturas, otimizadores e escala, segundo a Reuters. O alvo são os 'multiplicadores de computação', atalhos de algoritmo que permitem treinar com menos chips e que, diz a empresa, 'não podem ser recolhidos depois de públicos', ao contrário dos chips, que saem de poucas fábricas e são mais fáceis de controlar; ela também vai treinar seus modelos públicos para melhorarem mais devagar nesse tipo de tarefa. Pesquisa fora de modelos de linguagem, como sistemas de recomendação e antifraude, segue liberada, e, nos aplicativos da empresa, um pedido barrado é avisado e repassado a um modelo anterior (na API, esse repasse é opcional), segundo o Data Phoenix. A empresa ainda testa esperar 14 dias antes de usar um novo modelo de ponta para ajudar a construir o sucessor.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Investing.com (Reuters)",
+     "url": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077"
+    },
+    {
+     "nome": "Data Phoenix",
+     "url": "https://dataphoenix.info/news/anthropic-claude-opus-pretraining-research-block"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "trump-tregua-lutnick-bessent-neoclouds",
+   "categoria": "tecnologia",
+   "data": "2026-12-18",
+   "simbolo": "Nc",
+   "nome": "Neoclouds",
+   "titulo": "Trump diz que Lutnick e Bessent fizeram as pazes, e a Nvidia aperta as neoclouds",
+   "resumo": "Depois do bate-boca sobre quem segurou a Megaspeed fora da lista negra, Trump disse na sexta (18), em Mar-a-Lago, que a briga entre Howard Lutnick (Comércio) e Scott Bessent (Tesouro) está 'praticamente resolvida': os dois diziam 'algo muito parecido, talvez com palavras diferentes', e saíram de uma reunião com ele e o chefe de gabinete Stephen Miller com 'unidade', segundo a Reuters. Nenhuma mudança de regra nem decisão sobre a Megaspeed foi anunciada. No mesmo dia, a CNBC revelou documentos em que a Nvidia pede às 'neoclouds', empresas que alugam poder de computação para IA, que avisem direto a ela sobre suspeitas de violação dos controles de exportação e que chequem até os clientes dos seus clientes, guardando registros que a Nvidia pode pedir. Duas fontes ouvidas pela CNBC esperam atrasos na entrega de chips por causa das novas exigências, e a Nvidia não quis comentar.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Yahoo News (Reuters)",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-says-bessent-lutnick-straightened-003341457.html"
+    },
+    {
+     "nome": "U.S. News (Reuters)",
+     "url": "https://www.usnews.com/news/us/articles/2026-12-18/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute"
+    },
+    {
+     "nome": "Unite.AI (CNBC)",
+     "url": "https://unite.ai/nvidia-seeks-downstream-vetting-and-violation-reports-from-neoclouds"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "faith-no-more-oakland-volta-2016",
+   "categoria": "rock",
+   "data": "2026-12-19",
+   "simbolo": "Fn",
+   "nome": "Faith No More",
+   "titulo": "Faith No More faz o 1º show em dez anos, em Oakland, com celular trancado",
+   "resumo": "Na sexta (18), o Faith No More subiu ao palco pela primeira vez desde agosto de 2016, num Fox Theater lotado (2.800 lugares) em Oakland, a cidade da banda, com o show anunciado só oito dias antes. Mike Patton, Roddy Bottum, Billy Gould e Mike Bordin tocaram com Trey Spruance de volta na guitarra (ele passou pela banda entre 1993 e 1995), e o público teve de trancar celulares, câmeras e até óculos inteligentes em bolsas Yondr; 'vocês estão incríveis', disse Patton, dando o crédito à proibição, segundo a Blabbermouth. Foram 18 músicas, abrindo com 'Cone of Shame', passando por 'Epic', 'Midlife Crisis' e 'Easy', dos Commodores, e fechando com 'I Started a Joke', dos Bee Gees, segundo o setlist.fm. O próximo show já é no Brasil: em 15 de janeiro, abrindo para o System of a Down no Maracanã.",
+   "ouvir": "'Cone of Shame' (Faith No More, do disco 'Sol Invictus', 2015), a música que abriu a volta",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/faith-no-more-plays-first-concert-in-over-a-decade-at-sold-out-oakland-homecoming-calls-phone-free-crowd-amazing"
+    },
+    {
+     "nome": "setlist.fm",
+     "url": "https://www.setlist.fm/setlist/faith-no-more/2026/fox-theater-oakland-ca-3b7ba058.html"
+    },
+    {
+     "nome": "Far Out Magazine",
+     "url": "https://faroutmagazine.co.uk/faith-no-more-play-first-show-since-2016-heres-the-full-setlist/"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "rush-sphere-18-empresas-brasil",
+   "categoria": "rock",
+   "data": "2026-12-19",
+   "simbolo": "Ru",
+   "nome": "Rush",
+   "titulo": "Rush põe 18 empresas nos visuais da Sphere, e Geddy Lee chama a turnê de 'milagre'",
+   "resumo": "Em entrevista ao programa The National, da TV canadense CBC, gravada no palco entre dois shows em Edmonton, Geddy Lee contou que a residência do Rush na Sphere de Las Vegas, entre maio e julho de 2027, está sendo preparada há uns seis meses, com reuniões quase diárias e 18 empresas do mundo todo produzindo os visuais, segundo a Blabbermouth. Lee chamou a turnê de 50 anos de 'um milagre', e ele e Alex Lifeson elogiaram a baterista Anika Nilles, que aprendeu mais de 40 músicas em cerca de um ano para assumir o lugar de Neil Peart; sobre um disco ao vivo, Lee desconversou: 'não sei, vamos ver'. Antes da Sphere, a turnê passa pelo Brasil: Curitiba (22/1), São Paulo (24/1), Rio (30/1), Belo Horizonte (1/2) e Brasília (4/2), segundo a Rolling Stone Brasil.",
+   "ouvir": "'Tom Sawyer' (Rush, do disco 'Moving Pictures', 1981)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/rush-promises-huge-production-for-2027-las-vegas-sphere-shows-we-have-almost-daily-meetings-about-it"
+    },
+    {
+     "nome": "Rolling Stone Brasil",
+     "url": "https://rollingstone.com.br/musica/rush-confirma-5-shows-no-brasil-para-janeiro-e-fevereiro-de-2027/"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "pain-of-salvation-the-deep-end",
+   "categoria": "rock",
+   "data": "2026-12-18",
+   "simbolo": "Ps",
+   "nome": "Pain of Salvation",
+   "titulo": "Pain of Salvation anuncia 'The Deep End', 1º disco em 7 anos, para 5 de março",
+   "resumo": "Os suecos do Pain of Salvation anunciaram na sexta (18) 'The Deep End', primeiro disco de estúdio desde 'Panther' (2020), com lançamento em 5 de março de 2027 pela InsideOut Music. São 11 faixas e cerca de 62 minutos, gravados e mixados por Daniel Gildenlöw e Pontus Lindmark em Eskilstuna, na Suécia, com masterização de Ted Jensen, da Sterling Sound. O primeiro single, 'From the Deep', é justamente a faixa que fecha o álbum e saiu com clipe; Gildenlöw descreve o disco como 'uma hora de realidade e honestidade' e diz que seria 'um tolo' se achasse que ele pode mudar o mundo.",
+   "ouvir": "'From the Deep' (Pain of Salvation, single do disco 'The Deep End', 2027)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/pain-of-salvation-announces-new-studio-album-the-deep-end-shares-from-the-deep-single-and-video"
+    },
+    {
+     "nome": "BraveWords",
+     "url": "https://bravewords.com/news/pain-of-salvation-set-march-release-date-for-the-deep-end-album-official-from-the-deep-video-streaming/"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "ormuz-tempestade-mais-quatro-petroleiros",
+   "categoria": "mundo",
+   "data": "2026-12-19",
+   "simbolo": "Oz",
+   "nome": "Ormuz",
+   "titulo": "Irã fala em mais 4 petroleiros em chamas em Ormuz e fecha o estreito por temporal",
+   "resumo": "A Guarda Revolucionária disse que, no sábado (19), quatro petroleiros explodiram e pegaram fogo em volta de Ormuz em poucas horas: dois teriam batido em minas ao usar rotas que ela não autorizou (um ao norte da ilha de Ghanam, outro no leste do estreito) e outros dois explodiram durante transferência de óleo de navio para navio a leste do estreito. A Guarda não deu nome de navio nem falou de vítimas, ninguém confirmou de forma independente, e o Centcom já negou versões parecidas, dizendo que nenhum navio bateu em mina nas rotas internacionais; mesmo assim, ela avisou que vai reagir 'sem limites geográficos' e que nem bandeira nem escolta militar protegem quem desrespeitar suas regras (The Defense Post). Para o Washington Post, o Irã está ampliando os ataques porque não consegue furar o bloqueio americano. À noite, o Irã ainda suspendeu toda a navegação no estreito até a manhã de domingo (20) por previsão de tempestade e ondas altas, com alerta vermelho em Bandar Abbas, Qeshm e Ormuz (Anadolu, via Yeni Şafak).",
+   "angulo_quimico": "Petroleiro meio vazio é o mais perigoso: o espaço livre nos tanques se enche de vapor de hidrocarbonetos que, com ar, entra na faixa inflamável. Por isso os navios injetam gás inerte, pobre em oxigênio, nos tanques.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/19/irans-guards-say-four-more-tankers-exploded-in-hormuz-in-one-day/"
+    },
+    {
+     "nome": "Yeni Şafak (Anadolu)",
+     "url": "https://en.yenisafak.com/world/iran-closes-strait-of-hormuz-temporarily-over-storms-3726919"
+    },
+    {
+     "nome": "The Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "zaluzhnyi-renuncia-embaixada-londres",
+   "categoria": "mundo",
+   "data": "2026-12-18",
+   "simbolo": "Za",
+   "nome": "Zaluzhnyi",
+   "titulo": "Zaluzhnyi, maior rival de Zelensky, entrega o cargo de embaixador em Londres",
+   "resumo": "Valerii Zaluzhnyi, ex-comandante das Forças Armadas da Ucrânia e embaixador no Reino Unido desde julho de 2024, entregou uma carta de demissão, confirmou na sexta (18) a porta-voz Oksana Torop, sem dar motivo; a saída só vale quando Zelensky aprovar. Uma fonte diplomática disse ao Kyiv Independent que Zelensky não foi avisado e que o gabinete soube pela imprensa, e o assessor Dmytro Lytvyn afirmou que a carta nem tinha chegado e que os dois não se falam há tempo. Zaluzhnyi é visto como favorito numa eleição: pesquisa do Rating Group no fim de novembro dava 31% a Zelensky e 18,6% a ele no 1º turno, e outras sondagens o põem ganhando um 2º turno, mas ele nega fazer campanha e é contra votar durante a guerra. A carta chega antes da troca de embaixadores que Zelensky planeja para terça (22).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/"
+    },
+    {
+     "nome": "Internazionale (Reuters)",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/19/former-ukrainian-commander-zaluzhnyi-resigns-as-ambassador-to-britain"
+    },
+    {
+     "nome": "Interfax-Ukraine",
+     "url": "https://en.interfax.com.ua/news/general/1254936.html"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "trump-lee-mar-a-lago-tropas-deficit",
+   "categoria": "mundo",
+   "data": "2026-12-18",
+   "simbolo": "Kr",
+   "nome": "Coreia do Sul",
+   "titulo": "Trump liga tropas na Coreia ao déficit e avisa Lee: sem acerto, 'teremos de sair'",
+   "resumo": "Na quarta cúpula com o presidente sul-coreano Lee Jae-myung, em Mar-a-Lago, na sexta (18), Trump repetiu que os EUA têm déficit de US$ 90 bilhões com a Coreia do Sul, disse que 45 mil soldados americanos estão lá 'sem nada em troca' e que, sem um acerto, 'teremos de sair', sem esclarecer se falava em retirada total (Herald Corp; Korea Herald, via Boston Report). Os números não batem: o Korea Herald conta um déficit de bens de US$ 81,7 bi nos dez primeiros meses do ano, e o efetivo americano no país é de cerca de 28,5 mil. Lee respondeu que cada país deve cuidar da própria defesa e prometeu gasto militar de 3,5% do PIB no longo prazo; não saiu acordo, e Trump deixou para 'um momento apropriado' o pedido coreano de submarinos nucleares. Ele ainda disse que pode encontrar Kim Jong Un 'em algum momento do ano que vem'.",
+   "angulo_quimico": "Submarino nuclear roda com urânio enriquecido num reator a bordo; por isso Seul também pede o direito de enriquecer e reprocessar urânio, tema que ficou em aberto na cúpula.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Herald Corp",
+     "url": "https://biz.heraldcorp.com/article/10974548"
+    },
+    {
+     "nome": "The Boston Report",
+     "url": "https://thebostonreport.com/2026/12/18/trump-lee-summit-troops-trade-deficit-south-korea/"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "medina-tetracampeao-pipeline",
+   "categoria": "brasil",
+   "data": "2026-12-19",
+   "simbolo": "Gm",
+   "nome": "Medina",
+   "titulo": "Medina é tetra mundial em Pipeline, 12 anos após o 1º título no mesmo mar",
+   "resumo": "Gabriel Medina garantiu no sábado (19), no Havaí, o quarto título mundial da WSL ao vencer o australiano Ethan Ewing por 12,50 a 10,27 nas quartas de final da última etapa; Ewing pegou a melhor onda da bateria (9,00), mas não achou a segunda nota. Depois Medina caiu na semi para o italiano Leonardo Fioravanti (14,84 a 10,67), que levou a etapa no desempate com o americano Griffin Colapinto, os dois com 15,10, segundo o Olimpíada Todo Dia, que lembra que o primeiro título, em 2014, também saiu em Pipeline num 19 de dezembro. Campeão em 2014, 2018 e 2021, Medina só fica atrás de Kelly Slater (11 títulos) e empata com Mark Richards, segundo o Surto Olímpico; a Agência Brasil credita cinco títulos a Richards e põe Medina em 3º. É a 9ª vez em 12 temporadas que o título fica com um brasileiro, e no feminino, segundo o Olimpíada Todo Dia, a australiana Molly Picklum bateu Carissa Moore na final e é bicampeã.",
+   "angulo_quimico": "Prancha de competição é química de compósitos: núcleo de espuma (poliuretano ou EPS) envolto em fibra de vidro e resina, de poliéster ou epóxi; a de epóxi sai mais leve e resistente.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai"
+    },
+    {
+     "nome": "Olimpíada Todo Dia",
+     "url": "https://www.olimpiadatododia.com.br/surfe/783690-resultados-pipeline-2026-medina-tetracampeao"
+    },
+    {
+     "nome": "Surto Olímpico",
+     "url": "https://www.surtoolimpico.com.br/artigo/gabriel-medina-conquista-o-tetracampeonato-mundial-de-surfe-em-pipeline"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "reforma-tributaria-adiada-1-marco",
+   "categoria": "brasil",
+   "data": "2026-12-19",
+   "simbolo": "Rt",
+   "nome": "Reforma tributária",
+   "titulo": "Governo aceita adiar a cobrança da reforma tributária para março, se o STF topar",
+   "resumo": "Um dia depois de o STF manter, por 7 a 3, o início da reforma em 1º de janeiro de 2027, a Fazenda anunciou no sábado (19), com a AGU e o Comitê Gestor do IBS, que vai propor ao Supremo um acordo para empurrar a cobrança da CBS, do IBS e do Imposto Seletivo para 1º de março; janeiro e fevereiro viram período de testes, e PIS, Cofins, IPI e IOF-Seguros continuam valendo até 28 de fevereiro. O pedido veio das confederações dos setores econômicos depois que o Senado aprovou a alíquota de referência de 10,5% para a CBS, e o Comitê Gestor avisou que, até o STF homologar, segue valendo 1º de janeiro (Agência Brasil). CNI, CNC, CNA e CNT chamaram a decisão de 'gesto responsável', mas disseram que o ideal seriam seis meses; a transição para o novo modelo continua gradual até 2033.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria"
+    },
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "tagliaferro-condenado-11-anos-stf",
+   "categoria": "brasil",
+   "data": "2026-12-19",
+   "simbolo": "Tg",
+   "nome": "Tagliaferro",
+   "titulo": "STF condena a 11 anos o ex-assessor que vazou conversas do gabinete de Moraes",
+   "resumo": "A Primeira Turma do STF condenou no sábado (19) Eduardo Tagliaferro, que chefiou a assessoria de combate à desinformação do TSE nas eleições de 2022, a 11 anos e 4 meses de prisão por violação de sigilo funcional, coação no curso do processo, obstrução de investigação de organização criminosa e tentativa de abolição do Estado Democrático de Direito. Segundo a PGR, ele vazou à imprensa, entre 2023 e 2024, conversas de assessores dos gabinetes de Moraes no STF e no TSE, que reacenderam questionamentos sobre decisões do ministro nos inquéritos das milícias digitais; o gabinete de Moraes nega irregularidades. O relator Moraes foi seguido por Dino e Zanin, e Cármen Lúcia divergiu só no crime de violação de sigilo. Tagliaferro, que também é cidadão italiano, está na Itália, que ainda não aprovou a extradição, não apresentou defesa (foi representado pela Defensoria Pública da União) e diz ser perseguido por Moraes.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "falso-relatorio-cen-aco-ucraniano",
+   "categoria": "misterios",
+   "data": "2026-12-19",
+   "simbolo": "Fe",
+   "nome": "Aço ucraniano",
+   "titulo": "Não, órgão europeu não reprovou 92% do aço da Ucrânia: o relatório não existe",
+   "resumo": "Um vídeo espalhado no X no sábado (19) diz que o Comitê Europeu de Normalização (CEN) publicou naquele dia um relatório mostrando que 92% do aço ucraniano vendido à Europa viola normas de segurança como a EN 1090 (Lead Stories).",
+   "teoria": "A Ucrânia estaria recebendo bilhões dos europeus e devolvendo 'sucata defeituosa': testes de laboratório teriam reprovado 92% dos produtos metalúrgicos do país.",
+   "fatos": "A Lead Stories não achou nada sobre Ucrânia e aço no site do CEN, nem notícia do órgão naquele dia, nem reportagem em lugar nenhum. O vídeo traz o logo da Fundação para Combater a Injustiça, criada em 2021 por Yevgeny Prigozhin, conhecido pelas 'fábricas de trolls'; quem produziu o vídeo não foi identificado, e o CEN ainda não respondeu ao pedido de comentário.",
+   "angulo_quimico": "A EN 1090 é a norma europeia que certifica a fabricação de estruturas de aço e alumínio (controle de produção, soldagem e rastreabilidade) para a marcação CE; não é um teste único de laboratório que 'reprova' um país inteiro.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Lead Stories (via Yahoo)",
+     "url": "https://www.yahoo.com/news/articles/fact-check-no-cen-report-232803385.html"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "southwest-247-objeto-midway",
+   "categoria": "misterios",
+   "data": "2026-12-18",
+   "simbolo": "Sw",
+   "nome": "Voo 247",
+   "titulo": "Piloto da Southwest passa por 'algo bem grande' no pouso em Chicago; radar não viu",
+   "resumo": "Na noite de quarta (16), quase às 19h, o voo 247 da Southwest, vindo de Atlanta, avisou a torre ao se aproximar do aeroporto Midway, em Chicago: 'Acabamos de passar por algo. Acho que não batemos. Era bem grande, e vimos rapidinho nas luzes de pouso. Não faço ideia do que era' (CBS Chicago). Foi a uns 3.200 pés, cerca de cinco milhas da pista, e o avião pousou normalmente.",
+   "teoria": "Um objeto grande e não identificado teria cruzado a rota de pouso de um jato comercial sem aparecer em nenhum sistema.",
+   "fatos": "A torre não viu nada e o radar não mostrou nada fora do normal. Segundo a UPI, um representante da FAA disse à CBS Chicago que pode ter sido efeito do tempo: nuvens baixas com as luzes do aeroporto fazem 'coisas engraçadas' aparecerem; a reportagem escrita da CBS não traz essa fala e lembra que, num caso de 2007 em O'Hare, a FAA também não detectou nada e culpou o tempo. Nas redes, as apostas são drone, balão ou ave.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "UPI",
+     "url": "https://www.upi.com/Odd_News/2026/12/18/chicago-midway-airport-mysterious-object/1901797613937/"
+    },
+    {
+     "nome": "CBS Chicago",
+     "url": "https://www.cbsnews.com/chicago/news/southwest-rather-large-object-approaching-chicago-midway-airport/"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "israel-teste-propulsao-luz-chipre",
+   "categoria": "misterios",
+   "data": "2026-12-18",
+   "simbolo": "Lz",
+   "nome": "Luz no céu",
+   "titulo": "Rastro de luz no céu de Chipre e do Líbano era teste de foguete de Israel",
+   "resumo": "Na madrugada de sexta (18), por volta das 6h28, um rastro brilhante cruzou o céu e foi fotografado e filmado em Chipre, no Líbano e no centro de Israel (Politis, Ynet).",
+   "teoria": "Uma luz estranha, vista ao mesmo tempo em três países e sem aviso, rodou as redes sem explicação, e em Israel moradores temeram de início um incidente de segurança.",
+   "fatos": "O Ministério da Defesa de Israel confirmou no X um teste, planejado com antecedência, de um sistema de propulsão de foguete lançado de uma base no centro do país, sem dizer qual; o site Kitasweather já tinha apontado o teste antes da confirmação. Israel faz testes assim com frequência, e neste mês já tinha feito o primeiro voo de teste do sistema antimísseis Arrow 4 (Ynet).",
+   "angulo_quimico": "Perto do amanhecer, o rastro lá no alto já pega luz do Sol, que ainda não nasceu para quem está no chão; a água do escapamento congela em cristais de gelo que espalham essa luz, o efeito 'água-viva espacial'.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Politis",
+     "url": "https://en.politis.com.cy/news/cy-news/1085966/israel-confirms-missile-propulsion-test-behind-light-display-over-cyprus"
+    },
+    {
+     "nome": "Ynetnews",
+     "url": "https://www.ynetnews.com/article/hj009dhfzqe"
+    }
+   ],
+   "adicionado_em": "2026-12-20"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-19",
-   "titulo": "Ariane 6 tenta de novo lançar o Metop-SG B1",
-   "descricao": "Nova tentativa do voo VA272 às 21h36 de Brasília (mesmo horário de Kourou), com o satélite meteorológico europeu.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "Arianespace",
-    "url": "https://newsroom.arianespace.com/mission-va272-ariane-6-launch-rescheduled-for-december-19-2026/"
-   }
-  },
   {
    "data": "2026-12-20",
    "titulo": "Starship tenta o voo 16 e a captura dos dois estágios",
@@ -16665,6 +17198,16 @@
    "fonte": {
     "nome": "Tesla North",
     "url": "https://teslanorth.com/2026/12/14/spacex-starship-flight-16-december-20-double-catch/"
+   }
+  },
+  {
+   "data": "2026-12-20",
+   "titulo": "Lula faz live com Janones e pode anunciar ministros",
+   "descricao": "Transmissão do 'Exército do Lula' passou de sábado para domingo, com expectativa de novos nomes do quarto mandato e dos artistas da festa da posse.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "Metrópoles",
+    "url": "https://www.metropoles.com/brasil/sob-expectativa-de-anuncios-lula-fara-live-com-janones-neste-domingo-20"
    }
   },
   {
@@ -16698,6 +17241,16 @@
    }
   },
   {
+   "data": "2026-12-21",
+   "titulo": "Ariane 6 faz a 3ª tentativa de lançar o Metop-SG B1",
+   "descricao": "Depois de dois adiamentos, o voo VA272 tenta decolar de Kourou às 21h36 locais, mesmo horário de Brasília (00h36 UTC de 22/12).",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "ESA",
+    "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6"
+   }
+  },
+  {
    "data": "2026-12-22",
    "titulo": "Eisenkot encontra Trump em Mar-a-Lago",
    "descricao": "Primeiro encontro cara a cara do novo premiê de Israel com Trump, às 16h (hora da Flórida), com Irã, Gaza e segurança regional na pauta.",
@@ -16715,6 +17268,16 @@
    "fonte": {
     "nome": "Nintendo Life",
     "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december"
+   }
+  },
+  {
+   "data": "2026-12-22",
+   "titulo": "Zelensky troca embaixadores da Ucrânia",
+   "descricao": "Zelensky planeja remanejar o corpo diplomático da Ucrânia, dias depois do pedido de demissão de Zaluzhnyi em Londres.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "Kyiv Independent",
+    "url": "https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/"
    }
   },
   {
@@ -16878,6 +17441,16 @@
    }
   },
   {
+   "data": "2027-01-15",
+   "titulo": "System of a Down e Faith No More no Maracanã",
+   "descricao": "Show único no Rio, com o Faith No More abrindo para o System of a Down menos de um mês depois da volta em Oakland.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Consequence",
+    "url": "https://consequence.net/2026/08/system-of-a-down-faith-no-more-one-off-show-brazil/"
+   }
+  },
+  {
    "data": "2027-01-20",
    "titulo": "Apresentação de gameplay de Marvel's Iron Man",
    "descricao": "A EA mostra combate, voo e customização do jogo do Motive, com transmissão no YouTube e no Disney+.",
@@ -16905,6 +17478,16 @@
    "fonte": {
     "nome": "Ultimate Classic Rock",
     "url": "https://ultimateclassicrock.com/pink-floyd-surprise-1977-concert-release/"
+   }
+  },
+  {
+   "data": "2027-01-22",
+   "titulo": "Rush abre a perna brasileira da turnê em Curitiba",
+   "descricao": "Primeiro de cinco shows no Brasil, na Arena da Baixada, antes de São Paulo, Rio, Belo Horizonte e Brasília.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Rolling Stone Brasil",
+    "url": "https://rollingstone.com.br/musica/rush-confirma-5-shows-no-brasil-para-janeiro-e-fevereiro-de-2027/"
    }
   },
   {
@@ -18014,6 +18597,39 @@
    ],
    "certa": 1,
    "id": "esalq-mares-atmosfericas-insetos"
+  },
+  {
+   "pergunta": "Segundo a análise da EarthSky, o que era o 'OVNI' que fez curva perto do Sol no vídeo do SOHO?",
+   "opcoes": [
+    "Detrito iluminado pelo Sol perto da câmera",
+    "Um cometa rasante",
+    "O planeta Vênus",
+    "Uma nave fazendo manobra"
+   ],
+   "certa": 0,
+   "id": "soho-ovni-detrito-lasco"
+  },
+  {
+   "pergunta": "Que música fechou o primeiro show do Faith No More em dez anos, em Oakland?",
+   "opcoes": [
+    "'I Started a Joke', dos Bee Gees",
+    "'Epic'",
+    "'Easy', dos Commodores",
+    "'Cone of Shame'"
+   ],
+   "certa": 0,
+   "id": "faith-no-more-oakland-volta-2016"
+  },
+  {
+   "pergunta": "Quem venceu a etapa de Pipeline em que Gabriel Medina garantiu o tetracampeonato mundial?",
+   "opcoes": [
+    "O italiano Leonardo Fioravanti",
+    "O americano Griffin Colapinto",
+    "O australiano Ethan Ewing",
+    "O brasileiro Italo Ferreira"
+   ],
+   "certa": 0,
+   "id": "medina-tetracampeao-pipeline"
   }
  ]
 }
