@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-20",
+ "atualizado_em": "2026-12-21",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-19"
+  "fim": "2026-12-20"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "starship-voo16-empilhada-pad2",
-  "medina-tetracampeao-pipeline",
-  "faith-no-more-oakland-volta-2016",
-  "raft-the-deep-sino-de-mergulho",
-  "anthropic-trava-pesquisa-pre-treino",
-  "eletron-hidratado-protons-lmu"
+  "starship-voo16-vazamento-adiado",
+  "brasil-cs2-feminino-campeao-mundial-iesf",
+  "lucas-pinheiro-vence-alta-badia",
+  "senado-eua-pacote-exportacao-chips-nvidia",
+  "gallows-frank-carter-volta-chaos-rot",
+  "altermagnetos-duas-ias-kaist"
  ],
  "categorias": [
   {
@@ -17187,29 +17187,522 @@
     }
    ],
    "adicionado_em": "2026-12-20"
+  },
+  {
+   "id": "starship-voo16-vazamento-adiado",
+   "categoria": "espaco",
+   "data": "2026-12-20",
+   "simbolo": "St",
+   "nome": "Starship",
+   "titulo": "Vazamento no solo adia o voo 16 da Starship; nova tentativa é nesta segunda",
+   "resumo": "Não foi dessa vez: a SpaceX abortou a contagem do voo 16 neste domingo (20) a uns 20 minutos da decolagem, por causa de um vazamento no sistema de abastecimento de propelente em solo, em Starbase. O problema não estava no foguete (Booster 23 com a Ship 43): o narrador Dan Huot falou em 'um vazamento no lado do solo no nosso sistema de carregamento de propelente', e a SpaceX depois chamou de 'significativo'. Musk escreveu no X que adiava 'para amanhã' e citou ainda tempo duvidoso, navios perto demais da trajetória e falhas na plataforma. A nova janela abre nesta segunda (21) às 18h de Brasília, com terça (22) de reserva; se nenhuma der certo, a equipe para até 4 de janeiro, e o plano segue o mesmo: booster na torre uns 6,5 minutos após a decolagem e nave cerca de 22,5 horas depois.",
+   "angulo_quimico": "O sistema de solo bombeia para os tanques metano líquido (ferve a cerca de −162 °C) e oxigênio líquido (−183 °C), o par que os motores Raptor queimam. A SpaceX não disse qual dos dois vazou.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+    },
+    {
+     "nome": "ShiftDelete.Net",
+     "url": "https://shiftdelete.net/en/starship-flight-16-scrub-ground-propellant-leak-new-launch-date"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "longa-marcha-8a-lote32-internet",
+   "categoria": "espaco",
+   "data": "2026-12-20",
+   "simbolo": "LM",
+   "nome": "Longa Marcha 8A",
+   "titulo": "Enquanto a Starship ficava no chão, China lança 32º lote de satélites de internet",
+   "resumo": "Um Longa Marcha 8A decolou às 21h46 deste domingo (20) em Brasília (8h46 de segunda em Pequim) do centro comercial de lançamentos de Hainan, em Wenchang, levando o 32º grupo de satélites chineses de internet em órbita baixa. Segundo a nota oficial publicada pelo People's Daily, os satélites entraram nas órbitas previstas; a nota não diz quantos eram.",
+   "angulo_quimico": "O 8A queima querosene com oxigênio líquido nos motores YF-100 do primeiro estágio e dos boosters, e hidrogênio com oxigênio líquido no segundo estágio, de 3,35 m de diâmetro.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "People's Daily",
+     "url": "https://en.people.cn/n3/2026/1221/c90000-20531449.html"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "fios-diamante-cbn-catalisador-ibs",
+   "categoria": "quimica",
+   "data": "2026-12-20",
+   "simbolo": "Di",
+   "nome": "Fios de diamante",
+   "titulo": "Ruoff propõe rotas para fazer fios de diamante e de nitreto de boro cúbico",
+   "resumo": "Rodney Ruoff, diretor do Centro de Materiais de Carbono Multidimensionais do IBS e professor da UNIST, na Coreia do Sul, publicou na National Materials uma perspectiva com experimentos para crescer fios de diamante e de nitreto de boro cúbico (cBN). O texto não traz resultado novo, só o plano. A ideia central é separar a etapa de fazer nascer o cristal certo da etapa de mantê-lo crescendo ('distingo entre iniciar o cristal desejado e continuar seu crescimento', diz ele): encostar um catalisador, líquido (vapor-líquido-sólido) ou sólido (vapor-sólido-sólido), num cristal de diamante ou cBN que já existe e alimentá-lo com átomos vindos do gás. Uma das rotas parte de fios curtos de carbeto de silício com o catalisador na ponta e mexe no suprimento de silício e carbono para ver se a ponta passa a crescer como diamante; marcação isotópica mostraria se os átomos novos entram mesmo no fio.",
+   "angulo_quimico": "No diamante e no cBN cada átomo tem quatro vizinhos (sp³); nas formas concorrentes, grafite e nitreto de boro hexagonal, tem três (sp²), e à pressão ambiente a grafite é a forma estável do carbono. Fios de Si, Ge e SiC já crescem por catalisador na ponta; diamante e cBN, de forma reprodutível, ainda não.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "EurekAlert! (IBS)",
+     "url": "https://www.eurekalert.org/news-releases/1156679"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "altermagnetos-duas-ias-kaist",
+   "categoria": "quimica",
+   "data": "2026-12-19",
+   "simbolo": "Am",
+   "nome": "Altermagnetos",
+   "titulo": "Duas IAs imperfeitas, juntas, acham oito novos candidatos a altermagneto",
+   "resumo": "O grupo de Myung Joon Han, do KAIST, combinou duas IAs com limitações diferentes para caçar altermagnetos: um modelo generativo de difusão, que inventa estruturas cristalinas com chance de ter momentos magnéticos, e uma rede neural de grafos, rápida mas imperfeita, que estima pela estrutura e composição a probabilidade de o cristal ser altermagneto. Das 51.200 estruturas geradas, o funil desceu para 426 (probabilidade de 0,9 ou mais), depois 146, 55, 9 e, no fim, 8 materiais confirmados como altermagnetos no estado mais estável por análise de simetria e cálculos DFT+U; quatro deles têm separação de spin entre os 10% maiores do conjunto de comparação. O artigo, com a Renmin University e a Microsoft Research, saiu na Advanced Materials em 27/11 e foi divulgado agora; tudo é cálculo, ainda sem síntese em laboratório.",
+   "angulo_quimico": "No altermagneto a magnetização total é zero, como num antiferromagneto, mas as bandas eletrônicas se separam por spin, como num ferromagneto. O CaMnO₃ foi descartado porque, ao aumentar o parâmetro U do DFT+U, o estado ferromagnético passou a ser o mais estável.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "EurekAlert! (KAIST)",
+     "url": "https://www.eurekalert.org/news-releases/1156721"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "brasil-cs2-feminino-campeao-mundial-iesf",
+   "categoria": "games",
+   "data": "2026-12-19",
+   "simbolo": "CS",
+   "nome": "CS2 feminino",
+   "titulo": "Brasil é campeão mundial feminino de CS2 e derruba a Polônia na final",
+   "resumo": "A seleção feminina do Brasil ganhou o ouro de Counter-Strike 2 no Mundial da IESF, a federação internacional de eSports, neste sábado (19), em Banten, na Indonésia. Na final, melhor de três, bateu a Polônia por 2 a 1: segundo o Insider Gaming, foi 13 a 6, 6 a 13 e 13 a 10 no mapa decisivo. No caminho, o Brasil passou por Portugal (2 a 1) nas quartas e pelos EUA (2 a 0) na semi; a Holanda ficou com o bronze, num torneio de 12 seleções e US$ 60 mil em prêmios.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Gaming.net",
+     "url": "https://www.gaming.net/wec-womens-counter-strike-final-results/"
+    },
+    {
+     "nome": "Insider Gaming",
+     "url": "https://insider-gaming.com/iesf-world-esports-championship-2026-winners-crowned/"
+    },
+    {
+     "nome": "RRI",
+     "url": "https://rri.co.id/olimpik/2995005/brasil-rebut-gelar-juara-counter-strike-2-women-di-iesf-wec26-banten"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "megabonk-dani-vedinad-revelado",
+   "categoria": "games",
+   "data": "2026-12-19",
+   "simbolo": "MB",
+   "nome": "Megabonk",
+   "titulo": "Criador secreto de Megabonk era o youtuber Dani, que até libera a pirataria",
+   "resumo": "O misterioso 'vedinad', que fez sozinho o roguelike Megabonk, era o youtuber DaniDev o tempo todo: vedinad é 'danidev' de trás para frente. Ele contou tudo num vídeo de 41 minutos, 'I Secretly Made a Viral Game', o primeiro do canal principal em uns quatro anos, que já passou de 6 milhões de visualizações segundo o Dexerto. O desafio nasceu de um comentário dizendo que os jogos dele só faziam sucesso por causa da fama, então ele usou modulador de voz nos devlogs, não usou o próprio público e chegou a 4 milhões de cópias, número que está na descrição do vídeo. No fim, disse que quem não pode pagar tem 'permissão total para piratear', e que o próximo passo do jogo é o multiplayer.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/gaming/youtuber-dani-returns-after-four-years-to-reveal-he-made-megabonk-and-encourages-fans-to-pirate-it-3438194/"
+    },
+    {
+     "nome": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "witcher-4-lince-medalhao-coxa-kalemba",
+   "categoria": "games",
+   "data": "2026-12-20",
+   "simbolo": "W4",
+   "nome": "Witcher 4",
+   "titulo": "Diretor de Witcher 4 diz que o trailer esconde pistas da Escola do Lince",
+   "resumo": "Em entrevista ao PC Gamer na sede da CD Projekt, em Varsóvia, o diretor Sebastian Kalemba disse que o último trailer de The Witcher 4 tem pistas sobre a nova Escola do Lince que só aparecem depois de umas 20 revistas. A principal está na segunda tomada, por volta dos 16 segundos: a Ciri leva um medalhão preso na coxa, e em nenhuma cena ele aparece no pescoço, o que, segundo Kalemba, 'diz algo sobre ela'. Material bom para teoria até 2028, quando o jogo deve sair.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/"
+    },
+    {
+     "nome": "3DMGame",
+     "url": "https://en.3dmgame.com/news/14122"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "ken-levine-bioshock-remake-fora",
+   "categoria": "games",
+   "data": "2026-12-20",
+   "simbolo": "BS",
+   "nome": "BioShock",
+   "titulo": "Ken Levine diz que não está 'de fato envolvido' no remake de BioShock",
+   "resumo": "O criador de BioShock contou ao IGN que o contato dele com o remake anunciado no Game Awards se resumiu a uma conversa de meia hora com a 2K, que quis saber o que ele mudaria. Mesmo assim, disse estar 'empolgado para conferir' e que a equipe 'sabe o que está fazendo'; o remake é tocado principalmente pela Certain Affinity e está previsto para 2028. Levine segue focado em Judas, o sucessor espiritual de BioShock, que mira 2027.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
+    },
+    {
+     "nome": "Destructoid",
+     "url": "https://www.destructoid.com/ken-levine-is-not-meaningfully-involved-with-bioshock-remake/"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "senado-eua-pacote-exportacao-chips-nvidia",
+   "categoria": "tecnologia",
+   "data": "2026-12-20",
+   "simbolo": "EX",
+   "nome": "Chips e Senado",
+   "titulo": "Senado dos EUA aprova por unanimidade pacote contra o desvio de chips de IA",
+   "resumo": "Na madrugada deste domingo (20), o Senado aprovou por consentimento unânime um pacote de controle de exportação de chips de IA, montado depois das audiências sobre o contrabando de chips da Nvidia para a China. O núcleo são três leis: a AI OVERWATCH proíbe exportar os chips de IA mais poderosos para adversários dos EUA, como China, Irã, Cuba e Coreia do Norte, a Chip Security exige verificação de localização nos chips exportados e a MATCH bloqueia a venda de máquinas de fazer chip para empresas de 'países adversários', segundo a CNBC. As fontes divergem sobre os extras (o SiliconANGLE cita uma lei sobre acesso remoto via nuvem; a CNBC, com fonte anônima, fala em punições maiores e numa lei contra a 'destilação' de modelos de IA). Agora vai para a Câmara, que pode votar já nesta semana, e Schumer disse que a lei 'levanta uma placa gigante de PARE dizendo a Jensen Huang e à Nvidia: parem de pôr os lucros acima da segurança americana'.",
+   "angulo_quimico": "A MATCH mira as máquinas de litografia: as da ASML gravam os circuitos com ultravioleta extremo, de 13,5 nm, gerado ao acertar gotículas de estanho com laser até virarem plasma.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+    },
+    {
+     "nome": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
+    },
+    {
+     "nome": "The Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/"
+    },
+    {
+     "nome": "The Hill",
+     "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "amd-ryzen-modelo-763-bilhoes-ssd",
+   "categoria": "tecnologia",
+   "data": "2026-12-20",
+   "simbolo": "AM",
+   "nome": "AMD Ryzen",
+   "titulo": "AMD roda IA de 763 bilhões de parâmetros num só chip Ryzen, com ajuda do SSD",
+   "resumo": "A AMD diz ter rodado localmente um modelo da DeepSeek com 763 bilhões de parâmetros num único Ryzen AI Max+ PRO 495, com 192 GB de memória unificada. O truque é deixar uma tabela de consulta de 135 GB no SSD NVMe, já que cada token só precisa de poucas linhas dela; o resto quase lota a máquina (um print da própria AMD mostra 171 GiB usados dos 184 GiB que a GPU enxerga). Chegou a até 32 tokens por segundo, mas com um modelo 'rascunho' menor adiantando as palavras, e a empresa chama o número de preliminar: ainda não há teste independente.",
+   "angulo_quimico": "RAM e SSD guardam bits de jeitos bem diferentes: a DRAM usa um capacitor minúsculo que vaza carga e precisa ser recarregado a cada 64 milissegundos, enquanto a flash NAND prende elétrons numa camada isolante e guarda tudo sem energia, só que bem mais devagar.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter"
+    },
+    {
+     "nome": "Yahoo Tech",
+     "url": "https://tech.yahoo.com/ai/meta-ai/articles/amd-runs-deepseek-763-billion-125000804.html"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "gallows-frank-carter-volta-chaos-rot",
+   "categoria": "rock",
+   "data": "2026-12-20",
+   "simbolo": "GL",
+   "nome": "Gallows",
+   "titulo": "Gallows voltam com Frank Carter, soltam 'Chaos' e 'Rot' e marcam show em Londres",
+   "resumo": "Os Gallows, porradaria hardcore punk britânica, reataram com a formação clássica, e Frank Carter volta aos vocais 15 anos depois de sair, em 2011. Saíram duas músicas novas, 'Chaos' e 'Rot', pela Venn Records do guitarrista Laurent Barnard, as primeiras dessa formação desde então. O primeiro show da volta é em 17 de março de 2027, na O2 Academy Brixton, em Londres, e a frase do anúncio, segundo o Louder, foi: 'Devíamos ter parado quando estávamos mortos. Mas queríamos mais.'",
+   "ouvir": "'Chaos' e 'Rot' (2026); para comparar, o disco 'Orchestra of Wolves' (2006)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Louder",
+     "url": "https://www.loudersound.com/bands-artists/gallows-reunite-with-frank-carter-share-new-songs-chaos-and-rot-announce-london-show"
+    },
+    {
+     "nome": "Theprp",
+     "url": "https://www.theprp.com/2026/12/20/news/gallows-officially-reunite-with-frank-carter-debut-two-new-tracks-alongside-comeback-show-announcement/"
+    },
+    {
+     "nome": "Kerrang!",
+     "url": "https://www.kerrang.com/gallows-reunite-with-frank-carter-for-brixton-academy-show-and-double-single-chaos-and-rot"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "bobby-barth-axe-blackfoot-morre",
+   "categoria": "rock",
+   "data": "2026-12-20",
+   "simbolo": "AX",
+   "nome": "Bobby Barth",
+   "titulo": "Morre Bobby Barth, voz e guitarra do Axe e ex-Blackfoot, aos 74 anos",
+   "resumo": "Bobby Barth, fundador, guitarrista e vocalista do Axe, banda de hard rock melódico, morreu aos 74 anos; a Cleopatra Records deu a notícia e a causa não foi divulgada. O Axe estourou com o disco 'Offering', que tinha 'Rock 'N' Roll Party In The Streets' e 'Now Or Never', e abriu turnês de Iron Maiden, Scorpions, Kiss, Judas Priest e Ozzy. Barth também passou duas vezes pelo Blackfoot, a última de 2004 a 2010, e três dias antes a gravadora tinha anunciado 'Before The Axe', com gravações da banda anterior dele, o Babyface.",
+   "ouvir": "'Rock 'N' Roll Party In The Streets', do Axe (disco 'Offering')",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Louder",
+     "url": "https://www.loudersound.com/bands-artists/bobby-barth-frontman-with-axe-and-blackfoot-dead-at-74"
+    },
+    {
+     "nome": "The Music Universe",
+     "url": "https://themusicuniverse.com/former-axe-and-blackfoot-frontman-bobby-barth-dies/"
+    },
+    {
+     "nome": "Chaoszine",
+     "url": "https://chaoszine.net/bobby-barth-axe-formerly-of-blackfoot-has-passed-away/"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "geddy-lee-angine-de-poitrine",
+   "categoria": "rock",
+   "data": "2026-12-20",
+   "simbolo": "AP",
+   "nome": "Angine de Poitrine",
+   "titulo": "Geddy Lee se diz viciado no Angine de Poitrine, o duo mascarado de Quebec",
+   "resumo": "Numa entrevista à CBC gravada entre shows do Rush em Edmonton, Geddy Lee disse que adora o Angine de Poitrine, o duo mascarado de math rock de Quebec que viralizou com seus compassos tortos: 'Acho eles ótimos. Adoro. São viciantes de assistir.' Ele ainda disse não entender como um deles 'faz tudo aquilo descalço', e a baterista da turnê, Anika Nilles, contou que curte justamente 'os compassos ímpares'. Para quem vai ver o Rush no Brasil em janeiro, é a dica de trilha para o caminho.",
+   "ouvir": "A sessão do Angine de Poitrine na rádio KEXP",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Louder",
+     "url": "https://www.loudersound.com/bands-artists/i-think-theyre-great-i-love-them-rush-star-geddy-lee-is-addicted-to-fellow-canadians-angine-de-poitrine"
+    },
+    {
+     "nome": "CBC",
+     "url": "https://www.cbc.ca/music/angine-de-poitrine-quebec-band-kexp-9.7120120"
+    },
+    {
+     "nome": "Rock Notícias",
+     "url": "https://www.rocknoticias.com.br/geddy-lee-e-anika-nilles-rush-exaltam-o-angine-de-poitrine-186609.html"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "ormuz-graneleiro-petroleiro-20dez",
+   "categoria": "mundo",
+   "data": "2026-12-20",
+   "simbolo": "Oz",
+   "nome": "Ormuz",
+   "titulo": "Mais dois navios pegam fogo em Ormuz, e o Irã busca rotas para furar o bloqueio",
+   "resumo": "No domingo (20), projéteis não identificados atingiram um petroleiro, na proa, e um graneleiro em Ormuz; os dois pegaram fogo, mas a agência britânica UKMTO diz que não houve vítimas nem vazamento, e o incêndio do petroleiro foi apagado (Al Jazeera). A Guarda Revolucionária ainda disse que outros dois petroleiros bateram em minas por usar rotas não autorizadas, coisa que ninguém confirmou: uma revisão da AFP de uns 200 ataques desde fevereiro não achou nenhum relatório de navio atingido por mina, embora a Guarda tenha culpado minas mais de 40 vezes (Iran International). O Centcom diz que já desviou 174 navios, inutilizou 7 e deixou 122 passarem por razões humanitárias; no Parlamento, o presidente Pezeshkian disse que o Irã 'buscou com vigor rotas alternativas' e quer processar o próprio petróleo, e o chanceler Araghchi avisou que 'ninguém no Irã vai se ajoelhar' diante da pressão.",
+   "angulo_quimico": "Processar o petróleo em casa é refinar: a destilação fracionada separa o cru por faixa de ebulição (gás, nafta, querosene, diesel, resíduo) e o craqueamento quebra as moléculas pesadas em leves. Só que derivado também precisa de tanque e de navio para sair do país.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
+    },
+    {
+     "nome": "Iran International",
+     "url": "https://www.iranintl.com/en/202612212278"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "protesto-direita-tel-aviv-eisenkot",
+   "categoria": "mundo",
+   "data": "2026-12-20",
+   "simbolo": "Ta",
+   "nome": "Tel Aviv",
+   "titulo": "Maior protesto contra Eisenkot fecha rodovia em Tel Aviv, e Netanyahu quer mais",
+   "resumo": "Milhares de apoiadores de Netanyahu fizeram no sábado à noite (19), em Tel Aviv, o maior protesto contra o novo governo desde a posse de Gadi Eisenkot: bloquearam a rodovia Ayalon, acenderam fogueiras e entraram em confronto com a polícia. O que mais irrita a turma é Eisenkot ter chegado lá com os votos de um partido árabe, que o apoiou na votação de 10 de dezembro sem entrar na coalizão; Netanyahu falou por vídeo e prometeu protestar 'até derrubar o governo da enganação', com Itamar Ben-Gvir e Israel Katz entre os oradores (CBS News). No domingo (20), dois dias antes de encontrar Trump, Eisenkot disse ao gabinete que apoia o direito de protestar, mas que violência é linha que não se cruza. Os números divergem: a AP (via OPB) fala em 43 policiais feridos; a CBS, em mais de 20 presos e ao menos 29 policiais feridos; o Haaretz, em 45 presos.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/"
+    },
+    {
+     "nome": "OPB (AP)",
+     "url": "https://www.opb.org/article/2026/12/20/thousands-gather-for-israel-s-biggest-protest-yet-since-prime-minister-eisenkot-took-office/"
+    },
+    {
+     "nome": "Haaretz",
+     "url": "https://www.haaretz.com/israel-news/2026-12-19/ty-article-live/.premium/netanyahu-expected-to-address-thousands-at-right-wing-rally-against-eisenkot/000001a2-8f17-deb3-adbe-cfd79e080000"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "ponte-crimeia-trilhos-parados-ue-9-85-bi",
+   "categoria": "mundo",
+   "data": "2026-12-20",
+   "simbolo": "Kr",
+   "nome": "Ponte da Crimeia",
+   "titulo": "Ucrânia para os trens da ponte da Crimeia a quatro dias da trégua de Natal",
+   "resumo": "A Ucrânia voltou a atacar no domingo (20) a ponte sobre o estreito de Kerch, já atingida na sexta (19): o Estado-Maior ucraniano fala em mais de 20 golpes na parte ferroviária e diz que o transporte 'parou completamente', e o governador instalado por Moscou, Serguei Aksionov, contou mais de 200 drones e mísseis; o tráfego de carros já estava suspenso havia mais de um mês (France 24, Il Sole 24 Ore). Do outro lado, segundo Zelensky, a Rússia lançou em uma semana uns 2.200 drones, mais de mil bombas guiadas e 25 mísseis, e um ataque a uma subestação de Zaporíjia deixou mais de 40 mil casas sem luz. Ele também disse que a UE manda € 9,85 bilhões na semana que vem, mais de € 8 bi para a defesa (o France 24 arredonda para € 9,8 bi), e a primeira trégua mediada pelos EUA vai da 0h01 de 24/12 à 0h01 de 26/12, horário de Moscou.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "France 24",
+     "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says"
+    },
+    {
+     "nome": "Il Sole 24 Ore",
+     "url": "https://en.ilsole24ore.com/art/ukraine-war-latest-news-from-moscow-new-ukrainian-attack-on-the-kerch-bridge-in-crimea-AJVjd7rC"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "senado-eua-barra-ndaa-56-42-ira",
+   "categoria": "mundo",
+   "data": "2026-12-20",
+   "simbolo": "Sn",
+   "nome": "Senado dos EUA",
+   "titulo": "Senado dos EUA trava a lei de defesa de US$ 1,15 tri por causa da guerra com o Irã",
+   "resumo": "No domingo (20), o Senado americano votou 56 a 42 para levar adiante a NDAA, a lei anual de política de defesa de US$ 1,15 trilhão, quatro votos abaixo dos 60 necessários; os democratas queriam um limite obrigatório às operações ofensivas contra o Irã, que os republicanos e a Casa Branca recusaram, e a Câmara já tinha rejeitado o texto na quarta (17), por 205 a 216 (IBTimes UK). A lei vinha sendo aprovada todo ano desde 1961, e agora ficam no limbo compras de armas e um reajuste de 5% a 6% para os militares, que sem ela recebem o automático de 3,6%, segundo o IJR. O Senado entrou em recesso, e os democratas, que assumem as duas Casas em 3 de janeiro, devem retomar o assunto; na mesma sessão, os senadores renovaram por 73 a 25, até 17 de junho de 2027, a Seção 702 da FISA, que autoriza vigiar comunicações de estrangeiros fora do país.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/us-senate-ndaa-defence-bill-stalled-iran-war-powers-1839877"
+    },
+    {
+     "nome": "IJR",
+     "url": "https://ijr.com/discover/politics-2026-12-20-senate-blocks-115-trillion-defense-bill-82e6ea91"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "lula-live-janones-dweck-marinho-margareth",
+   "categoria": "brasil",
+   "data": "2026-12-20",
+   "simbolo": "Lu",
+   "nome": "Lula 4",
+   "titulo": "Em live com Janones, Lula mantém Dweck, Marinho e Margareth e confirma Faleiro",
+   "resumo": "Na live de domingo (20) no YouTube, mediada por André Janones (Rede-MG), Lula confirmou que Esther Dweck (Gestão e Inovação), Luiz Marinho (Trabalho) e Margareth Menezes (Cultura) ficam nos cargos no mandato que começa em 5 de janeiro, e oficializou o diplomata Audo Faleiro no lugar de Mauro Vieira no Itamaraty, nome que já tinha sido antecipado na sexta (Portal O Dia, Jornal do Brasil). O MEC continua sem dono, e Lula disse que fecha o resto a partir desta segunda: 'A partir de amanhã eu defino o governo, amanhã eu defino todo mundo', com a ideia de anunciar a equipe antes do Natal. Segundo o Portal O Dia, ele também avisou que ministro alvo de denúncia de corrupção sai já na primeira e comparou a montagem do ministério à escalação de um time de futebol, com trocas ao longo do mandato.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Portal O Dia",
+     "url": "https://portalodia.com/noticias/politica/lula-confirma-mais-quatro-ministros-para-novo-mandato-mas-ainda-nao-anuncia-comando-do-mec-600004793.html"
+    },
+    {
+     "nome": "Jornal do Brasil",
+     "url": "https://www.jb.com.br/brasil/politica/2026/12/1061918-margareth-menezes-esther-dweck-e-luiz-marinho-seguem-no-governo-lula.html"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "mp-1408-brb-depositos-judiciais",
+   "categoria": "brasil",
+   "data": "2026-12-20",
+   "simbolo": "Br",
+   "nome": "BRB",
+   "titulo": "MP tira R$ 24 bi em depósitos judiciais do BRB e manda para uma nova estatal do DF",
+   "resumo": "O governo editou a Medida Provisória 1.408, assinada por Lula e pelo secretário-executivo da Fazenda, Rogério Ceron, para dar base legal ao acordo que Luiz Fux homologou na sexta (18) para reestruturar o BRB, abalado pelos prejuízos com o Banco Master (Agência Brasil). Cerca de R$ 24 bilhões em depósitos judiciais, precatórios, RPVs e fianças saem do balanço do banco e vão para uma empresa pública não financeira que o DF terá de criar, junto com bens públicos e metade dos dividendos que o DF recebe do BRB. A Caixa entra com um empréstimo de R$ 3 bilhões em 10 anos, a no máximo 100% do CDI, e assina novos convênios com os tribunais do DF, de Alagoas, da Bahia, do Maranhão e da Paraíba; um fundo de reserva, alimentado pelo aumento anual do Fundo Constitucional do DF, garante os depósitos, e a MP vale já, mas precisa passar no Congresso.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "lucas-pinheiro-vence-alta-badia",
+   "categoria": "brasil",
+   "data": "2026-12-20",
+   "simbolo": "Lp",
+   "nome": "Lucas Pinheiro",
+   "titulo": "Lucas Pinheiro vence o gigante de Alta Badia na chuva e abre 156 pontos na Copa",
+   "resumo": "Debaixo de chuva, neblina e neve molhada, Lucas Pinheiro Braathen ganhou no domingo (20) o slalom gigante de Alta Badia, na Itália, com o melhor tempo nas duas descidas: 1min48s28, 17 centésimos à frente do suíço Loïc Meillard e 29 à frente do austríaco Stefan Brennsteiner (Agência Brasil). Foi a 4ª vitória dele em 5 gigantes na temporada e a 6ª no total; Marco Odermatt ficou em 8º, e, segundo o Atleta Pro, o brasileiro agora soma 680 pontos na Copa do Mundo, 156 à frente do suíço. Nesta segunda (21) tem slalom na mesma estação.",
+   "angulo_quimico": "Para segurar a pista encharcada, a organização espalhou sal, segundo o Atleta Pro. Parece contraditório, mas o sal baixa o ponto de fusão, parte da neve derrete e esse derretimento puxa calor (calor latente) do resto da neve, que esfria abaixo de 0 °C e recongela a água entre os grãos, endurecendo a pista.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia"
+    },
+    {
+     "nome": "Atleta Pro",
+     "url": "https://www.atletapro.com.br/lucas-pinheiro-braathen-vence-alta-badia-gigante/"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "trump-relatorio-fraude-eleitoral-sigiloso",
+   "categoria": "misterios",
+   "data": "2026-12-20",
+   "simbolo": "Rs",
+   "nome": "Relatório secreto",
+   "titulo": "Trump anuncia relatório secreto sobre fraude eleitoral, que só sai 'na hora certa'",
+   "resumo": "No domingo (20), Trump disse no Truth Social que recebeu um 'Relatório sobre Fraude Eleitoral e Interferência Estrangeira' 'abrangente e altamente preciso', agradeceu ao diretor de inteligência nacional, Jay Clayton, e avisou que o texto está 'temporariamente classificado' e será liberado 'no momento apropriado' (The Guardian, via AOL).",
+   "teoria": "Para quem acha que as eleições de meio de mandato de novembro, em que os democratas tomaram as duas Casas, foram roubadas, o relatório seria a prova; na véspera, Trump falou em 'provas impressionantes' achadas pela força-tarefa da Casa Branca e repostou uma mensagem dizendo que os militares 'gravaram o roubo inteiro' (Democracy Docket).",
+   "fatos": "O escritório do diretor de inteligência (ODNI) só disse, na sexta, que concluiu uma 'avaliação obrigatória' das eleições e está enviando o relatório sigiloso ao presidente, a ministros e ao Congresso; segundo o Democracy Docket, site dedicado ao direito de voto, é a revisão de rotina exigida desde 2018, e o ODNI não afirmou publicamente ter achado fraude. Ninguém viu o conteúdo: Trump diz que sua equipe jurídica quer divulgá-lo 'nas próximas semanas' e estendeu a força-tarefa até 28 de janeiro.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "AOL (The Guardian)",
+     "url": "https://www.aol.com/articles/trump-says-us-report-election-161012000.html"
+    },
+    {
+     "nome": "Democracy Docket",
+     "url": "https://democracydocket.com/news-alerts/trump-teases-stunning-evidence-of-election-threats-from-white-house-taskforce-thats-yet-to-produce-credible-proof-of-any-fraud"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "massie-trump-leia-constituicao-epstein",
+   "categoria": "misterios",
+   "data": "2026-12-20",
+   "simbolo": "Ep",
+   "nome": "Arquivos Epstein",
+   "titulo": "Massie rebate Trump sobre a lei de Epstein: 'Ele deveria ler a Constituição'",
+   "resumo": "No 'Meet the Press', da NBC, no domingo (20), o republicano Thomas Massie, autor da nova lei dos arquivos de Epstein, respondeu a Trump, que chama a lei de inconstitucional: 'Bom, ele deveria ler a Constituição' (NBC News, via Yahoo).",
+   "teoria": "Para quem desconfia, a briga constitucional é mais um jeito de segurar os arquivos: o trecho atacado é justamente o que deixa procuradores-gerais estaduais processarem o Departamento de Justiça se ele não entregar os documentos que pedirem.",
+   "fatos": "Massie diz que copiou esse trecho da Lei Laken Riley, a primeira que Trump assinou neste mandato, e que não vai 'aceitar conselho constitucional de alguém que começou uma guerra sem autorização do Congresso'. Na Fox, o advogado da Casa Branca Will Scharf chamou a lei de 'transferência inconstitucional' do poder de aplicar leis federais para os estados, e o procurador-geral Todd Blanche disse na quinta que já há processos e que o governo pode ir à Justiça contra essa parte. Massie perdeu a primária para um candidato apoiado por Trump e deixa o mandato no começo de janeiro.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Yahoo News (NBC News)",
+     "url": "https://www.yahoo.com/news/politics/articles/thomas-massie-dismisses-trump-attacks-163338715.html"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
+  },
+  {
+   "id": "quenia-luz-ceu-starlink-nao-bate",
+   "categoria": "misterios",
+   "data": "2026-12-19",
+   "simbolo": "Ke",
+   "nome": "Luz no Quênia",
+   "titulo": "Bola de luz cruza o céu do Quênia, e a explicação do satélite Starlink não fecha",
+   "resumo": "Na noite de sexta (18), por volta das 20h44, gente em Meru, Marsabit, Kitui e outras regiões viu um objeto grande e brilhante atravessar o Quênia, do lado de Turkana até Kajiado, na fronteira com a Tanzânia, e sumir no horizonte em poucos minutos (Kenyans.co.ke).",
+   "teoria": "Teve quem falasse em OVNI: uma testemunha em Marsabit disse que a coisa era quase tão brilhante quanto a Lua e parecia soltar luz por cima e por baixo, e outra, em Kitui, viu duas luzes cercadas de algo parecido com nuvem ou fumaça.",
+   "fatos": "O Kenyans.co.ke ligou a cena à reentrada do Starlink-5823, satélite da SpaceX lançado em 2023 cuja queda estava prevista para aquele dia. Só que o registro do WTH Was That, com dados do Space-Track, põe a reentrada às 16h29 UTC sobre o Pacífico, perto do equador, uns 75 minutos antes do avistamento (20h44 no Quênia são 17h44 UTC), como notou o boletim do New Space Economy. A Agência Espacial do Quênia não tinha comentado, e o objeto segue sem identificação.",
+   "angulo_quimico": "Na reentrada, o brilho vem do ar comprimido e superaquecido à frente do objeto, que vira plasma, e do material que vaporiza; o alumínio da estrutura dos satélites, por exemplo, oxida e vira óxido de alumínio na alta atmosfera.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Kenyans.co.ke",
+     "url": "https://www.kenyans.co.ke/news/130435-mysterious-bright-object-spotted-across-kenya-linked-starlink-satellite"
+    },
+    {
+     "nome": "WTH Was That",
+     "url": "https://wthwasthat.com/reentries/starlink-5823-55786"
+    },
+    {
+     "nome": "New Space Economy",
+     "url": "https://newspaceeconomy.ca/2026/12/20/ufo-uap-news-december-20-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-21"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-20",
-   "titulo": "Starship tenta o voo 16 e a captura dos dois estágios",
-   "descricao": "Janela de 75 minutos a partir das 18h de Brasília, em Starbase, pendente de liberação regulatória, com 21 e 22 de reserva.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "Tesla North",
-    "url": "https://teslanorth.com/2026/12/14/spacex-starship-flight-16-december-20-double-catch/"
-   }
-  },
-  {
-   "data": "2026-12-20",
-   "titulo": "Lula faz live com Janones e pode anunciar ministros",
-   "descricao": "Transmissão do 'Exército do Lula' passou de sábado para domingo, com expectativa de novos nomes do quarto mandato e dos artistas da festa da posse.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "Metrópoles",
-    "url": "https://www.metropoles.com/brasil/sob-expectativa-de-anuncios-lula-fara-live-com-janones-neste-domingo-20"
-   }
-  },
   {
    "data": "2026-12-21",
    "titulo": "Fecha o prazo do reator lunar LR-1",
@@ -17248,6 +17741,26 @@
    "fonte": {
     "nome": "ESA",
     "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6"
+   }
+  },
+  {
+   "data": "2026-12-21",
+   "titulo": "Starship faz nova tentativa do voo 16",
+   "descricao": "Depois do vazamento de domingo, a janela abre às 18h de Brasília em Starbase, com terça (22) de reserva e a captura do booster prevista uns 6,5 minutos após a decolagem.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "Spaceflight Now",
+    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+   }
+  },
+  {
+   "data": "2026-12-21",
+   "titulo": "Lucas Pinheiro disputa o slalom de Alta Badia",
+   "descricao": "Um dia depois de vencer o gigante, o brasileiro volta à pista italiana para o slalom da Copa do Mundo.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia"
    }
   },
   {
@@ -17301,6 +17814,16 @@
    }
   },
   {
+   "data": "2026-12-23",
+   "titulo": "Vega C lança seis satélites radar do IRIDE",
+   "descricao": "O voo VV31 decola de Kourou às 6h44, mesmo horário de Brasília, com seis satélites Nimbus SAR do programa italiano IRIDE para uns 550 km de altitude.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "CNES",
+    "url": "https://cnes.fr/evenements/vv31-lancement-de-vega-c-6-satellites-programme-iride"
+   }
+  },
+  {
    "data": "2026-12-24",
    "titulo": "Superlua de Natal",
    "descricao": "A Lua cheia de dezembro coincide com o perigeu na noite de 23 para 24, e é a 'Superlua Fria' da véspera de Natal.",
@@ -17351,6 +17874,16 @@
    }
   },
   {
+   "data": "2027-01-02",
+   "titulo": "Saem os vencedores do Steam Awards 2026",
+   "descricao": "A votação fecha às 15h de Brasília e a Valve anuncia os vencedores na mesma hora, na página do prêmio.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "Steam",
+    "url": "https://store.steampowered.com/steamawards"
+   }
+  },
+  {
    "data": "2027-01-03",
    "titulo": "Prazo de Booker para o conselho da Nvidia",
    "descricao": "Vence o prazo do senador Cory Booker para a Nvidia responder 17 perguntas sobre a volta de Jensen Huang, incluindo se o governo sugeriu que ele não seria processado.",
@@ -17358,6 +17891,16 @@
    "fonte": {
     "nome": "NBC News",
     "url": "https://nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421"
+   }
+  },
+  {
+   "data": "2027-01-03",
+   "titulo": "Democratas assumem o Congresso dos EUA",
+   "descricao": "O novo Congresso toma posse com maioria democrata nas duas Casas e deve retomar a lei de defesa travada pela briga sobre a guerra com o Irã.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "IBTimes UK",
+    "url": "https://www.ibtimes.co.uk/us-senate-ndaa-defence-bill-stalled-iran-war-powers-1839877"
    }
   },
   {
@@ -17538,6 +18081,16 @@
    "fonte": {
     "nome": "PBX Science",
     "url": "https://pbxscience.com/apple-joins-google-in-distrusting-p-256-ca-keys-from-march-15-2027/"
+   }
+  },
+  {
+   "data": "2027-03-17",
+   "titulo": "Gallows voltam aos palcos com Frank Carter em Londres",
+   "descricao": "Primeiro show da volta da formação clássica, na O2 Academy Brixton.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Louder",
+    "url": "https://www.loudersound.com/bands-artists/gallows-reunite-with-frank-carter-share-new-songs-chaos-and-rot-announce-london-show"
    }
   },
   {
@@ -18630,6 +19183,39 @@
    ],
    "certa": 0,
    "id": "medina-tetracampeao-pipeline"
+  },
+  {
+   "pergunta": "O que fez a SpaceX adiar o voo 16 da Starship no domingo (20)?",
+   "opcoes": [
+    "Um vazamento no sistema de abastecimento de propelente em solo",
+    "Uma falha num motor Raptor do Super Heavy",
+    "Um raio que atingiu a torre de Starbase",
+    "Uma trinca no escudo térmico da Ship 43"
+   ],
+   "certa": 0,
+   "id": "starship-voo16-vazamento-adiado"
+  },
+  {
+   "pergunta": "Quem a seleção feminina do Brasil venceu na final do Mundial de CS2 da IESF?",
+   "opcoes": [
+    "Polônia",
+    "Holanda",
+    "Estados Unidos",
+    "Portugal"
+   ],
+   "certa": 0,
+   "id": "brasil-cs2-feminino-campeao-mundial-iesf"
+  },
+  {
+   "pergunta": "Segundo o Atleta Pro, quantos pontos de vantagem Lucas Pinheiro abriu sobre Marco Odermatt na Copa do Mundo após vencer em Alta Badia?",
+   "opcoes": [
+    "156",
+    "88",
+    "17",
+    "680"
+   ],
+   "certa": 0,
+   "id": "lucas-pinheiro-vence-alta-badia"
   }
  ]
 }
