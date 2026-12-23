@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-22",
+ "atualizado_em": "2026-12-23",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-21"
+  "fim": "2026-12-22"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "starship-voo16-booster-capturado",
-  "mit-amonia-litio-eletrolitos",
-  "camara-331-0-pacote-chips-trump",
-  "dream-theater-disco-setembro-2027-labrie",
-  "saqqara-khaemwaset-sarcofagos-isetnofret",
-  "luz-ceu-nordeste-starship-voo16"
+  "starship-voo16-nave-capturada-dupla",
+  "tohoku-cof-cobre-nitrato-amonia",
+  "zelda-filme-primeiro-trailer-direct",
+  "iommi-world-alone-melhor-metal-2026",
+  "agrement-daniel-perez-visto-viotti",
+  "helicoptero-cilindro-preto-sandia-uap"
  ],
  "categorias": [
   {
@@ -18297,59 +18297,637 @@
     }
    ],
    "adicionado_em": "2026-12-22"
+  },
+  {
+   "id": "starship-voo16-nave-capturada-dupla",
+   "categoria": "espaco",
+   "data": "2026-12-22",
+   "simbolo": "St",
+   "nome": "Starship",
+   "titulo": "Torre pega a nave do voo 16, e a Starship volta inteira pela 1ª vez",
+   "resumo": "Deu certo a outra metade: nesta terça (22), por volta das 16h45 de Brasília, a Ship 43 voltou a Starbase, no Texas, depois de mais de 22 horas no espaço e foi agarrada pelos braços da torre, um dia depois de o Super Heavy ter sido pego do mesmo jeito. É a primeira vez que os dois estágios da Starship são recuperados no mesmo voo, segundo a TPR; antes de voltar, a nave soltou os 24 satélites Starlink V3. Segundo a cobertura ao vivo da Space.com, ela saiu de órbita com uma queima de uns 10 segundos de um só motor Raptor e, numa primeira olhada, perdeu só duas das quase 19 mil placas do escudo térmico; ainda pela Space.com, Musk escreveu que 'nave e booster estão em boa forma e vão voar de novo', sem dar data, e o chefe da NASA, Jared Isaacman, falou em 'um limiar extraordinário' cruzado na exploração espacial.",
+   "corpo": "Terra",
+   "angulo_quimico": "Na reentrada a nave vinha a uns 26 mil km/h, e o ar espremido na frente do escudo esquenta tanto que as moléculas de N₂ e O₂ se quebram e se ionizam: é esse plasma que brilha em volta dela nas imagens. As placas cerâmicas conduzem tão pouco calor que o aço inox por baixo fica muito mais frio que a face exposta.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Space.com",
+     "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+    },
+    {
+     "nome": "SpaceNews",
+     "url": "https://spacenews.com/spacex-catches-starship-upper-stage-demonstrating-full-vehicle-recovery/"
+    },
+    {
+     "nome": "Texas Public Radio",
+     "url": "https://www.tpr.org/science-technology/2026-12-22/spacex-catches-both-stages-of-starship-rocket-in-south-texas"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "ariane6-va272-adiado-janeiro",
+   "categoria": "espaco",
+   "data": "2026-12-22",
+   "simbolo": "A6",
+   "nome": "Ariane 6",
+   "titulo": "Pane no solo trava o Ariane 6 de novo, e o Metop-SG B1 fica para janeiro",
+   "resumo": "A 4ª tentativa de lançar o satélite meteorológico europeu Metop-SG B1 nem chegou perto da decolagem: segundo a Arianespace, a contagem do voo VA272, marcado para a noite desta terça (22) em Kourou, foi interrompida por um 'evento técnico' nos equipamentos de apoio em solo, antes mesmo de o pórtico móvel recuar e de começarem as operações do foguete em si. O Ariane 6 e o satélite estão 'em condições estáveis e seguras', diz a empresa. Ainda na terça, a ESA informou que o lançamento passou para o início de janeiro de 2027, com a data exata a ser anunciada. Desde o dia 17 já foram uma parada a um minuto do fim da contagem, dois adiamentos por causa do tempo e agora este.",
+   "corpo": "Terra",
+   "angulo_quimico": "O Ariane 62 queima hidrogênio e oxigênio líquidos no estágio central (motor Vulcain 2.1) e no superior (Vinci), e o produto dessa queima é basicamente vapor d'água. Já os dois boosters P120C são de propelente sólido: perclorato de amônio como oxidante e pó de alumínio como combustível, presos num ligante de polibutadieno.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Arianespace",
+     "url": "https://newsroom.arianespace.com/launch-va272-launch-update/?lang=eng"
+    },
+    {
+     "nome": "ESA",
+     "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "iss-laco-b-caminhadas-bomba",
+   "categoria": "espaco",
+   "data": "2026-12-22",
+   "simbolo": "Ev",
+   "nome": "Resfriamento da ISS",
+   "titulo": "Um dos circuitos de resfriamento da ISS para, e NASA marca conserto no Natal",
+   "resumo": "Na segunda (21), por volta das 11h30 de Brasília, o Laço B, um dos dois circuitos externos de resfriamento da Estação Espacial Internacional, desligou sozinho, e as tentativas de religar a bomba não funcionaram. A NASA diz que a tripulação está segura e a estação, estável: o Laço A segue normal, os astronautas remanejaram cabos para passar mais carga para ele e o controle em solo desligou equipamentos não essenciais nos módulos Harmony, Columbus e Kibo, mantendo ligados o suporte de vida e os freezers com amostras científicas. Na terça (22), a agência marcou o conserto: na quinta (24), às 9h30 de Brasília, Anil Menon, da NASA, e Joshua Kutryk, da agência espacial canadense, saem para preparar a troca do módulo de bomba defeituoso, na treliça da estação, por um reserva que já está a bordo. No sábado (26), uma segunda caminhada faz a troca, e uma terceira, na terça (29), pode ser necessária para terminar de guardar a peça velha.",
+   "corpo": "Terra",
+   "angulo_quimico": "Os laços externos da ISS circulam amônia, que só congela a −78 °C e carrega muito calor por quilo; como é tóxica, ela fica do lado de fora, e por dentro quem circula é água, que passa o calor para a amônia em trocadores de calor. Em 2010 uma bomba do Laço A também pifou e foi trocada numa série de caminhadas espaciais.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASA (blog da estação)",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/"
+    },
+    {
+     "nome": "NASA",
+     "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "voyager1-volta-ciencia-dez",
+   "categoria": "espaco",
+   "data": "2026-12-22",
+   "simbolo": "Vg",
+   "nome": "Voyager 1",
+   "titulo": "Voyager 1 volta a mandar ciência para a Terra pela 1ª vez em mais de um mês",
+   "resumo": "A NASA confirmou nesta terça (22) que a Voyager 1 voltou a enviar dados científicos: a equipe mandou o comando para os instrumentos voltarem a transmitir no dia 17, e os primeiros dados chegaram às antenas da Rede de Espaço Profundo no dia 19. A sonda tinha parado de mandar ciência e telemetria em 14 de novembro (só o sinal da portadora continuava) e recuperou a telemetria em 8 de dezembro, depois que os engenheiros restauraram as configurações do computador que empacota os dados, com ajuda de documentos de um episódio parecido de 45 anos atrás. Ainda falta trabalho: a sonda mandou o conteúdo da memória de dois dos seus três computadores, o relógio do terceiro deve estar fora de sincronia e há um ajuste de apontamento previsto para as primeiras semanas de 2027. Tudo é lento porque ela está a pouco mais de um dia-luz, uns 25,9 bilhões de km: cada comando leva um dia para chegar e a resposta, outro para voltar.",
+   "angulo_quimico": "A Voyager vive de geradores termoelétricos a plutônio-238: o calor do decaimento alfa (meia-vida de 87,7 anos) vira eletricidade em termopares, sem nenhuma peça móvel. Como a potência cai um pouco a cada ano, a equipe vem desligando aquecedores e instrumentos ao longo do tempo para manter o resto funcionando.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASA Science",
+     "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "haumea-nucleo-rocha-manto-gelo",
+   "categoria": "espaco",
+   "data": "2026-12-21",
+   "simbolo": "Hm",
+   "nome": "Haumea",
+   "titulo": "Haumea, o planeta anão em forma de ovo, tem núcleo de rocha e manto de gelo",
+   "resumo": "Haumea, planeta anão do Cinturão de Kuiper, além de Netuno, gira em cerca de 3,9 horas e por isso é achatado como um ovo: tem uns 2.000 km de largura no equador e mais ou menos metade disso de altura. Um estudo publicado nesta segunda (21) no Astrophysical Journal Letters, liderado por Ben Proudfoot, da Universidade da Flórida Central, usou dados novos e de arquivo do Hubble sobre as órbitas das duas luas de Haumea para medir o formato do campo gravitacional dele, e só modelos de duas camadas encaixam: um núcleo rochoso denso coberto por um manto de gelo de uns 160 km de espessura. 'A gente achava havia muito tempo que Haumea tinha camadas, mas nunca tinha tido evidência quantitativa', disse o coautor Darin Ragozzine, da Universidade Brigham Young. A equipe sugere que ele pode ter tido um oceano sob a superfície por centenas de milhões de anos, depois que o núcleo se formou e esquentou a camada de gelo.",
+   "corpo": "Haumea",
+   "angulo_quimico": "Diferenciação é separação por densidade, tipo água e óleo: se o corpo esquenta o bastante, a rocha (uns 3 g/cm³) afunda e o gelo de água (menos de 1 g/cm³) sobe. Num corpo gelado e pequeno, boa parte desse calor vem do decaimento de elementos radioativos presos na rocha.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASA Science",
+     "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "tohoku-cof-cobre-nitrato-amonia",
+   "categoria": "quimica",
+   "data": "2026-12-22",
+   "simbolo": "Cu",
+   "nome": "TU-24-Cu",
+   "titulo": "Armação orgânica em volta do cobre faz nitrato virar amônia com 92% de eficiência",
+   "resumo": "Pesquisadores da Universidade Tohoku, no Japão, e da SRM University, na Índia, criaram o TU-24-Cu, uma rede orgânica covalente (COF) unidimensional em que o cobre fica preso em 'bolsos' de fenantrolina, ligados por pontes de etinila a núcleos de pireno. A ideia, nas palavras de Saikat Das, foi 'projetar toda a arquitetura molecular em volta do átomo de cobre', em vez de mexer só no metal. Na redução eletroquímica de nitrato, o material mandou 92,0% da carga elétrica para amônia a −0,7 V (vs. RHE), chegou a 1,71 mg de NH₃ por hora por cm² a −0,8 V e manteve a seletividade por 15 ciclos seguidos; marcação isotópica confirmou que a amônia vinha mesmo do nitrato, e pouco nitrito se acumulou. O trabalho foi aceito no Journal of the American Chemical Society e, segundo Yuichi Negishi, pode ligar a limpeza de água poluída por nitrato à produção de um insumo químico.",
+   "angulo_quimico": "São 8 elétrons por molécula de NH₃, com o N indo de +5 a −3 (NO₃⁻ + 9 H⁺ + 8 e⁻ → NH₃ + 3 H₂O); no meio do caminho o nitrito, que só precisa de 2 elétrons, tende a escapar, e o H₂ disputa os mesmos elétrons. Eficiência faradaica de 92% diz que quase toda a corrente virou amônia, mas não diz quanto de energia a célula gastou.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Universidade Tohoku",
+     "url": "https://www.tohoku.ac.jp/en/press/beyond_the_metal_a_molecularly_programmed_catalyst_turns_nitrate_into_ammonia.html"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-metal-molecularly-catalyst-nitrate-ammonia.html"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "uts-micelio-raizes-habitat",
+   "categoria": "quimica",
+   "data": "2026-12-22",
+   "simbolo": "Gl",
+   "nome": "Tijolo de fungo",
+   "titulo": "Fungo cola raízes de horta espacial e vira tijolo para habitat fora da Terra",
+   "resumo": "Kumar Biswajit Debnath, da Universidade de Tecnologia de Sydney (UTS), publicou na Chemical Engineering Research and Design uma prova de conceito para fechar um ciclo em bases espaciais: as raízes do capim-de-trigo cultivado em hidroponia, pronto em uns 14 dias, recebem o fungo Ganoderma lucidum, cujo micélio cresce entre elas e amarra tudo num bloco sólido, que depois é aquecido para matar o fungo. O resultado é um material leve e biodegradável com uma camada externa grossa de micélio, de textura parecida com couro. A vantagem, diz ele, é que da Terra 'só precisamos levar uma pequena cultura do fungo, como uma placa de Petri', enquanto a horta produz a matéria-prima sem parar. Números de resistência ainda não há: os próximos passos são testar resistência e blindagem contra radiação, ver como a microgravidade afeta o crescimento e calcular o gasto de massa e energia; na Terra, a ideia poderia dar destino a resíduos agrícolas que hoje são queimados na Índia e no Sudeste Asiático.",
+   "angulo_quimico": "O micélio funciona como uma cola biológica: as hifas, com parede de quitina e glucanos, crescem entre as fibras de celulose e lignina da raiz e formam um compósito. O aquecimento final inativa o fungo e para o crescimento, deixando um material inerte.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "UTS",
+     "url": "https://www.uts.edu.au/news/2026/12/how-farming-waste-and-fungi-could-help-build-habitats-in-outer-space"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-farming-fungi-habitats-outer-space.html"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "zelda-filme-primeiro-trailer-direct",
+   "categoria": "games",
+   "data": "2026-12-22",
+   "simbolo": "Zl",
+   "nome": "Filme de Zelda",
+   "titulo": "Filme de Zelda ganha 1º trailer: Link calado, ocarina e Master Sword",
+   "resumo": "A Nintendo mostrou nesta terça (22), numa Direct só sobre o filme, o primeiro trailer do Zelda em live-action: Miyamoto abriu, o diretor Wes Ball fechou e não teve nenhum jogo no meio. O trailer, de cerca de 1 minuto segundo a VideoGamer, não tem diálogo: Link (Benjamin Evan Ainsworth) brande o que parece ser a Master Sword e toca ocarina, Zelda (Bo Bragason) arma uma flecha, e a Triforce amarra tudo, com Zelda, Ganondorf (Uli Latukefu) e Link como sabedoria, poder e coragem. O visual puxa o Hyrule de Breath of the Wild e Tears of the Kingdom, com lua de sangue, a Árvore Deku cercada de Koroks, Gorons e o domínio Zora, segundo a Geo TV. A estreia nos cinemas é em 30 de abril de 2027, e o elenco ainda tem Dichen Lachman (Impa), Simon Helberg (Beedle) e Sam Neill (rei Rhoam); a grande discussão dos fãs agora é se o Link vai falar no filme, e a Nintendo não disse.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer"
+    },
+    {
+     "nome": "VideoGamer",
+     "url": "https://www.videogamer.com/news/legend-of-zelda-movie-trailer-april-30-release/"
+    },
+    {
+     "nome": "Geo TV",
+     "url": "https://www.geo.tv/latest/696158-nintendo-releases-first-legend-of-zelda-movie-trailer-confirms-april-2027-release"
+    },
+    {
+     "nome": "Nintendo Life",
+     "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-first-trailer-is-here"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "silksong-steelslayer-2027",
+   "categoria": "games",
+   "data": "2026-12-22",
+   "simbolo": "Sk",
+   "nome": "Silksong",
+   "titulo": "Silksong ganha 2ª expansão grátis, Steelslayer, prometida para 2027",
+   "resumo": "Mal saiu Sea of Sorrow e a Team Cherry já anunciou, no post de fim de ano desta terça (22), a segunda expansão de Hollow Knight: Silksong: Steelslayer, que chega a Pharloom em 2027, de graça para todo mundo. Quem lidera a 'unidade mortal' é a Steel Assassin Sharpe, personagem criada por um apoiador do Kickstarter (Jaspal Boodram) e que o estúdio chama de 'muito importante' no universo Hollow Knight. A promessa: novas lutas de chefe 'letais', ferramentas novas e música nova de Christopher Larkin. No mesmo post, o patch 2 de Sea of Sorrow saiu no PC (no console fica para o começo do ano), e o Larkin pôs a trilha completa da expansão, com 15 faixas, no YouTube.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Team Cherry",
+     "url": "https://www.teamcherry.com.au/blog/holiday2026"
+    },
+    {
+     "nome": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "xbox-live-cai-servidores-dessincronizados",
+   "categoria": "games",
+   "data": "2026-12-22",
+   "simbolo": "Xb",
+   "nome": "Xbox Live",
+   "titulo": "Xbox Live cai por horas, e o CTO culpa servidores 'fora de sincronia'",
+   "resumo": "A Xbox Live passou boa parte desta terça (22) com problema de login: as queixas começaram por volta das 11h de Londres (8h de Brasília), sobretudo no Reino Unido e no resto da Europa, mas também na América do Norte e na Austrália, segundo o Pure Xbox. Além de não conseguir entrar, teve gente sem abrir jogo nem usar o app do Xbox, e a volta foi aos poucos, até a maioria conseguir logar no fim da tarde europeia. Depois, o CTO do Xbox, Scott Van Vliet, explicou no X que 'alguns dos servidores na nuvem que rodam os serviços do Xbox saíram de sincronia uns com os outros'. A correção saiu rápido, mas teve de chegar a cada serviço afetado um por um, por isso a demora, e ele promete olhar 'com rigor' como evitar a repetição e recuperar mais rápido.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Pure Xbox",
+     "url": "https://www.purexbox.com/news/2026/12/xbox-live-servers-are-going-down-across-console-pc-and-mobile"
+    },
+    {
+     "nome": "Pure Xbox",
+     "url": "https://www.purexbox.com/news/2026/12/xbox-cto-explains-what-caused-the-december-22nd-server-outage"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "trump-veremos-pacote-chips-acoes-caem",
+   "categoria": "tecnologia",
+   "data": "2026-12-22",
+   "simbolo": "Ch",
+   "nome": "Pacote de chips",
+   "titulo": "Trump diz 'veremos' sobre o pacote de chips, e as ações do setor caem",
+   "resumo": "O pacote contra o desvio de chips de IA passou por unanimidade no Senado e na Câmara, mas Trump não promete assinar: 'Veremos, estou olhando agora', disse nesta terça (22) em Mar-a-Lago, antes de receber o premiê israelense Gadi Eisenkot, contando que 'acabou de receber' o texto. Ao Wall Street Journal ele disse ter reservas porque a lei 'pode derrubar muito essas ações, o que não é bom para nós, porque estamos fazendo chips', segundo a ABC. O projeto proíbe licenças para os chips mais avançados, como os Blackwell da Nvidia, irem para empresas na China e só libera os mais antigos, como o H200, com aviso de 15 dias ao Congresso. No mesmo dia, o índice de semicondutores da Filadélfia caiu 4,6% e o Nasdaq 1%, segundo a NBC, e o premiê holandês Rob Jetten chamou o MATCH Act, a parte que pressiona aliados como a Holanda da ASML a apertar a venda de máquinas de fazer chips, de 'má notícia para empresas e consumidores'. Como deputados e senadores já deixaram Washington até o fim do ano, a CNBC lembra que Trump pode matar o projeto sem um veto formal.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+    },
+    {
+     "nome": "NBC News",
+     "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "sp-rebaixa-nvidia-aa-menos",
+   "categoria": "tecnologia",
+   "data": "2026-12-22",
+   "simbolo": "Nv",
+   "nome": "Nvidia",
+   "titulo": "S&P tira o AA da Nvidia: nota cai para AA-, com perspectiva negativa",
+   "resumo": "A S&P cortou nesta terça (22) a nota de crédito de longo prazo da Nvidia em um degrau, de AA para AA-, e manteve a perspectiva negativa, ou seja, pode cortar de novo. O motivo é governança, não dinheiro: a própria Nvidia admitiu 'fraquezas materiais' nos controles internos, como falha da alta direção em dar o 'tom de cima' e em garantir que alertas internos chegassem a quem devia, e ainda há investigações sobre possíveis violações das regras de exportação, nenhuma com violação comprovada até agora. A agência diz que a posição de mercado e a saúde financeira da empresa seguem fortes e que o corte não deve atrapalhar o financiamento de imediato. A nota estava em observação desde que Jensen Huang saiu e voltou ao comando, em novembro, e a ação fechou o dia em queda de 4,6%, segundo a NBC (a Korea Times fala em 'quase 5%').",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261223/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny"
+    },
+    {
+     "nome": "NBC News",
+     "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "pymilvus-pypi-versao-envenenada",
+   "categoria": "tecnologia",
+   "data": "2026-12-22",
+   "simbolo": "Py",
+   "nome": "PyMilvus",
+   "titulo": "Versão envenenada do PyMilvus, peça de apps de IA, caçava senhas da nuvem",
+   "resumo": "Nesta terça (22) apareceu no PyPI, o repositório oficial de pacotes do Python, uma versão adulterada (3.0.6) do PyMilvus, o SDK oficial do banco de dados vetorial Milvus, da Zilliz, que tem mais de 800 mil downloads por semana. Bastava importar o pacote para rodar um código que caçava credenciais de AWS, Azure, Kubernetes, Git e GitLab, variáveis de ambiente, histórico do terminal e até logins de ferramentas de programação com IA. O pulo do gato: a versão saiu pelo próprio robô de CI do projeto, com selo de origem legítimo, e a empresa de segurança Socket a detectou 3 minutos e 30 segundos depois de chegar ao PyPI. A 3.0.6 já foi retirada, a Socket diz não ter confirmado nenhum roubo (um defeito no próprio código malicioso parece ter atrapalhado o envio dos dados), e a recomendação é voltar para a 3.0.5 e trocar as credenciais de quem importou a versão ruim.",
+   "angulo_quimico": "Bancos de dados vetoriais como o Milvus também são usados em química para achar moléculas parecidas, comparando as 'impressões digitais' moleculares delas.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "GBHackers",
+     "url": "https://gbhackers.com/malicious-pymilvus-package"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "openai-voyager-modelos-nao-lancados",
+   "categoria": "tecnologia",
+   "data": "2026-12-21",
+   "simbolo": "Oa",
+   "nome": "OpenAI Voyager",
+   "titulo": "OpenAI cria o Voyager e vai cobrar por acesso a modelo que ainda não lançou",
+   "resumo": "A OpenAI lançou nesta segunda (21) o Voyager, programa só para convidados que dá a um grupo pequeno de empresas e pesquisadores acesso a modelos ainda não lançados; o primeiro é um modelo interno que, segundo a empresa, mostrou serviço em projeto de chips, software de GPU, geração de jogos e robótica. Entre as empresas que testaram antes estão AMD, Shopify e Epic Games, segundo o Stock Analysis, e Greg Brockman disse à Bloomberg que vai ter cobrança, talvez com fatia de receita em vez de preço por uso: 'certamente não é o nosso modelo mais barato de servir'. Num teste citado, o modelo desenhou um núcleo de processador RISC-V a partir de uma especificação escrita. A Axios conta que OpenAI e Anthropic já discutiram vender acesso a modelos de ponta não lançados, em conversas que chegaram a centenas de milhões de dólares, e que uma empresa abordada pela OpenAI achou a proposta coercitiva.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/openai-launches-voyager-partner-program-giving-some-organizations-early-access-to-its-top-models-165720987.html"
+    },
+    {
+     "nome": "Stock Analysis",
+     "url": "https://stockanalysis.com/news/openai-voyager-gpt-ada-select-partners/"
+    },
+    {
+     "nome": "Axios",
+     "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "iommi-world-alone-melhor-metal-2026",
+   "categoria": "rock",
+   "data": "2026-12-22",
+   "simbolo": "Ti",
+   "nome": "Tony Iommi",
+   "titulo": "Loudwire elege 'World Alone', de Tony Iommi, a melhor música de metal de 2026",
+   "resumo": "Depois de dar o troféu de rock ao The Warning, a Loudwire escolheu nesta terça (22) a melhor música de metal de 2026: 'World Alone', primeiro single de 'From the Dark', o disco que Tony Iommi fez com o vocalista Jørn Lande; a faixa saiu em 29 de julho pela BMG. É o primeiro solo do homem dos riffs do Black Sabbath desde 'Fused', de 2005. A revista elogiou o riff simples e pesado e chamou a música de 'livro didático, e é um livro que todo headbanger adora ler'. Na banda estão Becky Baldwin no baixo, Karl Brazil na bateria e Mike Exeter nos teclados e na coprodução, e o Lande resume: 'O jeito do Tony tocar é sempre sombrio e arrastado. Mas é bonito'.",
+   "angulo_quimico": "Coincidência de tabela periódica: Ti, as iniciais do Tony Iommi, é o símbolo do titânio, metal leve e resistentíssimo, bem a cara do riff dele.",
+   "ouvir": "'World Alone', de Tony Iommi com Jørn Lande",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Loudwire",
+     "url": "https://loudwire.com/best-metal-song-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "kai-hansen-gamma-ray-2027",
+   "categoria": "rock",
+   "data": "2026-12-22",
+   "simbolo": "Kh",
+   "nome": "Kai Hansen",
+   "titulo": "Kai Hansen quer disco novo do Gamma Ray em 2027 e topa ser o 'padrinho'",
+   "resumo": "Em entrevista ao Blabbermouth publicada nesta terça (22), Kai Hansen disse que finalmente aceitou o título de 'padrinho do power metal', mas que 'às vezes é meio cringe', que recebe 'mais crédito do que merece' e que Michael Weikath merece o mesmo. A boa notícia: ele quer gravar um disco novo do Gamma Ray em 2027, seguido de alguns shows, se os outros integrantes tiverem agenda ('eu quero muito fazer, claro'), e também levar para a estrada o projeto solo que compôs na pandemia. Duas músicas dessas sessões solo vão parar no próximo disco do Helloween, como já tinha acontecido com 'We Can Be Gods'. Sobre o Helloween, ele diz que a banda cresceu desde a volta de Michael Kiske, que os lugares estão ficando maiores e que vem uma turnê pela América do Sul antes de cerca de meio ano de folga.",
+   "ouvir": "'We Can Be Gods', do Helloween, que nasceu nas sessões do disco solo do Kai",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/features/helloweens-kai-hansen-finally-embraces-title-of-godfather-of-power-metal"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "smashing-pumpkins-reveillon-frank-iero",
+   "categoria": "rock",
+   "data": "2026-12-21",
+   "simbolo": "Sp",
+   "nome": "Smashing Pumpkins",
+   "titulo": "Smashing Pumpkins tocam no réveillon da TV americana com Frank Iero, do MCR",
+   "resumo": "Os Smashing Pumpkins vão tocar em casa, no Navy Pier de Chicago, na transmissão do 'New Year's Rockin' Eve' da ABC na virada para 2027, e com convidado: Frank Iero, guitarrista do My Chemical Romance. Segundo a Loudwire, James Iha e Kiki Wong tinham compromissos de família quando veio o convite, e Billy Corgan chamou o Iero para segurar a guitarra. O setlist não foi divulgado, mas cada atração costuma tocar pelo menos umas duas músicas. Do rock, a noite ainda tem Journey e Third Eye Blind em Las Vegas e Train na Times Square.",
+   "ouvir": "'Tonight, Tonight', dos Smashing Pumpkins",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Loudwire",
+     "url": "https://loudwire.com/smashing-pumpkins-new-years-rockin-eve-2027-frank-iero/"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "eisenkot-trump-mar-a-lago-sem-plano-ira",
+   "categoria": "mundo",
+   "data": "2026-12-22",
+   "simbolo": "Ek",
+   "nome": "Mar-a-Lago",
+   "titulo": "Trump recebe Eisenkot e diz que não tem 'plano imediato' contra o Irã",
+   "resumo": "Na terça (22), Trump recebeu em Mar-a-Lago o novo primeiro-ministro de Israel, Gadi Eisenkot, no cargo desde 10 de dezembro e o primeiro premiê israelense com quem ele trabalha além de Netanyahu. Horas depois de Netanyahu pedir na Fox News um ataque ao Irã, Trump disse que 'não há plano imediato' e que 'o Irã está indo muito mal', e ainda duvidou do antecessor: 'Não acho que Bibi teria atacado sem nós' (ABC News australiana, Al Jazeera). Sobre o Hamas, disse que a decisão é do premiê israelense; sobre a Síria, que acredita que Israel vai devolver território, sem dizer qual; e sobre os cerca de US$ 3,8 bilhões anuais de ajuda dos EUA, que Israel não vai mais precisar desse dinheiro, embora o Canal 12 tenha dito que Eisenkot ia pedir para mantê-lo por mais 5 a 10 anos. Eisenkot falou pouco, não aceitou perguntas, chamou Trump de 'melhor amigo de Israel' e falou em 'uma reunião muito boa', sem nenhum acordo novo anunciado. A duração diverge: a Al Jazeera fala em mais de uma hora de reunião, e a Free Press, em 30 minutos de conversa a sós.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "ABC News (Austrália)",
+     "url": "https://www.abc.net.au/news/2026-12-23/new-israeli-pm-gadi-eisenkot-meets-donald-trump-in-florida/107526522"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+    },
+    {
+     "nome": "NBC News",
+     "url": "https://www.nbcnews.com/world/israel/trump-mar-a-lago-meeting-israel-new-prime-minister-eisenkot-iran-gaza-rcna615315"
+    },
+    {
+     "nome": "The Free Press",
+     "url": "https://www.thefp.com/p/inside-gadi-eisenkots-visit-to-mar"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "zelensky-havrysh-washington-klimkin-paris",
+   "categoria": "mundo",
+   "data": "2026-12-22",
+   "simbolo": "Hv",
+   "nome": "Embaixadas",
+   "titulo": "Zelensky troca embaixadores: Havrysh para Washington e nova embaixadora no Brasil",
+   "resumo": "No Dia do Serviço Diplomático, terça (22), Zelensky propôs Oleksii Havrysh, hoje embaixador na Noruega e com mais de 20 anos em energia e finanças, para a embaixada em Washington, vaga desde agosto, quando Olha Stefanishyna saiu em meio a uma investigação de corrupção: 'Precisamos de uma equipe forte nos EUA', disse (Kyiv Independent). Se confirmado, será o terceiro embaixador ucraniano nos EUA desde janeiro de 2025; para Londres, no lugar de Valerii Zaluzhnyi, que renunciou, vai Andrii Yanevskyi, hoje na Dinamarca, e para Paris, o ex-chanceler Pavlo Klimkin (Reuters). Nos decretos do dia saiu também um nome que interessa aqui: Inna Ohnivets é a nova embaixadora da Ucrânia no Brasil (LB.ua, Interfax-Ucrânia). A contagem parece divergir, com 13 países no LB.ua e no Kyiv Independent e 12 nomeações na Reuters e na Interfax, mas fecha: são 12 pessoas para 13 países, porque o embaixador no Japão, Yurii Lutovinov, passa a acumular Palau e as Ilhas Marshall.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Kyiv Independent",
+     "url": "https://kyivindependent.com/zelensky-announces-new-us-envoy-after-months-of-uncertainty/"
+    },
+    {
+     "nome": "Reuters (via WTAQ)",
+     "url": "https://wtaq.com/2026/12/22/zelenskiy-names-new-ambassadors-in-major-diplomatic-reshuffle/"
+    },
+    {
+     "nome": "LB.ua",
+     "url": "https://en.lb.ua/news/2026/12/22/55716_zelensky_appoints_ambassadors_13.html"
+    },
+    {
+     "nome": "Interfax-Ukraine",
+     "url": "https://en.interfax.com.ua/news/general/1256238.html"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "kremlin-confirma-tregua-zelensky-trump-700",
+   "categoria": "mundo",
+   "data": "2026-12-22",
+   "simbolo": "Tg",
+   "nome": "Trégua",
+   "titulo": "Kremlin mantém a trégua apesar da ponte, e Zelensky conta com 700 presos de volta",
+   "resumo": "A um dia da primeira pausa, o porta-voz do Kremlin, Dmitri Peskov, disse na terça (22) que os ataques ucranianos à ponte da Crimeia não mudam nada: 'O cessar-fogo foi confirmado. Não há mudanças' (Reuters, via The Standard). Pelo calendário do Ministério da Defesa russo, a primeira pausa de 48 horas começa à 0h01 de 24/12 em Moscou, que são 23h01 de quarta (23) em Kiev e 18h01 em Brasília; Peskov, que antes dizia que o Mar Negro não estava nos termos, já fala em incluí-lo, 'desde que a Ucrânia não faça ataques lá' (Clash Report). No mesmo dia, Zelensky falou por telefone com Trump, um dia antes do previsto, disse que as interceptadoras de defesa aérea americanas 'devem chegar em breve', sem dar número nem modelo, e que conta 'trazer mais 700 ucranianos para casa' numa nova troca de prisioneiros (Kyiv Independent). Do lado ucraniano, o porta-voz militar Viktor Trehubov disse não ver sinal de que as tropas russas estejam se preparando para parar. As datas da terceira pausa variam: o Kyiv Independent fala em 5 a 7 de janeiro, e o ministério russo anunciou de 6 a 8.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "The Standard (Reuters)",
+     "url": "https://www.thestandard.com.hk/world/article/352067/Kremlin-confirms-Christmas-ceasefire"
+    },
+    {
+     "nome": "Clash Report",
+     "url": "https://clashreport.com/world/articles/kremlin-confirms-holiday-ceasefire-despite-crimean-bridge-strikes-y25vl0ka91"
+    },
+    {
+     "nome": "Kyiv Independent",
+     "url": "https://kyivindependent.com/zelensky-calls-trump-signals-new-air-defense-deliveries/"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "confianca-consumidor-eua-92-2",
+   "categoria": "mundo",
+   "data": "2026-12-22",
+   "simbolo": "Cc",
+   "nome": "Consumidor",
+   "titulo": "Confiança do consumidor dos EUA despenca 10,2 pontos e vai a 92,2",
+   "resumo": "O índice de confiança do consumidor do Conference Board, divulgado na terça (22), caiu de 102,4 em novembro para 92,2 em dezembro, quase desfazendo a alta do mês anterior; a pesquisa foi de 1º a 16 de dezembro. O índice de expectativas caiu 9,2 pontos, para 73,8, abaixo dos 80 que o Conference Board trata como sinal de recessão à frente (Stock Analysis), e a fatia de quem acha emprego 'difícil de conseguir' subiu de 17,9% para 20,4%. O economista Fergus McCormick culpou as perdas na Bolsa, os juros mais altos sinalizados pelo Fed, a inflação teimosa e a sensação de que o emprego está crescendo menos, com um alívio vindo da gasolina mais barata; nas respostas abertas, guerra e conflitos geopolíticos apareceram com frequência. A inflação esperada para os próximos 12 meses caiu pelo terceiro mês seguido, mas segue alta, em 5,4%.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "The Conference Board (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+    },
+    {
+     "nome": "Stock Analysis",
+     "url": "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "marcos-pereira-recusa-portos",
+   "categoria": "brasil",
+   "data": "2026-12-22",
+   "simbolo": "Rp",
+   "nome": "Republicanos",
+   "titulo": "Marcos Pereira recusa Portos e Aeroportos: 'Convite não significa aceite'",
+   "resumo": "O presidente do Republicanos, deputado Marcos Pereira (SP), anunciou em vídeo na terça (22) que recusou o convite de Lula para o Ministério de Portos e Aeroportos: 'Um convite não significa necessariamente um aceite', disse, explicando que não aceitou 'por respeito a você, meu eleitor, ao eleitor do Republicanos, que é majoritariamente de centro-direita', e desejando que o governo 'vá bem' (O Tempo). Ele negou ter cedido a pressões ('eu não me movo por pressão alguma', segundo o Metrópoles), mas a recusa veio depois de o governador Tarcísio de Freitas, do mesmo partido, se dizer publicamente contra a ida. Com isso, a pasta segue sem dono: o partido insistia em Anderson Pomini, presidente da Autoridade Portuária de Santos, que o governo resiste a aceitar porque ele foi alvo de busca da PF na Operação Sem Desconto, sobre fraudes no INSS (O Tempo). Mesmo assim, o Republicanos deve ficar com duas pastas, e o deputado Murilo Galdino (PB) está confirmado na Pesca e Aquicultura; já o MDB, segundo o BPMoney, teve as três pastas confirmadas por Baleia Rossi (Isnaldo Bulhões na articulação política, Renan Filho nos Transportes e Jader Filho nas Comunicações), ainda sem anúncio do Planalto.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/politica/governo/2026/12/22/marcos-pereira-recusa-convite-de-lula-para-assumir-ministerio-e-mantem-indefinicao-no-republicanos"
+    },
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/lider-do-republicanos-marcos-pereira-recusa-convite-pra-ministerio-de-lula"
+    },
+    {
+     "nome": "BPMoney",
+     "url": "https://bpmoney.com.br/politica/mdb-tres-ministerios-quarto-mandato-lula-isnaldo-jader-renan-filho/"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "agrement-daniel-perez-visto-viotti",
+   "categoria": "brasil",
+   "data": "2026-12-22",
+   "simbolo": "Ag",
+   "nome": "Embaixadores",
+   "titulo": "Brasil aceita o embaixador de Trump, e os EUA devolvem o visto de Viotti",
+   "resumo": "Depois de mais de quatro meses de impasse, o chanceler Mauro Vieira e o secretário de Estado Marco Rubio fecharam um acordo por telefone na terça (22): o Brasil dá o agrément, o 'de acordo' formal, a Daniel Perez, indicado por Trump em junho para a embaixada em Brasília, e os EUA restauram o visto diplomático de Maria Luiza Viotti, embaixadora brasileira em Washington (Agência Brasil). Os dois governos soltaram notas parecidas, e a do Departamento de Estado diz que o Brasil 'concederá o agrément e emitirá o visto' para Perez (Metrópoles). A briga começou em agosto, quando os EUA revogaram o visto de Viotti alegando justamente a demora brasileira em aceitar Perez, e Lula chamou aquilo de impensável entre países com '203 anos de relação diplomática'. Segundo o Itamaraty, a chegada de Perez abre a conversa para regularizar o visto de outras autoridades, que inclui ministros do STF e do governo, e também voltam as negociações sobre comércio e combate ao crime organizado.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo"
+    },
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/mundo/rubio-e-vieira-fecham-acordo-e-brasil-concede-agrement-a-embaixador-dos-eua"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "stf-2x1-limite-decisoes-individuais",
+   "categoria": "brasil",
+   "data": "2026-12-22",
+   "simbolo": "Sf",
+   "nome": "STF",
+   "titulo": "Zanin segue Gilmar, e STF tem 2 a 1 para um ministro não derrubar o outro",
+   "resumo": "Na terça (22), Cristiano Zanin antecipou o voto e acompanhou Gilmar Mendes na questão de ordem que proíbe um ministro do STF de suspender sozinho a decisão de um colega tomada em outro processo, 'por inexistir hierarquia entre os membros da Corte' (Terra, com Estadão). Luiz Fux é o único contra até agora: diz não ser contra regras, mas quer que elas venham por mudança no regimento interno e valham só daqui para a frente, e alfinetou Gilmar: 'Antiguidade é fato do calendário; decanato é conduta' (Agência Brasil, Terra). A briga nasceu do caso Deltan Dallagnol: Flávio Dino suspendeu a diplomação do senador eleito pelo Paraná, Fux derrubou essa ordem num processo sobre a responsabilidade das redes sociais, e Dallagnol acabou diplomado; Gilmar diz que a decisão de Fux 'carrega grave potencial de desestabilização institucional'. André Mendonça pediu vista na segunda (21), e aí as fontes divergem: parte da imprensa fala em julgamento suspenso, mas o presidente do STF, Edson Fachin, disse em nota que a vista não paralisa a sessão virtual, que vai até 8 de janeiro (Agência Brasil).",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais"
+    },
+    {
+     "nome": "Terra (Estadão)",
+     "url": "https://www.terra.com.br/noticias/brasil/politica/zanin-antecipa-voto-e-segue-gilmar-para-barrar-decisoes-individuais-contra-ordens-de-ministros,5d0208468afc4c331de090cecf4ea09ekjudwal6.html"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "pix-neon-471-mil-chaves",
+   "categoria": "brasil",
+   "data": "2026-12-22",
+   "simbolo": "Px",
+   "nome": "Pix",
+   "titulo": "BC avisa que a Neon expôs dados de 471 mil chaves Pix; senhas e saldos, não",
+   "resumo": "O Banco Central comunicou na terça (22) a exposição de dados ligados a 471.843 chaves Pix de clientes da Neon Pagamentos, por 'falhas pontuais' nos sistemas da empresa entre 1º de agosto e 27 de novembro (Agência Brasil). Ficaram à vista nome, CPF, instituição, agência, número e tipo de conta, a própria chave e até estatísticas de fraude do usuário; senhas, saldos e extratos, não. O BC diz que nada disso mexe com a movimentação de dinheiro, que o caso será investigado e pode render multa, suspensão ou exclusão do Pix, e que os afetados serão avisados só pelo aplicativo ou internet banking, então é para ignorar ligação, SMS, e-mail ou mensagem sobre o assunto. É o sétimo incidente desse tipo em 2026 e o 27º desde que o Pix estreou, em novembro de 2020.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "helicoptero-cilindro-preto-sandia-uap",
+   "categoria": "misterios",
+   "data": "2026-12-22",
+   "simbolo": "Uc",
+   "nome": "Cilindro preto",
+   "titulo": "Arquivo do Exército dos EUA: helicóptero quase bate num 'cilindro preto' parado",
+   "resumo": "O site Liberation Times publicou na terça (22) um lote de 232 páginas, com uns 50 relatórios de inteligência de 2015 ao fim de 2025, que o Comando de Inteligência e Segurança do Exército dos EUA liberou no dia 21, cheio de tarjas, em resposta a um pedido via Lei de Acesso à Informação feito em julho de 2025. O caso que virou manchete é de 13 de setembro de 2025, às 22h06, perto das montanhas Sandia, sobre Albuquerque, no Novo México: um helicóptero militar, a uns 1.420 pés (430 m) do chão, passou a uns 15 pés (4,5 m) das pás de um objeto preto, parado e 'em pé', arredondado nas pontas, com cerca de 90 cm de altura e 30 cm de largura.",
+   "angulo_quimico": "O relatório diz que a coisa estava mais fria que o ar, o que normalmente vem de câmera térmica. Ela lê a radiação infravermelha que cada superfície emite, que depende da temperatura e da emissividade do material: um metal polido, de emissividade baixa, reflete o céu frio e pode parecer mais gelado do que está, enquanto plástico ou tecido mostram a temperatura real.",
+   "teoria": "Para quem acompanha o tema, é um caso de manual: o relatório, que segundo o site vem da contrainteligência do Exército, chama a coisa de UAP, diz que ela estava 'parada na rota da aeronave', mais fria que o ar em volta, sem pontos quentes, sem amarra visível e sem propulsão aparente, e que 'não se mexeu nem pareceu afetada' pelo vento do rotor.",
+   "fatos": "Tudo vem de uma única fonte, o Liberation Times, que publicou o PDF; não achei outro veículo que tenha conferido o documento, e não há explicação oficial. O próprio relatório anota que 'é possível que isto fosse uma lente de câmera', e parte do trecho que descreve o objeto está tarjada. O resto do lote é bem mais pé no chão: são sobretudo relatos de drones perto de bases e arsenais, como o enxame sobre o depósito do Exército em Hawthorne, Nevada, em janeiro de 2025.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Liberation Times",
+     "url": "https://www.liberationtimes.com/home/exclusive-us-military-helicopter-nearly-collided-with-stationary-black-cylinder-uap-army-files-reveal"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "lista-falsa-voos-epstein-obama",
+   "categoria": "misterios",
+   "data": "2026-12-22",
+   "simbolo": "Ep",
+   "nome": "Lista falsa",
+   "titulo": "Não, o FBI não soltou uma lista de voos de Epstein com Obama e sem Trump",
+   "resumo": "Circula no Facebook, no X e em blogs uma 'lista de voos' que o FBI teria acabado de divulgar, com quem foi para a ilha de Jeffrey Epstein: Obama, Beyoncé, Jimmy Kimmel e Tom Hanks estariam nela, e a legenda grita 'TRUMP NÃO ESTÁ NA LISTA'. O Snopes checou e classificou como falso nesta terça (22).",
+   "teoria": "A versão que viraliza é a de que a lista finalmente mostraria quem frequentava Epstein, deixando Trump de fora e comprometendo um ex-presidente democrata e um punhado de celebridades.",
+   "fatos": "O registro de voos verdadeiro existe: apareceu no julgamento de Ghislaine Maxwell, em 2021, e o Departamento de Justiça o publicou no pacote dos arquivos de Epstein de 2025. Nele não aparecem Obama, Hanks, Beyoncé nem Kimmel, e Trump aparece pelo menos uma vez, num voo de maio de 1994 de Palm Beach para Washington e depois Nova Jersey (Snopes). Listas falsas desse tipo circulam desde pelo menos 2019, já desmentidas por Lead Stories, PolitiFact e Reuters, e os nomes mudam a cada versão.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Snopes (via Yahoo)",
+     "url": "https://www.yahoo.com/news/politics/articles/fact-check-debunking-claim-fbi-172200132.html"
+    },
+    {
+     "nome": "Snopes",
+     "url": "https://www.snopes.com/fact-check/epstein-flight-log-trump-obama-fbi/"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "luz-acre-rondonia-longa-marcha-8a",
+   "categoria": "misterios",
+   "data": "2026-12-21",
+   "simbolo": "Lm",
+   "nome": "Luz no Acre",
+   "titulo": "Luz no céu do Acre e de Rondônia deve ter sido um foguete chinês, diz a Exoss",
+   "resumo": "Na noite de domingo (20), gente em Rio Branco, no Acre, e em Rolim de Moura, Ji-Paraná e Vilhena, em Rondônia, filmou uma luz branca e forte cruzando o céu devagar, e relatos parecidos vieram do norte do Chile e das províncias de San Juan e La Rioja, na Argentina (ac24horas, Mix Vale). Foi um dia antes da luz da Starship no Nordeste, e os vídeos dos dois casos se misturaram nas redes.",
+   "angulo_quimico": "Essas 'águas-vivas' do céu brilham porque o gás do escapamento, ao se expandir no quase vácuo lá em cima, esfria e forma cristais de gelo e partículas que ainda pegam a luz do Sol quando no chão já é noite.",
+   "teoria": "Sem explicação oficial, o Juruá Informativo ainda dizia na segunda (21) que nada permitia identificar a origem da luz, e nas redes houve quem apostasse em lixo espacial reentrando na atmosfera.",
+   "fatos": "A rede de monitoramento Exoss aponta como hipótese mais provável o estágio superior ou a pluma de escape do Longa Marcha 8A, que decolou de Wenchang, na ilha chinesa de Hainan, às 19h46 de domingo no horário do Acre, levando satélites da constelação de internet SatNet; a China não disse quantos, e rastreadores independentes estimam 9 (Mix Vale). No Chile, a Red Geocientífica fez a mesma ligação. Mas é hipótese: nenhum órgão oficial confirmou e não há reconstrução pública da trajetória sobre o Norte do Brasil; o que pesa contra um meteoro é a lentidão, já que meteoros costumam durar segundos.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "ac24horas",
+     "url": "https://ac24horas.com/2026/12/21/luz-vista-no-ceu-do-acre-provavelmente-era-foguete-chines-indica-site-especializado/"
+    },
+    {
+     "nome": "Mix Vale",
+     "url": "https://www.mixvale.com.br/2026/12/21/long-march-8a-decolou-as-19h46-no-acre-luz-foi-vista-em-3-paises/"
+    },
+    {
+     "nome": "Juruá Informativo",
+     "url": "https://www.juruainformativo.com.br/2026/12/videos-mostram-luz-misteriosa-no-ceu-do-acre-que-intriga-moradores-de-rio-branco-e-do-interior/"
+    }
+   ],
+   "adicionado_em": "2026-12-23"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-22",
-   "titulo": "Eisenkot encontra Trump em Mar-a-Lago",
-   "descricao": "Primeiro encontro cara a cara do novo premiê de Israel com Trump, às 16h (hora da Flórida), com Irã, Gaza e segurança regional na pauta.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "ANI",
-    "url": "https://www.aninews.in/news/world/middle-east/eisenkot-trump-to-hold-first-face-to-face-meeting-at-mar-a-lago-on-dec-22-iran-gaza-regional-security-on-agenda20261217221503/"
-   }
-  },
-  {
-   "data": "2026-12-22",
-   "titulo": "Nintendo Direct do filme de Zelda",
-   "descricao": "Às 11h de Brasília, a Nintendo mostra as primeiras imagens do filme live-action de The Legend of Zelda, que estreia em 30 de abril de 2027 (sem notícias de jogos).",
-   "categoria": "games",
-   "fonte": {
-    "nome": "Nintendo Life",
-    "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december"
-   }
-  },
-  {
-   "data": "2026-12-22",
-   "titulo": "Zelensky troca embaixadores da Ucrânia",
-   "descricao": "Zelensky planeja remanejar o corpo diplomático da Ucrânia, dias depois do pedido de demissão de Zaluzhnyi em Londres.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "Kyiv Independent",
-    "url": "https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/"
-   }
-  },
-  {
-   "data": "2026-12-22",
-   "titulo": "Starship tenta pegar a nave do voo 16 na torre",
-   "descricao": "Se as checagens em órbita derem certo, a Ship 43 reentra e tenta ser capturada pelos braços da torre em Starbase por volta das 16h45 de Brasília.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "Space.com",
-    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
-   }
-  },
-  {
-   "data": "2026-12-22",
-   "titulo": "Ariane 6 faz a 4ª tentativa de lançar o Metop-SG B1",
-   "descricao": "Decolagem do voo VA272 marcada para 21h36 em Kourou, mesmo horário de Brasília, depois de mais um adiamento por mau tempo.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "Spaceflight Now",
-    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"
-   }
-  },
   {
    "data": "2026-12-23",
    "titulo": "Espanha instala as Cortes e elege a Mesa do Congresso",
@@ -18421,6 +18999,16 @@
    }
   },
   {
+   "data": "2026-12-24",
+   "titulo": "Caminhada espacial para trocar a bomba de resfriamento da ISS",
+   "descricao": "Anil Menon e Joshua Kutryk saem às 9h30 de Brasília para preparar a troca do módulo de bomba do Laço B; a troca em si fica para a caminhada de sábado (26).",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "NASA",
+    "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+   }
+  },
+  {
    "data": "2026-12-26",
    "titulo": "Lula anuncia o resto do ministério em live com Janones",
    "descricao": "Segundo a Exame, Lula quer anunciar de uma vez o resto do primeiro escalão na próxima live com André Janones, marcada para sábado (26).",
@@ -18448,6 +19036,16 @@
    "fonte": {
     "nome": "CBS News",
     "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
+   }
+  },
+  {
+   "data": "2026-12-31",
+   "titulo": "Smashing Pumpkins e Frank Iero no réveillon da ABC",
+   "descricao": "A banda toca no Navy Pier, em Chicago, no 'New Year's Rockin' Eve', transmissão que começa às 22h de Brasília.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Loudwire",
+    "url": "https://loudwire.com/smashing-pumpkins-new-years-rockin-eve-2027-frank-iero/"
    }
   },
   {
@@ -18611,6 +19209,16 @@
    }
   },
   {
+   "data": "2027-01-24",
+   "titulo": "Flamengo x Palmeiras na Supercopa Rei, em Brasília",
+   "descricao": "O campeão brasileiro e o campeão da Copa do Brasil abrem 2027 em jogo único no Mané Garrincha, às 16h de Brasília.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fla-e-palmeiras-abrem-2027-com-decisao-da-supercopa-rei-em-brasilia"
+   }
+  },
+  {
    "data": "2027-02-19",
    "titulo": "Marte em oposição",
    "descricao": "Marte fica do lado oposto ao Sol no céu, na próxima oposição do planeta; ao longo de dezembro ele já vai clareando, de magnitude +0,5 a -0,1.",
@@ -18758,6 +19366,16 @@
    "fonte": {
     "nome": "Wikimetal",
     "url": "https://www.wikimetal.com.br/children-of-bodom-nao-gravara-musicas-ineditas-sem-alexi-laiho/"
+   }
+  },
+  {
+   "data": "2027-04-30",
+   "titulo": "Estreia o filme de Zelda em live-action",
+   "descricao": "O filme de Wes Ball, da Nintendo com a Sony Pictures, chega aos cinemas.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "Gematsu",
+    "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer"
    }
   },
   {
@@ -19846,6 +20464,39 @@
    ],
    "certa": 1,
    "id": "luz-ceu-nordeste-starship-voo16"
+  },
+  {
+   "pergunta": "Segundo a primeira inspeção citada pela Space.com, quantas placas do escudo térmico a Ship 43 perdeu no voo 16 da Starship?",
+   "opcoes": [
+    "Duas",
+    "Nenhuma",
+    "Cerca de 200",
+    "Quase metade"
+   ],
+   "certa": 0,
+   "id": "starship-voo16-nave-capturada-dupla"
+  },
+  {
+   "pergunta": "No primeiro trailer do filme de Zelda, que instrumento o Link aparece tocando?",
+   "opcoes": [
+    "Ocarina",
+    "Harpa",
+    "Violino",
+    "Tambor"
+   ],
+   "certa": 0,
+   "id": "zelda-filme-primeiro-trailer-direct"
+  },
+  {
+   "pergunta": "Quem Zelensky nomeou nesta terça como nova embaixadora da Ucrânia no Brasil?",
+   "opcoes": [
+    "Inna Ohnivets",
+    "Olena Yalova",
+    "Kira Spyrydonova",
+    "Oksana Diakun"
+   ],
+   "certa": 0,
+   "id": "zelensky-havrysh-washington-klimkin-paris"
   }
  ]
 }
