@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-23",
+ "atualizado_em": "2026-12-24",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-22"
+  "fim": "2026-12-23"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "starship-voo16-nave-capturada-dupla",
-  "tohoku-cof-cobre-nitrato-amonia",
-  "zelda-filme-primeiro-trailer-direct",
-  "iommi-world-alone-melhor-metal-2026",
-  "agrement-daniel-perez-visto-viotti",
-  "helicoptero-cilindro-preto-sandia-uap"
+  "curiosity-5112-sois-selfie-valle-grande",
+  "hidrato-azul-carbamato-co2-ynu",
+  "travis-scott-clipe-gta-vi-lucia",
+  "trump-guerra-comercial-chips-terras-raras",
+  "lucas-pinheiro-prata-madonna-rassat",
+  "superbolido-diurno-litoral-rj-sp"
  ],
  "categorias": [
   {
@@ -18925,49 +18925,650 @@
     }
    ],
    "adicionado_em": "2026-12-23"
+  },
+  {
+   "id": "curiosity-5112-sois-selfie-valle-grande",
+   "categoria": "espaco",
+   "data": "2026-12-23",
+   "simbolo": "Cy",
+   "nome": "Curiosity",
+   "titulo": "Curiosity passa a Opportunity e vira a missão mais longa no chão de Marte",
+   "resumo": "Nesta quarta (23), seu 5.112º sol (o dia marciano, de 24h39min), o Curiosity virou oficialmente a espaçonave que mais tempo funcionou na superfície de outro mundo: um sol a mais que os 5.111 da Opportunity, contados até o último contato dela, em 10 de junho de 2018 (se contar até o fim formal da missão, a IFLScience fala em 5.352 sóis). Para comemorar, a JPL divulgou a primeira selfie do rover em cinco anos: 57 imagens da câmera MAHLI, no braço, feitas no sol 5.101 (11/12) num vale apelidado de 'Valle Grande', com a colina 'Cordillera' ao fundo, completadas por fotos da Mastcam no dia 17. Como os engenheiros vêm limitando o uso do braço para poupar os freios, a selfie foi planejada para gastar mais ou menos o mesmo que um dia normal de ciência. No mesmo lugar, o rover tinha acabado de perfurar uma rocha com flocos de sedimento cristalizado do tamanho de grãos de arroz, e segue subindo o sopé do Monte Sharp, que se ergue uns 5 km acima do fundo da cratera Gale.",
+   "corpo": "Marte",
+   "angulo_quimico": "Segundo a NASA, os flocos devem ter se formado quando um mineral cristalino cresceu em volta do sedimento antes de a rocha endurecer, algo que na Terra aparece sob leitos de lagos secos, e isso sugere que o começo da fase seca de Marte foi mais úmido do que se esperava. Cristal crescendo no meio da lama é química de solução: a água evapora, os sais passam da saturação e precipitam entre os grãos. Qual é o mineral, a NASA ainda não disse.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "NASA JPL",
+     "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+    },
+    {
+     "nome": "NASA",
+     "url": "https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-mars-rovers-close-out-year-of-records-new-science/"
+    },
+    {
+     "nome": "IFLScience",
+     "url": "https://www.iflscience.com/curiosity-mars-rover-beats-opportunitys-record-to-become-longest-serving-spacecraft-on-another-planet-85514"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "loxsat-electron-decola-mahia",
+   "categoria": "espaco",
+   "data": "2026-12-23",
+   "simbolo": "Lx",
+   "nome": "LOXSAT",
+   "titulo": "Electron põe o LOXSAT em órbita para testar oxigênio líquido por nove meses",
+   "resumo": "O Electron, da Rocket Lab, decolou do Complexo de Lançamento 1, na península de Mahia, na Nova Zelândia, às 18h16 locais desta quarta (23) (2h16 em Brasília) e colocou em órbita baixa o LOXSAT, a demonstração de oxigênio líquido feita pela Eta Space com um contrato Tipping Point da NASA. A carga vai montada no satélite Photon, da própria Rocket Lab, que dá energia, propulsão, navegação e controle; nos próximos dias as equipes fazem o comissionamento da nave e só depois começa a campanha de testes, planejada para nove meses. A lista: guardar LOX com o mínimo de perda, transferi-lo de um tanque para outro e controlar a pressão dos tanques em microgravidade. Para o fundador e CEO da Eta Space, William Notardonato, os dados podem abrir caminho para o Cryo-Dock, um depósito operacional de propelente criogênico que a empresa planeja para o início de 2030.",
+   "corpo": "Terra",
+   "angulo_quimico": "O O₂ ferve a −183 °C a 1 atm, então qualquer calor que vaze para o tanque vira gás ('boil-off') e sobe a pressão. Na Terra o líquido fica no fundo e o vapor em cima; em microgravidade as duas fases se misturam e grudam nas paredes, o que complica medir quanto sobrou, ventilar só o gás e bombear só o líquido.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASA",
+     "url": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/"
+    },
+    {
+     "nome": "Via Satellite",
+     "url": "https://www.satellitetoday.com/launch/2026/12/23/rocket-lab-launches-loxsat-mission-for-nasa/"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "vega-c-vv31-adiado-28-dez",
+   "categoria": "espaco",
+   "data": "2026-12-23",
+   "simbolo": "Vc",
+   "nome": "Vega C VV31",
+   "titulo": "Atraso do Ariane 6 empurra o Vega C com os satélites do IRIDE para o dia 28",
+   "resumo": "O voo VV31 do Vega C, que levaria nesta quarta (23) seis satélites radar Nimbus SAR do programa italiano IRIDE, não saiu: na terça (22), a Avio anunciou o adiamento por causa dos sucessivos atrasos do voo VA272 do Ariane 6, o do Metop-SG B1, e nesta quarta (23) marcou a nova data, segunda (28), às 6h44 em Kourou (o mesmo horário de Brasília; 10h44 na Itália). Segundo a Avio, o foguete e os seis satélites estão em condições seguras. Pelo que o AstroSpace.it publicou antes do adiamento, os Nimbus SAR, feitos pela Thales Alenia Space sobre uma plataforma de cerca de 170 kg, serão soltos a uns 550 km de altitude numa missão de cerca de 107 minutos, no 9º voo do Vega C desde a estreia, em 2022. O IRIDE é da agência espacial italiana (ASI), pago com recursos do PNRR e do NextGenerationEU, e a ESA coordena o desenvolvimento.",
+   "corpo": "Terra",
+   "angulo_quimico": "Três dos quatro estágios do Vega C (P120C, Zefiro-40 e Zefiro-9) são motores de propelente sólido, o compósito clássico de perclorato de amônio como oxidante, alumínio em pó como combustível e polibutadieno (HTPB) como ligante; só o último, o AVUM+, usa propelente líquido e faz o ajuste fino de cada órbita.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Teleborsa / Borsa Italiana",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/avio-annuncia-rinvio-lancio-vv31-satelliti-nimbus-sar-47_2026-12-22_TLB.html?lang=it"
+    },
+    {
+     "nome": "Italpress",
+     "url": "https://www.italpress.com/il-28-dicembre-la-nuova-data-di-lancio-per-il-volo-vv31/"
+    },
+    {
+     "nome": "MeteoWeb",
+     "url": "https://www.meteoweb.eu/2026/12/avio-fissata-la-nuova-data-del-lancio-del-volo-vv31-di-vega-c-portera-in-orbita-6-satelliti-iride-nimbus-sar/1002019420/"
+    },
+    {
+     "nome": "AstroSpace.it",
+     "url": "https://www.astrospace.it/2026/12/15/vega-c-vv31-satelliti-radar-iride/"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "hidrato-azul-carbamato-co2-ynu",
+   "categoria": "quimica",
+   "data": "2026-12-23",
+   "simbolo": "Hy",
+   "nome": "Hidrato azul",
+   "titulo": "Esfriar a amina que já pegou CO₂ prende o carbono em cristais azuis de gelo",
+   "resumo": "Sanehiro Muromachi e colegas da Universidade Nacional de Yokohama publicaram nesta quarta (23), na Crystal Growth & Design, um jeito de separar o CO₂ já capturado por aminas resfriando a solução em vez de esquentá-la inteira. Eles borbulharam CO₂ em soluções aquosas de oito aminas simples, puseram tetra-hidrofurano (THF) como promotor de hidrato e esfriaram a uns −4 °C: formaram-se hidratos clatratos de estrutura II (identificados por difração de raios X de pó) com o CO₂ preso no sólido como carbamato e bicarbonato. Os cristais com CO₂ saíram azuis, os feitos sem CO₂ ficaram incolores, e todos derretem entre 0 e 5 °C à pressão ambiente; o efeito se repetiu numa escala de 150 mL. 'A lavagem com amina é o burro de carga da captura de carbono, mas boa parte da energia vai para esquentar água', disse Muromachi; quanto de energia isso economiza de fato ainda vai ser medido.",
+   "angulo_quimico": "Na lavagem com amina, o CO₂ vira carbamato (R₂NCOO⁻) e bicarbonato, e para regenerar a amina é preciso aquecer uma solução que é quase toda água, de calor específico alto. A sacada é o carbamato entrar como 'hóspede' nas gaiolas de água de um clatrato sII estabilizado pelo THF: aí dá para separar um sólido rico em CO₂ e aquecer só essa fração.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-cooling-captured-amines-ice-crystals.html"
+    },
+    {
+     "nome": "Crystal Growth & Design (DOI)",
+     "url": "https://doi.org/10.1021/acs.cgd.6c00896"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "enxofre-epoxido-agua-osaka",
+   "categoria": "quimica",
+   "data": "2026-12-22",
+   "simbolo": "Sx",
+   "nome": "Polímero de S",
+   "titulo": "Osaka faz plástico de enxofre em água, a frio e sem catalisador",
+   "resumo": "Shun Hashimoto e Yuichiro Kobayashi, da Universidade de Osaka, descreveram na ACS Sustainable Chemistry & Engineering uma polimerização feita em água, à temperatura ambiente e sem catalisador, entre espécies lineares de enxofre derivadas do enxofre elementar e epóxidos. O método anterior do grupo precisava de solvente orgânico e catalisador; o novo rendeu 1,2 vez mais polímero por quantidade de enxofre e não soltou sulfeto de hidrogênio acima do limite de detecção, segundo a reportagem do Phys.org. Dá para ajustar o 'rank', o número de átomos de enxofre seguidos na cadeia: com rank 2,6, a energia de fratura ficou cerca de 2,2 vezes a de um polímero de rank 1,0, e os materiais podem ser reprocessados com calor e degradados quimicamente. O pano de fundo é o excesso de enxofre do refino de petróleo, que acumula cerca de 7 milhões de toneladas por ano, segundo o texto.",
+   "angulo_quimico": "O enxofre elementar é o anel S₈, e o truque é transformá-lo em cadeias que se liguem aos epóxidos, anéis de três membros tensionados que abrem com facilidade diante de nucleófilos de enxofre. As ligações S–S são mais fracas que as C–C e podem se romper e se refazer, o que costuma explicar por que polímeros ricos em enxofre dão para reprocessar.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html"
+    },
+    {
+     "nome": "ACS Sustainable Chem. Eng. (DOI)",
+     "url": "https://doi.org/10.1021/acssuschemeng.6c08771"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "torus-links-prata-peptideo-capsula",
+   "categoria": "quimica",
+   "data": "2026-12-22",
+   "simbolo": "Ag",
+   "nome": "Torus links",
+   "titulo": "Prata e tripeptídeos montam cápsula 'trançada' com 48 cruzamentos",
+   "resumo": "Um grupo do Instituto de Ciência de Tóquio, com a Universidade de Tóquio, o Instituto de Ciência Molecular e a Universidade Ochanomizu (entre os autores, Tomohisa Sawada e Makoto Fujita), publicou na Chem um jeito modular de montar 'torus links', anéis moleculares entrelaçados como tranças, com íons de prata(I) e tripeptídeos. A primeira posição do peptídeo define o tamanho: o GGG (só glicina) dá um link de 7 cruzamentos, com L-alanina vira 8 e com ácido L-aminobutírico, 9. Grupos que se ligam a metal em outras posições juntam os módulos: com 4-piridilalanina saem nanotubos de dois módulos, com uns 2,3 nm de altura, e com um grupo piridilmetila fecha-se uma cápsula de seis módulos de 8 cruzamentos, com 72 íons de prata, 48 peptídeos, 5,1 nm de diâmetro e cavidade de quase 28.000 Å³. Com 48 cruzamentos, é a segunda maior complexidade topológica já relatada para uma molécula sintética discreta, segundo o Phys.org; as estruturas foram resolvidas por difração de raios X em monocristal.",
+   "angulo_quimico": "Na automontagem com metais, o íon é o nó e o ligante é o fio, e aqui a informação de 'quantas voltas' fica escrita na sequência do peptídeo: trocar glicina por alanina, ou seja, um H por um CH₃ na primeira posição, muda a topologia inteira de 7 para 8 cruzamentos.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-modular-giant-braided-molecular-architectures.html"
+    },
+    {
+     "nome": "Chem (DOI)",
+     "url": "https://doi.org/10.1016/j.chempr.2026.103380"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "platinum-project-gg-pausado",
+   "categoria": "games",
+   "data": "2026-12-23",
+   "simbolo": "Pg",
+   "nome": "Project G.G.",
+   "titulo": "PlatinumGames congela o Project G.G., o jogo que era de Hideki Kamiya",
+   "resumo": "A PlatinumGames, de Bayonetta e NieR: Automata, confirmou nesta quarta (23), num bate-papo publicado no blog oficial, que o desenvolvimento do Project G.G. está suspenso. O jogo foi anunciado em fevereiro de 2020 com Hideki Kamiya, o criador de Devil May Cry, como diretor, e ficou sem ele quando Kamiya saiu do estúdio, em outubro de 2023. O presidente Atsushi Inaba disse que o projeto vinha sendo feito 'do jeito antigo' e que, conforme novos desafios foram somados a um jogo grande, 'a fragilidade da base que o sustentava veio à tona'. O vice-presidente Takao Yamane disse que não dá para cravar que o G.G. nunca mais vai ser feito, mas que 'nada está definido agora'; no lugar, o estúdio priorizou outro projeto, que não pode revelar, e diz estar 'atolado de trabalho', inclusive com jogos sob encomenda.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "PlatinumGames (blog oficial)",
+     "url": "https://www.platinumgames.com/official-blog/article/14112"
+    },
+    {
+     "nome": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/platinumgames-pauses-development-on-project-gg"
+    },
+    {
+     "nome": "GamesRadar+",
+     "url": "https://www.gamesradar.com/games/action/after-6-years-of-silence-development-has-been-paused-on-devil-may-cry-creator-hideki-kamiyas-final-project-at-platinumgames-but-devs-say-never-say-never-on-its-completion/"
+    },
+    {
+     "nome": "Gaming Route",
+     "url": "https://gamingroute.com/gaming-news-today-december-23-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "inazuma-eleven-re-adiado",
+   "categoria": "games",
+   "data": "2026-12-23",
+   "simbolo": "Ie",
+   "nome": "Inazuma Eleven",
+   "titulo": "Inazuma Eleven RE, o RPG de futebol da Level-5, é adiado sem nova data",
+   "resumo": "A Level-5 anunciou nesta quarta (23) que adiou Inazuma Eleven RE, o remake do RPG de futebol que estava previsto para 2026, e não marcou nova data. Segundo a Gematsu, o estúdio diz que está 'revisando vários aspectos do jogo', inclusive possíveis mudanças no design e nas funções, para entregar 'uma experiência mais satisfatória', e pediu desculpas pela espera. O jogo vai sair para PS5, Switch 2, Switch e PC (Steam), e a Level-5 promete avisar assim que tiver uma data confirmada.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date"
+    },
+    {
+     "nome": "Gaming Route",
+     "url": "https://gamingroute.com/gaming-news-today-december-23-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "roblox-ftc-processo-baszucki",
+   "categoria": "games",
+   "data": "2026-12-22",
+   "simbolo": "Rb",
+   "nome": "Roblox",
+   "titulo": "FTC processa o Roblox e o CEO por enganar pais sobre a segurança das crianças",
+   "resumo": "A FTC, a agência americana de defesa do consumidor, e os estados da Pensilvânia e de Utah processaram o Roblox e o CEO David Baszucki na Justiça federal de Utah; a ação foi protocolada na segunda (21) e anunciada na terça (22). A acusação é que a plataforma enganou os pais sobre os controles parentais e os filtros de chat, que deixariam passar texto em vários lugares e não filtrariam a voz, e que coletou dados de crianças sem autorização dos pais, contra a lei americana de privacidade infantil (COPPA); até novembro de 2024, adultos podiam conversar com crianças por padrão. Baszucki foi citado pessoalmente, com uma entrevista de 2024 na TV em que ele disse que 'toda a voz é filtrada', o que a acusação diz não ser verdade. O Roblox diz discordar das 'alegações falhas' e lembra que segue certificado por um programa de privacidade infantil aprovado pela própria FTC; os autores pedem multas, devolução de dinheiro aos consumidores e julgamento com júri.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+    },
+    {
+     "nome": "Stock Analysis",
+     "url": "https://stockanalysis.com/news/ftc-sues-roblox-ceo-child-safety/"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "travis-scott-clipe-gta-vi-lucia",
+   "categoria": "games",
+   "data": "2026-12-23",
+   "simbolo": "Ts",
+   "nome": "Travis Scott",
+   "titulo": "Travis Scott lança o clipe da música do GTA VI estrelado pela atriz da Lucia",
+   "resumo": "Travis Scott soltou nesta quarta (23) no YouTube o clipe de 'Burn This Shit Down', a música que ele fez para o GTA VI e que toca no jogo e está no álbum oficial, com Manni L. Perez, a atriz da Lucia, fazendo uma versão de carne e osso da personagem. Segundo o Kotaku, ela aparece com roupas tiradas do jogo, como o vestido dourado de lantejoulas, repete o 'me manda um pin' que a Lucia vive dizendo ao Jason e limpa um cofre cheio de dinheiro, e dá até para ver gente jogando GTA VI no fundo. Na véspera, a própria Manni tinha postado uma prévia no Instagram avisando que o clipe saía 'amanhã', segundo a Inven Global.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Kotaku",
+     "url": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035"
+    },
+    {
+     "nome": "Inven Global",
+     "url": "https://www.invenglobal.com/articles/30347/gta-6s-lucia-actress-drops-first-look-at-travis-scotts-burn-this-shit-down-video-out-december-23"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "trump-guerra-comercial-chips-terras-raras",
+   "categoria": "tecnologia",
+   "data": "2026-12-23",
+   "simbolo": "Tr",
+   "nome": "Pacote de chips",
+   "titulo": "Trump fala em 'guerra comercial' por pacote de chips; China mira terras-raras",
+   "resumo": "Na madrugada desta quarta (23), Trump mandou uma mensagem ao Wall Street Journal dizendo que o pacote contra o desvio de chips de IA 'provavelmente vai causar uma guerra comercial em larga escala, e pior', e que 'o mercado de chips está despencando!'. Ele ainda não disse se veta, mas defendeu proteger só os Blackwell da Nvidia e 'futuros chips de elite' e vender o resto à China, segundo o The Next Web; o MS NOW conta que ele também teme a China desistir da promessa, feita no G20, de comprar mais produtos agrícolas americanos. Do outro lado, a Reuters informou, segundo a CNBC e o The Next Web, que Pequim estuda novos limites à exportação de terras-raras, talvez até uma proibição total, e o líder democrata na Câmara, Hakeem Jeffries, respondeu no X com um 'Assine. O. Projeto.', segundo a Newsweek. Como o texto passou por unanimidade, um veto provavelmente seria derrubado, mas o Congresso teria de voltar antes do previsto para isso, o que o site Semafor acha improvável, segundo o The Next Web.",
+   "angulo_quimico": "Terras-raras são os 15 lantanídeos mais o escândio e o ítrio; disprósio e térbio, por exemplo, vão nos ímãs de neodímio-ferro-boro de motores elétricos, e a China refinou 91% das terras-raras para ímãs do mundo em 2024, segundo a IEA citada pela Reuters.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+    },
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/trump-chip-bill-blackwell-trade-war-china-rare-earths"
+    },
+    {
+     "nome": "MS NOW",
+     "url": "https://www.ms.now/news/trump-ai-chip-export-law-veto"
+    },
+    {
+     "nome": "Newsweek (via Yahoo)",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-may-veto-republican-ai-171423199.html"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "ivanti-nuvem-fora-ataque-ia",
+   "categoria": "tecnologia",
+   "data": "2026-12-22",
+   "simbolo": "Iv",
+   "nome": "Ivanti",
+   "titulo": "Ataque automatizado com IA derruba a nuvem da Ivanti e expõe chaves de clientes",
+   "resumo": "A Ivanti, que vende software de help desk e gestão de TI para empresas, tirou do ar no domingo (21) todos os ambientes do seu ITSM na nuvem depois do que chamou de 'ataque automatizado originado de ferramentas de IA', entre elas pelo menos o ARTEX, e na terça (22) mandou todos os clientes comerciais tratarem como comprometidas as credenciais que tinham deixado com a plataforma. O invasor chegou a um banco de dados com essas chaves, e a Microsoft, que batizou o grupo de Storm-3429, diz que elas foram usadas para entrar em contas de Microsoft 365 sem login interativo nem MFA, listar usuários e vasculhar caixas de e-mail atrás de palavras como 'password', 'secret' e 'VPN'. A Ivanti diz que centenas de clientes relataram tentativas, que as credenciais foram usadas de fato em 'um número limitado' de ambientes e que não acredita em falha zero-day; na quarta (23), 13 ambientes ainda apareciam em 'grande interrupção', sem previsão de volta, segundo a Help Net Security. No mesmo dia, a Cloudflare contou, segundo o TechCrunch, que os chamados à sua equipe de resposta a incidentes subiram 3.000% desde 1º de dezembro, puxados por atacantes usando frameworks de IA ofensiva.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/"
+    },
+    {
+     "nome": "CyberScoop",
+     "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
+    },
+    {
+     "nome": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "deputados-carta-pos-quantica-bancos",
+   "categoria": "tecnologia",
+   "data": "2026-12-22",
+   "simbolo": "Pq",
+   "nome": "Pós-quântica",
+   "titulo": "Deputados dos EUA pedem a bancos troca urgente para a criptografia pós-quântica",
+   "resumo": "Os presidentes e os líderes da minoria das comissões de Serviços Financeiros e de Inteligência da Câmara dos EUA, French Hill, Maxine Waters, Rick Crawford e Jim Himes, mandaram na terça (22) uma carta a 48 entidades do setor financeiro e cripto, como a Associação Americana de Bancos e a Blockchain Association, pedindo que adotem 'com urgência' a criptografia pós-quântica, segundo o The Block. O medo é que computadores quânticos quebrem a criptografia que protege os bancos hoje, e a carta diz que o desenvolvimento da IA acelerou de um jeito 'impensável': 'Esta é uma missão que não pode falhar, para a nossa economia e para a segurança nacional'. Ainda segundo o The Block, a Binance quer terminar a troca da infraestrutura até o fim de janeiro, a Robinhood quer passar os fundos dos clientes para endereços com chave pública não exposta até o fim do 1º trimestre de 2027, e a Coinbase acelera uma versão pós-quântica do seu cofre, sem data.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "The Block",
+     "url": "https://theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "corgan-ia-scorseses-fellinis",
+   "categoria": "rock",
+   "data": "2026-12-23",
+   "simbolo": "Bc",
+   "nome": "Billy Corgan",
+   "titulo": "Billy Corgan prevê que a IA ainda vai ter seus Scorseses e Fellinis",
+   "resumo": "No podcast The Flynn Effect, publicado nesta quarta (23), Billy Corgan, dos Smashing Pumpkins, disse que a sociedade vive uma espécie de 'negação' diante da velocidade das mudanças e que entramos numa 'Zona do Crepúsculo' em que a realidade se mistura à realidade digital e ao 'lixo de IA'. Ele prevê 'um bom e longo período de privação artística', mas acha que isso passa: vão surgir 'os Oliver Stones, os Scorseses e os Fellinis da IA', gente que vai ralar mais do que quem faz vídeo rápido e passável. Para explicar, comparou com o começo do cinema, quando 'Viagem à Lua', de Georges Méliès, de 1902, deixava a plateia de boca aberta. Na própria música, porém, ele segue firme: em abril, disse que se recusa a usar IA para compor e chamou isso de 'pacto com o diabo', segundo o Blabbermouth.",
+   "ouvir": "'Tonight, Tonight', dos Smashing Pumpkins: o clipe é uma homenagem justamente a 'Viagem à Lua', de Méliès.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/the-smashing-pumpkins-billy-corgan-predicts-rise-of-the-oliver-stones-scorseses-and-fellinis-of-a-i"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "iommi-gibson-tv-serie-volume-2",
+   "categoria": "rock",
+   "data": "2026-12-23",
+   "simbolo": "Ti",
+   "nome": "Tony Iommi",
+   "titulo": "Gibson TV solta a 2ª parte da série sobre Tony Iommi, focada no início do Sabbath",
+   "resumo": "A Gibson TV, o canal online da fabricante de guitarras, lançou nesta quarta (23) o volume 2 de 'Iommi: The Godfather of Heavy Metal', série documental limitada sobre Tony Iommi. Este episódio cobre a formação do Black Sabbath em Birmingham, desde os tempos de banda de blues chamada Earth, a gravação do disco de estreia, feita em dois dias, e a reação contra a banda, com protestos e até encontros com autoproclamadas bruxas. Falam Iommi, Bill Ward, Geezer Butler, Zakk Wylde, Ian Anderson, do Jethro Tull, Lzzy Hale e o produtor Rodger Bain; o volume 1, também na Gibson TV, tinha Brian May, Slash, Scott Ian, Tom Morello e Rob Halford. 'O Black Sabbath não saiu para inventar o heavy metal', diz o diretor da série, Todd Harapiak, diretor de criação da Gibson.",
+   "ouvir": "'Black Sabbath', a faixa que abre o disco de estreia da banda, de 1970.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/tony-iommi-second-part-of-gibson-tvs-the-godfather-of-heavy-metal-docuseries-released"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "rival-sons-estudio-janeiro-2027",
+   "categoria": "rock",
+   "data": "2026-12-22",
+   "simbolo": "Rs",
+   "nome": "Rival Sons",
+   "titulo": "Rival Sons entram em estúdio em 15 de janeiro para um disco de volta às pedradas",
+   "resumo": "O baterista Mike Miley contou no podcast Let There Be Talk, de Dean Delray, gravado na segunda (21) e repercutido na terça (22) pelo Blabbermouth, que o Rival Sons entra em estúdio em 15 de janeiro para gravar o sucessor de 'Darkfighter' e 'Lightbringer', os dois de 2023. A banda reservou de três a quatro semanas num estúdio 'escondido' em Orange County, na Califórnia, que ele não quis nomear, e a meta é ter umas dez músicas de três minutos, 'quase um EP'. A ideia é voltar ao jeito solto de 'Pressure & Time', 'Head Down' e 'Great Western Valkyrie', quando 'a gente entrava, fazia uma música por dia e não questionava muito', e recuperar a 'mentalidade de pedrada'. Ainda não há título, gravadora nem data de lançamento.",
+   "ouvir": "'Pressure and Time', a faixa-título do disco de 2011 que eles querem usar de referência.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/rival-sons-to-enter-california-studio-next-month-to-record-new-album-we-have-three-to-four-weeks-booked"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "tregua-natal-comeca-apos-barragem",
+   "categoria": "mundo",
+   "data": "2026-12-23",
+   "simbolo": "Tg",
+   "nome": "Trégua",
+   "titulo": "Trégua de Natal começa na Ucrânia horas depois de um dos maiores ataques do ano",
+   "resumo": "A primeira pausa de 48 horas começou às 23h de quarta (23) em Kiev, 18h em Brasília, e Zelensky escreveu '48 horas de silêncio para o Natal', prometendo responder na mesma moeda a qualquer violação (RFE/RL). Só que, antes, a Rússia disparou, segundo ele, 36 mísseis balísticos, 40 de cruzeiro e mais de 240 drones, 'um dos maiores ataques do ano inteiro', contra Kiev, Zaporizhzhia e Dnipro. Um drone atingiu a sede do Comitê Internacional da Cruz Vermelha em Kiev, e o Canadá convocou o embaixador russo depois que um prédio residencial da sua missão diplomática foi atingido. Trump escreveu no Truth Social que a trégua, aceita pelos dois lados 'a meu pedido', estava 'em vigor AGORA', o Ministério da Defesa russo disse que suas tropas a estão cumprindo, e, segundo a Axios, a Ucrânia propôs esticá-la para além de 8 de janeiro. As datas da terceira pausa seguem divergindo: 6 a 8 de janeiro na RFE/RL, 5 a 7 na Al Jazeera.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "RFE/RL",
+     "url": "https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
+    },
+    {
+     "nome": "Axios",
+     "url": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "cayetana-presidenta-congresso-espanha",
+   "categoria": "mundo",
+   "data": "2026-12-23",
+   "simbolo": "Ct",
+   "nome": "Cortes",
+   "titulo": "Espanha instala as Cortes, e Cayetana Álvarez de Toledo assume o Congresso",
+   "resumo": "Na abertura da 16ª legislatura, quarta (23), a deputada do PP Cayetana Álvarez de Toledo foi eleita presidenta do Congresso já na primeira votação, com 186 votos (PP, Vox e UPN), contra 157 de Francina Armengol, do PSOE, que comandava a Casa, e 7 em branco (Telecinco, Público). A direita ficou com 5 dos 9 lugares da Mesa, com Pepa Millán, do Vox, como 1ª vice-presidente, e no Senado Pedro Rollán (PP) foi reeleito com 156 votos e 108 em branco. No discurso, ela prometeu uma reforma 'vigorosa' do regimento, Orçamento todo ano e freio nos decretos-leis, e cutucou as línguas cooficiais: 'A democracia também tem uma língua comum. A primeira é o espanhol'; Armengol devolveu: 'Se a primeira promessa é tirar direitos, vamos mal'. Teve até juramento em língua de sinais, do socialista catalão José Zaragoza. O rei Felipe VI ouve os partidos em 28 e 29/12, sem ERC, Junts, Bildu, BNG e Adelante Andalucía (elDiario.es), e o PP fala em investidura de Feijóo em 11 e 12 de janeiro, ainda sem pacto de programa com o Vox, que Abascal chamou de 'muito improvável' para a semana que vem.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Telecinco",
+     "url": "https://www.telecinco.es/noticias/espana/20261223/ultima-hora-constitucion-congreso-senado-xvi-legislatura_18_021038121.html"
+    },
+    {
+     "nome": "Público",
+     "url": "https://www.publico.es/politica/congreso/constitucion-cortes-generales-directo.html"
+    },
+    {
+     "nome": "elDiario.es",
+     "url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "eisenkot-armas-quimicas-ira-siria",
+   "categoria": "mundo",
+   "data": "2026-12-23",
+   "simbolo": "Ek",
+   "nome": "Eisenkot",
+   "titulo": "Eisenkot diz que ele e Trump vão barrar armas químicas do Irã; Síria fica no ar",
+   "resumo": "No dia seguinte ao encontro em Mar-a-Lago, o novo premiê de Israel contou a jornalistas, num briefing fechado em hebraico, o que levou da conversa: 'Tanto Trump quanto eu concordamos que as armas químicas e não convencionais do Irã são uma ameaça que precisa ser enfrentada', disse, acrescentando que o Irã deu passos recentes que nunca tinha dado, mas que não vê ataque iraniano iminente (Jerusalem Post, Axios). Sobre a Síria, onde Trump disse em público que Israel vai 'devolver' território, Eisenkot afirmou que o americano não fez essa exigência na reunião e que os dois estão 'só no começo do começo do diálogo'; Israel não reivindica território sírio, mas não sai antes de um acordo de segurança (Al Jazeera). Sobre o Hamas, repetiu que o grupo 'será desmantelado', mas que antes vai dar uma chance ao Conselho da Paz de Trump de desarmá-lo; ele já falou em 18 meses, e o ministro da Defesa, Avigdor Lieberman, em 90 dias. Também disse a Trump que é 'basicamente um político jovem' e lembrou que o governo só cai com 61 votos contra, e Netanyahu tem 46. A duração da conversa a sós continua divergindo: 20 minutos no JPost, 30 na Free Press.",
+   "angulo_quimico": "Pela Convenção sobre Armas Químicas, de 1993, da qual o Irã é Estado-parte, arma química é qualquer substância usada para matar ou incapacitar por ação tóxica, dos agentes de nervos, que travam a enzima acetilcolinesterase, a gases como o cloro.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "The Jerusalem Post",
+     "url": "https://www.jpost.com/israel-news/article-919138"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting"
+    },
+    {
+     "nome": "Axios",
+     "url": "https://www.axios.com/2026/12/23/eisenkot-trump-iran-chemical-weapons"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "gnl-gaslog-greece-ormuz-gas-europa",
+   "categoria": "mundo",
+   "data": "2026-12-23",
+   "simbolo": "GN",
+   "nome": "GNL",
+   "titulo": "Dois navios de gás natural são atingidos perto de Ormuz, e o gás europeu sobe",
+   "resumo": "Na terça (22), o metaneiro GasLog Greece, de 174 mil m³ e bandeira das Bermudas, levou no costado um projétil não identificado a 7 milhas náuticas de Khor Fakkan, nos Emirados; a tripulação apagou o fogo com os meios do próprio navio, e a GasLog disse que não houve feridos nem vazamento (Shipping Telegraph, com dados do UKMTO). No mesmo dia, o Al Shamal, da Qatar Transport, foi danificado por um 'objeto não identificado' no Golfo, também sem feridos, e ninguém assumiu os ataques (gCaptain, com a Bloomberg). Na quarta (23), o gás de referência da Europa chegou a subir 2,6%, a € 71,94 o MWh, com os estoques da UE abaixo de 56%, o menor nível já registrado para a época, contra média de 74% em cinco anos; ainda assim, um analista da Wood Mackenzie disse não esperar que isso mude a tendência de queda dos preços. Também na quarta, a Marinha do Irã disse que mais um petroleiro pegou fogo ao bater numa mina a leste do estreito, o terceiro relato do tipo em 24 horas, sem confirmação independente (OilPrice). O Brent caiu 3,46%, a US$ 90,65 (InfoMoney), e o site Particle ligou a queda à fala de Trump de que não há plano imediato contra o Irã.",
+   "angulo_quimico": "GNL é metano resfriado a cerca de -162 °C, o que encolhe o gás umas 600 vezes; o metaneiro é uma garrafa térmica gigante, e o gás que evapora na viagem (o boil-off) costuma virar combustível do próprio navio.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "gCaptain (Bloomberg)",
+     "url": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/"
+    },
+    {
+     "nome": "Shipping Telegraph",
+     "url": "https://shippingtelegraph.com/lng-amp-amp-lpg-news/gaslogs-lng-carrier-hit-by-projectile-and-set-ablaze-off-uae"
+    },
+    {
+     "nome": "OilPrice",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html"
+    },
+    {
+     "nome": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/"
+    },
+    {
+     "nome": "Particle",
+     "url": "https://particle.news/story/oil-falls-after-trump-signals-no-immediate-strike-on-iran"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "pib-eua-3-tri-4-3-terceira-estimativa",
+   "categoria": "mundo",
+   "data": "2026-12-23",
+   "simbolo": "PB",
+   "nome": "PIB dos EUA",
+   "titulo": "PIB dos EUA confirma 4,3% no 3º trimestre, o maior desde 2023, com mais inflação",
+   "resumo": "Na terceira e última estimativa, divulgada na quarta (23) pelo BEA, a economia americana cresceu 4,3% anualizados entre julho e setembro, igual à segunda leitura e exatamente o que esperavam os economistas ouvidos pela LSEG; a primeira estimativa tinha dado 3,4%, e o 2º trimestre, 2,2% (Fox Business, StockAnalysis). Por dentro, o consumo foi revisado para baixo e o investimento e as exportações, para cima, e a inflação do trimestre subiu um pouco: o índice de preços PCE passou de 2,1% para 2,2%, e o núcleo, de 2,5% para 2,6% (StockAnalysis, Compound). Os lucros das empresas cresceram US$ 200,9 bilhões no trimestre, US$ 5,2 bilhões a menos do que se calculava, e a renda interna bruta, o outro jeito de medir a economia, subiu 4,6%, segundo a Compound. Heather Long, da Navy Federal, resumiu 2026 como um ano de economia forte, puxada pela febre da IA e pelo consumo, sobretudo dos americanos mais ricos (Fox Business). Pelo CME FedWatch, o mercado via 85% de chance de o Fed subir os juros em 0,25 ponto na reunião de 26 e 27 de janeiro, para 4,25%-4,5%.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Fox Business",
+     "url": "https://www.foxbusiness.com/economy/us-economy-q3-2026-final"
+    },
+    {
+     "nome": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/us-gdp-third-estimate-q3-2026/"
+    },
+    {
+     "nome": "Compound",
+     "url": "https://compound.ie/news/us-gdp-third-quarter-2026-third-estimate-bea/"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "lula-dez-ministros-camilo-gleisi-18",
+   "categoria": "brasil",
+   "data": "2026-12-23",
+   "simbolo": "Mn",
+   "nome": "Ministério",
+   "titulo": "Lula oficializa mais dez ministros, com Camilo na Casa Civil e Gleisi no social",
+   "resumo": "Na quarta (23), o Planalto confirmou em comunicado nove nomes do quarto mandato, e, como Rui Costa já tinha sido anunciado horas antes para Minas e Energia, a conta do dia fecha em dez; com eles, chegam a 18 os ministros confirmados (Agência Brasil, O Tempo). Camilo Santana (PT-CE) vai para a Casa Civil, Gleisi Hoffmann (PT-PR) assume o Desenvolvimento e Assistência Social, Família e Combate à Fome, o deputado Reginaldo Lopes (PT-MG) vai para a Secom, Benedita da Silva (PT-RJ) estreia o novo Ministério dos Direitos e Proteção à Pessoa Idosa, e Jack Rocha (PT-ES) fica com a Igualdade Racial. Miriam Belchior vai para uma Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania, e Guilherme Boulos (Secretaria-Geral), Jorge Messias (AGU) e Vinicius Carvalho (CGU) ficam onde estão. Ainda faltam as pastas de MDB, PSD, Republicanos, União Brasil e PP, que seguem em negociação, e o MDIC está sem nome desde que Márcio Elias Rosa foi para a Defesa. Lula passa o Natal em São Paulo e faz pronunciamento em rede nacional de rádio e TV nesta quinta (24), às 20h30.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros"
+    },
+    {
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/politica/governo/2026/12/23/lula-passa-natal-em-sao-paulo-e-faz-pronunciamento-no-dia-24-12"
+    },
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/com-boulos-camilo-e-gleisi-lula-anuncia-10-ministros-do-quarto-mandato"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "trabuco-equipe-santoro-salto-pessoa",
+   "categoria": "brasil",
+   "data": "2026-12-23",
+   "simbolo": "Fz",
+   "nome": "Fazenda",
+   "titulo": "Trabuco monta a Fazenda com Santoro, Salto, Samuel Pessôa e Laura Carvalho",
+   "resumo": "Na quarta (23), o futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou o time que assume em 5 de janeiro: George Santoro, hoje ministro dos Transportes, será o secretário-executivo; Felipe Salto, que saiu da Warren e foi o primeiro diretor da IFI do Senado, vai para o Tesouro; Samuel Pessôa, pesquisador do FGV Ibre, doutor em Economia e formado em Física, comanda a Política Econômica; e Laura Carvalho, professora da FEA-USP, fica com a Secretaria de Reformas Econômicas (Ministério da Fazenda, Exame). O economista Rodrigo Toneto será chefe de gabinete, Bráulio Borges entra como subsecretário de Política Econômica, e seguem Robinson Barreirinhas na Receita e Anelize Almeida na PGFN. A dupla Pessôa e Laura promete debate interno: num evento da Exame em agosto, os dois concordaram sobre a reforma tributária, mas discordaram sobre como baixar os juros e que gastos revisar. No último pregão antes do Natal, a Bolsa subiu 0,63%, a 166.987 pontos, e o dólar caiu 0,10%, a R$ 5,6476, num fechamento que o InfoMoney atribuiu à equipe de Trabuco já no título; a B3 só volta na segunda (28).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Ministério da Fazenda",
+     "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/futuro-ministro-luiz-carlos-trabuco-anuncia-nomes-para-a-equipe-do-ministerio-da-fazenda-em-2027"
+    },
+    {
+     "nome": "Exame",
+     "url": "https://exame.com/brasil/trabuco-anuncia-equipe-da-fazenda-com-santoro-salto-laura-carvalho-e-pessoa/"
+    },
+    {
+     "nome": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "ipca-15-dezembro-0-67-5-08",
+   "categoria": "brasil",
+   "data": "2026-12-23",
+   "simbolo": "IP",
+   "nome": "IPCA-15",
+   "titulo": "Prévia da inflação sobe 0,67% em dezembro e vai a 5,08% em 12 meses",
+   "resumo": "O IPCA-15 de dezembro, divulgado pelo IBGE na quarta (23), subiu 0,67%, bem acima do 0,22% de novembro e quase cravado na previsão de 0,66% colhida pela Reuters; em 12 meses foi a 5,08%, o maior desde setembro de 2025 e acima do teto de 4,5% da meta (InfoMoney). Quem puxou foi a comida: alimentação e bebidas subiram 1,34%, com tomate (+16,52%), cebola (+15,76%) e batata (+11,81%), além das carnes (+2,47%). As passagens aéreas dispararam 12,47%, a conta de luz subiu 1,39%, e alimentação, transportes e habitação responderam por cerca de 82% do índice. A Selic está em 13,75%, mantida na última reunião do ano.",
+   "angulo_quimico": "O etanol subiu 4,03% e a gasolina caiu 0,09%: como o etanol entrega cerca de 70% da energia da gasolina por litro, por ter menor poder calorífico, a regra de bolso é que ele só compensa na bomba se custar até uns 70% do preço dela.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/ipca-15-previa-inflacao-ibge-dezembro-ano-2026/"
+    },
+    {
+     "nome": "IBGE",
+     "url": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9260-indice-nacional-de-precos-ao-consumidor-amplo-15.html"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "lucas-pinheiro-prata-madonna-rassat",
+   "categoria": "brasil",
+   "data": "2026-12-23",
+   "simbolo": "LP",
+   "nome": "Lucas Pinheiro",
+   "titulo": "Lucas Pinheiro é prata no slalom noturno de Madonna di Campiglio",
+   "resumo": "Dois dias depois do 7º lugar em Alta Badia, Lucas Pinheiro Braathen voltou ao pódio na quarta (23): foi 2º no slalom noturno de Madonna di Campiglio, na Itália, com 1min40s90 nas duas descidas, 0s43 atrás do francês Paco Rassat, que venceu pela primeira vez na temporada; o suíço Tanguy Nef foi 3º, e o francês Clément Noël, 4º (Olimpíada Todo Dia, Flashscore). Lucas era 2º depois da primeira descida, a 0s33, assumiu a liderança provisória na segunda, e Rassat, o último a descer, segurou a vitória. Os 80 pontos levaram o brasileiro a 796 na geral, 272 à frente de Marco Odermatt, e aumentaram de 52 para 82 pontos a vantagem dele sobre Noël no ranking do slalom; ele também lidera o do gigante. Na temporada são 8 pódios em 11 provas, com 6 vitórias.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Olimpíada Todo Dia",
+     "url": "https://www.olimpiadatododia.com.br/esportes-de-inverno/esportes-de-neve/785857-lucas-pinheiro-conquista-prata-no-slalom-e-amplia-lideranca-da-copa-do-mundo"
+    },
+    {
+     "nome": "Flashscore",
+     "url": "https://www.flashscore.pt/noticias/ski-alpino-slalom-homens-ski-alpino-lucas-pinheiro-e-superado-por-frances-e-fica-em-2-no-slalom-de-madonna-di-campiglio/OfsfXa34/"
+    },
+    {
+     "nome": "Olympics.com",
+     "url": "https://www.olympics.com/pt/noticias/lucas-pinheiro-braathen-slalom-esqui-alpino-madonna-di-campiglio-prata"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "superbolido-diurno-litoral-rj-sp",
+   "categoria": "misterios",
+   "data": "2026-12-22",
+   "simbolo": "Bd",
+   "nome": "Bólido diurno",
+   "titulo": "Clarão em plena manhã sobre o mar entre o Rio e São Paulo foi um bólido, confirma a Exoss",
+   "resumo": "Por volta das 8h da terça (22), gente de Angra, Paraty, Ubatuba, Ilhabela e até da capital fluminense viu um risco de luz cruzar o céu claro sobre o mar e se partir em pedaços brilhantes (Diário do Pará). A rede Exoss confirmou um bólido diurno: o sensor de raios do satélite GOES-19 registrou o clarão às 8h03, com 1,96 segundo, e a curva de luz bate com um meteoro se fragmentando, não com relâmpagos. Pelos cálculos preliminares, ele entrou a uns 41 km/s, desceu de cerca de 99 para 62 km de altitude e percorreu uns 62 km, números ainda preliminares, (cerca de 70 km pelas posições do satélite), a uns 197 km de Santos; foram 42 relatos visuais, e uma câmera de surfe filmou o rastro. Passou todo sobre o mar, sem danos, e nenhuma fonte fala em meteorito recuperado.",
+   "angulo_quimico": "A 41 km/s, o choque com o ar arranca elétrons das moléculas de nitrogênio e oxigênio e deixa um rastro de plasma, que reflete ondas de rádio; as cores do clarão vêm de átomos excitados do próprio meteoro, como sódio, magnésio e ferro.",
+   "teoria": "Um integrante da Exoss captou um eco de rádio na região cerca de um minuto antes do clarão, e o astrônomo Marcelo De Cicco o ligou ao objeto: é o sinal que aparece quando algo grande ioniza o ar ao se desintegrar. Para ele, foi um superbólido, mais raro por carregar muita energia, talvez um pedaço de cometa ou de asteroide.",
+   "fatos": "A página da Exoss diz que a ligação entre o eco de rádio (8h02min18) e o clarão (8h03min11) ainda não está confirmada e que a trajetória é preliminar; o satélite, a câmera e os 42 relatos confirmam o bólido.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Exoss",
+     "url": "https://press.exoss.org/bolido-diurno-registrado-em-radar-no-rio-de-janeiro/"
+    },
+    {
+     "nome": "Diário do Pará",
+     "url": "https://diariodopara.com.br/noticias/clarao-em-plena-luz-do-dia-moradores-de-rj-e-sp-registram-passagem-de-superbolido-raro-sobre-o-mar/"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "arco-moilanen-halo-st-anton",
+   "categoria": "misterios",
+   "data": "2026-12-23",
+   "simbolo": "Ml",
+   "nome": "Arco de Moilanen",
+   "titulo": "Halo numa pista de esqui da Áustria mostra o 'V' que intriga há mais de 30 anos",
+   "resumo": "Na terça (22), a esquiadora Anne Delouw fotografou um halo em volta do Sol em Sankt Anton am Arlberg, na Áustria, com o ar cheio de gelo cintilante, e o Spaceweather.com publicou a foto na quarta (23) como 'um halo misterioso nas pistas de esqui'. O mistério é um pequeno 'V' logo acima do Sol: o arco de Moilanen, descoberto pelo finlandês Jarmo Moilanen em 1995. Estações de esqui são ótimas para ver halos porque, a favor do vento dos canhões de neve, se forma o 'pó de diamante', cristais de gelo que geram halos muito nítidos, e dá para ver cristais individuais brilhando na foto. O site pede aos esquiadores que procurem o 'V' e mandem fotos.",
+   "angulo_quimico": "O gelo comum cristaliza em prismas hexagonais, cujas faces formam ângulos de 60° e 90°, que geram os halos clássicos de 22° e 46°; o ângulo de 34° que explicaria o arco não aparece nos cristais comuns.",
+   "teoria": "Para desenhar o arco, a luz do Sol teria de atravessar cristais de gelo com um ângulo de 34 graus entre as faces, e, como os halos mais nítidos das estações nascem do pó de diamante dos canhões de neve, é ali que se procura esse cristal.",
+   "fatos": "Cristais de gelo comuns não têm esse ângulo, e quem examinou o pó de diamante atrás dele ainda não o encontrou; por isso, segundo o Spaceweather, o arco segue sem explicação completa mais de 30 anos depois de descoberto.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Spaceweather.com",
+     "url": "https://spaceweather.com/archive.php?view=1&day=23&month=12&year=2026"
+    }
+   ],
+   "adicionado_em": "2026-12-24"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-23",
-   "titulo": "Espanha instala as Cortes e elege a Mesa do Congresso",
-   "descricao": "Primeiro teste do acordo entre PP e Vox antes da investidura de Feijóo, esperada para janeiro.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "Moncloa.com",
-    "url": "https://www.moncloa.com/2026/12/03/reunion-feijoo-abascal-pacto-gobierno-3480407"
-   }
-  },
-  {
-   "data": "2026-12-23",
-   "titulo": "Curiosity passa a Opportunity e vira o veterano de Marte",
-   "descricao": "Com 5.112 sóis de operação, o Curiosity supera os 5.111 da Opportunity e vira a nave que mais tempo operou na superfície de outro planeta.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "NASA/JPL",
-    "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/"
-   }
-  },
-  {
-   "data": "2026-12-23",
-   "titulo": "Vega C lança seis satélites radar do IRIDE",
-   "descricao": "O voo VV31 decola de Kourou às 6h44, mesmo horário de Brasília, com seis satélites Nimbus SAR do programa italiano IRIDE para uns 550 km de altitude.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "CNES",
-    "url": "https://cnes.fr/evenements/vv31-lancement-de-vega-c-6-satellites-programme-iride"
-   }
-  },
-  {
-   "data": "2026-12-23",
-   "titulo": "Copa do Mundo de esqui chega a Madonna di Campiglio",
-   "descricao": "É a próxima etapa masculina depois de Alta Badia, e Lucas Pinheiro chega como líder do ranking do slalom, com 236 pontos.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "FIS",
-    "url": "https://www.fis-ski.com/alpine-skiing/news/2026-27/meillard-keeps-head-to-secure-first-slalom-victory-of-season-in-alta-badia"
-   }
-  },
   {
    "data": "2026-12-24",
    "titulo": "Superlua de Natal",
@@ -18990,22 +19591,32 @@
   },
   {
    "data": "2026-12-24",
-   "titulo": "Começa a trégua de Natal na Ucrânia",
-   "descricao": "Primeira das três pausas de 48 horas anunciadas pelo Ministério da Defesa russo, de 24 a 26 de dezembro, com Kiev dizendo que fará a sua parte.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "AP (via PBS NewsHour)",
-    "url": "https://pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate"
-   }
-  },
-  {
-   "data": "2026-12-24",
    "titulo": "Caminhada espacial para trocar a bomba de resfriamento da ISS",
    "descricao": "Anil Menon e Joshua Kutryk saem às 9h30 de Brasília para preparar a troca do módulo de bomba do Laço B; a troca em si fica para a caminhada de sábado (26).",
    "categoria": "espaco",
    "fonte": {
     "nome": "NASA",
     "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+   }
+  },
+  {
+   "data": "2026-12-24",
+   "titulo": "Pronunciamento de Natal de Lula em rede nacional",
+   "descricao": "Lula fala em cadeia de rádio e TV às 20h30; ele passa o Natal em São Paulo.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "O Tempo",
+    "url": "https://www.otempo.com.br/politica/governo/2026/12/23/lula-passa-natal-em-sao-paulo-e-faz-pronunciamento-no-dia-24-12"
+   }
+  },
+  {
+   "data": "2026-12-25",
+   "titulo": "Zakk Wylde toca o hino dos EUA no jogo de Natal da NFL",
+   "descricao": "O guitarrista de Ozzy e do Black Label Society toca o hino na guitarra antes de Seahawks x Rams, em Seattle, às 22h09 de Brasília, com transmissão da FOX.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Loudwire",
+    "url": "https://loudwire.com/zakk-wylde-national-anthem-nfl-seahawks-rams-christmas/"
    }
   },
   {
@@ -19016,6 +19627,36 @@
    "fonte": {
     "nome": "Exame",
     "url": "https://exame.com/brasil/quem-sao-os-ministros-anunciados-por-lula-para-o-novo-governo-em-2027/"
+   }
+  },
+  {
+   "data": "2026-12-26",
+   "titulo": "2ª caminhada espacial para trocar a bomba de resfriamento da ISS",
+   "descricao": "Na caminhada 103, dois astronautas tiram a bomba com defeito, guardam a peça e instalam a reserva.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "NASA",
+    "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+   }
+  },
+  {
+   "data": "2026-12-28",
+   "titulo": "Vega C tenta de novo lançar os seis satélites radar do IRIDE",
+   "descricao": "O voo VV31 sai de Kourou às 6h44 (mesmo horário de Brasília) com seis satélites radar Nimbus SAR do programa italiano IRIDE.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "Italpress",
+    "url": "https://www.italpress.com/il-28-dicembre-la-nuova-data-di-lancio-per-il-volo-vv31/"
+   }
+  },
+  {
+   "data": "2026-12-28",
+   "titulo": "Felipe VI abre as consultas para a investidura na Espanha",
+   "descricao": "O rei ouve os partidos em 28 e 29/12, com Feijóo por último, antes de indicar o candidato a premiê.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "elDiario.es",
+    "url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html"
    }
   },
   {
@@ -19136,6 +19777,16 @@
    "fonte": {
     "nome": "Holland & Knight",
     "url": "https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301"
+   }
+  },
+  {
+   "data": "2027-01-14",
+   "titulo": "Sai Danganronpa 2×2",
+   "descricao": "A versão ampliada de Danganronpa 2, da Spike Chunsoft, chega a PC, Switch, Switch 2, PS5 e Xbox Series X|S.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "Gematsu",
+    "url": "https://www.gematsu.com/2026/09/danganronpa-2x2-launches-january-14-2027"
    }
   },
   {
@@ -20497,6 +21148,39 @@
    ],
    "certa": 0,
    "id": "zelensky-havrysh-washington-klimkin-paris"
+  },
+  {
+   "pergunta": "Em que sol (dia marciano) o Curiosity passou a Opportunity e virou a missão mais longa na superfície de Marte?",
+   "opcoes": [
+    "5.112",
+    "5.111",
+    "5.352",
+    "4.688"
+   ],
+   "certa": 0,
+   "id": "curiosity-5112-sois-selfie-valle-grande"
+  },
+  {
+   "pergunta": "Que filme de 1902 Billy Corgan citou ao comparar a fase atual da IA com o começo do cinema?",
+   "opcoes": [
+    "Viagem à Lua, de Georges Méliès",
+    "Metrópolis, de Fritz Lang",
+    "Nosferatu, de F. W. Murnau",
+    "O Gabinete do Dr. Caligari, de Robert Wiene"
+   ],
+   "certa": 0,
+   "id": "corgan-ia-scorseses-fellinis"
+  },
+  {
+   "pergunta": "Que ângulo um cristal de gelo precisaria ter para explicar o arco de Moilanen, o 'V' visto acima do Sol em Sankt Anton?",
+   "opcoes": [
+    "34 graus",
+    "22 graus",
+    "46 graus",
+    "60 graus"
+   ],
+   "certa": 0,
+   "id": "arco-moilanen-halo-st-anton"
   }
  ]
 }
