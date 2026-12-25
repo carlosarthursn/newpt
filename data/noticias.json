@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-24",
+ "atualizado_em": "2026-12-25",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-23"
+  "fim": "2026-12-24"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "curiosity-5112-sois-selfie-valle-grande",
-  "hidrato-azul-carbamato-co2-ynu",
-  "travis-scott-clipe-gta-vi-lucia",
-  "trump-guerra-comercial-chips-terras-raras",
-  "lucas-pinheiro-prata-madonna-rassat",
-  "superbolido-diurno-litoral-rj-sp"
+  "eva102-grampo-preso-laco-b",
+  "mcr-metano-niquel-ativo-nature",
+  "trump-vai-assinar-pacote-chips",
+  "holanda-proibe-oculos-meta",
+  "lula-pronunciamento-natal-6x1-bets",
+  "macron-epstein-clinton-cannes-ia"
  ],
  "categorias": [
   {
@@ -19566,49 +19566,690 @@
     }
    ],
    "adicionado_em": "2026-12-24"
+  },
+  {
+   "id": "eva102-grampo-preso-laco-b",
+   "categoria": "espaco",
+   "data": "2026-12-24",
+   "simbolo": "Ev",
+   "nome": "Caminhada 102",
+   "titulo": "Grampo emperrado trava a troca da bomba da ISS na caminhada de Natal",
+   "resumo": "Anil Menon, da NASA, e Joshua Kutryk, da agência espacial canadense, passaram 6h20 fora da Estação Espacial nesta quinta (24), das 9h22 às 15h42 de Brasília, para começar a trocar o módulo de bomba do Laço B, o circuito de resfriamento que parou no dia 21. Eles soltaram 2 das 4 linhas de amônia (conexões de engate rápido), desligaram 3 dos 5 conectores elétricos, afrouxaram os parafusos da bomba quebrada e da reserva e mudaram de lugar a barra de agarre que vai mover as duas. Só que um grampo que precisa sair antes da terceira conexão (o 'dispositivo de posicionamento do carretel') emperrou, e o controle em solo mandou a dupla para outras tarefas sem tentar a quarta; os engenheiros agora estudam as fotos da peça. Por isso a caminhada de sábado caiu: a NASA remarcou a 103 para no mínimo domingo (27), às 9h30 de Brasília, com os mesmos dois, para terminar de soltar as linhas, guardar a bomba velha e instalar a reserva, e uma 104 fica no bolso se precisar; enquanto isso, o Laço A segue resfriando a estação. Pela conta da NASA, foi a 287ª caminhada de montagem e manutenção da ISS, a 6ª de Menon e a 3ª de Kutryk.",
+   "corpo": "Terra",
+   "angulo_quimico": "Cada uma das 4 linhas é um engate rápido de amônia, e todas precisam sair antes de a bomba ser solta da treliça; a amônia é o fluido de fora porque congela só a −78 °C e carrega muito calor, mas é tóxica, por isso nunca entra nos módulos. Não é a primeira véspera de Natal assim: em 24/12/2013, Rick Mastracchio e Mike Hopkins também saíram para trocar uma bomba de amônia com defeito.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "NASA (blog da estação)",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+    },
+    {
+     "nome": "NASA (novas datas)",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
+    },
+    {
+     "nome": "WSBT / The National News Desk",
+     "url": "https://wsbt.com/news/nation-world/space-station-cooling-failure-sends-astronauts-outside-on-christmas-eve-spacewalk"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "china-2027-lanyue1-change7",
+   "categoria": "espaco",
+   "data": "2026-12-24",
+   "simbolo": "Ly",
+   "nome": "China 2027",
+   "titulo": "China quer pousar e decolar da Lua sem astronautas já em 2027",
+   "resumo": "A agência de voos tripulados da China (CMSA) divulgou nesta quinta (24) as oito missões de 2027, e duas vão para a Lua. A mais ousada é o Lanyue-1, o módulo que um dia vai levar astronautas: ele sobe num Longa Marcha 10 para um pouso lunar sem tripulação que inclui decolar de volta da superfície, 'um teste crucial' para as ambições tripuladas da China, segundo a SpaceNews. A outra é a Chang'e-7, adiada em agosto porque 'não atendeu às condições de lançamento', agora remarcada para 2027 (ainda sem mês) num Longa Marcha 5, para procurar água no polo sul da Lua com orbitador, módulo de pouso, rover e um robô saltador. A lista ainda tem o voo de estreia do Longa Marcha 10, com tentativa de recuperar o 1º estágio, a primeira Mengzhou (sem tripulação, num Longa Marcha 10A, até a estação Tiangong), as tripuladas Shenzhou-25 e 26, a cargueira Tianzhou-11 e a Qingzhou-1, outra nave de carga em teste. Detalhe: no roteiro apresentado em novembro, o voo do Lanyue aparecia em 2028.",
+   "corpo": "Lua",
+   "angulo_quimico": "Os motores do Lanyue são hipergólicos, de propelentes que pegam fogo só de se encontrar, sem precisar de ignitor; foi com eles que a China fez, em agosto de 2025, um ensaio de pouso e decolagem com o módulo pendurado numa torre em Huailai, segundo a SpaceNews. Para decolar da Lua, onde não tem equipe de solo, ignição garantida é tudo.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org (AFP)",
+     "url": "https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html"
+    },
+    {
+     "nome": "FlightGlobal",
+     "url": "https://www.flightglobal.com/aerospace/2026/12/long-march-10-and-mengzhou-1-flight-tests-among-chinese-missions-for-2027/"
+    },
+    {
+     "nome": "SpaceNews",
+     "url": "https://spacenews.com/china-plans-uncrewed-lunar-landing-and-ascent-test-in-2027/"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "longa-marcha-2c-yaogan51-natal",
+   "categoria": "espaco",
+   "data": "2026-12-24",
+   "simbolo": "Yg",
+   "nome": "Lançamentos",
+   "titulo": "Véspera de Natal: China lança três Yaogan-51, e Falcon 9 para a 27 s do fim",
+   "resumo": "O foguete do dia 24 foi chinês: um Longa Marcha 2C decolou do Complexo 3 do centro de Xichang, em Sichuan, às 11h27 de Brasília (22h27 em Pequim) e pôs em órbita baixa três satélites Yaogan-51, que segundo a China News Service servem 'principalmente a experimentos científicos e ao estudo do ambiente eletromagnético' (o site Next Spaceflight os classifica como militares). Foi o 689º voo da família Longa Marcha. Já o Falcon 9 com 27 satélites Starlink, em Vandenberg, na Califórnia, teve a contagem parada a 27 segundos da decolagem na quarta (23), por volta das 20h09 de Brasília, porque outro avião estava na área, segundo a KSBY. A SpaceX remarcou para quinta e depois para este sábado (26), com janela de quatro horas a partir das 16h18 de Brasília; a KSBY não diz por que a quinta também caiu.",
+   "corpo": "Terra",
+   "angulo_quimico": "O Longa Marcha 2C queima dimetil-hidrazina assimétrica (UDMH) com tetróxido de nitrogênio (N₂O₄), um par hipergólico que fica líquido em temperatura ambiente e não precisa de ignitor; o Falcon 9 vai de querosene RP-1 com oxigênio líquido, que tem de ser carregado a frio pouco antes da decolagem.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Next Spaceflight",
+     "url": "https://nextspaceflight.com/launches/details/8493/"
+    },
+    {
+     "nome": "Matrix News (China News Service/TASS)",
+     "url": "https://web.matrixnews.in/news/tnhpnyrnguvxa/china-launches-three-yaogan-51-remote-sensing-satellites"
+    },
+    {
+     "nome": "KSBY",
+     "url": "https://www.ksby.com/news/launch-tracker/spacex-falcon-9-launch-scheduled-wednesday-from-vandenberg-space-force-base"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "moonfall-drones-jpl-cortar-metal",
+   "categoria": "espaco",
+   "data": "2026-12-23",
+   "simbolo": "Mf",
+   "nome": "MoonFall",
+   "titulo": "Drones-foguete da NASA para o polo sul da Lua passam do papel para o metal",
+   "resumo": "A JPL contou nesta quarta (23) que o MoonFall, missão de drones que vão saltar pelo polo sul da Lua, está saindo do projeto para a construção: em novembro a equipe testou o software de voo num drone comercial no pátio da JPL e no Arroyo Seco, e o primeiro drone de voo deve ficar pronto em cerca de um ano para os testes ambientais. Serão três drones na Lua e um quarto reserva na Terra, cada um com uns 2 m de diâmetro, 1,2 m de altura e 250 kg abastecido, movido por seis pequenos motores de foguete. Eles sobem num New Glenn, da Blue Origin, até o fim de 2028, e uma nave Elytra Dark, da Firefly, os solta acima da superfície, a uns 35 km pela NASA ou uns 50 km pela página da Firefly. Cada drone pousa sozinho num ponto diferente perto do polo sul e, ao longo de um dia lunar (uns 14 dias terrestres), faz até quatro saltos em parábola, somando cerca de 5 km, recarregando as baterias com painéis solares entre um e outro. 'Estamos entrando num período crítico e estamos empolgados para começar a cortar metal', disse o gerente do projeto, Ray Baker.",
+   "corpo": "Lua",
+   "angulo_quimico": "Os motores queimam hidrazina como monopropelente: sem oxidante nenhum, a N₂H₄ se decompõe num leito catalítico (tipicamente irídio sobre alumina) em amônia, nitrogênio e hidrogênio quentes, o que dá motores simples e confiáveis. A bordo vai um espectrômetro de nêutrons que procura hidrogênio, a pista de gelo de água escondido sob o solo.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASA (JPL)",
+     "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html"
+    },
+    {
+     "nome": "Firefly Aerospace",
+     "url": "https://fireflyspace.com/missions/elytra-nasa-moonfall/"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "mcr-metano-niquel-ativo-nature",
+   "categoria": "quimica",
+   "data": "2026-12-23",
+   "simbolo": "Mc",
+   "nome": "Enzima do metano",
+   "titulo": "Raios X pegam pela 1ª vez a enzima que faz o metano biológico em ação",
+   "resumo": "Uma equipe da Universidade de Michigan, do laboratório SLAC e do Lawrence Berkeley publicou na Nature (23) a primeira estrutura atômica da metil-coenzima M redutase (MCR) na forma ativa, a enzima com que micróbios, inclusive os que vivem no estômago das vacas, produzem a maior parte do metano do mundo. O problema de décadas é que a forma ativa morre ao ver oxigênio, então eles cresceram os cristais sem ar e juntaram difração de raios X na fonte síncrotron SSRL, medidas em temperatura ambiente no laser de raios X LCLS e espectroscopia de absorção para checar o estado do níquel; os cristais ativos são verdes e ficam amarelos quando o oxigênio os mata. O que apareceu: na forma ativa, o níquel solta as ligações com a proteína e fica com uma única molécula de água no lugar, e basta perder um elétron para um 'terremoto proteico', nas palavras do autor principal, Christopher Ohmer, fechar o sítio ativo. Segundo os autores, a estrutura pode guiar moléculas que inibam a enzima para cortar emissões de metano ou, no caminho oposto, a produção de metano como combustível.",
+   "angulo_quimico": "O coração da MCR é o cofator F430, um anel tetrapirrólico com níquel no meio: ativo como Ni(I), inativo como Ni(II). Pelo resumo do trabalho, no Ni(II) o metal tem um oxigênio de glutamina embaixo e um tiolato em cima; no Ni(I) os dois ligantes axiais dão lugar a uma só água, e a troca de um elétron solta uma 'pinça' de carga que, no Ni(II), segura a coenzima B.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Phys.org (Michigan Medicine)",
+     "url": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html"
+    },
+    {
+     "nome": "Nature (DOI)",
+     "url": "https://doi.org/10.1038/s41586-026-11442-2"
+    },
+    {
+     "nome": "OSTI (manuscrito)",
+     "url": "https://www.osti.gov/pages/biblio/3376950-structure-active-methyl-com-reductase-earths-main-methane-producer"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "baker-proteinas-molde-minerais",
+   "categoria": "quimica",
+   "data": "2026-12-24",
+   "simbolo": "Hp",
+   "nome": "Moldes de proteína",
+   "titulo": "Proteínas desenhadas do zero viram fôrmas para cristais de osso e de óxido",
+   "resumo": "O Instituto de Design de Proteínas da Universidade de Washington, de David Baker, publicou nesta quinta (24) dois artigos na Science em que proteínas inventadas no computador servem de molde para minerais. No primeiro, liderado por Tracy Yu, anéis, tubos e folhas de proteína com a superfície casada ao arranjo atômico da hidroxiapatita, mineral parecido com o dos ossos, fizeram o cristal crescer só dentro das cavidades e copiar o formato delas; segundo o laboratório, os nanotubos mineralizados ficaram mais de três vezes mais rígidos que os sem mineral. No segundo, de Harley Pyles e Amijai Saragovi, proteínas desenhadas fizeram crescer óxido de zinco e hematita (um óxido de ferro) onde peptídeos tradicionais que grudam nesses minerais e proteínas de controle falharam, e, montadas em nanogaiolas, confinaram o mineral em compartimentos nanométricos. A equipe fala em semicondutores, sensores e catalisadores; para Baker, é 'programar a matéria e moldar materiais novos em nível atômico'.",
+   "angulo_quimico": "No preprint do trabalho com óxidos, duas interfaces fizeram crescer hematita (α-Fe₂O₃) em condições que, sem elas, davam magnetita (Fe₃O₄), ou seja, a proteína escolhe a fase do óxido, não só onde ele nasce. No osso, quem faz esse papel de molde é o colágeno, e os autores sugerem que o truque vai além da atração eletrostática, passando por ordenar íons e moléculas de água na superfície.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "EurekAlert! (UW Medicine)",
+     "url": "https://www.eurekalert.org/news-releases/1156206"
+    },
+    {
+     "nome": "Baker Lab",
+     "url": "https://www.bakerlab.org/2026/12/24/designed-proteins-usher-in-a-new-era-of-material-bioengineering/"
+    },
+    {
+     "nome": "Science (DOI)",
+     "url": "https://www.science.org/doi/10.1126/science.aef4193"
+    },
+    {
+     "nome": "bioRxiv (preprint)",
+     "url": "https://www.biorxiv.org/content/10.1101/2024.06.24.600095v2"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "esponja-quitina-microplastico-sol",
+   "categoria": "quimica",
+   "data": "2026-12-24",
+   "simbolo": "Qt",
+   "nome": "Esponja solar",
+   "titulo": "Esponja de quitina pega microplástico da água e usa o sol para limpá-lo",
+   "resumo": "Pesquisadores da Universidade de Wuhan, na China, descreveram na Nature Communications uma esponja que captura microplástico da água, destrói com a luz do sol os poluentes grudados nele e ainda devolve o plástico para reciclagem, contou o Phys.org nesta quinta (24). Ela é feita de fibras de quitina, folhas finas de nitreto de carbono e partículas de dióxido de titânio, liofilizadas numa espuma amarelo-clara. Em água do lago Yuehu, em Wuhan, com poliestireno de 1 micrômetro adicionado, ela recuperou de 89% a 98% do plástico; num teste ao ar livre, bombeando a água de um tanque de 50 litros pela esponja sob o sol, a remoção de plástico e de poluente passou de 90% em média nas três misturas testadas (no pior caso de laboratório, com nonilfenol, ficou em uns 70%). Depois, solventes separam o poliestireno, que um campo elétrico estira em fibras brancas, e o infravermelho indica que as cadeias do polímero não foram danificadas.",
+   "angulo_quimico": "Nitreto de carbono e TiO₂ são semicondutores fotocatalíticos: a luz joga elétrons para a banda de condução, e os pares elétron-lacuna geram espécies reativas de oxigênio que oxidam o que está adsorvido no plástico (no teste, rodamina B, oxitetraciclina e bisfenol A), com queda de 83% a 98% da carga de poluente por grama de plástico. A quitina, polímero de N-acetilglicosamina da casca de crustáceos, entra porque tem afinidade pelo poliestireno.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-sponge-microplastics-sunlight-recycling.html"
+    },
+    {
+     "nome": "Nature Communications (DOI)",
+     "url": "https://doi.org/10.1038/s41467-026-81092-5"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "perovskita-pulsos-luz-modulo",
+   "categoria": "quimica",
+   "data": "2026-12-23",
+   "simbolo": "Pv",
+   "nome": "Perovskita",
+   "titulo": "Rajadas de luz de 15 s recozem perovskita e cortam a perda da célula ao módulo",
+   "resumo": "Uma equipe do Instituto de Tecnologia e Engenharia de Materiais de Ningbo, da Academia Chinesa de Ciências, com a Universidade de Ciência e Tecnologia da China, publicou na Matter & Light (23) um jeito de recozer filmes de perovskita com luz pulsada em grupos: em vez de um pulso único de 2.500 microssegundos, cinco de 500 µs separados por intervalos de 1.000 µs, num processo de 15 segundos, contra 10 a 30 minutos do recozimento térmico comum. Pelas simulações e medidas de temperatura in situ, o pico de temperatura cai, sobra menos tensão residual, aparecem menos fases indesejadas e o filme fica mais uniforme. A melhor célula invertida (0,06 cm²) chegou a 22,96% de eficiência e um módulo monolítico de 10,2 cm², a 21,51% na área de abertura, uma perda relativa de 6,3% da célula para o módulo, quando o típico em perovskita fica entre 10% e 20%, segundo a divulgação. Os autores também relatam mais estabilidade térmica e de operação, mas sem números no material divulgado.",
+   "angulo_quimico": "Recozer é o passo que tira o solvente e converte o filme de precursores (haletos de chumbo e cátions do sítio A) no cristal ABX₃; calor demais ou desigual cria fases parasitas e tensões, e o problema piora quando a área cresce. Fatiar o pulso deixa o calor escoar entre as rajadas e controla a trajetória térmica, e os autores dizem que o método funcionou com diferentes composições de sítio A.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (Academia Chinesa de Ciências)",
+     "url": "https://phys.org/news/2026-12-annealing-method-enables-loss-scaling.html"
+    },
+    {
+     "nome": "Matter & Light (DOI)",
+     "url": "https://doi.org/10.1016/j.matlit.2026.100202"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "trump-vai-assinar-pacote-chips",
+   "categoria": "tecnologia",
+   "data": "2026-12-24",
+   "simbolo": "Ch",
+   "nome": "Pacote de chips",
+   "titulo": "Trump muda o tom e diz que vai assinar o pacote de chips: 'não vou vetar'",
+   "resumo": "Na véspera de Natal, Trump disse por telefone à NBC, da Flórida, que vai sancionar o pacote que aperta a exportação de chips de IA aprovado por unanimidade no Congresso: 'Acho que é um projeto que pode causar muitos problemas, mas vou assinar', e 'não vou dar veto'. À noite, a repórteres em Mar-a-Lago, disse que ia 'ler com muito cuidado esta noite' e depois assinar, segundo a CBS. Pequim, que ameaça retaliar, disse pela chancelaria no X que o projeto foge do entendimento entre os dois presidentes, e, segundo a NBC, Pequim tem várias formas de retaliar rápido, entre elas restringir a exportação de terras-raras; no pregão de quinta, a ASML caiu 1,5%, AMD, Micron, Intel e Arm também recuaram, e a Nvidia fechou levemente em alta.",
+   "angulo_quimico": "Terras-raras são os 15 lantanídeos mais o escândio e o ítrio; o neodímio, por exemplo, é a base dos ímãs permanentes de neodímio-ferro-boro usados em motores elétricos e discos rígidos.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "NBC News",
+     "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+    },
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+    },
+    {
+     "nome": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261224/us-says-china-trade-truce-extended-until-july-10"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "holanda-proibe-oculos-meta",
+   "categoria": "tecnologia",
+   "data": "2026-12-24",
+   "simbolo": "Ol",
+   "nome": "Óculos da Meta",
+   "titulo": "Justiça da Holanda proíbe a venda dos óculos inteligentes da Meta no país",
+   "resumo": "Nesta quinta (24), o tribunal distrital de Amsterdã mandou a Meta parar imediatamente de vender seus óculos inteligentes na Holanda, numa decisão provisória pedida pela associação de consumidores Consumentenbond e pelos grupos Offlimits e The Firewall. O tribunal achou 'suficientemente plausível' que os óculos sejam usados para filmar outras pessoas sem que elas percebam, o que pode gerar violações de privacidade 'em larga escala e estruturais', e ainda proibiu a Meta de usar gravações de quem mora no país para treinar IA. A multa por descumprimento é de 100 mil euros por dia, até 10 milhões, a partir de 18 de janeiro, segundo a CNBC; a decisão não vale para outros países nem proíbe quem já comprou de usar, e os pedidos contra a EssilorLuxottica, parceira que fabrica os modelos Ray-Ban e Oakley, foram rejeitados. A Meta diz que o tribunal fez 'uma avaliação incorreta' de como seus produtos e proteções de privacidade funcionam e vai recorrer.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+    },
+    {
+     "nome": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+    },
+    {
+     "nome": "PC Gamer",
+     "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "altman-agencia-federal-ia",
+   "categoria": "tecnologia",
+   "data": "2026-12-23",
+   "simbolo": "Ag",
+   "nome": "Agência de IA",
+   "titulo": "Altman propõe agência federal nos EUA para pôr teto nas IAs mais poderosas",
+   "resumo": "Na quarta (23), Sam Altman, chefe da OpenAI, propôs no X que os EUA criem uma agência federal voltada só para os laboratórios de IA mais avançados, dizendo que a segurança da IA 'exige a atenção do governo federal'. Pela ideia, sistemas 'razoavelmente capazes de causar dano catastrófico' teriam de respeitar 'limites comuns de capacidade' e apresentar um 'caso de segurança', um argumento com provas, antes de passar deles. Ele foi além e disse que a agência vai acabar tendo de limitar quão inteligente a IA pode ser em relação às pessoas, com o teto subindo conforme a capacidade humana crescer. Altman disse também que o compromisso da OpenAI com segurança não depende de regulação, e, até a publicação da TechCrunch, os outros chefes do setor não tinham respondido.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "spacex-250-bi-chips-nvidia",
+   "categoria": "tecnologia",
+   "data": "2026-12-23",
+   "simbolo": "Nv",
+   "nome": "SpaceX e Nvidia",
+   "titulo": "NYT: SpaceX vai comprar US$ 250 bi em chips da Nvidia em 2027, um terço das vendas",
+   "resumo": "O New York Times informou na quarta (23), citando uma pessoa a par das finanças da Nvidia, que a SpaceX, hoje a maior cliente da empresa, está a caminho de comprar uns US$ 250 bilhões em chips da Nvidia em 2027, cerca de um terço dos US$ 700 bilhões que a Nvidia deve vender no ano. Segundo o jornal, a SpaceX ganha descontos (em alguns trimestres, os abatimentos dados a ela superaram os de todos os outros clientes somados) e entrega e conserto mais rápidos, embora Jensen Huang diga publicamente que cobra preço fixo e não dá tratamento preferencial; nenhuma das duas empresas confirmou o número. A divisão de IA da SpaceX, rebatizada de SpaceX Super Intelligence, já usa cerca de 2 milhões de chips da Nvidia, segundo a agência Anadolu. Na quinta (24), num pregão curto de véspera de Natal, a ação da Nvidia subiu 0,72%, para US$ 141,83, segundo o Motley Fool.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "The Express Tribune (Anadolu)",
+     "url": "https://tribune.com.pk/story/2647097/spacex-on-track-to-buy-250b-worth-of-nvidia-chips-in-2027-report"
+    },
+    {
+     "nome": "TeslaNorth",
+     "url": "https://teslanorth.com/2026/12/23/spacex-nvidia-250-billion-chip-spending-2027/"
+    },
+    {
+     "nome": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "sea-of-stars-gratis-epic-natal",
+   "categoria": "games",
+   "data": "2026-12-24",
+   "simbolo": "Ss",
+   "nome": "Sea of Stars",
+   "titulo": "Sea of Stars, o RPG aclamado, está de graça na Epic até as 13h deste Natal",
+   "resumo": "Corre: até as 13h de Brasília deste dia 25 (16h UTC), a Epic Games Store dá de graça Sea of Stars: Sunset Edition, RPG que custa US$ 34,99 e fica na sua conta para sempre. A Sunset Edition é a versão final do jogo, lançada em junho de 2026, com nova abertura animada, história ampliada e ajustes de jogabilidade, segundo o Notebookcheck. O original tem nota 87 no Metacritic, e no Steam o jogo tem 88% de avaliações positivas entre mais de 6.800. É o nono jogo misterioso da promoção de fim de ano da Epic, que segue soltando um por dia até 7 de janeiro, segundo o Beebom.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/2026-Christmas-Eve-mystery-free-game-on-Epic-Games-Store-happens-to-be-an-acclaimed-RPG.1488030.0.html"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/epic-games-holiday-free-games-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "brotato-workshop-mods-maliciosos-ia",
+   "categoria": "games",
+   "data": "2026-12-23",
+   "simbolo": "Br",
+   "nome": "Brotato",
+   "titulo": "Enxurrada de mods maliciosos feitos com IA faz a Valve fechar o Workshop de Brotato",
+   "resumo": "A Valve fechou temporariamente o Steam Workshop do roguelike Brotato para novos envios depois de uma enxurrada de mods maliciosos com arquivos .dll capazes de se comunicar com servidores remotos, contou na Steam a Evil Empire, estúdio que cuida do jogo depois do lançamento. Segundo o estúdio, a IA está facilitando a criação desses mods, e a quantidade postada por dia chegou a 'um ponto crítico': 'a segurança vem primeiro'. Quando voltar, o Workshop vai ser curado, com todo mod novo passando pela aprovação dos desenvolvedores, o que ainda deve levar uns dias por causa das férias de fim de ano da equipe. Os sinais de alerta, segundo o Critical Hits, são cópias de mods populares e contas que sobem vários arquivos em poucos minutos.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Kotaku",
+     "url": "https://kotaku.com/valve-forced-to-take-beloved-indie-roguelikes-steam-workshop-offline-after-its-flooded-with-ai-generated-malware-mods-2001012992"
+    },
+    {
+     "nome": "PC Gamer",
+     "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/steam-workshop-de-brotato-e-suspenso-apos-mods-maliciosos/"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "roblox-acordo-texas-75-milhoes",
+   "categoria": "games",
+   "data": "2026-12-23",
+   "simbolo": "Rb",
+   "nome": "Roblox",
+   "titulo": "Roblox fecha acordo de US$ 75 milhões com o Texas e muda o chat para menores",
+   "resumo": "Na quarta (23), o procurador-geral do Texas, Ken Paxton, anunciou que o Roblox vai pagar US$ 75 milhões para encerrar o processo de 2025 em que o estado o acusava de exagerar a eficácia das suas proteções para crianças. Pelo acordo, segundo o PPC Land, o valor sai em cinco parcelas anuais de US$ 15 milhões, todo usuário vai ter de passar por verificação de idade antes de usar o chat, adultos só conversam com menores de 16 se forem 'Amigos Confiáveis' e menores de 16 não podem mandar Robux. O Roblox nega ter violado qualquer lei e não admite culpa. O gabinete de Paxton e o Texas Tribune falam em US$ 1,25 milhão para uma campanha de conscientização, mas o PPC Land notou que a sentença publicada não cita a campanha; o acordo vem dias depois de a FTC processar a empresa e a menos de duas semanas de Paxton deixar o cargo.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+    },
+    {
+     "nome": "The Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/"
+    },
+    {
+     "nome": "PPC Land",
+     "url": "https://ppc.land/roblox-to-pay-texas-75m-and-more-if-another-state-bargains-better/"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "lemmy-zoltar-rainbow-81-anos",
+   "categoria": "rock",
+   "data": "2026-12-24",
+   "simbolo": "Lm",
+   "nome": "Lemmy Zoltar",
+   "titulo": "No dia em que Lemmy faria 81 anos, o Rainbow ganha um 'Zoltar' do líder do Motörhead",
+   "resumo": "A tempo do aniversário de Lemmy Kilmister, que faria 81 anos nesta quinta (24), o Rainbow Bar & Grill, no Sunset Strip, apresentou uma nova homenagem ao líder do Motörhead: uma máquina de vidente Zoltar feita à imagem dele, que oferece 'leitura da sorte rock 'n' roll', segundo a Loudwire. Lemmy era frequentador fiel do bar quando não estava em turnê e vivia jogando no vídeo pôquer de lá. O dono, Mikeal Maglieri Jr., que diz ter crescido perto dele, 'tipo tio Lemmy', conta que a máquina celebra o gosto do Lemmy por 'Quero Ser Grande', o filme de 1988 com Tom Hanks que popularizou o Zoltar, e por jogos de parque e fliperama. O Rainbow já tem uma estátua de bronze dele desde 2016.",
+   "ouvir": "Motörhead – 'Ace of Spades'",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Loudwire",
+     "url": "https://loudwire.com/rainbow-bar-grill-lemmy-kilmister-zoltar-machine/"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "rock-mais-vendidos-2026-billboard",
+   "categoria": "rock",
+   "data": "2026-12-24",
+   "simbolo": "Rm",
+   "nome": "Rock mais vendido",
+   "titulo": "O rock que mais vendeu nos EUA em 2026 é de 1977: 'Rumours', do Fleetwood Mac",
+   "resumo": "A Ultimate Classic Rock cruzou a parada de fim de ano da Billboard 200 de 2026 e montou o top 20 do rock: no topo está 'Rumours', do Fleetwood Mac, 26º no geral. Logo atrás vêm 'Diamonds', do Elton John (29º), o 'Greatest Hits' do Queen (35º), 'Chronicle', do Creedence (39º), a coletânea do Nickelback (47º) e 'Nevermind', do Nirvana (51º). A lista é quase toda de clássicos e coletâneas, com o Linkin Park duas vezes ('Meteora', 80º, e 'Hybrid Theory', 85º), 'AM', do Arctic Monkeys (106º), e o 'Greatest Hits' do Guns N' Roses (120º). O 'Black Album' do Metallica entrou no top 200 do ano, mas ficou fora do top 20 do rock.",
+   "ouvir": "Fleetwood Mac – 'The Chain'",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Ultimate Classic Rock",
+     "url": "https://ultimateclassicrock.com/2026-best-selling-rock-albums/"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "anika-nilles-30-shows-rush",
+   "categoria": "rock",
+   "data": "2026-12-23",
+   "simbolo": "An",
+   "nome": "Anika Nilles",
+   "titulo": "Baterista do Rush diz que levou 30 shows para chegar onde queria na turnê",
+   "resumo": "Em entrevista à Classic Rock publicada na quarta (23), Anika Nilles, a baterista da turnê de 50 anos do Rush, admitiu que levou 'umas trinta apresentações' para chegar ao nível que queria. O difícil, contou, era que o setlist mudava toda noite, então o primeiro bloco só voltava a cada dez ou onze dias, além do desgaste mental de segurar a concentração por três horas; hoje, diz, a meta é 'derrubar a bateria do praticável no fim da noite, toda noite'. Alex Lifeson entregou que, a essa altura, os três tentam 'de propósito fazer um ao outro errar' no palco. A turnê volta em janeiro pela América do Sul e chega ao Brasil em 22/1, em Curitiba, antes das 13 noites na Sphere de Las Vegas, entre 21 de maio e 3 de julho.",
+   "ouvir": "Rush – 'YYZ'",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Louder (Classic Rock)",
+     "url": "https://www.loudersound.com/bands-artists/anika-nilles-took-30-shows-to-get-where-she-wanted-rush"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "tregua-natal-acusacoes-extensao-europa",
+   "categoria": "mundo",
+   "data": "2026-12-24",
+   "simbolo": "Tr",
+   "nome": "Trégua",
+   "titulo": "Trégua de Natal segura no geral, e Europa pede silêncio direto até 8 de janeiro",
+   "resumo": "No primeiro dia da pausa de 48 horas, os dois lados se acusaram: o Ministério da Defesa russo contou '346 violações' ucranianas, e Zelensky disse que a Rússia usou drones FPV, artilharia e armas leves, mas nenhum míssil, drone de longo alcance ou bomba planadora, e que 'praticamente todas as violações' foram na linha de frente (CBS/AP). Putin disse que a trégua está sendo cumprida e que eventuais 'violações menores' não têm consequência. Zelensky propôs emendar as três pausas num silêncio contínuo, e Ucrânia, Reino Unido, França, Alemanha, Itália, Polônia e a cúpula da UE pediram um cessar-fogo 'em terra, no céu e no mar' de 24 de dezembro a 8 de janeiro; Peskov respondeu que foram acertadas três tréguas e nada mais. O deputado ucraniano Davyd Arakhamia disse que o Comando Europeu dos EUA montou um grupo de monitoramento com inteligência dos dois lados, mas o Kremlin disse desconhecer o mecanismo. Até a hora de acabar muda conforme a fonte: a CBS diz que a pausa vai até a noite desta sexta (25), e Trump escreveu que ela segue até sábado (26).",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+    },
+    {
+     "nome": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/24/ukraine-cease-fire-begins/4731798094583"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "ormuz-minas-12-14-bessent-mentira",
+   "categoria": "mundo",
+   "data": "2026-12-24",
+   "simbolo": "Om",
+   "nome": "Ormuz",
+   "titulo": "Irã diz que 12 navios bateram em minas em Ormuz, e Bessent: 'estão mentindo'",
+   "resumo": "Na noite de quinta (24), a Marinha iraniana disse que mais um petroleiro pegou fogo depois de bater numa mina ao cruzar o estreito, o que levaria a 12 os navios atingidos a leste de Ormuz em dois dias; na madrugada desta sexta (25), o Exército falou em mais dois, e a conta dele vai a 14, sem identificar nenhuma embarcação (Anadolu, Türkiye Today). O secretário do Tesouro dos EUA, Scott Bessent, escreveu no X que 'a liderança decadente da Guarda Revolucionária está mentindo' e que 'as únicas minas no Irã são as subterrâneas', onde, segundo ele, os comandantes se escondem. Uma análise da AFP citada pelo Türkiye Today aponta drones e mísseis, e não minas, e conta em média um ataque a navio por dia desde outubro. O mercado não se assustou: o Brent caiu 20 centavos, para US$ 88,25, no pregão curto da véspera de Natal (AP).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Anadolu",
+     "url": "https://aa.com.tr/en/us-israel-iran-war/iran-says-2-more-oil-tankers-caught-fire-after-striking-naval-mines-in-strait-of-hormuz/4170496"
+    },
+    {
+     "nome": "Türkiye Today",
+     "url": "https://www.turkiyetoday.com/region/us-says-iran-lying-about-tankers-hitting-mines-in-hormuz-3235209"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+    },
+    {
+     "nome": "Pajhwok",
+     "url": "https://pajhwok.com/2026/12/25/iran-says-14-ships-hit-naval-mines-in-strait-of-hormuz-in-two-days/"
+    },
+    {
+     "nome": "ABC News (AP)",
+     "url": "https://abcnews.com/Business/wireStory/shares-advance-us-china-trade-truce-extension-rally-139162399"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "eua-china-tregua-ate-julho-pequim-confirma",
+   "categoria": "mundo",
+   "data": "2026-12-24",
+   "simbolo": "Ch",
+   "nome": "EUA-China",
+   "titulo": "China confirma: trégua comercial com os EUA ganha seis meses, até 10 de julho",
+   "resumo": "Na quarta (23), Scott Bessent e o representante comercial Jamieson Greer anunciaram a prorrogação, e na quinta (24) o Ministério do Comércio chinês confirmou: a trégua, que vencia em 10 de janeiro, agora vai até 10 de julho de 2027, com tarifas baixas e menos restrições à exportação, inclusive de terras-raras chinesas (AP). O clima não é de lua de mel: no mesmo dia, Trump confirmou que vai sancionar o pacote que aperta a venda de chips avançados à China, e o porta-voz da chancelaria chinesa, Guo Jiakun, ameaçou com contramedidas. Wall Street gostou: no pregão curto da véspera de Natal, o S&P 500 subiu 0,2% e o Taiex, de Taiwan, 2,1%.",
+   "angulo_quimico": "Terras-raras são os 15 lantanídeos mais escândio e ítrio; como os íons Ln³⁺ têm cargas iguais e raios quase idênticos (efeito da contração lantanídica), separá-los exige centenas de estágios de extração por solvente, e é nesse refino que a China domina.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "ABC7 (AP)",
+     "url": "https://abc7ny.com/story/us-china-extend-trade-truce-6-months-trump-plans-new-chip-export-restrictions/20193938/"
+    },
+    {
+     "nome": "ABC News (AP)",
+     "url": "https://abcnews.com/Business/wireStory/shares-advance-us-china-trade-truce-extension-rally-139162399"
+    },
+    {
+     "nome": "ABC (Austrália)",
+     "url": "https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "turquia-s400-abre-mao-f35",
+   "categoria": "mundo",
+   "data": "2026-12-24",
+   "simbolo": "Tk",
+   "nome": "S-400",
+   "titulo": "Turquia começa a se desfazer dos S-400 russos para voltar a comprar F-35",
+   "resumo": "No briefing semanal desta quinta (24), o Ministério da Defesa turco disse que 'começou o processo de abrir mão da propriedade dos S-400', sem dar detalhes, e que a retirada das sanções americanas e a compra de F-35 virão depois que os sistemas saírem do país (Reuters, via Cyprus Mail). O comprador não foi anunciado: a reportagem da Reuters cita a Indonésia como possível compradora, e o jornal turco Sabah, citado pelo Daily Sabah, diz que a venda é para lá, com aval de Moscou e por preço não menor que o de compra. A Turquia assinou um contrato de US$ 2,5 bilhões por dois sistemas, mas só recebeu um, e a compra a tirou do programa do F-35 em 2019 e rendeu sanções em 2020. Segundo o Daily Sabah, Ancara espera 40 F-35 no curto prazo e 100 no total, com os seis primeiros até o outono (do hemisfério norte) de 2027.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Cyprus Mail (Reuters)",
+     "url": "https://cyprus-mail.com/2026/12/24/turkey-moves-to-relinquish-russian-s-400s-to-pave-way-for-f-35-deal"
+    },
+    {
+     "nome": "Daily Sabah",
+     "url": "https://www.dailysabah.com/politics/turkiye-launches-process-to-relinquish-s-400/news"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "felipe-vi-natal-pp-vox-janeiro",
+   "categoria": "mundo",
+   "data": "2026-12-24",
+   "simbolo": "Es",
+   "nome": "Espanha",
+   "titulo": "Rei pede fim da crispação, e o PP quer investir Feijóo entre 11 e 15 de janeiro",
+   "resumo": "Na tradicional mensagem de Natal desta quinta (24), gravada em pé no Salão de Colunas do Palácio Real, o rei Felipe VI pediu para 'superar as divisões' ('não vou me cansar de repetir') e disse esperar que, na nova legislatura, 'respeito e concórdia prevaleçam sem renunciar ao debate' (Euronews). Ele citou a crise da moradia para os jovens, a perda de poder de compra, as 'ameaças híbridas' e o 'desafio da IA', e usou o sucesso da seleção no Mundial como exemplo de jogo em equipe. Nos bastidores, PP e Vox seguem negociando: segundo o Que.es, o PP quer votar a investidura de Feijóo na semana de 11 a 15 de janeiro, antes do Conselho Europeu de 21, e Abascal garante que 'haverá governo', mas o Vox ainda não decidiu se entra no gabinete. As consultas do rei aos partidos ficam para segunda (28) e terça (29).",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://es.euronews.com/2026/12/24/felipe-vi-llama-superar-divisiones-recuperar-dialogo-mensaje-de-navidad"
+    },
+    {
+     "nome": "Que.es",
+     "url": "https://www.que.es/2026/12/24/investidura-feijoo-pacto-pp-vox-2/"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "lula-pronunciamento-natal-6x1-bets",
+   "categoria": "brasil",
+   "data": "2026-12-24",
+   "simbolo": "Lu",
+   "nome": "Pronunciamento",
+   "titulo": "No último discurso de Natal do 3º mandato, Lula exalta o fim da 6x1 e das bets",
+   "resumo": "Em rede nacional às 20h30 de quinta (24), num pronunciamento de 6 minutos e 25 segundos segundo a EBC, Lula abriu com 'Este ano que chega ao fim será lembrado por uma conquista histórica: o fim da desumana jornada 6x1' e disse, sobre as apostas on-line: 'Fomos o primeiro país do mundo a proibir esse pesadelo e não vamos permitir que ele volte aos nossos lares' (Agência Gov, Metrópoles). Admitiu que o custo de vida ainda pesa e que 'a insegurança ainda é uma realidade que preocupa muitas famílias, e sabemos que não existem soluções imediatas', citando o novo Ministério da Segurança Pública, de Alckmin. Repetiu a promessa de tarifa zero nos fins de semana em todo o transporte público do país, metrô incluído, a partir do ano que vem, e o fim do imposto sobre a cesta básica com a reforma tributária. Falou em mais de 10 milhões de vagas em quatro anos e em 4,3 milhões de pessoas que deixaram o Bolsa Família (a própria Agência Gov fala em 4,1 milhões no texto de abertura) e prometeu, sobre minerais estratégicos: 'Em vez de vender pedra bruta a preço de banana, vamos transformar essa riqueza em produtos de alto valor agregado'.",
+   "angulo_quimico": "'Agregar valor' a terras-raras é química pesada: separar os óxidos, reduzi-los a metal e fazer ligas como o NdFeB (neodímio, ferro e boro), o ímã permanente de motores elétricos e turbinas eólicas.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Agência Gov",
+     "url": "https://agenciagov.ebc.com.br/noticias/202612/pronunciamento-presidente-lula-natal-2026"
+    },
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/pronunciamento-natal-lula"
+    },
+    {
+     "nome": "ND+",
+     "url": "https://ndmais.com.br/politica/lula-exalta-fim-da-escala-6x1-e-proibicao-das-bets-admite-custo-de-vida-alto-e-sus-demorado-em-discurso-de-natal/"
+    },
+    {
+     "nome": "Jornal do Brasil",
+     "url": "https://www.jb.com.br/brasil/politica/2026/12/1061951-lula-fara-pronunciamento-natalino-e-deve-detalhar-proximos-passos-do-governo.html"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "ministerio-41-pastas-fonteles-educacao",
+   "categoria": "brasil",
+   "data": "2026-12-24",
+   "simbolo": "Mn",
+   "nome": "Esplanada",
+   "titulo": "Esplanada de Lula pode chegar a 41 pastas; Fonteles é favorito para a Educação",
+   "resumo": "Com 18 ministros já confirmados, a CNN Brasil apurou na quinta (24) que pelo menos 15 negociações estão encaminhadas e que a equipe pode chegar a 41 pastas, por causa dos novos ministérios da Segurança Pública e da Pessoa Idosa e da Secretaria de Projetos Estratégicos com status de ministério. Pelo desenho atual, o PSD ficaria com dois ministérios (Kassab nas Cidades e Domingos Neto na Agricultura), o MDB com três (Renan Filho nos Transportes, Jader Filho nas Comunicações e Isnaldo Bulhões nas Relações Institucionais), o PP com dois e o União Brasil com dois; para Ciência e Tecnologia, o cotado é João Campos (PSB). Na Educação, Lula preferia manter Leonardo Barchini, mas o governador reeleito do Piauí, Rafael Fonteles, pediu a pasta e deve levá-la, apesar da resistência de uma ala do PT; na Justiça, a disputa é entre manter Wellington César e nomear Marco Aurélio Carvalho, do grupo Prerrogativas. Os anúncios devem sair 'a conta-gotas' depois do Natal, e a posse é em 5 de janeiro.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/politica/lula-4-tem-18-ministros-definidos-e-ao-menos-15-encaminhados-numero-de-pastas-deve-ser-recorde/"
+    },
+    {
+     "nome": "Jornal do Brasil",
+     "url": "https://www.jb.com.br/brasil/politica/2026/12/1061951-lula-fara-pronunciamento-natalino-e-deve-detalhar-proximos-passos-do-governo.html"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "salario-minimo-1743-decreto-13219",
+   "categoria": "brasil",
+   "data": "2026-12-23",
+   "simbolo": "Sm",
+   "nome": "Salário mínimo",
+   "titulo": "Decreto fixa o mínimo de 2027 em R$ 1.743, com dois valores de hora no ano",
+   "resumo": "O Decreto 13.219, publicado em edição extra do Diário Oficial na quarta (23), fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro: são R$ 122 a mais que os R$ 1.621 de 2026, alta de 7,53%, e R$ 58,10 por dia (Congresso em Foco). A curiosidade é a hora: R$ 8,30 até 15 de dezembro de 2027, pelo divisor de 210 horas da jornada de 42 horas, e R$ 8,72 a partir de 16 de dezembro, pelo divisor de 200 horas da jornada de 40 horas da Emenda 141, sem mudar o valor mensal (Contábeis). A regra é inflação pelo INPC mais o crescimento do PIB de dois anos antes, com ganho real limitado a 2,5% pelo arcabouço fiscal. O novo piso puxa aposentadorias e pensões do INSS no valor mínimo, o BPC, o abono do PIS/Pasep, o seguro-desemprego mínimo e a contribuição do MEI, e aparece, em geral, no salário pago em fevereiro.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Congresso em Foco",
+     "url": "https://www.congressoemfoco.com.br/noticia/132799/governo-publica-decreto-com-novo-salario-minimo-de-r-1-743-para-2027"
+    },
+    {
+     "nome": "Contábeis",
+     "url": "https://www.contabeis.com.br/noticias/81995/decreto-no-13-219-fixa-salario-minimo-de-2027-em-r-1-743-e-define-dois-valores-por-hora/"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "epstein-garcia-prazo-doj-nao-entrega",
+   "categoria": "misterios",
+   "data": "2026-12-24",
+   "simbolo": "Ep",
+   "nome": "Arquivos Epstein",
+   "titulo": "Prazo vence, e Garcia diz que a Justiça dos EUA não entregou os papéis de Epstein",
+   "resumo": "O deputado democrata Robert Garcia, que vai presidir a Comissão de Supervisão da Câmara, pediu em 17 de dezembro, com base na nova lei dos arquivos de Epstein, acesso integral e sem tarjas a três lotes: relatórios de depoimentos do FBI, memorandos sobre as acusações (rascunhos inclusive) e todo documento que cite Donald Trump; a lei dá sete dias, e o prazo venceu nesta quinta (24). No mesmo dia, o gabinete de Garcia disse que o Departamento de Justiça se recusou a entregar e anunciou que 'não tem intenção de publicar os arquivos restantes', e ele prometeu: 'Vamos acabar com esse acobertamento'. O procurador-geral Todd Blanche chama a lei de inconstitucional e diz que vai contestar partes dela (NewsNation). Garcia não anunciou processo, mas disse que a nova maioria democrata vai agir 'em apenas uma semana', quando assume a Câmara.",
+   "teoria": "Para Garcia e outros críticos, o governo segura de propósito os documentos que citam Trump e os possíveis cúmplices de Epstein, num 'acobertamento' da Casa Branca.",
+   "fatos": "O que se sabe é que o pedido existe e o prazo venceu; a recusa é a versão do gabinete de Garcia, e o Departamento de Justiça não disse publicamente se considera o prazo obrigatório. Os papéis iriam só para o Congresso, não ao público, e a lei permite que parlamentares, procuradores estaduais e vítimas processem o governo.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Democratas da Comissão de Supervisão",
+     "url": "https://oversightdemocrats.house.gov/news/press-releases/garcia-statement-doj-efta-ii-compliance"
+    },
+    {
+     "nome": "NewsNation",
+     "url": "https://www.newsnationnow.com/politics/justice-christmas-eve-deadline-epstein-files/"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "uap-divulgacao-kirkpatrick-distracao",
+   "categoria": "misterios",
+   "data": "2026-12-24",
+   "simbolo": "Ua",
+   "nome": "UAPs",
+   "titulo": "Ex-chefe do escritório de OVNIs do Pentágono vê 'distração' na revelação de Trump",
+   "resumo": "Uma reportagem da Al Jazeera desta quinta (24) fez o balanço do programa que Trump mandou o Pentágono abrir em fevereiro, 'pelo tremendo interesse': ao longo do ano saíram mais de 100 vídeos e centenas de documentos num site 'muito estilizado', o último lote em 11 de dezembro, e o Pentágono não explicou os vídeos. Sean Kirkpatrick, que chefiou o AARO, o escritório de UAPs do Pentágono, a partir de 2022, diz que os governos anteriores queriam análise 'cientificamente rigorosa' e que o atual usa o tema como 'distração'. O cético Mick West, do Metabunk, resume: 'Não temos nenhuma prova cabal', e diz que muitos vídeos mostram balões ou pássaros. Já o historiador Greg Eghigian, da Penn State, vê algo novo: um governo prometendo revelar tudo e audiências no Congresso com testemunhas fazendo 'alegações notáveis'.",
+   "teoria": "Para quem acompanha o tema, os lotes do Pentágono e as audiências do grupo de UAPs da Câmara (Anna Paulina Luna, Tim Burchett, Eric Burlison e Jared Moskowitz) seriam o começo de uma revelação de que o governo sabe mais do que admite sobre vida extraterrestre.",
+   "fatos": "Segundo a Al Jazeera, a divulgação ainda não trouxe nenhuma evidência significativa de que o governo saiba de vida extraterrestre; o Projeto Blue Book analisou mais de 12 mil relatos até 1969 e também não achou nenhuma.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "macron-epstein-clinton-cannes-ia",
+   "categoria": "misterios",
+   "data": "2026-12-23",
+   "simbolo": "Mc",
+   "nome": "Macron",
+   "titulo": "Não, não existe foto de um Macron jovem com Epstein e Clinton em Cannes: é IA",
+   "resumo": "Na terça (22), um perfil no X postou duas imagens que mostrariam um Emmanuel Macron jovem com Jeffrey Epstein e Bill Clinton, uma delas com a legenda '1993 CANNES'. Na quarta (23), a agência de checagem Lead Stories classificou as duas como 'não autênticas': o InVID deu 99% de chance de serem feitas por IA, o Sightengine 91% e 93%, e outros dois detectores também apontaram IA. A história não fecha: em 1993 Macron tinha 15 anos durante quase todo o ano e morava em Amiens, longe da Riviera, e Clinton não foi à França naquele ano nem a Cannes durante a presidência, segundo o registro de viagens do Departamento de Estado e a biblioteca presidencial dele. A Lead Stories procurou o Palácio do Eliseu, que não respondeu até a publicação.",
+   "teoria": "As imagens 'provariam' que Macron conhecia Epstein e Clinton desde jovem, numa festa em Cannes em 1993.",
+   "fatos": "Detectores apontam IA, a idade e a cidade de Macron não batem, e Clinton não esteve em Cannes como presidente (só foi lá em 2012, já ex-presidente); a Lead Stories lembra que Clinton e Epstein se encontraram de fato naquela época, mas na Casa Branca.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Lead Stories",
+     "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-images-of-young-macron-with-epstein-clinton-are-made-with-ai.html"
+    }
+   ],
+   "adicionado_em": "2026-12-25"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-24",
-   "titulo": "Superlua de Natal",
-   "descricao": "A Lua cheia de dezembro coincide com o perigeu na noite de 23 para 24, e é a 'Superlua Fria' da véspera de Natal.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "BBC Sky at Night Magazine",
-    "url": "https://www.skyatnightmagazine.com/news/stargazing-december-2026"
-   }
-  },
-  {
-   "data": "2026-12-24",
-   "titulo": "Solar Orbiter passa por Vênus e inclina a órbita para 24°",
-   "descricao": "O estilingue gravitacional de Natal eleva a inclinação da órbita da sonda para 24 graus e, segundo a ESA, marca o início da fase de altas latitudes (data sujeita a ajuste).",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "ESA",
-    "url": "https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter/Solar_Orbiter_perihelia_and_flybys"
-   }
-  },
-  {
-   "data": "2026-12-24",
-   "titulo": "Caminhada espacial para trocar a bomba de resfriamento da ISS",
-   "descricao": "Anil Menon e Joshua Kutryk saem às 9h30 de Brasília para preparar a troca do módulo de bomba do Laço B; a troca em si fica para a caminhada de sábado (26).",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "NASA",
-    "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
-   }
-  },
-  {
-   "data": "2026-12-24",
-   "titulo": "Pronunciamento de Natal de Lula em rede nacional",
-   "descricao": "Lula fala em cadeia de rádio e TV às 20h30; ele passa o Natal em São Paulo.",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "O Tempo",
-    "url": "https://www.otempo.com.br/politica/governo/2026/12/23/lula-passa-natal-em-sao-paulo-e-faz-pronunciamento-no-dia-24-12"
-   }
-  },
   {
    "data": "2026-12-25",
    "titulo": "Zakk Wylde toca o hino dos EUA no jogo de Natal da NFL",
@@ -19630,13 +20271,13 @@
    }
   },
   {
-   "data": "2026-12-26",
-   "titulo": "2ª caminhada espacial para trocar a bomba de resfriamento da ISS",
-   "descricao": "Na caminhada 103, dois astronautas tiram a bomba com defeito, guardam a peça e instalam a reserva.",
+   "data": "2026-12-27",
+   "titulo": "Caminhada espacial 103 para terminar a troca da bomba da ISS",
+   "descricao": "Anil Menon e Joshua Kutryk saem às 9h30 de Brasília (é a data mais cedo possível e ainda pode mudar) para soltar as duas linhas de amônia restantes, guardar a bomba quebrada e instalar a reserva.",
    "categoria": "espaco",
    "fonte": {
     "nome": "NASA",
-    "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+    "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
    }
   },
   {
@@ -19760,16 +20401,6 @@
    }
   },
   {
-   "data": "2027-01-10",
-   "titulo": "Vence a trégua comercial entre EUA e China",
-   "descricao": "A trégua tarifária entre Washington e Pequim expira nesse dia, e os americanos dizem esperar estendê-la.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "ABC News",
-    "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363"
-   }
-  },
-  {
    "data": "2027-01-14",
    "titulo": "Audiência do USTR sobre as tarifas ao Brasil",
    "descricao": "Audiência pública nos EUA sobre a proposta de taxar em 10% os aviões brasileiros e mudar a tarifa do açúcar; os comentários escritos vão até 30/12.",
@@ -19867,6 +20498,16 @@
    "fonte": {
     "nome": "Agência Brasil",
     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fla-e-palmeiras-abrem-2027-com-decisao-da-supercopa-rei-em-brasilia"
+   }
+  },
+  {
+   "data": "2027-02-05",
+   "titulo": "Brasil x Holanda na Copa Davis, em Florianópolis",
+   "descricao": "O confronto da 1ª rodada do qualifier vai ser nos dias 5 e 6 de fevereiro, no Costão do Santinho.",
+   "categoria": "brasil",
+   "fonte": {
+    "nome": "NSC Total",
+    "url": "https://www.nsctotal.com.br/esportes/florianopolis-recebera-confronto-entre-brasil-e-holanda-na-copa-davis-em-2027"
    }
   },
   {
@@ -20037,6 +20678,16 @@
    "fonte": {
     "nome": "Games Press (comunicado da Cloud Imperium)",
     "url": "https://www.gamespress.com/PREPARE-FOR-LAUNCH-SQUADRON-42-SETS-COURSE-FOR-JUNE-30-2027-RELEASE"
+   }
+  },
+  {
+   "data": "2027-07-10",
+   "titulo": "Vence a trégua comercial entre EUA e China, agora prorrogada",
+   "descricao": "A trégua, que venceria em 10 de janeiro, foi esticada por seis meses, até 10 de julho.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "ABC7 (AP)",
+    "url": "https://abc7ny.com/story/us-china-extend-trade-truce-6-months-trump-plans-new-chip-export-restrictions/20193938/"
    }
   },
   {
@@ -21181,6 +21832,39 @@
    ],
    "certa": 0,
    "id": "arco-moilanen-halo-st-anton"
+  },
+  {
+   "pergunta": "Na forma ativa da enzima que produz metano (MCR), o que fica no lugar das ligações do níquel com a proteína?",
+   "opcoes": [
+    "Uma única molécula de água",
+    "Um átomo de ferro",
+    "Uma molécula de CO₂",
+    "Um íon cloreto"
+   ],
+   "certa": 0,
+   "id": "mcr-metano-niquel-ativo-nature"
+  },
+  {
+   "pergunta": "Que máquina o Rainbow Bar & Grill fez à imagem do Lemmy para o aniversário dele?",
+   "opcoes": [
+    "Um pinball do Motörhead",
+    "Uma máquina de vidente Zoltar",
+    "Uma jukebox com 'Ace of Spades'",
+    "Um fliperama de corrida"
+   ],
+   "certa": 1,
+   "id": "lemmy-zoltar-rainbow-81-anos"
+  },
+  {
+   "pergunta": "Com a prorrogação confirmada pela China, até quando vai a trégua comercial entre EUA e China?",
+   "opcoes": [
+    "10 de janeiro de 2027",
+    "10 de julho de 2027",
+    "31 de dezembro de 2027",
+    "10 de novembro de 2026"
+   ],
+   "certa": 1,
+   "id": "eua-china-tregua-ate-julho-pequim-confirma"
   }
  ]
 }
