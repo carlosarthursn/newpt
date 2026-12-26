@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-25",
+ "atualizado_em": "2026-12-26",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-24"
+  "fim": "2026-12-25"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "eva102-grampo-preso-laco-b",
-  "mcr-metano-niquel-ativo-nature",
-  "trump-vai-assinar-pacote-chips",
-  "holanda-proibe-oculos-meta",
-  "lula-pronunciamento-natal-6x1-bets",
-  "macron-epstein-clinton-cannes-ia"
+  "lama-vermelha-terras-raras-escandio",
+  "superlua-natal-2026-perigeu",
+  "anacron-backdoor-debian-ubuntu",
+  "zakk-wylde-hino-guitarra-seahawks",
+  "finlandia-kh101-stubb-haapajarvi",
+  "isaacman-ufo-files-nao-sao-naves"
  ],
  "categorias": [
   {
@@ -20247,19 +20247,465 @@
     }
    ],
    "adicionado_em": "2026-12-25"
+  },
+  {
+   "id": "lama-vermelha-terras-raras-escandio",
+   "categoria": "quimica",
+   "data": "2026-12-24",
+   "simbolo": "Sc",
+   "nome": "Lama vermelha",
+   "titulo": "Lama vermelha da alumina rende terras raras 96% puras e escândio, diz a Science",
+   "resumo": "Um estudo publicado nesta quinta (24) na Science, liderado por Xiaoxu Li, mostra que o processo Bayer, o que tira alumina da bauxita, não só deixa as terras raras na lama vermelha como as redistribui entre minerais e posições na rede cristalina, e que dá para usar isso a favor. Com difração de raios X de síncrotron e microscopia eletrônica em várias escalas, o grupo analisou a lama da refinaria Atalco, na Louisiana (a única produtora de alumina em operação nos EUA, que processa bauxita da Jamaica), e montou uma extração em sequência que ataca três 'reservatórios': minerais com carbonato, óxidos de ferro e perovskita rica em titânio. Saíram três correntes de óxidos de terras raras com mais de 96% de pureza, mais de 70% de todo o estoque de terras raras do resíduo e cerca de 68% do escândio, na forma de óxido 99% puro, com as terras raras leves separadas das pesadas e potencial para tirar também gálio, ferro e titânio. Pela conta econômica dos próprios autores, uma usina que processasse 1 milhão de toneladas de lama por ano poderia cobrir mais de 30% do que os EUA importam hoje em óxidos de terras raras.",
+   "angulo_quimico": "No processo Bayer a bauxita é digerida em soda cáustica quente: o alumínio sai dissolvido como aluminato de sódio e o que não dissolve (óxidos de ferro, que dão o vermelho, titânio e companhia) vira a lama, muito alcalina. O tema é bem brasileiro: a Hydro Alunorte, em Barcarena (PA), que usa o processo Bayer, se apresenta como a maior refinaria de alumina fora da China, com 6,3 milhões de toneladas por ano de capacidade nominal (o estudo, porém, só trabalhou com lama americana).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "EurekAlert! (AAAS)",
+     "url": "https://www.eurekalert.org/news-releases/1156740"
+    },
+    {
+     "nome": "Science (DOI do artigo)",
+     "url": "https://doi.org/10.1126/science.aeh3926"
+    },
+    {
+     "nome": "Hydro (Alunorte)",
+     "url": "https://www.hydro.com/en/global/about-hydro/hydro-worldwide/americas/brazil/barcarena/alunorte/"
+    }
+   ],
+   "adicionado_em": "2026-12-26"
+  },
+  {
+   "id": "sensor-butilamina-zno-mgo-tokyo",
+   "categoria": "quimica",
+   "data": "2026-12-24",
+   "simbolo": "Bu",
+   "nome": "Sensor de isômeros",
+   "titulo": "Sensor de óxido de zinco distingue isômeros da butilamina pelo formato da cadeia",
+   "resumo": "Na Universidade de Tóquio, o grupo de Takeshi Yanagida e Wataru Tanaka montou um sensor 100% inorgânico, de nanofios de óxido de zinco modificados com óxido de magnésio, que separa três isômeros da butilamina em fase gasosa: mesma fórmula, só o esqueleto de carbono muda. O truque foi enfraquecer de propósito a interação ácido-base entre o grupo amino e os sítios metálicos da superfície (o MgO é menos ácido), para que as forças de van der Waals entre a cadeia de carbono e o óxido, bem mais fracas, passassem a pesar. A n-butilamina, linear, encosta mais na superfície, gruda mais e demora mais para dessorver; as versões ramificadas tocam menos e saem mais rápido, e essa diferença na dessorção foi clara e reprodutível. O trabalho saiu na Nature Communications, e os autores falam em sensores de poluentes, de qualidade de alimentos e de doenças pelo cheiro; o release não dá tempos de dessorção nem números de seletividade.",
+   "angulo_quimico": "C₄H₉NH₂ tem quatro aminas primárias possíveis (n-, iso-, sec- e terc-butil); o release só nomeia a linear e chama as outras duas testadas de 'mais ramificadas'. É o mesmo motivo de a n-butilamina ferver perto de 78 °C e a terc-butilamina perto de 44 °C: cadeia reta tem mais área de contato e mais van der Waals.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Universidade de Tóquio (Escola de Engenharia)",
+     "url": "https://www.t.u-tokyo.ac.jp/en/press/pr2026-12-24-001"
+    },
+    {
+     "nome": "EurekAlert!",
+     "url": "https://www.eurekalert.org/news-releases/1157193"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-molecular-sensor-similar-gas-molecules.html"
+    }
+   ],
+   "adicionado_em": "2026-12-26"
+  },
+  {
+   "id": "cheiro-ia-cnpem-ilum-pre",
+   "categoria": "quimica",
+   "data": "2026-12-25",
+   "simbolo": "Ol",
+   "nome": "Química do cheiro",
+   "titulo": "IA do CNPEM mostra que não existe uma única 'chave' química para o cheiro",
+   "resumo": "Uma equipe do CNPEM, em Campinas (LNNano e Ilum Escola de Ciência), com a UFABC, treinou modelos de aprendizado de máquina (uma floresta aleatória para cada cheiro) com propriedades eletrônicas, vibracionais e estruturais calculadas por primeiros princípios para milhares de moléculas, e concluiu que nenhum tipo de propriedade manda sozinho no olfato. Segundo o Phys.org, que fala em 3.445 moléculas e 113 rótulos de cheiro, raiz-forte, cereja e repolho são mais bem separados pelas vibrações; comida salgada ('savory'), camomila e sulfuroso pelas propriedades eletrônicas; cânfora, menta e peixe pela estrutura; e almíscar pede uma mistura. O artigo saiu na Physical Review E em 15/12 e virou matéria no Phys.org no dia 25; os próprios autores avisam que uma propriedade que ajuda o modelo a prever um cheiro não é necessariamente a que o nariz detecta. Na Chemistry World, Joel Mainland, do Monell Chemical Senses Center, pondera que as três categorias são difíceis de separar e que o método capta mais fatores vibracionais que eletrônicos sem corrigir esse desequilíbrio.",
+   "angulo_quimico": "É a velha briga da química do olfato: teoria da forma (a molécula encaixa no receptor como chave na fechadura) contra teoria da vibração (o receptor 'sentiria' as frequências das ligações). O grupo também cruzou os dados com receptores: OR52E1 e OR51E1 ficaram mais ligados a descritores estruturais, e OR5A1, OR1A1 e OR2J3 a eletrônicos e vibracionais, lembrando que só se conhece molécula ativadora para cerca de 1 em cada 10 receptores humanos.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-molecular-properties.html"
+    },
+    {
+     "nome": "arXiv (artigo, com afiliações)",
+     "url": "https://arxiv.org/abs/2604.09758"
+    },
+    {
+     "nome": "Chemistry World",
+     "url": "https://www.chemistryworld.com/news/electronic-structural-and-vibrational-factors-all-contribute-to-a-molecules-smell/4024731.article"
+    },
+    {
+     "nome": "Physical Review E",
+     "url": "https://journals.aps.org/pre/abstract/10.1103/wj92-qk7z"
+    }
+   ],
+   "adicionado_em": "2026-12-26"
+  },
+  {
+   "id": "ds-tuc-ab-sifao-magnetico-hubble",
+   "categoria": "espaco",
+   "data": "2026-12-24",
+   "simbolo": "Tu",
+   "nome": "Sifão magnético",
+   "titulo": "Hubble flagra estrela 'sugando' com o campo magnético a atmosfera do seu planeta",
+   "resumo": "Um time liderado por Leonardo dos Santos, do Space Telescope Science Institute, publicou nesta quinta (24) na Nature Astronomy que a estrela jovem DS Tucanae A, parecida com o Sol e a uns 140 anos-luz, está puxando para si o gás que escapa do seu planeta, o DS Tuc A b. O planeta é um 'Netuno morno' com menos de 15 massas terrestres, que dá uma volta a cada 8 dias a menos de 13 milhões de km da estrela; nos espectros ultravioleta do Hubble (tomados desde 2020, em vários trânsitos), o hidrogênio aparece na frente e atrás dele, correndo em direção à estrela a 100–400 km/s. Comparando com modelos do coautor Andres Presa, a melhor explicação é que o campo magnético da estrela captura o gás e o canaliza para ela, um 'sifão magnético' que, segundo a NASA, nunca tinha sido visto (é interpretação por modelo, não medida direta do campo). A NASA estima que o planeta perde mais de 4 massas terrestres por bilhão de anos e pode acabar reduzido a um núcleo rochoso, embora a evaporação deva desacelerar com a idade da estrela; um novo programa do Hubble já procura o mesmo efeito em outros sistemas.",
+   "corpo": "DS Tucanae A b",
+   "angulo_quimico": "O gás que foge é hidrogênio, o elemento mais leve; o Hubble consegue rastreá-lo porque o hidrogênio absorve luz ultravioleta, e a velocidade sai do desvio Doppler das linhas no espectro de alta resolução.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASA",
+     "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html"
+    }
+   ],
+   "adicionado_em": "2026-12-26"
+  },
+  {
+   "id": "superlua-natal-2026-perigeu",
+   "categoria": "espaco",
+   "data": "2026-12-24",
+   "simbolo": "Lu",
+   "nome": "Superlua de Natal",
+   "titulo": "Superlua de Natal foi a lua cheia mais perto da Terra desde 2018",
+   "resumo": "A lua cheia de Natal chegou ao pico às 22h28 de Brasília da quarta (23), ou 1h28 UTC do dia 24, e passou pelo perigeu, o ponto da órbita mais perto da Terra, umas sete horas depois, às 5h30 de Brasília, o que fez dela a maior e mais brilhante lua cheia de 2026. Pelas contas da Star Walk, ela estava a cerca de 356.740 km do centro da Terra, a lua cheia mais próxima desde 2 de janeiro de 2018 (quando chegou a 356.604 km), com o disco uns 8% maior e 16% mais brilhante que o de uma lua cheia na distância média. A revista Sky at Night lembra que, a olho nu, essa diferença é praticamente imperceptível, e que a Lua 'gigante' perto do horizonte é ilusão de óptica. Lua cheia num 24 de dezembro (em UTC) só volta em 2045, mas a próxima superlua já vem em 22 de janeiro.",
+   "corpo": "Lua",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Star Walk",
+     "url": "https://starwalk.space/en/news/full-moon-december-cold-moon"
+    },
+    {
+     "nome": "BBC Sky at Night Magazine",
+     "url": "https://skyatnightmagazine.com/news/news/biggest-brightest-supermoon-2026"
+    }
+   ],
+   "adicionado_em": "2026-12-26"
+  },
+  {
+   "id": "deathloop-gratis-epic-natal",
+   "categoria": "games",
+   "data": "2026-12-25",
+   "simbolo": "Dl",
+   "nome": "Deathloop",
+   "titulo": "Deathloop, do estúdio de Dishonored, está de graça na Epic até as 13h deste sábado",
+   "resumo": "O presente de Natal da Epic Games Store é Deathloop, da Arkane Lyon, o mesmo estúdio de Dishonored: dá para resgatar de graça e ficar com ele para sempre até as 13h de Brasília deste sábado, 26 (16h UTC). Você é Colt, um assassino preso num loop temporal na ilha de Blackreef, com visual retrô dos anos 60, que precisa eliminar oito alvos antes de o dia reiniciar enquanto a rival Julianna tenta te impedir; outro jogador pode até invadir sua partida no papel dela. No Steam o jogo tem 76% de avaliações positivas entre mais de 12,2 mil, segundo o Notebookcheck, e o preço cheio diverge entre as fontes: US$ 59,99 para o Indie Game Bundles, US$ 34,99 para a Game Rant. É o 10º jogo misterioso da promoção de fim de ano da Epic, que segue soltando um por dia até 7 de janeiro.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Well-rated-1960s-themed-FPS-headlines-as-2026-Christmas-mystery-free-game-on-Epic-Games-Store.1488527.0.html"
+    },
+    {
+     "nome": "Indie Game Bundles",
+     "url": "https://www.indiegamebundles.com/deathloop-is-free-on-epic-games-store-for-christmas/"
+    },
+    {
+     "nome": "Game Rant",
+     "url": "https://gamerant.com/free-games-claim-december-2026-amazon-prime-gaming-steam-epic/"
+    }
+   ],
+   "adicionado_em": "2026-12-26"
+  },
+  {
+   "id": "hltv-top20-yekindar-xertion",
+   "categoria": "games",
+   "data": "2026-12-25",
+   "simbolo": "Hl",
+   "nome": "Top 20 HLTV",
+   "titulo": "HLTV abre o top 20 de 2026: YEKINDAR, da FURIA, é o 19º, e xertioN, o 18º",
+   "resumo": "A HLTV começou a revelar os 20 melhores jogadores de CS2 de 2026, um por dia, às 17h da Europa Central (13h de Brasília). O ucraniano dem0n, da FUT, abriu a lista em 20º no dia 23; na véspera de Natal saiu o letão YEKINDAR, da FURIA, em 19º, e no dia 25, o israelense xertioN, da MOUZ, em 18º. YEKINDAR fechou o ano com rating 1,08 e 78,7 de dano médio por round, e esta é a 4ª vez dele no top 20, segundo a Itatiaia. KSCERATO e molodoy, companheiros dele no título do Major, ainda não apareceram: a contagem vai até o 4º lugar em 8 de janeiro, e os três primeiros só saem no HLTV Awards, em 9 de janeiro, em Belgrado.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "HLTV",
+     "url": "https://www.hltv.org/news/46291/top-20-players-of-2026-introduction"
+    },
+    {
+     "nome": "Itatiaia",
+     "url": "https://www.itatiaia.com.br/esportes/esports/counter-strike-2-jogador-da-furia-e-eleito-o-19-melhor-do-mundo-em-2026/"
+    },
+    {
+     "nome": "pley.gg",
+     "url": "https://pley.gg/cs2/hltv-top-20-players-of-2026-every-name-as-it-is-revealed/"
+    }
+   ],
+   "adicionado_em": "2026-12-26"
+  },
+  {
+   "id": "anacron-backdoor-debian-ubuntu",
+   "categoria": "tecnologia",
+   "data": "2026-12-24",
+   "simbolo": "An",
+   "nome": "Backdoor anacron",
+   "titulo": "Google acha backdoor escondido havia um ano no anacron, do Debian e do Ubuntu",
+   "resumo": "Numa auditoria de pacotes do Debian, a equipe de segurança do Google achou um backdoor no anacron, o agendador de tarefas do Linux, e o divulgou nesta quinta (24) na lista oss-security. Segundo a Tenable, em novembro de 2025 um colaborador pediu que o anacron passasse a detectar mudanças nos scripts de tarefa e ele mesmo escreveu o código de verificação por hash, que entrou na versão 2.3-46, em dezembro de 2025; ali dentro, um hash SHA-256 disfarçado numa mensagem de erro faz o programa rodar como root um arquivo de exatos 4 KB que bata com ele, sem deixar rastro no log. Foram afetadas as versões 2.3-46 a 2.3-53, que chegaram ao Debian testing/unstable, ao Kali e ao Ubuntu 26.10; Debian 12 e 13 e os Ubuntu LTS 24.04 e 26.04 ficaram de fora, e a correção já saiu (2.3-53.1 no Debian e no Kali). Ninguém sabe qual era a carga original, o Google testou com um comando inofensivo e não há relato de exploração; diferente do caso xz, de 2024, que abria brecha remota via SSH, aqui o atacante ainda precisaria pôr o arquivo na máquina.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+    },
+    {
+     "nome": "Tenable",
+     "url": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor"
+    }
+   ],
+   "adicionado_em": "2026-12-26"
+  },
+  {
+   "id": "papercut-zero-days-ataque-ia",
+   "categoria": "tecnologia",
+   "data": "2026-12-24",
+   "simbolo": "Pc",
+   "nome": "PaperCut",
+   "titulo": "PaperCut avisa: falhas inéditas estão sendo exploradas em ataques gerados por IA",
+   "resumo": "A PaperCut, dona de um software de gerenciamento de impressão muito usado, avisou nesta quinta (24) que vários zero-days nos servidores PaperCut NG/MF expostos à internet estão sendo explorados em ataques 'gerados por IA' e em várias etapas, segundo o The Hacker News. A empresa diz ter recebido alertas confidenciais de grupos de inteligência e do laboratório de segurança da Anthropic, cujos pesquisadores viram a atividade suspeita e usaram um modelo da casa para achar e reproduzir os exploits; a suspeita é que o ataque foi cronometrado para o feriado, com as equipes de TI reduzidas. As correções (versões 26.0.8 e 25.0.15) só saem no dia 28, às 23h UTC (20h de Brasília), sem versão para quem está na 24 ou antes, e até lá a orientação é tirar os servidores da internet. 'Em 24 a 48 horas, robôs automatizados fazem engenharia reversa das correções e as transformam em arma', diz a PaperCut, que já tinha sofrido em setembro uma campanha com centenas de agentes de IA que, segundo a GreyNoise, invadiu ao menos 440 servidores em 48 países.",
+   "angulo_quimico": "A impressora a laser é química aplicada: o toner é um pó de resina termoplástica (como copolímero de estireno-acrilato ou poliéster) com pigmento, e o fusor aquecido derrete esse plástico sobre as fibras do papel.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    }
+   ],
+   "adicionado_em": "2026-12-26"
+  },
+  {
+   "id": "zakk-wylde-hino-guitarra-seahawks",
+   "categoria": "rock",
+   "data": "2026-12-25",
+   "simbolo": "Zw",
+   "nome": "Zakk Wylde",
+   "titulo": "Zakk Wylde toca o hino na guitarra no Natal da NFL e racha a torcida",
+   "resumo": "Deu o que se esperava: na noite de Natal, antes de Seahawks x Rams no Lumen Field, em Seattle, Zakk Wylde tocou 'The Star-Spangled Banner' instrumental, na guitarra distorcida e com a camisa dos Seahawks, e a FOX mostrou tudo ao vivo, segundo a Consequence. Pelas contas da 89 FM A Rádio Rock, foram quase dois minutos numa guitarra vermelha, e o vídeo postado pela NFL no X passou de 220 mil visualizações em menos de uma hora. A NFL disse no Instagram que ele estava 'absolutely shredding', mas parte da torcida odiou: teve quem chamasse de pior hino da história e de 'vergonha', e quem corresse para o botão de mudo, segundo o The Big Lead; a 89 lembra que o hino de Jimi Hendrix em Woodstock, em 1969, também dividiu opiniões. Não é estreia: ele já tinha tocado o hino no mesmo estádio, contra o mesmo Rams, em novembro de 2024.",
+   "angulo_quimico": "Guitarra elétrica é eletromagnetismo: as cordas são de aço (muitas vezes niquelado) porque precisam ser ferromagnéticas para, ao vibrar no campo do ímã do captador, induzir a corrente que vira som no amplificador.",
+   "ouvir": "Black Label Society – 'Stillborn'",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Consequence",
+     "url": "https://consequence.net/2026/12/zakk-wylde-shreds-national-anthem-seahawks-rams-game/"
+    },
+    {
+     "nome": "89 FM A Rádio Rock",
+     "url": "https://www.radiorock.com.br/en/news/zakk-wylde-guitar-national-anthem-nfl-christmas-divides-fans"
+    },
+    {
+     "nome": "The Big Lead",
+     "url": "https://www.thebiglead.com/zakk-wyldes-viral-national-anthem-seahawks-rams-christmas-video/"
+    }
+   ],
+   "adicionado_em": "2026-12-26"
+  },
+  {
+   "id": "u2-bono-edge-natal-letterman",
+   "categoria": "rock",
+   "data": "2026-12-24",
+   "simbolo": "U2",
+   "nome": "U2 no Natal",
+   "titulo": "Bono e The Edge soltam especial de Natal com Letterman num pub de Dublin",
+   "resumo": "Na véspera de Natal, o U2 estreou de graça no YouTube 'Bono & The Edge: A Sort of Christmas Homecoming with David Letterman', com cenas inéditas gravadas no pub McDaid's, em Dublin, em dezembro de 2022, durante as filmagens do documentário que os dois fizeram com Letterman para o Disney+ em 2023. O especial é uma homenagem a Glen Hansard, o cantor irlandês do The Frames e do filme 'Apenas uma Vez', que morreu este ano e era 'querido amigo' da banda, e tem ainda Dermot Kennedy e outros músicos irlandeses, segundo o site do U2. Pela reportagem da NME, citada pela Muzer, Hansard aparece cantando 'Fairytale of New York' com Imelda May e 'Falling Slowly' com Markéta Irglová. A ideia é puxar doações para a Dublin Simon Community, que ajuda pessoas sem-teto e para a qual o 'busk' de véspera de Natal liderado por Hansard já tinha juntado bem mais de 2 milhões de euros, segundo a Muzer.",
+   "ouvir": "U2 – 'Christmas (Baby Please Come Home)'",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "U2.com",
+     "url": "https://www.u2.com/blogs/news/a-sort-of-christmas-homecoming"
+    },
+    {
+     "nome": "That Eric Alper",
+     "url": "https://www.thatericalper.com/2026/12/24/u2-share-unseen-dublin-pub-performance-with-david-letterman-in-tribute-to-glen-hansard/"
+    },
+    {
+     "nome": "Muzer",
+     "url": "https://muzer.ai/news/u2-bono-edge-christmas-special-glen-hansard-unseen-footage"
+    }
+   ],
+   "adicionado_em": "2026-12-26"
+  },
+  {
+   "id": "thor-turne-despedida-final-battle",
+   "categoria": "rock",
+   "data": "2026-12-24",
+   "simbolo": "Th",
+   "nome": "Thor",
+   "titulo": "Thor, o fisiculturista do metal, anuncia turnê de despedida e o último disco",
+   "resumo": "Jon Mikl Thor, o canadense que ganhou mais de 40 títulos de fisiculturismo (foi o primeiro do país a levar o Mr. Canadá e o Mr. EUA) antes de montar a banda Thor, em 1973, anunciou a turnê de despedida para 2027, segundo a Blabbermouth. A primeira perna vai de 6 de março, em Denver, a 18 de junho, em Toronto, passando pelo Whisky a Go Go, em West Hollywood, pelo festival Hell's Heroes, em Houston, e pelo Muskelrock, na Suécia. Junto vem 'The Final Battle', anunciado como o último disco de estúdio, pela Cleopatra, que ele chama de sua 'obra-prima'; o single 'The Mighty Don't Fall', de outubro, tem Rick Wakeman, Bob Daisley, Vinny Appice e Jeff Scott Soto. De quebra, Thor estrelou filmes B dos anos 80, como 'Rock 'n' Roll Nightmare' (1987).",
+   "ouvir": "Thor – 'Keep the Dogs Away' (1977)",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/canadian-metal-icon-thor-to-embark-on-2027-farewell-tour-ahead-of-final-studio-album-the-final-battle"
+    }
+   ],
+   "adicionado_em": "2026-12-26"
+  },
+  {
+   "id": "tregua-natal-acaba-kremlin-sem-proposta",
+   "categoria": "mundo",
+   "data": "2026-12-25",
+   "simbolo": "Tr",
+   "nome": "Trégua de Natal",
+   "titulo": "Trégua de Natal acaba sem prorrogação, e Kyiv é atacada uma hora depois",
+   "resumo": "A pausa de 48 horas mediada pelos EUA terminou às 23h01 de sexta (25) no horário de Kyiv (18h01 em Brasília) sem ser esticada: o porta-voz do Kremlin, Dmitri Peskov, disse que Moscou não recebeu 'propostas concretas' de prorrogação e que é 'impossível negociar temas tão complicados pela imprensa', mas que espera que as tréguas de Ano-Novo (31/12 a 2/1) e do Natal ortodoxo (6 a 8/1) funcionem (ABC/AP). Até ali, o Comando Europeu dos EUA dizia que a trégua se mantinha, sem grandes ataques de longo alcance de nenhum dos lados; a Defesa russa contou 3.556 violações ucranianas no total, a maioria com drones (RTÉ, com Reuters e AFP), e a Ucrânia acusou a Rússia de usar drones, artilharia e armas leves na linha de frente. Cerca de uma hora depois do fim, o prefeito Vitali Klitschko avisou que Kyiv estava 'sob ataque de mísseis balísticos' e que uma instalação de infraestrutura foi atingida; segundo o Independent, a margem leste do Dnipro ficou sem água, enquanto a HNGN relata uma segunda leva de mísseis depois das 2h. Zelensky tinha dito que seria melhor 'não voltar à guerra depois dessas tréguas'. No mesmo dia, segundo a RTÉ, a ponte da Crimeia voltou a ter tráfego limitado de carros num esquema provisório.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "RTÉ (Reuters/AFP)",
+     "url": "https://www.rte.ie/news/ukraine/2026/1225/1604026-ukraine-russia/"
+    },
+    {
+     "nome": "ABC News Austrália (AP)",
+     "url": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200"
+    },
+    {
+     "nome": "The Independent (via Yahoo)",
+     "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-christmas-045630945.html"
+    },
+    {
+     "nome": "HNGN",
+     "url": "https://www.hngn.com/articles/274239/20261225/russian-missiles-strike-kyiv-hour-after-christmas-truce-ends.htm"
+    }
+   ],
+   "adicionado_em": "2026-12-26"
+  },
+  {
+   "id": "finlandia-kh101-stubb-haapajarvi",
+   "categoria": "mundo",
+   "data": "2026-12-25",
+   "simbolo": "Fi",
+   "nome": "Finlândia",
+   "titulo": "Finlândia diz que objeto derrubado era quase certamente um míssil russo Kh-101",
+   "resumo": "Na quarta (23), um objeto entrou no espaço aéreo finlandês pelo sudeste às 11h18 e foi derrubado às 11h53 por caças F/A-18 Hornet entre Pihtipudas e Pyhäsalmi, no centro do país, segundo a Guarda de Fronteira, que achou os destroços e abriu investigação. Nesta sexta (25), o presidente Alexander Stubb disse que era 'muito provavelmente' um míssil de cruzeiro russo Kh-101, lançado de avião e com explosivos, e que ia na direção do depósito de munição de Haapajärvi, onde ficam munições de artilharia e morteiro (estava a uns 30 km dele, segundo a CNBC), um dos motivos para o abate. Pouco antes, o controle aéreo de São Petersburgo avisou a Finlândia de um objeto não identificado a caminho. Stubb disse não ter motivo para ver um ato deliberado contra o país, mas que 'a guerra de agressão da Rússia na Ucrânia chegou à nossa vizinhança' e que 'o risco de escalada não intencional é real'; o embaixador russo foi convocado, e Moscou não comentou de imediato. Segundo a CNBC, é o primeiro míssil de cruzeiro desse tipo interceptado na região nórdica e báltica durante a guerra, e a chefe da diplomacia da UE, Kaja Kallas, falou na 'mais recente de uma série cada vez maior de provocações imprudentes de Moscou'.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Kyiv Independent",
+     "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/"
+    },
+    {
+     "nome": "CNBC (Reuters)",
+     "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
+    },
+    {
+     "nome": "Guarda de Fronteira da Finlândia (ePressi)",
+     "url": "https://www.epressi.com/tiedotteet/turvallisuus/the-finnish-border-guard-is-investigating-a-suspected-airspace-violation-of-23-december-2026.html"
+    }
+   ],
+   "adicionado_em": "2026-12-26"
+  },
+  {
+   "id": "jindo-petroleiros-bunker-c",
+   "categoria": "mundo",
+   "data": "2026-12-25",
+   "simbolo": "Oc",
+   "nome": "Óleo combustível",
+   "titulo": "Petroleiros batem no Natal na Coreia do Sul, e óleo pesado vaza perto de Jindo",
+   "resumo": "Às 4h20 de sexta (25), no horário local, o navio-tanque químico New Challenge, que navegava vazio, bateu no petroleiro de derivados DL Amber, de 7.333 toneladas, a uns 3,7 km ao sul da ilha de Donggeochado, em Jindo, no sudoeste da Coreia do Sul. O choque abriu um rombo de 3,5 m por 2,5 m num tanque com cerca de 648 mil litros de bunker C, um óleo combustível pesado; os 35 tripulantes dos dois navios saíram ilesos (Reuters, via AsiaOne). No primeiro dia, mais de 20 embarcações e dois aviões trabalharam com ventos de 16 m/s e ondas de até 3 m, e as autoridades ainda não sabiam quanto tinha vazado; depois, segundo a Marine Insight, a Guarda Costeira estimou uns 422 mil litros, sem novo vazamento depois que o casco foi selado provisoriamente e o navio chegou ao porto de Mokpo. O governo regional aponta 77 hectares de criações de algas marinhas, como a nori (gim, em coreano), num raio de 5 km em risco, e o presidente Lee Jae-myung mandou usar todos os meios disponíveis e avisar os pescadores; a Guarda Costeira investiga se houve negligência.",
+   "angulo_quimico": "O bunker C é o óleo residual, o 'fundo do barril' da destilação do petróleo: viscoso, denso e pouco volátil. Por isso evapora pouco no mar e tende a formar emulsões com a água, o que deixa a limpeza mais lenta.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "AsiaOne (Reuters)",
+     "url": "https://www.asiaone.com/asia/south-korea-battles-oil-spill-rough-seas-after-tankers-collide"
+    },
+    {
+     "nome": "Marine Insight",
+     "url": "https://marineinsight.com/tankers-collide-south-korea-oil-spill"
+    }
+   ],
+   "adicionado_em": "2026-12-26"
+  },
+  {
+   "id": "live-lula-vespera-marco-aurelio-justica",
+   "categoria": "brasil",
+   "data": "2026-12-25",
+   "simbolo": "Mi",
+   "nome": "Ministério",
+   "titulo": "Na véspera da live, Lula tem 18 ministros e só seis mulheres na equipe",
+   "resumo": "Lula aproveitou o Natal para chamar a base no X ('Nossos soldados estão convocados', segundo o Brasil 247) para a live do 'Exército do Lula' com André Janones, às 11h deste sábado (26), em que deve anunciar o resto da equipe. Pela conta do Metrópoles, ele confirmou 18 dos até 41 nomes, e só seis são mulheres, contra 11 na largada do Lula 3. O Brasil 247 lista como cotados Rafael Fonteles para a Educação, João Campos (PSB) para Ciência e Tecnologia, Bruno Moretti para seguir no Planejamento e Eloy Terena para continuar nos Povos Indígenas. Na Justiça, o Correio Braziliense noticiou na noite de 23 que Lula definiu o advogado Marco Aurélio de Carvalho, coordenador do grupo Prerrogativas e defensor de Lulinha, no lugar de Wellington César, com resistência prévia de ministros do STF e do STJ; já o Brasil 247 diz que o anúncio oficial dele deve ficar para o início de janeiro. Tudo isso é apuração da imprensa, não anúncio oficial: a confirmação vem na live.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/lula-fara-live-neste-sabado-em-meio-a-expectativa-de-anuncio-de-ministros"
+    },
+    {
+     "nome": "Brasil 247",
+     "url": "https://www.brasil247.com/brasilia/lula-deve-anunciar-restante-do-ministerio-na-live-do-exercito-neste-sabado/"
+    },
+    {
+     "nome": "Correio Braziliense",
+     "url": "https://www.correiobraziliense.com.br/politica/2026/12/7559172-lula-define-marco-aurelio-de-carvalho-no-comando-do-ministerio-da-justica.html"
+    }
+   ],
+   "adicionado_em": "2026-12-26"
+  },
+  {
+   "id": "doumbe-nocauteia-jake-paul-brasileiros",
+   "categoria": "brasil",
+   "data": "2026-12-24",
+   "simbolo": "Bx",
+   "nome": "Boxe",
+   "titulo": "Jake Paul é nocauteado em Dubai, e dois brasileiros seguem invictos no card",
+   "resumo": "Na noite da véspera de Natal, na Coca-Cola Arena de Dubai, o francês Cédric Doumbé, ex-campeão mundial de kickboxing do Glory, derrubou Jake Paul com um gancho de esquerda no queixo a 2min59 do 6º round, e Paul não levantou a tempo (Boxing Insider). O youtuber virou pugilista era favorito, caiu para 12 vitórias e 3 derrotas e soma dois nocautes seguidos no 6º assalto; Doumbé fica 2-0 no boxe. No mesmo card, o peso-leve brasileiro Luan Medeiros venceu Keshan Jacoby Koaly por decisão unânime (78-74, 77-75 e 77-75) e chegou a 9-0, e Pedro Conceição ganhou todos os rounds contra Noah Villaverde (60-54 nos três cartões) e segue invicto, com sete vitórias (O Fluminense). Por causa do fuso, alguns veículos datam a luta de 25.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Boxing Insider",
+     "url": "https://www.boxinginsider.com/headlines/cedric-doumbe-knocks-out-jake-paul-in-round-6/"
+    },
+    {
+     "nome": "O Fluminense",
+     "url": "https://ofluminense.com.br/cedric-doumbe-nocaute-jake-paul-dubai-brasileiros-boxe-dezembro-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-26"
+  },
+  {
+   "id": "epstein-woodward-teatro-politico-garcia",
+   "categoria": "misterios",
+   "data": "2026-12-24",
+   "simbolo": "Ep",
+   "nome": "Arquivos Epstein",
+   "titulo": "Justiça dos EUA chama cobrança de Garcia de 'teatro político' sobre Epstein",
+   "resumo": "Em carta datada da véspera de Natal, o procurador-geral associado Stanley Woodward respondeu ao deputado Robert Garcia, futuro presidente da Comissão de Supervisão da Câmara, que cobrava os arquivos restantes de Epstein com base na nova lei. Para Woodward, a lei obriga a dar acesso sem tarjas, não a entregar os papéis a cada parlamentar, e isso já existe numa sala de leitura do Departamento de Justiça; ele escreveu que Garcia 'veio ver os documentos duas vezes, e a última visita foi há dez meses', usando 'menos de 1% dos mais de 200 dias úteis' disponíveis, e chamou a cobrança de 'teatro político performático' (CNN, Fox News). A carta terminou com um 'Feliz Natal' escrito à mão. Garcia respondeu que os parlamentares que foram à sala acharam 'quantidades enormes de informação tarjada' e que 'vamos acabar com esse acobertamento' (NBC, Fox).",
+   "teoria": "Para Garcia e os críticos, o governo esconde 2,5 milhões de páginas, incluindo os documentos que citam Trump, e a recusa em entregá-las direto ao Congresso seria mais uma prova de acobertamento.",
+   "fatos": "Woodward diz que a conta de 2,5 milhões é 'categórica e inequivocamente falsa', porque mistura o material recolhido para revisão com o que é de fato do caso; a CNN lembra que 3,5 milhões de páginas saíram pela primeira lei, muitas tarjadas, e que cerca de 2,5 milhões não foram publicadas. Segundo a Fox, 59 deputados e dois senadores já foram à sala de leitura. O procurador-geral Todd Blanche disse ao Congresso que segura deliberações internas, comunicações com advogados e material de grande júri. A nova lei permite processar o Departamento de Justiça, e os democratas assumem a Câmara em janeiro prometendo intimações. Trump nega irregularidades e nunca foi acusado de crime ligado a Epstein.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CNN (via KEYT)",
+     "url": "https://keyt.com/politics/cnn-us-politics/2026/12/25/democrats-trade-barbs-with-doj-as-epstein-files-fight-spills-into-christmas-eve/"
+    },
+    {
+     "nome": "Fox News",
+     "url": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months"
+    },
+    {
+     "nome": "NBC News",
+     "url": "https://nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414"
+    }
+   ],
+   "adicionado_em": "2026-12-26"
+  },
+  {
+   "id": "isaacman-ufo-files-nao-sao-naves",
+   "categoria": "misterios",
+   "data": "2026-12-25",
+   "simbolo": "Uf",
+   "nome": "Arquivos de OVNI",
+   "titulo": "Chefe da NASA diz que arquivos de OVNI não mostram naves caídas nem corpos",
+   "resumo": "Num balanço publicado no Natal dos dez achados mais chamativos dos lotes que o Pentágono solta desde maio pelo sistema PURSUE, depois da ordem de Trump em fevereiro, a Fox News ouviu o administrador da NASA, Jared Isaacman: 'O que está vindo à tona não são naves acidentadas nem corpos alienígenas, mas fenômenos reais sem explicação'. Entre os casos que seguem abertos, um radar civil do oeste dos EUA registrou em 2023 oito detecções ao longo de 62 km em 84 segundos, entre 16,8 e 21,3 km de altitude. Em outro, de 2023, seis agentes federais relataram 'orbes-mãe' laranja soltando objetos vermelhos menores perto de uma instalação sensível. E em 24 de abril de 2014, ao largo da Virgínia, tripulações de dois F/A-18F da Marinha travaram o radar de mísseis de treino num contato que não conseguiam ver, a 3,3 km de altitude.",
+   "angulo_quimico": "Sinalizadores militares queimam misturas pirotécnicas à base de magnésio, que dão luz intensa por vários minutos. Por isso eles aparecem sempre entre os suspeitos quando o assunto são 'orbes' laranja no céu.",
+   "teoria": "Para muita gente, os lotes do Pentágono seriam o começo da confirmação de que o governo guarda naves e corpos não humanos.",
+   "fatos": "Segundo a Fox, os arquivos não trazem prova de naves caídas nem de corpos. No caso do radar, se fosse um objeto só, ele teria voado a uns 2.650 km/h (Mach 2,5) com curvas fechadas, mas o radar só varria a cada 12 segundos, e não dá para saber se eram um ou vários objetos. Nos orbes, o AARO diz que sinalizadores podem explicar parte do evento, que tecnologia estrangeira é altamente improvável e que uns 40% seguem sem explicação; a hipótese de 'tecnologia não reconhecida' é provisória e se apoia sobretudo em depoimentos.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Fox News",
+     "url": "https://www.foxnews.com/us/pentagons-biggest-2026-ufo-file-releases-silent-black-triangles-glowing-orbs"
+    }
+   ],
+   "adicionado_em": "2026-12-26"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-25",
-   "titulo": "Zakk Wylde toca o hino dos EUA no jogo de Natal da NFL",
-   "descricao": "O guitarrista de Ozzy e do Black Label Society toca o hino na guitarra antes de Seahawks x Rams, em Seattle, às 22h09 de Brasília, com transmissão da FOX.",
-   "categoria": "rock",
-   "fonte": {
-    "nome": "Loudwire",
-    "url": "https://loudwire.com/zakk-wylde-national-anthem-nfl-seahawks-rams-christmas/"
-   }
-  },
   {
    "data": "2026-12-26",
    "titulo": "Lula anuncia o resto do ministério em live com Janones",
@@ -20298,6 +20744,26 @@
    "fonte": {
     "nome": "elDiario.es",
     "url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html"
+   }
+  },
+  {
+   "data": "2026-12-28",
+   "titulo": "Saem as correções da PaperCut para os zero-days",
+   "descricao": "Versões 26.0.8 e 25.0.15 do PaperCut NG/MF, às 23h UTC (20h de Brasília), para as falhas exploradas em ataques gerados por IA.",
+   "categoria": "tecnologia",
+   "fonte": {
+    "nome": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+   }
+  },
+  {
+   "data": "2026-12-28",
+   "titulo": "Finlândia promete novidades sobre o míssil derrubado",
+   "descricao": "A Guarda de Fronteira disse que dá a próxima atualização da investigação na segunda (28), ou antes se surgir informação nova.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "Guarda de Fronteira da Finlândia (ePressi)",
+    "url": "https://www.epressi.com/tiedotteet/turvallisuus/the-finnish-border-guard-is-investigating-a-suspected-airspace-violation-of-23-december-2026.html"
    }
   },
   {
@@ -20401,6 +20867,16 @@
    }
   },
   {
+   "data": "2027-01-09",
+   "titulo": "HLTV Awards revelam os três melhores do CS2 em 2026",
+   "descricao": "Em Belgrado, a HLTV fecha o top 20 do ano anunciando do 3º ao 1º lugar.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "HLTV",
+    "url": "https://www.hltv.org/news/46291/top-20-players-of-2026-introduction"
+   }
+  },
+  {
    "data": "2027-01-14",
    "titulo": "Audiência do USTR sobre as tarifas ao Brasil",
    "descricao": "Audiência pública nos EUA sobre a proposta de taxar em 10% os aviões brasileiros e mudar a tarifa do açúcar; os comentários escritos vão até 30/12.",
@@ -20488,6 +20964,16 @@
    "fonte": {
     "nome": "Rolling Stone Brasil",
     "url": "https://rollingstone.com.br/musica/rush-confirma-5-shows-no-brasil-para-janeiro-e-fevereiro-de-2027/"
+   }
+  },
+  {
+   "data": "2027-01-22",
+   "titulo": "Superlua de janeiro, a lua cheia mais próxima de 2027",
+   "descricao": "A lua cheia chega ao pico às 9h17 de Brasília, a cerca de 357.644 km da Terra, segundo a Star Walk, que a classifica como superlua.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "Star Walk",
+    "url": "https://starwalk.space/en/news/full-moon-january"
    }
   },
   {
@@ -21865,6 +22351,39 @@
    ],
    "certa": 1,
    "id": "eua-china-tregua-ate-julho-pequim-confirma"
+  },
+  {
+   "pergunta": "No estudo da Science com lama vermelha, que elemento saiu como óxido 99% puro, com cerca de 68% de recuperação?",
+   "opcoes": [
+    "Escândio",
+    "Lítio",
+    "Cobalto",
+    "Nióbio"
+   ],
+   "certa": 0,
+   "id": "lama-vermelha-terras-raras-escandio"
+  },
+  {
+   "pergunta": "Que empresa achou o backdoor escondido havia um ano no anacron, do Debian?",
+   "opcoes": [
+    "Google",
+    "Microsoft",
+    "Canonical",
+    "Red Hat"
+   ],
+   "certa": 0,
+   "id": "anacron-backdoor-debian-ubuntu"
+  },
+  {
+   "pergunta": "Que míssil russo o presidente da Finlândia diz que os caças do país muito provavelmente derrubaram?",
+   "opcoes": [
+    "Kh-101",
+    "Kalibr",
+    "Iskander",
+    "Zircon"
+   ],
+   "certa": 0,
+   "id": "finlandia-kh101-stubb-haapajarvi"
   }
  ]
 }

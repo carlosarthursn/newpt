@@ -1,0 +1,9 @@
+{
+ "credito": "Debian Project",
+ "licenca": "Public domain",
+ "fonte": "https://commons.wikimedia.org/wiki/File:Openlogo-debianV2.svg",
+ "legenda": "O redemoinho do Debian, logotipo da distribuição Linux em cujo pacote anacron o backdoor foi escondido",
+ "arquivo": "img/anacron-backdoor-debian-ubuntu.webp",
+ "largura": 775,
+ "altura": 960
+}
