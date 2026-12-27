@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-26",
+ "atualizado_em": "2026-12-27",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-25"
+  "fim": "2026-12-26"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "lama-vermelha-terras-raras-escandio",
-  "superlua-natal-2026-perigeu",
-  "anacron-backdoor-debian-ubuntu",
-  "zakk-wylde-hino-guitarra-seahawks",
-  "finlandia-kh101-stubb-haapajarvi",
-  "isaacman-ufo-files-nao-sao-naves"
+  "eva103-go-alca-grampo",
+  "lua-jupiter-regulo-marte-arco",
+  "latto-hltv-17-legacy",
+  "roger-waters-cuba-posse-lula",
+  "cuba-hershel-williams-congresso-alerta",
+  "lula-live-kassab-cidades-fatima-mulheres"
  ],
  "categorias": [
   {
@@ -20703,19 +20703,510 @@
     }
    ],
    "adicionado_em": "2026-12-26"
+  },
+  {
+   "id": "starlink-15-21-yaogan56-sabado",
+   "categoria": "espaco",
+   "data": "2026-12-26",
+   "simbolo": "St",
+   "nome": "Starlink 15-21",
+   "titulo": "Starlink volta ao Falcon 9 após 57 dias, e China lança mais seis Yaogan-56",
+   "resumo": "Depois do avião que entrou na área e parou a contagem na quarta (23) e da pausa de Natal do campo de lançamento, o Falcon 9 com 27 satélites Starlink (missão 15-21) decolou do SLC-4E, em Vandenberg, na Califórnia, às 19h28 de Brasília deste sábado (26), e a SpaceX confirmou a liberação dos satélites cerca de uma hora depois. O primeiro estágio B1095, no 10º voo (o 9º tinha sido o dos 32 satélites da OneWeb, no dia 7), pousou no navio-drone Of Course I Still Love You, ao largo da Baja California, uns 8,5 minutos após a decolagem. Foi o primeiro lote de Starlink V2 Mini num Falcon 9 desde 30 de outubro, um jejum de 57 dias que, segundo a Tesla North, veio de a SpaceX ter acelerado os lançamentos de uma rede de satélites do governo dos EUA; nesse meio-tempo, lembra a Spaceflight Now, 50 Starlink V3 subiram na Starship. Mais cedo, às 8h40 de Brasília (19h40 em Pequim), um Longa Marcha 4B decolou de Jiuquan com seis satélites Yaogan-56 (do 04 ao 09), que pela descrição oficial chinesa servem a estimativa de safra, censo de terras e prevenção de desastres, mas que o Next Spaceflight classifica como militares; segundo o China in Space, foi o 690º voo da família Longa Marcha e o 98º lançamento chinês de 2026.",
+   "corpo": "Terra",
+   "angulo_quimico": "O Longa Marcha 4B queima nos três estágios o par hipergólico dimetil-hidrazina assimétrica (UDMH) e tetróxido de nitrogênio, que entra em ignição só de se encontrar; já os Starlink V2 Mini se mantêm em órbita com propulsores de efeito Hall movidos a argônio, bem mais barato que o criptônio dos primeiros Starlink e o xenônio clássico desse tipo de motor.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/"
+    },
+    {
+     "nome": "Tesla North",
+     "url": "https://teslanorth.com/2026/12/26/spacex-falcon-9-starlink-launch-resumes-december-26/"
+    },
+    {
+     "nome": "China in Space",
+     "url": "https://www.china-in-space.com/p/yaogan-56-constellation-expands-with-d40"
+    },
+    {
+     "nome": "Next Spaceflight",
+     "url": "https://nextspaceflight.com/launches/details/8494/"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "eva103-go-alca-grampo",
+   "categoria": "espaco",
+   "data": "2026-12-26",
+   "simbolo": "Ev",
+   "nome": "Caminhada 103",
+   "titulo": "NASA dá 'go' à caminhada 103 e cogita desmontar uma alça para soltar o grampo",
+   "resumo": "Depois de dois dias de reuniões, gerentes e engenheiros da NASA deram neste sábado (26) o 'go' para a caminhada espacial 103, que começa às 9h30 de Brasília deste domingo (27), com transmissão a partir das 8h. Anil Menon, da NASA, e Joshua Kutryk, da agência espacial canadense, voltam à treliça do lado esquerdo da estação para continuar a troca da bomba do Laço B, o circuito externo de resfriamento que parou no dia 21. O nó é o grampo (o 'dispositivo de posicionamento do carretel') que emperrou na véspera de Natal e precisa sair antes da terceira linha de fluido: os engenheiros em solo prepararam vários procedimentos para liberá-la, e um deles é talvez desmontar a alça (bail handle) que atrapalhava a retirada do grampo. O plano é terminar de soltar as duas linhas de engate rápido que faltam, levar a bomba quebrada para um lugar provisório e, se der tempo, instalar a reserva com parafusos, linhas de fluido e cabos; se não der, uma caminhada 104 termina a instalação e leva a bomba velha para o depósito definitivo. Segundo a NASA, a tripulação está segura, a estação segue estável e o Laço A funciona normalmente; a 103 e a 104 serão a 288ª e a 289ª caminhadas de montagem e manutenção da ISS.",
+   "corpo": "Terra",
+   "angulo_quimico": "Cada engate rápido dessas linhas carrega amônia, o fluido do circuito externo: ela transporta muito calor e continua líquida bem abaixo de zero (congela só a −78 °C), mas é tóxica, por isso circula só do lado de fora e nunca nos módulos onde a tripulação respira.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASA (blog da estação)",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/"
+    },
+    {
+     "nome": "NASA (caminhada 102)",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "lua-jupiter-regulo-marte-arco",
+   "categoria": "espaco",
+   "data": "2026-12-26",
+   "simbolo": "Ju",
+   "nome": "Lua e planetas",
+   "titulo": "Lua quase cheia passa por Júpiter, Régulo e Marte neste fim de semana",
+   "resumo": "De sábado (26) a segunda (28), a Lua minguante gibosa atravessa a constelação de Leão e forma um arco com Júpiter, Marte e Régulo, a estrela mais brilhante de Leão, tudo a olho nu. Segundo a EarthSky, ela nasce no leste algumas horas depois do pôr do sol, e o grupo fica visível até o amanhecer. Pelas contas da Star Walk, neste domingo (27) a Lua, 82% iluminada, chega a 1°22' de Júpiter (magnitude −2,4) e a 1°15' de Régulo (magnitude 1,3); na segunda (28), já 73% iluminada, fica a 4°44' de Marte (magnitude −0,1). A Star Walk avisa que dá para ver dos dois hemisférios, mas que é mais fácil no Norte; daqui, o jeito é olhar para o leste a partir de algumas horas depois do pôr do sol ou de madrugada, com o grupo mais alto.",
+   "corpo": "Lua",
+   "angulo_quimico": "O avermelhado de Marte vem da poeira de óxidos de ferro (um estudo de 2025 apoiado pela NASA aponta a ferridrita, um óxido hidratado que se forma com água, e não a hematita seca, como principal responsável); Júpiter brilha com luz do Sol refletida no topo das nuvens, que se acredita serem de gelo de amônia.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "EarthSky",
+     "url": "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/"
+    },
+    {
+     "nome": "Star Walk",
+     "url": "https://starwalk.space/pt/news/astronomy-calendar-2026"
+    },
+    {
+     "nome": "NASA/JPL (cor de Marte)",
+     "url": "https://www.jpl.nasa.gov/news/nasa-new-study-on-why-mars-is-red-supports-potentially-habitable-past/"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "tmu-grupos-spin-estrutura-magnetica",
+   "categoria": "quimica",
+   "data": "2026-12-26",
+   "simbolo": "Sp",
+   "nome": "Grupos de spin",
+   "titulo": "Método de Tóquio acerta 80% das estruturas magnéticas de 283 cristais",
+   "resumo": "A Universidade Metropolitana de Tóquio divulgou neste sábado (26) um método, publicado em novembro na Physical Review X pelo grupo do professor associado Takuya Nomoto, que prevê como os spins se arrumam dentro de um cristal magnético. Ele usa os 'grupos espaciais de spin', uma ferramenta de simetria recente que garante momentos magnéticos iguais em pontos equivalentes da rede, em dois passos: primeiro acha, com cálculos de primeiros princípios, o arranjo de spins mais estável pela simetria; depois liga o acoplamento spin-órbita para definir para onde os spins apontam em relação à rede, já que esse segundo efeito mexe bem menos na energia. Testado em 283 materiais de um banco de dados, o método reproduziu a estrutura magnética medida em experimentos em cerca de 80% dos casos. A ideia é substituir a análise de representações, o método clássico que pode dar momentos diferentes a átomos equivalentes e exige ajustes à mão, e acelerar a busca por antiferromagnetos para a spintrônica, a eletrônica que usa o spin do elétron em vez da carga.",
+   "angulo_quimico": "É cristalografia levada ao magnetismo: a mesma lógica de grupos espaciais que diz onde ficam os átomos passa a dizer também para onde apontam os momentos magnéticos dos íons. Nos antiferromagnetos, foco do trabalho, spins vizinhos se cancelam e o material não tem magnetização líquida, e é por isso que eles são vistos como promissores para spintrônica.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "EurekAlert! (Universidade Metropolitana de Tóquio)",
+     "url": "https://www.eurekalert.org/news-releases/1157094"
+    },
+    {
+     "nome": "Physical Review X",
+     "url": "https://journals.aps.org/prx/abstract/10.1103/8n3w-h2t1"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "latto-hltv-17-legacy",
+   "categoria": "games",
+   "data": "2026-12-26",
+   "simbolo": "Lt",
+   "nome": "latto 17º",
+   "titulo": "Brasileiro latto, da Legacy, estreia no top 20 da HLTV em 17º lugar",
+   "resumo": "No sábado (26), a HLTV revelou o 17º melhor jogador de CS2 de 2026: o brasileiro Bruno 'latto' Rebelatto, da Legacy, que entra no top 20 pela primeira vez depois de ter ficado como menção honrosa (30º) em 2025. Foram quatro prêmios individuais no ano: MVP no CS Asia Championships (rating 1,31), que a Legacy venceu batendo a Falcons por 3 a 1 na final, e no FISSURE Playground 3 (1,34), também com título, além de EVP na IEM Atlanta (1,34) e na Esports World Cup (1,14), onde o time levou o bronze. Segundo a HLTV, o rating dele subiu de 1,08 nos quatro primeiros meses para 1,19 depois que o técnico adrrr chegou, no fim de abril, e foi a 1,30 em mapas de playoff; o que o segurou mais embaixo foi o pouco volume contra os melhores times (só 12 mapas em jogos grandes e 6 contra a elite). A contagem continua neste domingo (27), às 13h de Brasília, com o 16º.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "HLTV",
+     "url": "https://www.hltv.org/news/46315/top-20-players-of-2026-latto-17"
+    },
+    {
+     "nome": "pley.gg",
+     "url": "https://pley.gg/cs2/hltv-top-20-players-of-2026-every-name-as-it-is-revealed/"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "unbeatable-gratis-epic",
+   "categoria": "games",
+   "data": "2026-12-26",
+   "simbolo": "Ub",
+   "nome": "Unbeatable grátis",
+   "titulo": "Unbeatable, jogo de ritmo em que a música é proibida, está grátis na Epic",
+   "resumo": "O jogo grátis da Epic deste sábado (26) é Unbeatable, do estúdio indie D-Cell Games: dá para resgatar e ficar com ele para sempre até as 13h de Brasília deste domingo (27). É uma aventura de ritmo com cara de anime num mundo onde a música é ilegal: você é Beat, vocalista de cabelo rosa de uma banda que faz shows escondida e foge da polícia, e os shows, perseguições e lutas seguem a batida usando só dois botões. Segundo o Church of Nerds, o jogo, que fez um ano neste mês, tem 93% de avaliações positivas entre quase 7 mil análises em inglês na Steam, onde custa US$ 27,99 (está com 40% de desconto na Winter Sale), e média 75 no OpenCritic. Só tem versão para Windows, e amanhã, no mesmo horário, a Epic solta o próximo jogo misterioso.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Only-for-24-hours-Epic-Games-Store-gives-away-free-adventure-game-the-day-after-Christmas.1488884.0.html"
+    },
+    {
+     "nome": "Church of Nerds",
+     "url": "https://www.churchofnerds.com/blogs/news/unbeatable-free-epic-games-store-december-26-2026-mystery-game"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "famitsu-2027-kingdom-hearts-iv",
+   "categoria": "games",
+   "data": "2026-12-25",
+   "simbolo": "Kh",
+   "nome": "Kingdom Hearts IV",
+   "titulo": "Kingdom Hearts IV sai em 2027, promete o codiretor na rodada da Famitsu",
+   "resumo": "Na tradicional rodada de fim de ano da Famitsu com criadores japoneses, resumida pelo Gematsu na noite de Natal, o codiretor Tai Yasue cravou: '2027 será o ano em que finalmente terminamos o desenvolvimento de Kingdom Hearts IV e lançamos o jogo', com mundos novos e um dos maiores volumes de conteúdo da série. Na Square Enix, Yoshinori Kitase quer comemorar com os fãs os 40 anos de Final Fantasy; na Atlus, Katsura Hashino dirige um RPG novo cujo anúncio ainda está 'um pouco longe' e diz que é hora de os JRPGs mirarem uma 'versão 3.0'. Hideaki Itsuno, que passou 30 anos na Capcom e hoje está na LightSpeed Japan, diz que o novo jogo de ação dele 'vai bem' e será anunciado 'o quanto antes'. E a Marvelous confirma que Rune Factory 6 segue em produção.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "blackboard-fora-do-ar-mundo",
+   "categoria": "tecnologia",
+   "data": "2026-12-26",
+   "simbolo": "Bb",
+   "nome": "Blackboard fora",
+   "titulo": "Blackboard sai do ar no mundo todo por incidente de segurança",
+   "resumo": "A Blackboard, plataforma de aulas on-line que diz atender mais de 980 instituições em mais de 70 países, tirou o sistema do ar no mundo inteiro neste sábado (26), por precaução, enquanto investiga um incidente de segurança; o primeiro aviso saiu às 9h47 UTC (6h47 de Brasília). Ficaram sem acesso universidades belgas como KU Leuven, Antuérpia, Hasselt e Liège, a Chinese University of Hong Kong e a Universidade de Boston, e a de Antuérpia diz que pode adiar provas se a pane durar dias. No fim da tarde, a empresa disse que ainda está 'identificando os clientes afetados' e, segundo o TMCnet, que a volta deve levar pelo menos mais 24 horas. Até agora ela não confirmou invasão nem vazamento de dados de alunos, e a KU Leuven avisa que ninguém vai pedir troca de senha por link: e-mail assim é golpe.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams"
+    },
+    {
+     "nome": "TMCnet",
+     "url": "https://insight.tmcnet.com/insight/blackboard-lms-outage-expected-to-last-24-more-hours-f727e0"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "facestealer-coreia-norte-chatbots",
+   "categoria": "tecnologia",
+   "data": "2026-12-25",
+   "simbolo": "Fs",
+   "nome": "FaceStealer",
+   "titulo": "Hackers norte-coreanos usaram chatbots dos EUA para roubar rostos e cripto",
+   "resumo": "O Wall Street Journal analisou dados dos próprios servidores de uma operação norte-coreana que o FBI chama de FaceStealer e mostrou que os hackers usaram chatbots do Google, da OpenAI, da Anthropic e da xAI em quase todas as etapas; em um ano, o do Google foi acessado em 121 dias e o da OpenAI em 107, segundo o The Next Web. O golpe começa com mensagem de um conhecido cuja conta já foi tomada, chamando para uma videochamada em que o rosto aparece mas o áudio 'não funciona'; a 'correção' é um malware que grava a webcam da vítima, e esse vídeo vira isca para a próxima. São mais de 1.400 vítimas e, para o FBI, mais de US$ 400 milhões em cripto roubados, e a Symantec achou até uma IA feita por eles para montar perfis psicológicos de quem imitar. Antes do roubo bilionário da Binance em outubro (US$ 6 bilhões para o The Next Web, US$ 6,3 bilhões para a TechCrunch), outro grupo norte-coreano invadiu os computadores de ao menos cinco funcionários da corretora, dois deles executivos, mas o jornal não achou ligação entre os casos. Anthropic e OpenAI dizem que fecharam as contas ligadas ao grupo no começo do ano, e o Google diz que proíbe o uso da sua IA em ciberataques.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+    },
+    {
+     "nome": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "coinbase-falha-deposito-natal",
+   "categoria": "tecnologia",
+   "data": "2026-12-25",
+   "simbolo": "Cb",
+   "nome": "Coinbase",
+   "titulo": "Coinbase confirma ataque no Natal: bug nos depósitos levou dinheiro da casa",
+   "resumo": "No dia de Natal, atacantes exploraram um bug no processamento de depósitos da Coinbase e levaram dinheiro do caixa da própria corretora; a empresa confirmou o caso no X, diz que clientes e contas não foram afetados e que a falha já foi corrigida. O chefe de segurança, Jeff Lunglhofer, fala só em uma 'pequena quantia' e não diz quanto. As estimativas de fora divergem: o analista on-chain MLM viu cerca de US$ 80 milhões saindo em poucas horas, quase tudo na stablecoin USDC; o The Block contou 43 carteiras sacando US$ 81,4 milhões em USDC e US$ 5 milhões em cbBTC; e a Bloomberg, citando analistas, fala em mais de US$ 86 milhões. A Coinbase não confirmou se esses saques são do ataque; segundo o MLM, o dinheiro foi trocado por cerca de 38 mil ether (uns US$ 61 milhões) e 18,7 milhões de DAI, e a empresa diz que está atrás dos responsáveis para recuperar os fundos.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+    },
+    {
+     "nome": "Investing.com (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-hit-christmas-day-hack-225126772.html"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "sk-hynix-hbm4e-producao",
+   "categoria": "tecnologia",
+   "data": "2026-12-26",
+   "simbolo": "Hb",
+   "nome": "HBM4E",
+   "titulo": "SK hynix começa antes do previsto a produzir o HBM4E, memória para IA",
+   "resumo": "A sul-coreana SK hynix anunciou neste domingo (27), pelo horário de Seul (ainda sábado à noite no Brasil), que começou antes do previsto a produção em massa do HBM4E, a próxima geração da memória empilhada que alimenta os chips de IA. São pilhas de 8 camadas com 32 GB, pelo menos 16 Gbps por pino e, segundo a empresa, no mínimo 20% mais eficiência energética que o HBM4, feitas com DRAM de 10 nm de 6ª geração (1c). A ideia, diz o executivo Justin Kim, é mandar unidades 'de nível de produção' para vários clientes qualificarem, sem dizer quais; para um analista da Omdia ouvido pela Reuters, por enquanto são amostras comerciais, e o volume de verdade depende da versão posterior da plataforma Vera Rubin Ultra, da Nvidia, que pode vir a partir do 2º semestre de 2027. A briga é com a Samsung, que foi a primeira a produzir o HBM4, em fevereiro, mandou amostras de HBM4E de 12 camadas em maio e, segundo a Omdia, deve empatar com a SK hynix em volume no ano que vem.",
+   "angulo_quimico": "O HBM empilha chips de DRAM ligados por milhares de furinhos verticais preenchidos com cobre (os TSVs, 'vias através do silício'), e cada camada é desbastada até ficar mais fina que um fio de cabelo para caber na pilha.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Reuters (via Investing.com)",
+     "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172"
+    },
+    {
+     "nome": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10980844"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "greg-roberts-big-audio-dynamite-morre",
+   "categoria": "rock",
+   "data": "2026-12-26",
+   "simbolo": "Gr",
+   "nome": "Greg Roberts",
+   "titulo": "Morre Greg Roberts, baterista do Big Audio Dynamite e fundador do Dreadzone",
+   "resumo": "Greg Roberts, baterista da formação original do Big Audio Dynamite, a banda que Mick Jones montou em 1984 depois de sair do Clash, morreu na véspera de Natal, aos 70 anos; o Dreadzone, grupo que ele fundou, deu a notícia neste sábado (26) no Instagram, chamando-o de 'força criativa por mais de 40 anos'. Ele tocou nos quatro primeiros discos do BAD, de 'This Is Big Audio Dynamite' (1985) a 'Megatop Phoenix' (1989), incluindo 'E=MC²', 11º lugar no Reino Unido em 1986, e voltou para a reunião de 2011. Depois criou o Dreadzone, mistura de dub, reggae e eletrônica cujo nome foi ideia de Don Letts, com o hit 'Little Britain' (20º no Reino Unido em 1996); as fontes divergem sobre o ano de fundação (1992 para a agência DPA, 1993 para a Rádio Rock) e sobre quando a banda abriu o palco principal de Glastonbury (1993 ou 1994). Don Letts se despediu no Instagram com um '... adeus, meu amigo', e o Dreadzone fechou o recado com 'RIP Captain', referência à música 'Captain Dread'.",
+   "angulo_quimico": "'E=MC²' é a equação de Einstein, e ela aparece até na química nuclear: um núcleo de hélio pesa um pouco menos que a soma de seus 2 prótons e 2 nêutrons, e essa massa 'sumida' é a energia que mantém o núcleo de pé.",
+   "ouvir": "'E=MC²', do Big Audio Dynamite (1986)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "89 A Rádio Rock",
+     "url": "https://www.radiorock.com.br/en/news/greg-roberts-big-audio-dynamite-dreadzone-drummer-dies"
+    },
+    {
+     "nome": "DPA (via Yahoo)",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/big-audio-dynamite-drummer-greg-070333898.html"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "roupa-nova-deixa-palcos",
+   "categoria": "rock",
+   "data": "2026-12-26",
+   "simbolo": "Rn",
+   "nome": "Roupa Nova",
+   "titulo": "Roupa Nova anuncia o fim da carreira nos palcos: 'chegou a hora de descansar'",
+   "resumo": "O Roupa Nova anunciou neste sábado (26), numa carta aberta nas redes, que vai deixar os palcos: o texto diz que 'chegou a hora de descansar', trata o momento como 'o fim de um ciclo' e fecha com 'As músicas continuam. O legado fica'. A decisão foi tomada em conjunto pelos seis integrantes (Cleberson Horsth, Ricardo Feghali, o guitarrista Kiko, Nando, Serginho Herval e Fábio Nestares, que entrou nos vocais em 2020), e a assessoria diz que por enquanto não há turnê de despedida. A banda carioca de pop rock usa esse nome desde 1980 (a carta fala em 'quase 50 anos de estrada' porque os músicos já tocavam juntos nos anos 70) e emplacou mais de 35 músicas em novelas, como 'Whisky a Go-Go', 'A Viagem' e 'Coração Pirata'. O anúncio veio dois dias depois de ir ao ar o especial de Natal com Fábio Jr., gravado no Natal Luz de Gramado, e a carta não diz nada sobre os shows que já estavam marcados em Gaspar (SC), no próprio dia 26, e em Cabo Frio (RJ), no dia 30.",
+   "ouvir": "'Whisky a Go-Go', do Roupa Nova (1985)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Rolling Stone Brasil",
+     "url": "https://rollingstone.com.br/musica/roupa-nova-encerra-atividades-apos-46-anos-o-legado-fica"
+    },
+    {
+     "nome": "89 A Rádio Rock",
+     "url": "https://www.radiorock.com.br/en/news/roupa-nova-brazilian-band-retires-from-stage"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "roger-waters-cuba-posse-lula",
+   "categoria": "rock",
+   "data": "2026-12-26",
+   "simbolo": "Rw",
+   "nome": "Roger Waters",
+   "titulo": "Roger Waters grava vídeo pró-Cuba e confirma que vem à posse de Lula",
+   "resumo": "O ex-Pink Floyd Roger Waters postou neste sábado (26) no Instagram um vídeo de quase 14 minutos, gravado no Natal, mandando os EUA 'deixarem Cuba em paz' e perguntando aos americanos por que aceitam que o governo deles interfira em outros países. No vídeo ele chama Nicolás Maduro de presidente 'correta e devidamente eleito' (a eleição venezuelana de 2024 é contestada) e elogia a saúde e a educação cubanas. No meio disso, avisou: 'Vou para a posse e estou muito ansioso', confirmando que estará em Brasília em 5 de janeiro, no programa cultural da posse na Esplanada dos Ministérios. Segundo a Folha, citada pelo site Igor Miranda no começo do mês, ele não vai cobrar cachê, banca o transporte e a estrutura da equipe e vem com a cantora palestina Mona Miari; o governo fica com a hospedagem.",
+   "angulo_quimico": "O porco inflável da capa de 'Animals', do Pink Floyd, era cheio de hélio, gás bem mais leve que o ar; na sessão de fotos de 1976 ele se soltou das amarras e saiu voando sobre Londres.",
+   "ouvir": "'Pigs (Three Different Ones)', do disco 'Animals' (1977), do Pink Floyd",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "89 A Rádio Rock",
+     "url": "https://www.radiorock.com.br/en/news/roger-waters-video-cuba-maduro-us-lula-inauguration"
+    },
+    {
+     "nome": "Igor Miranda",
+     "url": "https://igormiranda.com.br/2026/12/roger-waters-posse-lula-detalhes-show/"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "zelensky-estoque-misseis-kyiv-sem-agua",
+   "categoria": "mundo",
+   "data": "2026-12-26",
+   "simbolo": "Kv",
+   "nome": "Kyiv",
+   "titulo": "Zelensky diz que a Rússia estoca mísseis para o fim do ano; Kyiv fica sem água",
+   "resumo": "Menos de uma hora depois do fim da trégua de Natal, a Rússia disparou 11 mísseis balísticos e dezenas de drones, a maioria contra Kyiv, e, segundo Zelensky, atingiu usinas, a rede de transmissão e uma estação de bombeamento de água da capital; o ataque deixou vítimas em Kyiv e em outras cidades (Euronews, AP). Neste sábado (26), três distritos estavam totalmente sem água e um parcialmente, cerca de 3.000 prédios seguiam sem calefação, e a DTEK religou 265 mil casas, mas o leste da cidade continuava no escuro (CNN); a Defesa russa disse ter mirado uma usina de calor e eletricidade que abasteceria a indústria militar. Citando a inteligência ucraniana, Zelensky avisou: 'Os russos estão preparando um novo ataque maciço: estão estocando mísseis para os últimos dias deste ano', e pediu que os EUA tenham um papel 'mais ativo' (AP). O Kremlin recusou emendar as pausas num cessar-fogo contínuo ('três tréguas foram acertadas' e 'nenhuma outra decisão foi tomada', segundo a CNN), e a próxima é a de Ano-Novo, que a AP marca de 31/12 a 2/1 e a CNN descreve como cobrindo 31/12 e 1/1. No balanço da trégua de Natal, Kyiv acusa Moscou de mais de 7.380 violações, e a Rússia fala em mais de 3.000 da Ucrânia (Euronews; a CNN diz 3.500).",
+   "angulo_quimico": "As usinas de cogeração de Kyiv (as TETs) queimam combustível para gerar eletricidade e aproveitam o calor que sobraria para esquentar a água que circula nos radiadores dos prédios. Por isso um único ataque numa delas corta luz e calefação ao mesmo tempo.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "PBS NewsHour (AP)",
+     "url": "https://pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1"
+    },
+    {
+     "nome": "Euronews",
+     "url": "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends"
+    },
+    {
+     "nome": "CNN (via KESQ)",
+     "url": "https://kesq.com/news/national-world/cnn-world/2026/12/26/russian-missiles-and-drones-pummel-ukraine-as-christmas-truce-ends/"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "cuba-hershel-williams-congresso-alerta",
+   "categoria": "mundo",
+   "data": "2026-12-26",
+   "simbolo": "Cu",
+   "nome": "Cuba",
+   "titulo": "Navio de guerra dos EUA é filmado perto de Cuba, e o Congresso pressiona Trump",
+   "resumo": "Passageiros do cruzeiro MS Volendam filmaram na véspera de Natal o USS Hershel 'Woody' Williams, com helicópteros no convés, perto de Playa Covarrubias, no litoral norte do leste de Cuba, e as imagens correram as redes no mesmo dia (Al Jazeera, com Reuters). Na quinta (24), Trump tinha dito à NBC, por telefone, que vai decidir 'nas próximas duas semanas' se uma ação militar é necessária: 'Não sabemos se eles estão fazendo armas ou algo assim, mas vamos descobrir'; também disse que 'Cuba está um pouco adiantada no cronograma', e a NBC apurou que o Pentágono avaliou mandar potencialmente centenas de militares a Guantánamo para treinamento, sem nenhuma operação ordenada (WLRN). Díaz-Canel posou de farda e disse que a ilha atingiu 'altos níveis de prontidão de combate'. No Congresso, o republicano Bill Cassidy disse na sexta (25) que o governo não mostrou que Cuba seja um risco relevante, e o democrata Jim Himes, futuro chefe da Comissão de Inteligência da Câmara, chamou a ideia de 'descaradamente ilegal e profundamente insensata', enquanto o republicano Carlos Giménez escreveu 'que aconteça o que precisa acontecer, e viva Cuba livre!'. Lá fora, Trinidad e Tobago tirou seus diplomatas de Havana, e a China pediu aos EUA que parem com as ameaças, o bloqueio e as sanções (Al Jazeera).",
+   "angulo_quimico": "Painéis solares são, no fundo, silício ultrapuro dopado com boro e fósforo para formar uma junção p-n, e não por acaso os EUA sancionaram na semana passada duas entidades chinesas de energia solar acusadas de ajudar Cuba a driblar sanções (Al Jazeera).",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+    },
+    {
+     "nome": "WLRN (NBC News)",
+     "url": "https://www.wlrn.org/light/americas/2026-12-24/president-trump-tells-nbc-news-he-will-review-cuba-military-action-within-weeks"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "guarda-ira-cinzas-centros-ia-golfo",
+   "categoria": "mundo",
+   "data": "2026-12-25",
+   "simbolo": "Ir",
+   "nome": "Irã x IA",
+   "titulo": "Guarda do Irã ameaça 'transformar em cinzas' centros de IA dos EUA no Golfo",
+   "resumo": "Numa mensagem de Natal e Ano-Novo 'ao povo americano', divulgada na sexta (25), o porta-voz da Guarda Revolucionária, o general Hossein Mohebbi, avisou: 'Vamos transformar em cinzas os centros de inteligência artificial dos EUA na região!' (IANS, via Siasat). Segundo a Rudaw, citada pelo Siasat, o texto de cinco páginas saiu na agência Tasnim, ligada à Guarda, e também ameaça parar a produção de 25 milhões de barris de petróleo e 2 bilhões de m³ de gás por dia na região se os ataques voltarem; Mohebbi não citou nenhuma instalação. A TNW liga a ameaça a projetos como os data centers da Amazon nos Emirados e no Bahrein, atingidos por drones iranianos em 1º de março, e o campus Stargate UAE, da OpenAI e parceiros em Abu Dhabi, cuja construtora disse em 8/12 ter terminado dois prédios dos primeiros 200 MW; a cifra de 'centenas de bilhões de dólares' em investimentos é da Guarda e não foi verificada. É a resposta a Trump, que disse à Axios estar pensando em retomar os grandes combates: 'Estou pensando nisso. Mas nada urgente. Nada rápido.'",
+   "angulo_quimico": "Quase toda a eletricidade que um chip de IA consome vira calor, e tirar esse calor é metade da engenharia de um data center. No Golfo, com o ar passando de 40 °C no verão, o resfriamento pesa ainda mais, e boa parte da eletricidade da região sai de usinas a gás natural.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Siasat (IANS)",
+     "url": "https://www.siasat.com/iran-warns-us-of-attacks-on-ai-infrastructure-across-middle-east-3608396/"
+    },
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/iran-threatens-us-ai-investments-middle-east-irgc"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "finlandia-detona-kh101-porvoo",
+   "categoria": "mundo",
+   "data": "2026-12-25",
+   "simbolo": "Kh",
+   "nome": "Míssil na Finlândia",
+   "titulo": "Finlândia explode o míssil russo derrubado e relata nova violação aérea",
+   "resumo": "No começo da noite de sexta (25), as Forças de Defesa da Finlândia detonaram de forma controlada o míssil derrubado em Havukkamäki, em Pyhäjärvi, sem feridos nem danos, segundo a polícia; a área segue isolada, com voos proibidos, e a perícia técnica continua (Turun Sanomat, Ilkka-Pohjalainen). O comandante da Força Aérea, Timo Herranen, disse que um Kh-101 leva até 400 kg de explosivo e que este voou a uns 550 km/h, em linha reta, da região do lago Ladoga rumo ao depósito de Haapajärvi; as autoridades de fronteira russas mandaram as primeiras respostas no Natal, e o presidente Alexander Stubb disse que hoje o limiar para ligar para Putin 'é mais baixo do que antes' (Yle). No mesmo dia, a Finlândia anunciou outra suspeita de violação do seu espaço aéreo, desta vez por um avião militar russo no Golfo da Finlândia, perto de Porvoo (RTÉ). A versão russa não bate com a finlandesa: no dia 23, o governo da região de Leningrado disse ter derrubado um míssil 'ucraniano' sobre o Ladoga (Meduza), e o porta-voz do Kremlin, Dmitri Peskov, diz que só comenta depois de uma investigação.",
+   "angulo_quimico": "Ogiva de míssil derrubado não vai para o caminhão: o padrão é destruí-la ali mesmo com uma detonação controlada. Depois de um impacto, o detonador e a carga podem estar danificados, e um explosivo que antes era estável fica imprevisível para transportar.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Turun Sanomat",
+     "url": "https://www.ts.fi/a/7174384"
+    },
+    {
+     "nome": "Ilkka-Pohjalainen",
+     "url": "https://www.ilkkapohjalainen.fi/puolustusvoimat-rajaytti-ohjuksen-pyhajarvella-alu/13826167"
+    },
+    {
+     "nome": "Yle",
+     "url": "https://yle.fi/a/74-20264012"
+    },
+    {
+     "nome": "RTÉ",
+     "url": "https://www.rte.ie/news/world/2026/1225/1604036-finland-russia/"
+    },
+    {
+     "nome": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/23/ukrainian-missile-shot-down-over-russia-s-leningrad-region-for-first-time-since-start-of-war"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "lula-live-kassab-cidades-fatima-mulheres",
+   "categoria": "brasil",
+   "data": "2026-12-26",
+   "simbolo": "Mi",
+   "nome": "Ministério",
+   "titulo": "Na live com Janones, Lula confirma Kassab e Fátima Bezerra e guarda o resto",
+   "resumo": "Na live de mais de 1h30 com André Janones neste sábado (26), Lula confirmou Gilberto Kassab, presidente do PSD, nas Cidades, pasta que ele já comandou de 2015 a 2016 com Dilma ('O Kassab sabe como é que funciona o ministério'), e a governadora do Rio Grande do Norte, Fátima Bezerra, nas Mulheres, no lugar de Márcia Lopes ('Eu já conversei com a Márcia Lopes'); com eles, são 20 nomes confirmados (NSC Total, CNN Brasil). O resto ficou para depois: 'Eu já escolhi todos os ministros. Mas vou anunciar só no final do ano. Se eu anunciar agora, o ano de 2027 começa com notícia velha', disse, falando em 'dia 31 ou dia 1º' (Exame), enquanto o Jornal de Brasília entendeu que tudo sai até 31 de dezembro. Segundo o Jornal de Brasília, ele mandou um recado aos aliados ('Se partidos não votarem com governo, ministros estão convidados a sair e virarem oposição'), prometeu que 'qualquer denúncia de corrupção vai sair imediatamente do governo' e citou Domingos Neto (PSD) como cotado para a Agricultura. A expectativa é de 40 ou mais pastas, o que seria recorde.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "NSC Total",
+     "url": "https://www.nsctotal.com.br/politica/lula-anuncia-kassab-e-fatima-bezerra-como-ministros-e-chega-a-20-nomes-confirmados-para-quarto-mandato-veja-lista"
+    },
+    {
+     "nome": "Exame",
+     "url": "https://exame.com/brasil/lula-anuncia-fatima-bezerra-ex-governadora-do-rn-como-ministra-da-mulher/"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/politica/lula-confirma-fatima-bezerra-no-ministerio-da-mulheres/"
+    },
+    {
+     "nome": "Jornal de Brasília",
+     "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/lula-confirma-gilberto-kassab-como-ministro-das-cidades-no-proximo-mandato/"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "sp-interlagos-37-2-maior-do-ano",
+   "categoria": "brasil",
+   "data": "2026-12-26",
+   "simbolo": "Ca",
+   "nome": "Calor em SP",
+   "titulo": "São Paulo marca 37,2 °C em Interlagos, a maior temperatura do ano",
+   "resumo": "A estação do Inmet em Interlagos, na zona sul, marcou 37,2 °C neste sábado (26), a maior temperatura do ano na capital e a mais alta desde que ela começou a medir, em 2018 (SBT News, Terra). Não é recorde histórico: a referência oficial é o Mirante de Santana, na zona norte, que mede desde 1943 e ficou em 36,1 °C no sábado; lá, o recorde de dezembro é de 37,2 °C (28/12/2025) e o absoluto, de 37,8 °C (17/10/2014). Na sexta (25), o Mirante já tinha cravado 36,6 °C, o Natal mais quente da série, acima dos 35,9 °C de 2025 (Exame). E não acabou: a Defesa Civil prevê onda de calor de domingo (27) a quinta (31), com máximas de pelo menos 35 °C em quase todo o estado e até 42 °C em pontos do oeste e do noroeste, além de possíveis temporais com granizo no domingo e na segunda (SBT); já o CGE, citado pelo Terra, espera só chuva isolada.",
+   "angulo_quimico": "Calor com sol forte é a receita do ozônio perto do chão: a luz UV quebra o NO₂ dos escapamentos em NO e oxigênio atômico, que se junta ao O₂ e vira O₃. Os compostos orgânicos voláteis convertem o NO de volta em NO₂ sem gastar ozônio, e por isso o pico costuma vir no meio da tarde.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/sao-paulo-registra-maior-temperatura-do-ano-com-37-2-c-em-interlagos"
+    },
+    {
+     "nome": "Terra",
+     "url": "https://www.terra.com.br/noticias/brasil/cidades/sao-paulo-registra-372c-neste-sabado-maior-temperatura-do-ano,af2412dc765c77cabfe8d421c706fd60fvxmiw6c.html"
+    },
+    {
+     "nome": "Exame",
+     "url": "https://exame.com/brasil/sao-paulo-registra-natal-mais-quente-em-83-anos/"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "fbi-epstein-nonsense-sem-arquivos-apagados",
+   "categoria": "misterios",
+   "data": "2026-12-25",
+   "simbolo": "Ep",
+   "nome": "Arquivos Epstein",
+   "titulo": "Mensagem no FBI fala em 'essa bobagem do Epstein'; busca não achou arquivo apagado",
+   "resumo": "O jornalista independente Aaron Parnas publicou no Natal a análise de 113 páginas de documentos internos que o FBI entregou num processo baseado na Lei de Acesso à Informação dos EUA (caso 26-cv-1832, 'parte 17'; outras 120 páginas ficaram retidas), e o Raw Story e o Fish4News repercutiram neste sábado (26). Numa troca de mensagens de 25 de julho de 2025, um funcionário com o nome tarjado escreveu: 'Passamos pelo ERO e agora precisamos passar por essa bobagem do Epstein'; o Fish4News nota que foi o mesmo dia do segundo depoimento de Ghislaine Maxwell a Todd Blanche, mas que nada mostra que o autor soubesse disso. Segundo Parnas, o escritório de ameaças internas do FBI vasculhou dados de agosto de 2017 a março de 2025 e concluiu que 'nenhuma exclusão de arquivo foi identificada'. E tem um detalhe quase cômico: em janeiro de 2026, o vice-conselheiro jurídico Taj McCree escreveu que a equipe 'não tinha Adobe Pro' e marcava as tarjas com uma ferramenta de marca-texto, pedindo emprestado gente com licença para 'pôr as caixas pretas'.",
+   "teoria": "Há tempos circula a ideia de que o FBI apagou ou escondeu arquivos de Epstein para proteger gente poderosa, e um ex-agente chegou a dizer que havia gente lá dentro destruindo documentos. Para quem acredita nisso, a mensagem chamando o caso de 'bobagem' mostra o pouco caso da cúpula.",
+   "fatos": "Os papéis cobrem de abril de 2025 a março de 2026 e, segundo Parnas e o Raw Story, não trazem nenhuma prova nova sobre Epstein ou sobre os contatos dele. A busca interna citada não achou exclusões de arquivos, e a mensagem da 'bobagem' é de uma pessoa com nome tarjado, sem dizer a que se referia. As reportagens não trazem nenhuma resposta pública do FBI sobre o texto.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Aaron Parnas (Substack)",
+     "url": "https://aaronparnas.substack.com/p/major-update-dojs-epstein-christmas"
+    },
+    {
+     "nome": "Raw Story",
+     "url": "https://www.rawstory.com/trump-epstein-2678853315/"
+    },
+    {
+     "nome": "Fish4News",
+     "url": "https://fish4news.co.uk/fbi-epstein-nonsense-text-ghislaine-maxwell-interview/"
+    }
+   ],
+   "adicionado_em": "2026-12-27"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-26",
-   "titulo": "Lula anuncia o resto do ministério em live com Janones",
-   "descricao": "Segundo a Exame, Lula quer anunciar de uma vez o resto do primeiro escalão na próxima live com André Janones, marcada para sábado (26).",
-   "categoria": "brasil",
-   "fonte": {
-    "nome": "Exame",
-    "url": "https://exame.com/brasil/quem-sao-os-ministros-anunciados-por-lula-para-o-novo-governo-em-2027/"
-   }
-  },
   {
    "data": "2026-12-27",
    "titulo": "Caminhada espacial 103 para terminar a troca da bomba da ISS",
@@ -20829,7 +21320,7 @@
   {
    "data": "2027-01-05",
    "titulo": "Posse de Lula para o quarto mandato",
-   "descricao": "A posse do presidente reeleito está marcada para 5 de janeiro de 2027.",
+   "descricao": "A posse do presidente reeleito está marcada para 5 de janeiro de 2027. No programa cultural, na Esplanada, Roger Waters confirmou presença.",
    "categoria": "brasil",
    "fonte": {
     "nome": "CartaCapital",
@@ -20994,6 +21485,16 @@
    "fonte": {
     "nome": "NSC Total",
     "url": "https://www.nsctotal.com.br/esportes/florianopolis-recebera-confronto-entre-brasil-e-holanda-na-copa-davis-em-2027"
+   }
+  },
+  {
+   "data": "2027-02-10",
+   "titulo": "Cometa Encke passa pelo periélio",
+   "descricao": "O cometa 2P/Encke, que volta a cada 3,3 anos, chega ao ponto mais perto do Sol; pela Star Walk, no hemisfério sul dá para procurá-lo baixo a oeste depois do pôr do sol em janeiro e baixo a leste antes do amanhecer na segunda metade de fevereiro.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "Star Walk",
+    "url": "https://starwalk.space/en/news/comet-encke"
    }
   },
   {
@@ -22384,6 +22885,39 @@
    ],
    "certa": 0,
    "id": "finlandia-kh101-stubb-haapajarvi"
+  },
+  {
+   "pergunta": "Que peça os engenheiros da NASA cogitaram desmontar para soltar o grampo emperrado na troca da bomba da ISS?",
+   "opcoes": [
+    "Uma alça (bail handle) que atrapalhava a retirada do grampo",
+    "O braço robótico Canadarm2",
+    "Um dos painéis solares",
+    "A escotilha da câmara de descompressão"
+   ],
+   "certa": 0,
+   "id": "eva103-go-alca-grampo"
+  },
+  {
+   "pergunta": "Em que lugar o brasileiro latto, da Legacy, apareceu no top 20 de 2026 da HLTV?",
+   "opcoes": [
+    "17º",
+    "18º",
+    "19º",
+    "20º"
+   ],
+   "certa": 0,
+   "id": "latto-hltv-17-legacy"
+  },
+  {
+   "pergunta": "Na live com Janones, qual ministério Lula disse que Fátima Bezerra vai comandar?",
+   "opcoes": [
+    "Mulheres",
+    "Educação",
+    "Cidades",
+    "Desenvolvimento Social"
+   ],
+   "certa": 0,
+   "id": "lula-live-kassab-cidades-fatima-mulheres"
   }
  ]
 }
