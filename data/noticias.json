@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-27",
+ "atualizado_em": "2026-12-28",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-26"
+  "fim": "2026-12-27"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "eva103-go-alca-grampo",
-  "lua-jupiter-regulo-marte-arco",
-  "latto-hltv-17-legacy",
-  "roger-waters-cuba-posse-lula",
-  "cuba-hershel-williams-congresso-alerta",
-  "lula-live-kassab-cidades-fatima-mulheres"
+  "eva103-bomba-reserva-instalada",
+  "pet-zinco-triflato-northwestern",
+  "trump-nao-assina-pacote-chips-lei",
+  "spirit-syph0-zont1x",
+  "ucrania-misseis-proprios-elektrodetal",
+  "finlandia-kh101-policia-teorias"
  ],
  "categorias": [
   {
@@ -21204,19 +21204,548 @@
     }
    ],
    "adicionado_em": "2026-12-27"
+  },
+  {
+   "id": "eva103-bomba-reserva-instalada",
+   "categoria": "espaco",
+   "data": "2026-12-27",
+   "simbolo": "Ev",
+   "nome": "Caminhada 103",
+   "titulo": "Caminhada 103 solta o grampo e põe a bomba reserva da ISS no lugar",
+   "resumo": "Deu certo: Anil Menon, da NASA, e Joshua Kutryk, da agência espacial canadense, saíram às 9h14 de Brasília deste domingo (27) e, em 6h09 de caminhada, soltaram o grampo que tinha emperrado na véspera de Natal e puseram no lugar a bomba reserva do Laço B, o circuito externo de resfriamento que parou no dia 21. Segundo a Spaceflight Now, Menon tirou com uma chave de 3/8 de polegada e um alicate de pressão as duas porcas que prendiam a alça (bail handle), usou uma chave Allen em L como alavanca improvisada para destravar o engate rápido e, ao soltar a linha, escapou um 'chuvisco de neve' de amônia congelada. Pelo relato da NASA, a dupla então desligou as duas últimas das quatro linhas de fluido e duas das cinco conexões elétricas, tirou a bomba quebrada (uns 354 kg, instalada em 2006, pela Spaceflight Now) e a prendeu provisoriamente num suporte da treliça; depois aparafusou a reserva no lugar vago e ligou os cinco cabos elétricos, e o controle em solo girou por instantes os motores dela num teste de 'sinal de vida' que deu certo. Falta ligar as quatro linhas de amônia da bomba nova na caminhada 104, marcada para as 9h30 de Brasília desta terça (29), que também leva a velha para o depósito definitivo; só depois o sistema é pressurizado e o Laço B volta ao normal, enquanto o Laço A segue funcionando, e Menon disse que foi 'inacreditável ver esse time da NASA se juntar' em uns dois dias.",
+   "corpo": "Terra",
+   "angulo_quimico": "A amônia (NH₃) é o fluido dos circuitos externos da ISS porque continua líquida bem abaixo de zero (só congela a −77,7 °C) e carrega muito calor por quilo; no vácuo, o que vaza ferve e congela na hora, daí os flocos de 'neve'. As linhas soltas foram ligadas a uma 'caixa jumper' justamente para a amônia presa nelas poder se expandir e contrair conforme a estação passa do sol para a sombra.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "NASA (blog da estação)",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
+    },
+    {
+     "nome": "NASA (início da caminhada)",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/"
+    },
+    {
+     "nome": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/"
+    },
+    {
+     "nome": "Spaceflight Now (ao vivo)",
+     "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "jielong3-geely-electron-27dez",
+   "categoria": "espaco",
+   "data": "2026-12-27",
+   "simbolo": "Jl",
+   "nome": "Jielong-3 e Electron",
+   "titulo": "China lança 12 satélites da Geely do mar, e Electron faz seu último voo de 2026",
+   "resumo": "O domingo (27) teve dois lançamentos orbitais. Por volta das 21h50 de sábado em Brasília (8h50 de domingo em Pequim), um Jielong-3, o foguete chinês de combustível sólido também chamado Smart Dragon 3, decolou de uma plataforma no mar ao largo de Haiyang, na província de Shandong, com 12 satélites de comunicação em órbita baixa da montadora Geely, que segundo os rastreadores Next Spaceflight e Space Launch Schedule servem para testar direção autônoma e comunicação entre veículos e levam também cargas de observação do oceano; os dois sites registram sucesso, e pelas contas do Next Spaceflight foi o 13º voo do Jielong-3, o 5º do ano. Por volta das 11h de Brasília (já madrugada de segunda na Nova Zelândia), um Electron da Rocket Lab subiu da Península de Mahia na missão 'The Fast And The Curious', que segundo a SpaceNews levou um satélite de imagem da Terra para um cliente confidencial, o segundo nesse esquema em duas semanas, e fechou o ano da empresa. Pelas zonas de queda dos estágios, os rastreadores apostam que é o 7º satélite Gen-3 da BlackSky, mas o cliente não foi anunciado; o Next Spaceflight conta 105 voos do Electron, 26 deles em 2026.",
+   "corpo": "Terra",
+   "angulo_quimico": "O Jielong-3 é um foguete de propelente sólido: combustível e oxidante já vêm misturados e moldados dentro de cada motor, o que permite deixá-lo pronto num navio e lançar do mar, mas não dá para desligar um estágio depois de aceso. O Electron vai no outro extremo: queima querosene com oxigênio líquido nos motores Rutherford, cujas bombas são movidas por motores elétricos alimentados por baterias de lítio, em vez da turbina a gás tradicional.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Next Spaceflight (Geely)",
+     "url": "https://nextspaceflight.com/launches/details/8496/"
+    },
+    {
+     "nome": "Space Launch Schedule (Geely)",
+     "url": "https://www.spacelaunchschedule.com/launch/smart-dragon-3-geely-constellation-group-07/"
+    },
+    {
+     "nome": "SpaceNews",
+     "url": "https://spacenews.com/rocket-lab-wraps-up-2026-with-electron-launch-for-confidential-customer/"
+    },
+    {
+     "nome": "Next Spaceflight (Electron)",
+     "url": "https://nextspaceflight.com/launches/details/8175/"
+    },
+    {
+     "nome": "Space Launch Schedule (Electron)",
+     "url": "https://www.spacelaunchschedule.com/launch/electron-the-fast-and-the-curious-blacksky-gen-3-7/"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "pet-zinco-triflato-northwestern",
+   "categoria": "quimica",
+   "data": "2026-12-26",
+   "simbolo": "Zn",
+   "nome": "PET sem solvente",
+   "titulo": "Triflato de zinco desmonta PET de garrafa colorida e de tecido, sem solvente",
+   "resumo": "Uma semana depois do catalisador de titânio da Universidade Metropolitana de Tóquio, agora é a vez do zinco: uma equipe da Northwestern, nos EUA, com Yosi Kratish e Tobin J. Marks entre os autores, publicou neste sábado (26) no Angewandte Chemie um processo catalisado por triflato de zinco, Zn(OTf)₂, que desmonta PET e outros poliésteres sem solvente, sem triagem prévia do lixo e com ar. Segundo o resumo do artigo, os poliésteres viram os diácidos dos monômeros (no PET, o ácido tereftálico) e acetaldeído, e a reação continua seletiva mesmo com pigmentos, aditivos e outros polímeros no meio: foi testada em misturas de plástico pós-consumo, tecidos de fibras misturadas, garrafas coloridas, fibras de carpete e tecidos. Como os produtos são voláteis, a equipe acoplou a reação à separação, recuperando direto diácido de alta pureza e acetaldeído e deixando para trás o catalisador e as impurezas não voláteis; em adições sequenciais e numa simulação de processo contínuo em escala de gramas, o mesmo catalisador foi reaproveitado.",
+   "angulo_quimico": "Não é hidrólise nem glicólise: cinética, efeito isotópico, captura do acetaldeído e cálculos de DFT apontam para uma fragmentação 'não clássica' mediada pelo Zn²⁺ e assistida pelo hidrogênio β, que passa por um éster vinílico; por isso o pedaço do etilenoglicol sai como acetaldeído (CH₃CHO), e não como glicol.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "PubMed (Angewandte Chemie)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243481/"
+    },
+    {
+     "nome": "Angewandte Chemie (Wiley)",
+     "url": "https://doi.org/10.1002/anie.2703683"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "zsm5-polipropileno-propano-oxford",
+   "categoria": "quimica",
+   "data": "2026-12-26",
+   "simbolo": "Zs",
+   "nome": "PP vira propano",
+   "titulo": "Formato do cristal de ZSM-5 decide se polipropileno vira propano: 73% ou 7%",
+   "resumo": "Uma equipe de Oxford, com Edman Tsang e Dermot O'Hare, mostrou no Angewandte Chemie, neste sábado (26), que no hidrocraqueamento de polipropileno com a zeólita ZSM-5 não basta olhar a acidez total: pesam o formato do cristal e quantos sítios ácidos de Brønsted ficam expostos do lado de fora. Com a mesma estrutura MFI e acidez global parecida, os cristais em forma de placa converteram cerca de 95% do polipropileno e deram 73,5% em massa de propano a 260 °C e 30 bar de H₂, enquanto os cristais grandes em forma de 'caixão' renderam só 7,5% de propano. Experimentos com moléculas-modelo e a passivação seletiva da superfície externa indicam que os sítios ácidos de fora fazem o primeiro corte das cadeias e que os pedaços menores entram nos microporos para terminar de craquear, com o tamanho do cristal pesando pelo transporte; acrescentar óxido de nióbio, Nb₂O₅, como fonte extra de acidez externa aumentou o rendimento de propano e chegou a inverter o ranking entre os cristais. Pela análise técnico-econômica e de ciclo de vida do próprio estudo, o propano reciclado pode levar vantagem sobre o fóssil, mas os autores ressalvam que isso vale nas hipóteses do modelo.",
+   "angulo_quimico": "Os canais da ZSM-5 têm só uns 5,5 Å, estreitos demais para uma cadeia de polímero inteira entrar, por isso o primeiro corte tem de acontecer na superfície externa do cristal; e o produto escolhido é o propano, que pode ser desidrogenado de volta a propeno, o monômero do próprio polipropileno. O Nb₂O₅ que ajudou é óxido de nióbio, metal em que o Brasil é o maior produtor do mundo.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "PubMed (Angewandte Chemie)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243485/"
+    },
+    {
+     "nome": "Angewandte Chemie (Wiley)",
+     "url": "https://doi.org/10.1002/anie-26-25023"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "metano-co-acido-acetico-ferro-luz",
+   "categoria": "quimica",
+   "data": "2026-12-26",
+   "simbolo": "Fe",
+   "nome": "Metano a acético",
+   "titulo": "Ferro, água e luz juntam metano e CO em ácido acético com 89% de seletividade",
+   "resumo": "Pesquisadores do Instituto de Pesquisa Avançada de Xangai, da Academia Chinesa de Ciências, com a ShanghaiTech, publicaram neste sábado (26) no Angewandte Chemie um sistema fotoquímico simples, à base de complexos de Fe(III) com água, que acopla metano (CH₄) e monóxido de carbono (CO) em ácido acético (CH₃COOH), sem oxigênio e em solução aquosa. Segundo o resumo do artigo, a produção chegou a 343,7 mmol de ácido acético por mol de ferro por hora, com 89,0% de seletividade, e o sistema aguentou ciclos repetidos com um protocolo para regenerar o Fe(III). O mecanismo proposto começa com transferência de carga do ligante para o metal: com luz, o complexo [(H₂O)₅Fe(III)(OH)]²⁺ libera radicais hidroxila (•OH), que arrancam um hidrogênio do metano e formam radicais metila (•CH₃); o Fe(II) captura a metila, o CO se coordena e entra por inserção migratória, formando um acetil-ferro, e o radical acetila liberado se junta a um •OH para dar o ácido.",
+   "angulo_quimico": "Transformar metano direto em oxigenados é um desafio antigo porque a ligação C–H dele é das mais fortes entre os hidrocarbonetos (uns 439 kJ/mol); na indústria, o ácido acético sai da carbonilação do metanol com ródio ou irídio, o que exige antes converter o gás natural em gás de síntese e metanol. Os autores destacam que o meio homogêneo ajuda: ferro, radicais e CO se encontram na água, sem precisar chegar a sítios ativos de um sólido.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "PubMed (Angewandte Chemie)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243518/"
+    },
+    {
+     "nome": "Angewandte Chemie (Wiley)",
+     "url": "https://doi.org/10.1002/anie-26-27326"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "sodio-sem-anodo-xjtu",
+   "categoria": "quimica",
+   "data": "2026-12-26",
+   "simbolo": "Na",
+   "nome": "Sódio sem ânodo",
+   "titulo": "Bateria de sódio sem ânodo chega a 318 Wh/kg e aguenta de −30 °C a 60 °C",
+   "resumo": "Uma equipe da Universidade Jiaotong de Xi'an, na China, publicou neste sábado (26) no Angewandte Chemie uma bateria de sódio metálico 'sem ânodo', em que o sódio só se deposita sobre o coletor de corrente na carga, atacando o ponto fraco desse tipo de célula: o estoque limitado de sódio, que vai se perdendo de forma irreversível. A receita junta duas peças: um coletor de cobre coberto de nanoprata, feito pela reação do espelho de prata, que segundo os autores equilibra afinidade pelo sódio e baixa reatividade, reduz a autodescarga e favorece uma interfase sólida (SEI) derivada do ânion e autolimitada, que segura dendritos e reações parasitas; e um catodo de NVP enriquecido em sódio, que repõe o que se perde na formação da interfase e ao longo dos ciclos. Segundo o resumo do artigo, a célula tipo bolsa (pouch) chegou a 318 Wh/kg e ciclou de forma estável por 250 ciclos, e a bateria funcionou de −30 °C a 60 °C, com retenção de capacidade de quase 100% depois de 3.500 ciclos a −30 °C.",
+   "angulo_quimico": "A reação do espelho de prata é a velha reação de Tollens, em que um redutor como um aldeído transforma o complexo [Ag(NH₃)₂]⁺ em prata metálica que forra a superfície, aqui usada para forrar o cobre; e NVP é a sigla de praxe do fosfato de vanádio e sódio, Na₃V₂(PO₄)₃, catodo de estrutura tipo NASICON.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "PubMed (Angewandte Chemie)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243515/"
+    },
+    {
+     "nome": "Angewandte Chemie (Wiley)",
+     "url": "https://doi.org/10.1002/anie-26-24366"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "sal-fundido-tongyu-jilin",
+   "categoria": "quimica",
+   "data": "2026-12-26",
+   "simbolo": "Sf",
+   "nome": "Sal fundido",
+   "titulo": "Usina solar de sal fundido de 100 MW entra na rede no frio nordeste da China",
+   "resumo": "Neste sábado (26), a usina heliotérmica de torre com sal fundido de 100 MW do condado de Tongyu, em Baicheng, na província de Jilin, no nordeste da China, foi ligada à rede, segundo o portal financeiro CNFIN e o jornal Science and Technology Daily. São 19.720 espelhos (helióstatos) que acompanham o Sol e concentram a luz num receptor no alto de uma torre, onde o sal fundido é aquecido e guardado em tanques isolados; de acordo com a CNFIN, o armazenamento térmico dá 8 horas, o bastante para gerar vapor e mover a turbina à noite ou com tempo nublado. A previsão é de cerca de 170 milhões de kWh por ano (um texto da PowerChina de 2025 falava em 166,5 milhões), o equivalente a poupar 50 mil toneladas de carvão padrão e 150 mil toneladas de CO₂; a CNFIN diz que ela está entre as torres de sal fundido de maior latitude do mundo, e o Science and Technology Daily lembra que é a segunda desse tipo no nordeste chinês, depois de uma de 100 MW da CGN que começou a operar em junho. O projeto é da SPIC Green Energy com a PowerChina New Energy e serve para compensar a oscilação da eólica e da solar fotovoltaica do oeste de Jilin.",
+   "angulo_quimico": "Os textos chineses não dizem qual sal a usina usa; nas centrais comerciais, o padrão é o 'sal solar', mistura não eutética de 60% de nitrato de sódio e 40% de nitrato de potássio em massa, que trabalha entre uns 290 °C no tanque 'frio' e 565 °C no quente, limite dado pela estabilidade térmica do sal. O tanque frio fica bem acima da temperatura de cristalização, de cerca de 240 °C, para ter margem de segurança.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "CNFIN",
+     "url": "https://www.cnfin.com/dz-lb/detail/20261226/4514236_1.html"
+    },
+    {
+     "nome": "Science and Technology Daily",
+     "url": "https://www.stdaily.com/web/gdxw/2026-12/27/content_636686.html"
+    },
+    {
+     "nome": "Interesting Engineering",
+     "url": "https://interestingengineering.com/energy/china-molten-salt-solar-plant"
+    },
+    {
+     "nome": "PowerChina (2025)",
+     "url": "https://1j.powerchina.cn/col/col6397/art/2025/art_5deda2a579f543d5851c99fd51fa9f3b.html"
+    },
+    {
+     "nome": "solarthermalworld (sal solar)",
+     "url": "https://solarthermalworld.org/news/molten-salt-suitable-heat-transfer-fluid-for-concentrating-collector-fields/"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "hltv-top20-wicadia-16",
+   "categoria": "games",
+   "data": "2026-12-27",
+   "simbolo": "Wi",
+   "nome": "Wicadia 16º",
+   "titulo": "Turco Wicadia, da Aurora, é o 16º do top 20 da HLTV; hoje sai o 15º",
+   "resumo": "A HLTV revelou neste domingo (27) o 16º melhor jogador de CS2 de 2026: o turco Ali 'Wicadia' Haydar Yalçın, de 21 anos, da Aurora, que entra no top 20 pela primeira vez. O que pesou foram quatro prêmios de EVP no ano, três deles em eventos de elite (IEM Cologne, ESL Pro League 24 e BLAST Rotterdam) e o quarto na ESL Pro League 23. Faltou taça: a Aurora perdeu a final da EPL 23 para a NaVi e a da StarSeries Fall por 3 a 1 para a Vitality, e caiu no Stage 3 do Major de Singapura. Segundo a HLTV, ele fica só um pouco atrás das duas colocações do compatriota XANTARES (15º e 14º); o 15º de 2026 sai nesta segunda (28), às 13h de Brasília, e o top 3 fica para o HLTV Awards, em Belgrado, em 9 de janeiro.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "HLTV",
+     "url": "https://www.hltv.org/news/46318/top-20-players-of-2026-wicadia-16"
+    },
+    {
+     "nome": "pley.gg",
+     "url": "https://pley.gg/cs2/hltv-top-20-players-of-2026-every-name-as-it-is-revealed/"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "monument-valley-3-gratis-epic",
+   "categoria": "games",
+   "data": "2026-12-27",
+   "simbolo": "Mv",
+   "nome": "Monument Valley 3",
+   "titulo": "Monument Valley 3 está grátis na Epic até as 13h desta segunda, com expansão",
+   "resumo": "O 12º jogo misterioso da promoção de fim de ano da Epic é Monument Valley 3, da ustwo games: liberou neste domingo (27), às 13h de Brasília, e dá para resgatar e ficar com ele para sempre até as 13h desta segunda (28). O pacote já vem com a expansão The Garden of Life, que é gratuita para quem tem o jogo e traz quatro capítulos novos, mais quebra-cabeças e construção de vila. Segundo o ShiftDelete, na Steam o jogo custa US$ 14,99 (estava 35% mais barato na Winter Sale), e a versão da Epic é só para Windows; ele saiu primeiro no celular, pela Netflix Games, e chegou ao PC em julho de 2025. Nesta segunda, no mesmo horário, a Epic solta o 13º jogo misterioso, ainda sem nome.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Worthplaying",
+     "url": "https://worthplaying.com/article/2026/12/27/news/151711-monument-valley-3-free-on-epic-games-store-new-mystery-game-tomorrow/"
+    },
+    {
+     "nome": "ShiftDelete",
+     "url": "https://shiftdelete.net/en/monument-valley-3-free-epic-games-store"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "spirit-syph0-zont1x",
+   "categoria": "games",
+   "data": "2026-12-27",
+   "simbolo": "Sy",
+   "nome": "syph0 no Spirit",
+   "titulo": "Spirit promove syph0, de 18 anos, para o lugar de zont1x ao lado de donk",
+   "resumo": "Agora é oficial: neste domingo (27), o Team Spirit trouxe de volta do empréstimo ao Nemiga o cazaque Daniel 'syph0' Ageyev, de 18 anos, para o time principal, no lugar de Myroslav 'zont1x' Plakhotia, que tinha ido para o banco dias antes. A escalação fica sh1ro, magixx, donk, tN1R e syph0, com hally de técnico, e segundo a HLTV ele joga mais de âncora, na mesma função do zont1x. Cria da academia do Spirit, ele passou 2026 no Nemiga, onde foi o melhor jogador do time segundo a HLTV, e chegou à final da PGL Masters Bucharest, perdida por 3 a 2 para a FURIA, com syph0 entre os EVPs do torneio, segundo o pley.gg. O primeiro teste deve ser a PGL Bucharest 2027, de 17 a 24 de janeiro, que também tem FURIA, Legacy e MIBR entre os convidados.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "HLTV",
+     "url": "https://www.hltv.org/news/46316/syph0-promoted-to-main-spirit-roster"
+    },
+    {
+     "nome": "pley.gg",
+     "url": "https://pley.gg/cs2/who-is-syph0-the-18-year-old-linked-with-spirit/"
+    },
+    {
+     "nome": "The Loadout",
+     "url": "https://theloadout.com/pgl-bucharest-2027"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "trump-nao-assina-pacote-chips-lei",
+   "categoria": "tecnologia",
+   "data": "2026-12-27",
+   "simbolo": "Ex",
+   "nome": "Lei sem assinatura",
+   "titulo": "Trump diz que não assina o pacote de chips, mas vai deixá-lo virar lei sozinho",
+   "resumo": "Mais uma virada: neste domingo (27), Trump escreveu na Truth Social que não vai assinar a Lei de Modernização dos Controles de Exportação, porque 'não é necessária' e 'faz sérios danos à nossa relação com a China', mas que também não vai vetá-la e vai deixá-la virar lei sem a assinatura dele. Pela regra americana, se o presidente não assina nem veta em 10 dias (sem contar domingos), o projeto vira lei; a Fox Business lembra que a conta depende de quando o texto foi formalmente entregue e que, se o Congresso encerrar a sessão antes, ele pode morrer num 'veto de bolso' (o mandato atual do Congresso acaba na manhã de 3 de janeiro). No mesmo post, segundo a Fox, Trump disse que a lei 'prejudica os agricultores dos Estados Unidos mais do que qualquer outra lei já proposta'. O pacote proíbe vender à China os chips Blackwell, da Nvidia, exige verificação de localização nos chips exportados, aumenta as multas e obriga o governo a avisar o Congresso quando liberar chips para Pequim; passou no Senado por consentimento unânime e na Câmara por 331 a 0.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+    },
+    {
+     "nome": "Fox Business",
+     "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "blackboard-acesso-indevido-restauracao",
+   "categoria": "tecnologia",
+   "data": "2026-12-27",
+   "simbolo": "Bk",
+   "nome": "Blackboard volta",
+   "titulo": "Blackboard admite acesso indevido e começa a religar o sistema",
+   "resumo": "Neste domingo (27), a Blackboard admitiu que houve acesso não autorizado à plataforma: disse que tirar tudo do ar 'permitiu limitar o impacto do acesso não autorizado' e que um número limitado de clientes foi diretamente afetado e está sendo avisado. Na tarde de domingo o sistema já estava fora havia cerca de 35 horas, e às 21h de Brasília a empresa anunciou que começou a religá-lo para a maioria dos clientes, primeiro os ambientes de teste e depois os de produção, com previsão de 24 a 36 horas para todo mundo voltar; alguns clientes vão ter de mudar configurações antes. Ela ainda não disse quem entrou, como, nem se levou dados. Na Bélgica, segundo o The Next Web, a KU Leuven espera o sistema de volta até a manhã de terça (29) e mantém um site provisório com o material das aulas, e o reitor da Universidade de Antuérpia, Herwig Leirs, cujas provas começam em 4 de janeiro, disse que adiar 'não é bem uma opção'.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Blackboard (página de status)",
+     "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+    },
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "deepmind-trava-ataques-criptografia",
+   "categoria": "tecnologia",
+   "data": "2026-12-27",
+   "simbolo": "Dm",
+   "nome": "Trava cripto",
+   "titulo": "Google trava sua IA para não ajudar a quebrar a criptografia da internet",
+   "resumo": "O Google DeepMind anunciou neste domingo (27) travas nos seus modelos mais novos para recusar pedidos de quebrar esquemas de criptografia muito usados, de enfraquecer as hipóteses matemáticas em que eles se apoiam ou de encurtar a distância entre classes de complexidade de um jeito que afete a criptografia; a política de uso proibido vai ser atualizada para dizer isso com todas as letras. O motivo, diz o post, é que avanços recentes mostram que alguns esquemas populares 'não são tão seguros quanto se pensava' contra quem tem IA ou um computador quântico, e o Google cita o comunicado de 2 de dezembro da NSA, da CISA e do escritório de ciberdefesa da Casa Branca pedindo pressa na migração para a criptografia pós-quântica (que, segundo o Unite AI, também avaliou que não há ameaça imediata e generalizada). Continua liberado o lado da defesa: portar código para criptografia pós-quântica, fazer revisão de segurança, estudar criptografia e verificar provas matemáticas. O Google admite que alguns pedidos legítimos vão ser recusados à toa e diz que as travas devem pegar 'um número limitado de pedidos bem específicos'.",
+   "angulo_quimico": "O mesmo computador quântico que ameaça a criptografia é a grande promessa da química: simular de verdade moléculas como o cofator de ferro-molibdênio da nitrogenase, a enzima que fixa o nitrogênio do ar sem as cerca de 200 atmosferas e 400 °C do processo Haber-Bosch.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Google DeepMind",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+     "nome": "Unite AI",
+     "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "china-50-pagadoras-ataque-ia",
+   "categoria": "tecnologia",
+   "data": "2026-12-26",
+   "simbolo": "Pg",
+   "nome": "Ataque na China",
+   "titulo": "Hackers com IA invadem contas de mais de 50 empresas de pagamento na China",
+   "resumo": "Segundo a revista chinesa Caixin, repercutida pela Reuters e pela Bloomberg, hackers usando IA invadiram as contas de liquidação de mais de 50 empresas de pagamento terceirizadas na China, e uma delas perdeu milhões de iuanes (centenas de milhares de dólares). A onda mais recente foi na noite da véspera de Natal: os invasores exploraram falhas nos sistemas internos de gestão das empresas, alteraram código e mandaram ordens de transferência aos bancos. A maioria das conexões entre essas empresas e os bancos usa software de gestão da Kingdee e da Yonyou, que a Reuters não conseguiu ouvir. Para a Caixin, é o primeiro caso do tipo na China continental desde que começou, no fim de setembro, a onda global de ataques com IA a sistemas financeiros; os reguladores mandaram as instituições reforçarem as defesas na sexta (25), e uma fonte do setor disse que a equipe esperava novo ataque no fim de semana.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Reuters (via The Daily Star)",
+     "url": "https://www.thedailystar.net/news/technology/news/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-4370861"
+    },
+    {
+     "nome": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "moonspell-proximo-disco-mais-cru",
+   "categoria": "rock",
+   "data": "2026-12-27",
+   "simbolo": "Ms",
+   "nome": "Moonspell",
+   "titulo": "Moonspell promete que o próximo disco não vai levar 5 anos e virá mais cru",
+   "resumo": "Em entrevista ao site italiano Lyon Rock Café publicada neste domingo (27), Fernando Ribeiro, vocalista do Moonspell, garantiu que o próximo disco 'definitivamente não vai levar cinco anos' para sair, o intervalo entre 'Hermitage' (2021) e 'Far From God', lançado em 3 de julho pela Napalm Records. Ele diz que o 13º álbum de estúdio, que chamou de 'ultra-gótico', deu gás para a banda fazer mais música, e que agora está 'um pouco mais agressivo, um pouco mais cru' para compor; admitiu até que 'Far From God' 'poderia ter sido um pouco mais cru'. Antes disso tem estrada: a 'God Is A Vampire Tour' faz 40 shows na Europa, de 4 de março, em Langen (Alemanha), a 18 de abril, em Haarlem (Holanda), com IOTUNN e TODOMAL.",
+   "ouvir": "'Far From God', faixa-título do disco de 2026 do Moonspell",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Blabbermouth",
+     "url": "https://blabbermouth.net/news/moonspells-fernando-ribeiro-says-next-album-will-definitely-not-take-five-years-to-make"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "ormuz-quatro-petroleiros-minas-27dez",
+   "categoria": "mundo",
+   "data": "2026-12-27",
+   "simbolo": "Or",
+   "nome": "Ormuz",
+   "titulo": "Irã diz que mais quatro petroleiros bateram em minas em Ormuz no domingo",
+   "resumo": "A Guarda Revolucionária e a Marinha do Exército iraniano disseram, cada uma, que dois petroleiros explodiram ou pegaram fogo depois de bater em minas na madrugada de domingo (27): dois a oeste do estreito, um deles ao norte da ilha omanense de Umm al-Ghanam, e dois a leste, numa área que Teerã declarou proibida (Xinhua, via China Daily). A Guarda acusou os seus dois de fazer 'contrabando de petróleo' com transferência entre navios e ameaçou punir quem usar a rota alternativa pelo sul do estreito; nenhum navio foi identificado, e não houve informação sobre tripulantes (Türkiye Today). Não há confirmação independente: sobre alegações parecidas, o Comando Central dos EUA já tinha dito que 'nenhum navio jamais bateu em minas' nas rotas internacionais, e empresas de navegação citadas pela AFP falam em ataques, não em minas.",
+   "angulo_quimico": "Petroleiros enchem o espaço vazio dos tanques com gás inerte, pobre em oxigênio, justamente para que os vapores de hidrocarbonetos não formem uma mistura explosiva. Um rombo no casco deixa o ar entrar, e aí qualquer faísca basta.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "China Daily (Xinhua)",
+     "url": "https://www.chinadaily.com.cn/a/202612/27/WS6b30f97ae4b03ebf851a4988.html"
+    },
+    {
+     "nome": "Türkiye Today",
+     "url": "https://www.turkiyetoday.com/region/four-oil-tankers-struck-by-naval-mines-near-strait-of-hormuz-iran-says-3235364"
+    },
+    {
+     "nome": "The Bay Area Brief",
+     "url": "https://thebayareabrief.com/articles/iran-says-four-oil-tankers-hit-naval-mines-strait-of-hormuz-sunday-irgc-army-dec-27-2026"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "ucrania-misseis-proprios-elektrodetal",
+   "categoria": "mundo",
+   "data": "2026-12-27",
+   "simbolo": "Ua",
+   "nome": "Mísseis ucranianos",
+   "titulo": "Ucrânia ataca fábrica de peças de Iskander só com mísseis feitos em casa",
+   "resumo": "Zelensky anunciou no domingo (27) que a Ucrânia atingiu a fábrica Elektrodetal, em Karachev, na região russa de Briansk, usando só armas próprias: os mísseis de cruzeiro FP-5 Flamingo e Neptune e os balísticos Sapsan e FP-7. Segundo ele, é a primeira vez que um alvo em território russo é atingido só com mísseis ucranianos, e a meta de 2026 de pôr balísticos nacionais em uso 'foi cumprida'; a fábrica faz conectores e componentes para os mísseis Iskander e Kinzhal (Kyiv Post, LB.ua). O governador de Briansk falou em três feridos e casas e escolas danificadas, mas não disse se a fábrica foi atingida, e o estrago não foi confirmado de forma independente. A Rússia, por sua vez, atacou a rede elétrica ucraniana pelo segundo dia seguido depois da trégua de Natal (ISW), e a próxima pausa é a de Ano-Novo, que a DPA marca para 31/12 e 1/1 e outros veículos estendem até 2/1.",
+   "angulo_quimico": "Balísticos de curto alcance costumam usar propelente sólido: perclorato de amônio (o oxidante) e alumínio em pó (o combustível) presos numa matriz de borracha sintética. Já os de cruzeiro, como o Neptune e o Flamingo, voam com motor a jato queimando querosene.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/94061"
+    },
+    {
+     "nome": "LB.ua",
+     "url": "https://en.lb.ua/news/2026/12/27/56496_neptune_sapsan_flamingo_fp-7.html"
+    },
+    {
+     "nome": "ISW / Critical Threats",
+     "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-27-2026"
+    },
+    {
+     "nome": "Yahoo News (DPA)",
+     "url": "https://www.yahoo.com/news/world/articles/kremlin-says-russia-preparing-ceasefire-021818270.html"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "fachin-sem-acordao-master-marco",
+   "categoria": "brasil",
+   "data": "2026-12-27",
+   "simbolo": "Fa",
+   "nome": "Fachin",
+   "titulo": "Fachin nega 'acordão' e diz que STF decide até março sobre ministros do Master",
+   "resumo": "Em entrevista ao Globo publicada no domingo (27), o presidente do STF, Edson Fachin, descartou qualquer acerto com o Congresso para proteger ministros suspeitos de ligação com Daniel Vorcaro, ex-dono do Banco Master: 'De modo algum acordão. De forma alguma'. Ele disse que a corte deve decidir até março de 2027 sobre a investigação que envolve os ministros, que caberá ao plenário dizer se algum deve ser afastado e que um impeachment vindo do Congresso traria 'alguma turbulência institucional'. Fachin também chamou de 'não funcional' a guerra de liminares entre colegas e disse que vai propor uma mudança no regimento; as reportagens não trazem os nomes dos ministros investigados (Folhapress, via O Tempo).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "O Tempo (Folhapress)",
+     "url": "https://www.otempo.com.br/politica/judiciario/2026/12/27/fachin-nega-acordao-com-congresso-para-preservar-ministros-envolvidos-com-daniel-vorcaro-ex-master"
+    },
+    {
+     "nome": "Estado de Minas",
+     "url": "https://www.em.com.br/politica/2026/12/7560006-fachin-nega-acordao-com-congresso-e-diz-que-investigacao-sobre-ministros-sera-apreciada-ate-marco.html"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "lele-villar-volta-russia",
+   "categoria": "brasil",
+   "data": "2026-12-27",
+   "simbolo": "Lv",
+   "nome": "Lelê Villar",
+   "titulo": "Lelê Villar, ex-camisa 10 do futebol de areia, volta da prisão na Rússia",
+   "resumo": "A jogadora Letícia 'Lelê' Villar, que foi camisa 10 da seleção brasileira de futebol de areia, chegou no domingo (27) a Brasília com outros cinco brasileiros que estavam presos na Rússia e, por volta das 17h, desembarcou em Vitória, onde a família a esperava (Metrópoles). Ela tinha sido detida em julho de 2025 na fronteira com a Estônia com 6,13 gramas de haxixe e condenada a cinco anos e dois meses. Em nota conjunta, Itamaraty e Ministério da Justiça disseram que as autoridades russas decidiram expulsar os seis depois de analisar os casos e de conversas entre os dois governos; na mesma nota, informaram a extradição, autorizada pelo STF, de um russo que cumpria pena no Brasil, que a imprensa identifica como Sergey Cherkasov, apontado pela PF como agente da inteligência russa. O governo não chama isso de troca, mas o advogado dela já dizia que Moscou condicionava a volta de Letícia à entrega de Cherkasov (Jovem Pan).",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Metrópoles",
+     "url": "https://metropoles.com/brasil/jogadora-leticia-villar-desembarca-em-vitoria-apos-1-ano-presa-na-russia"
+    },
+    {
+     "nome": "Folha Vitória",
+     "url": "https://www.folhavitoria.com.br/cotidiano/atleta-leticia-villar-e-outros-cinco-brasileiros-detidos-na-russia-retornam-ao-brasil/"
+    },
+    {
+     "nome": "Agora Tocantins",
+     "url": "https://agora-to.com.br/atleta-brasileira-retorna-ao-pais-apos-mais-de-um-ano-presa-na-russia"
+    },
+    {
+     "nome": "Jovem Pan",
+     "url": "https://jovempan.com.br/mundo/troca-por-sergey-e-carta-a-lula-o-que-se-sabe-sobre-jogadora-brasileira-presa-na-russia/"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "ensaio-posse-lula-26-chefes",
+   "categoria": "brasil",
+   "data": "2026-12-27",
+   "simbolo": "Po",
+   "nome": "Posse",
+   "titulo": "Senado ensaia a posse de 5 de janeiro, que já tem 26 chefes de Estado confirmados",
+   "resumo": "Na manhã de domingo (27), o Senado fez no Congresso o ensaio geral da posse de Lula e Alckmin, com figurantes no lugar dos dois e simulação de cenários com sol e com chuva. A cerimônia será na terça, 5 de janeiro, a primeira depois da mudança que tirou a posse do dia 1º, com sessão solene às 9h30; depois vêm a subida da rampa do Planalto, a faixa e o discurso no Parlatório, e o trajeto até o Congresso será no Rolls-Royce aberto. Segundo a Agência Senado, 26 chefes de Estado e de governo já confirmaram presença, mais que em 2023, e a organização espera de 500 mil a 1 milhão de pessoas na Esplanada, onde haverá shows gratuitos com Ney Matogrosso, Alceu Valença, Nando Reis, Seu Jorge, Manu Chao e Roger Waters, entre outros.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Agência Senado",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/27/em-ensaio-geral-senado-ajusta-detalhes-para-a-posse-presidencial-de-lula"
+    },
+    {
+     "nome": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/df/brasilia/eleicoes-2026/noticia/2026/12/27/senado-ensaio-geral-posse-lula-5-janeiro"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "inmet-alerta-calor-ate-terca",
+   "categoria": "brasil",
+   "data": "2026-12-27",
+   "simbolo": "Ca",
+   "nome": "Onda de calor",
+   "titulo": "SP tem trégua de 29,4 °C no domingo, mas Inmet estica o alerta de calor até terça",
+   "resumo": "Depois dos 37,2 °C de Interlagos no sábado, o domingo (27) foi bem mais ameno em São Paulo: a máxima ficou em 29,4 °C, marca que o Metrópoles atribui ao Mirante de Santana, às 14h, e a SBT, a Interlagos, entre 12h e 13h; segundo a SBT, choveu forte no fim da manhã nas zonas Norte e Leste. A folga é curta: no mesmo dia, o Inmet emitiu novo aviso de onda de calor de 'grande perigo', agora até as 23h59 de terça (29), para 1.940 municípios em 11 unidades da federação, entre elas São Paulo, Rio, Minas, Goiás e o DF (Jovem Pan). O critério é temperatura 5 °C acima da média por mais de cinco dias, e a previsão citada pela SBT é de 31 °C nesta segunda e 35 °C na terça na capital paulista.",
+   "angulo_quimico": "A tal 'sensação térmica' depende muito da umidade: o corpo se resfria evaporando suor, e a evaporação da água absorve cerca de 2.400 joules por grama. Com o ar úmido, essa evaporação fica mais lenta, e o calor pesa mais.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Jovem Pan",
+     "url": "https://jovempan.com.br/brasil/inmet-estende-alerta-de-grande-perigo-para-onda-de-calor-ate-terca-feira/"
+    },
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/sao-paulo/refresco-calorao-da-tregua-e-maxima-nao-chega-aos-30c-a-tarde-em-sp"
+    },
+    {
+     "nome": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/recorde-calor-sao-paulo-calor-ameno-domingo"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "finlandia-kh101-policia-teorias",
+   "categoria": "misterios",
+   "data": "2026-12-27",
+   "simbolo": "Fi",
+   "nome": "Míssil na Finlândia",
+   "titulo": "Polícia confirma Kh-101 russo na Finlândia; 'falsa bandeira' não tem prova",
+   "resumo": "No domingo (27), a polícia finlandesa publicou que o míssil que entrou no país em 23 de dezembro 'era um míssil de cruzeiro russo Kh-101', conclusão de um exame conjunto do local da queda, em Havukkamäki, no município de Pyhäjärvi; as peças foram retiradas no dia 26 (UK Defence Journal, Kyiv Independent). Ainda falta descobrir que explosivos ele levava, em que quantidade e para onde ia. A Guarda de Fronteira apura violação do território, e o Escritório Nacional de Investigação, o crime de pôr em risco a segurança pública por negligência, uma classificação jurídica, não uma conclusão sobre intenção.",
+   "angulo_quimico": "Descobrir o explosivo de uma ogiva é trabalho de química forense: resíduos de compostos como TNT, RDX ou HMX deixam assinaturas que a cromatografia e a espectrometria de massas reconhecem mesmo em traços.",
+   "teoria": "Num texto publicado no dia 26 no Substack do comentarista Andrew Korybko, circularam três versões: uma provocação russa calculada para testar as defesas da Otan; um acidente, com pane de navegação ou de autodestruição; e uma 'falsa bandeira', em que um míssil russo que falhou na Ucrânia teria sido reaproveitado e lançado, talvez da região da Estônia, para culpar Moscou. O próprio autor admite que essa última não tem provas.",
+   "fatos": "A identificação vem do relatório policial de 27/12, feito a partir dos destroços; no dia 25, o presidente Alexander Stubb já tinha dito que era 'altamente provável' um Kh-101 e que não havia razão para crer num ato dirigido contra a Finlândia. O míssil ficou cerca de 35 minutos no espaço aéreo finlandês antes de ser derrubado por um F/A-18 numa área pouco povoada. Não há nenhuma evidência pública de lançamento a partir da Estônia nem de reaproveitamento de um míssil caído, e a Rússia não confirmou publicamente que o míssil é dela.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "UK Defence Journal",
+     "url": "https://ukdefencejournal.org.uk/finland-confirms-downed-cruise-missile-was-russian/"
+    },
+    {
+     "nome": "Kyiv Independent",
+     "url": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/"
+    },
+    {
+     "nome": "Andrew Korybko (Substack)",
+     "url": "https://korybko.substack.com/p/was-the-finnish-missile-incident"
+    }
+   ],
+   "adicionado_em": "2026-12-28"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-27",
-   "titulo": "Caminhada espacial 103 para terminar a troca da bomba da ISS",
-   "descricao": "Anil Menon e Joshua Kutryk saem às 9h30 de Brasília (é a data mais cedo possível e ainda pode mudar) para soltar as duas linhas de amônia restantes, guardar a bomba quebrada e instalar a reserva.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "NASA",
-    "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
-   }
-  },
   {
    "data": "2026-12-28",
    "titulo": "Vega C tenta de novo lançar os seis satélites radar do IRIDE",
@@ -21255,6 +21784,26 @@
    "fonte": {
     "nome": "Guarda de Fronteira da Finlândia (ePressi)",
     "url": "https://www.epressi.com/tiedotteet/turvallisuus/the-finnish-border-guard-is-investigating-a-suspected-airspace-violation-of-23-december-2026.html"
+   }
+  },
+  {
+   "data": "2026-12-29",
+   "titulo": "Caminhada espacial 104 liga a bomba nova da ISS",
+   "descricao": "Menon e Kutryk saem às 9h30 de Brasília (transmissão a partir das 8h) para ligar as quatro linhas de amônia da bomba reserva do Laço B e levar a quebrada para o depósito definitivo.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "NASA (blog da estação)",
+    "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
+   }
+  },
+  {
+   "data": "2026-12-29",
+   "titulo": "Feijóo fecha a rodada de consultas do rei na Espanha",
+   "descricao": "Depois de Abascal, às 10h, e de Francina Armengol, pela gestora do PSOE, às 11h, Feijóo é recebido por Felipe VI ao meio-dia; encerrada a rodada, o rei indica o candidato à investidura.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "Moncloa.com",
+    "url": "https://www.moncloa.com/2026/12/27/ronda-consultas-felipe-vi-investidura-3494698"
    }
   },
   {
@@ -21415,6 +21964,16 @@
    "fonte": {
     "nome": "Consequence",
     "url": "https://consequence.net/2026/08/system-of-a-down-faith-no-more-one-off-show-brazil/"
+   }
+  },
+  {
+   "data": "2027-01-17",
+   "titulo": "Começa a PGL Bucharest 2027",
+   "descricao": "Primeiro torneio do Spirit com syph0, com FURIA, Legacy e MIBR entre os 16 convidados; vai até 24 de janeiro.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "The Loadout",
+    "url": "https://theloadout.com/pgl-bucharest-2027"
    }
   },
   {
@@ -22918,6 +23477,39 @@
    ],
    "certa": 0,
    "id": "lula-live-kassab-cidades-fatima-mulheres"
+  },
+  {
+   "pergunta": "No processo da Northwestern com triflato de zinco, o PET vira o diácido do monômero e qual outro produto volátil?",
+   "opcoes": [
+    "Acetaldeído",
+    "Etilenoglicol",
+    "Metanol",
+    "Ácido acético"
+   ],
+   "certa": 0,
+   "id": "pet-zinco-triflato-northwestern"
+  },
+  {
+   "pergunta": "O que Trump disse, no domingo (27), que vai fazer com o pacote que endurece a exportação de chips?",
+   "opcoes": [
+    "Não assinar, mas deixar virar lei sem a assinatura dele",
+    "Vetar o projeto",
+    "Assinar numa cerimônia na Casa Branca",
+    "Devolver o texto ao Congresso com mudanças"
+   ],
+   "certa": 0,
+   "id": "trump-nao-assina-pacote-chips-lei"
+  },
+  {
+   "pergunta": "Segundo Zelensky, o que a fábrica russa Elektrodetal, atingida só com mísseis ucranianos, produz?",
+   "opcoes": [
+    "Componentes para os mísseis Iskander e Kinzhal",
+    "Drones Shahed",
+    "Munição de artilharia",
+    "Motores de tanques"
+   ],
+   "certa": 0,
+   "id": "ucrania-misseis-proprios-elektrodetal"
   }
  ]
 }
