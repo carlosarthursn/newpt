@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-28",
+ "atualizado_em": "2026-12-29",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-27"
+  "fim": "2026-12-28"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "eva103-bomba-reserva-instalada",
-  "pet-zinco-triflato-northwestern",
-  "trump-nao-assina-pacote-chips-lei",
-  "spirit-syph0-zont1x",
-  "ucrania-misseis-proprios-elektrodetal",
-  "finlandia-kh101-policia-teorias"
+  "vega-c-vv31-nimbus-em-orbita",
+  "azul-prussia-so-niquel-protons",
+  "hltv-top20-niko-15",
+  "megaspeed-acusada-singapura",
+  "eua-ataque-cuba-porto-havana",
+  "putin-stubb-kh101-sem-querer"
  ],
  "categorias": [
   {
@@ -21743,49 +21743,597 @@
     }
    ],
    "adicionado_em": "2026-12-28"
+  },
+  {
+   "id": "vega-c-vv31-nimbus-em-orbita",
+   "categoria": "espaco",
+   "data": "2026-12-28",
+   "simbolo": "Vc",
+   "nome": "Vega C VV31",
+   "titulo": "Vega C decola e põe em órbita os seis satélites radar do IRIDE italiano",
+   "resumo": "Desta vez foi: o Vega C decolou de Kourou, na Guiana Francesa, às 6h44 desta segunda (28), mesmo horário de Brasília (9h44 UTC), no voo VV31, e uns 107 minutos depois o estágio superior AVUM+ tinha soltado os seis satélites radar Nimbus SAR do programa italiano IRIDE a cerca de 550 km de altitude (com 49° de inclinação, segundo o CorCom). Foi o 9º voo do Vega C, o 31º da família Vega e só o 3º com a própria Avio como operadora, no lugar da Arianespace; o lançamento tinha atrasado cinco dias por causa do Ariane 6, cujo voo com o Metop-SG B1 ficou para janeiro. Pela ESA, foi o 7º lançamento do IRIDE, que passa a ter 45 satélites em órbita (antes eram 39, todos ópticos e levados de carona em Falcon 9, conta a NASASpaceflight), e estes são os primeiros de radar: em banda X, enxergam através de nuvens e à noite, e passagens repetidas medem movimentos do solo de milímetros, coisa útil num país de deslizamentos, afundamentos, terremotos e vulcões. As fontes divergem sobre o peso: a NASASpaceflight fala em uns 170 kg por satélite (cerca de 1 tonelada no total), e o CorCom, em uns 290 kg cada. O IRIDE é da agência espacial italiana (ASI), custa 1,07 bilhão de euros pelas contas do CorCom, e a Thales Alenia Space ainda vai entregar mais seis satélites radar e um óptico.",
+   "corpo": "Terra",
+   "angulo_quimico": "O AVUM+, que acendeu duas vezes neste voo pelo relato do CorCom, é o único estágio de propelente líquido do Vega C: queima UDMH (dimetil-hidrazina assimétrica) com tetróxido de nitrogênio, um par hipergólico, que pega fogo só de os dois se encontrarem, sem ignitor. É isso que deixa religar o motor no espaço com confiança para soltar cada carga na órbita certa.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "ESA",
+     "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride"
+    },
+    {
+     "nome": "NASASpaceflight",
+     "url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/"
+    },
+    {
+     "nome": "Teleborsa / ANSA",
+     "url": "https://teleborsa.ansa.it/notiziario/finanza/avio-lanciati-con-successo-con-vega-c-sei-satelliti-nimbus-sar-per-il-programma-iride/"
+    },
+    {
+     "nome": "CorCom (Corriere Comunicazioni)",
+     "url": "https://www.corrierecomunicazioni.it/space-economy/avio-lancia-sei-satelliti-iride-con-vega-c-si-rafforza-la-costellazione-italiana/"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "sls-artemis3-short-stack-39b",
+   "categoria": "espaco",
+   "data": "2026-12-28",
+   "simbolo": "Sl",
+   "nome": "SLS Artemis III",
+   "titulo": "Foguete da Artemis III vai à plataforma 39B para o teste de abastecimento",
+   "resumo": "O foguete da Artemis III foi para a rampa: pouco depois das 6h na Flórida (8h de Brasília) desta segunda (28), o crawler-transporter 2 começou a levar o SLS na configuração 'short stack' (só o estágio central, de 212 pés, uns 65 m, e os dois boosters de propelente sólido, sem estágio superior e sem a Orion) e chegou à plataforma 39B por volta das 16h (18h de Brasília), depois de umas 10 horas e 4 milhas (6,4 km) a no máximo 0,82 milha por hora (1,3 km/h), segundo o blog da NASA. Lá, a equipe vai carregar propelentes criogênicos nos tanques do estágio central, de cerca de 733 mil galões (uns 2,8 milhões de litros), para testar os engates de desconexão rápida da linha de hidrogênio líquido, redesenhados porque vazaram nos abastecimentos da Artemis I e da Artemis II; o ensaio inclui a contagem final até logo depois de T−30 s, quando o sequenciador de solo passa o comando ao automático, e depois um teste de pressurização com o relógio voltado para T−10 min. A NASA marcou a transmissão do teste para 6 de janeiro, a partir das 7h da Flórida (9h de Brasília), e uma entrevista coletiva no dia 7, avisando que os horários podem mudar por causa do tempo ou de ajustes técnicos. Como a Artemis III vai ficar na órbita da Terra, para treinar encontro e acoplamento com versões de teste dos módulos de pouso da Blue Origin e da SpaceX, o foguete volta ao prédio de montagem depois do teste para receber um espaçador no lugar do estágio superior (o ICPS), conta a NASASpaceflight, que lista a tripulação (Randy Bresnik, Frank Rubio, Andre Douglas e Luca Parmitano, da ESA) e lembra que o primeiro pouso na Lua ficou para a Artemis IV, em 2028.",
+   "corpo": "Terra",
+   "angulo_quimico": "O hidrogênio líquido fica a −253 °C e o oxigênio líquido a −183 °C; o H₂ é a menor molécula que existe, escapa por frestas mínimas e difunde até por vedações, e nesse frio metais e polímeros das juntas encolhem em ritmos diferentes. Não à toa, os vazamentos das Artemis I e II apareceram nas conexões da linha de hidrogênio.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASA (blog de missões)",
+     "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/"
+    },
+    {
+     "nome": "NASA (comunicado)",
+     "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
+    },
+    {
+     "nome": "NASASpaceflight",
+     "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "china-99-lancamentos-2026",
+   "categoria": "espaco",
+   "data": "2026-12-28",
+   "simbolo": "Cz",
+   "nome": "China 99",
+   "titulo": "China fecha 2026 com recorde de 99 tentativas de lançamento orbital",
+   "resumo": "Pela contagem do site Flight Atlas citada pelo Global Times, a China fez 99 tentativas de lançamento orbital em 2026 até domingo (27), bem acima do recorde anterior, de 92 em 2025 (em 2024 tinham sido 68), e nesta segunda (28) a SpaceNews tratou o número como o fechamento do ano chinês, depois de uma série final de foguetes Longa Marcha e de combustível sólido; os dados oficiais ainda não tinham saído. Entre os destaques do ano listados pelo jornal estatal estão a entrada do paquistanês Muhammad Zeeshan Ali na estação Tiangong, o primeiro astronauta estrangeiro a fazer isso, o teste de aborto da cápsula lunar Mengzhou no momento de pressão dinâmica máxima e a primeira coleta da sonda Tianwen-2 no asteroide 2016 HO3 (o Kamoʻoalewa). O porto espacial marítimo de Haiyang, de onde saiu no domingo o Jielong-3 com 12 satélites da Geely, somava, num balanço do governo de Yantai de 17 de dezembro, 31 lançamentos a partir do mar, todos bem-sucedidos, com 181 satélites, dez dessas missões neste ano. Para o especialista Pang Zhihao, ouvido pelo Global Times, a marca de 2026 foi a passagem das primeiras conquistas técnicas para a verificação de engenharia e as aplicações práticas.",
+   "corpo": "Terra",
+   "angulo_quimico": "Os Longa Marcha 2C e 4B, que voaram na reta final do ano, ainda queimam o par hipergólico UDMH e tetróxido de nitrogênio, tóxico mas armazenável à temperatura ambiente; já o Jielong-3 e o Kinetica-1 são de propelente sólido, que fica pronto para uso rápido e combina bem com lançamentos de navio.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Global Times",
+     "url": "https://www.globaltimes.cn/page/202612/1376969.shtml"
+    },
+    {
+     "nome": "SpaceNews",
+     "url": "https://spacenews.com/china-closes-out-2026-with-record-99-orbital-launch-attempts/"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "ceu-2027-eclipses-asteroide",
+   "categoria": "espaco",
+   "data": "2026-12-28",
+   "simbolo": "Ec",
+   "nome": "Céu de 2027",
+   "titulo": "2027 terá 'anel de fogo' no Brasil no Carnaval e eclipse total de 6min23s",
+   "resumo": "A Associated Press publicou nesta segunda (28) o roteiro do céu e do espaço em 2027, e a entrada vem em 6 de fevereiro, sábado de Carnaval: um eclipse anular, o 'anel de fogo', que cruza Chile, Argentina, Uruguai e Brasil antes de atravessar o Atlântico até a África Ocidental. Pelo Olhar Digital, no Brasil a faixa do anel completo é estreita e só pega uma parte do Sul, com o anel por volta das 12h42 de Brasília e por poucos minutos, e no resto do país o eclipse será parcial. O prato principal é o eclipse total de 2 de agosto, da Espanha à Somália, com até 6 min 23 s de totalidade (6 min 22 s em Luxor, no Egito), o segundo mais longo do século, que só será superado em 2114 e por poucos segundos; cinco dias depois, o asteroide 1999 AN10, de uns 800 m, passa pela Terra sem risco e sem chegar mais perto que a órbita da Lua. A AP também lista a meta da SpaceX de fazer o primeiro lançamento da Starship na Flórida entre o fim de janeiro e fevereiro, o módulo lunar Griffin com dois jipes em janeiro, a Artemis III no meio do ano, o jipe Viper da NASA num foguete da Blue Origin, as tentativas de pouso da Firefly no lado oculto da Lua e da Intuitive Machines num redemoinho claro do lado visível, e a viagem da AstroForge a um asteroide, a primeira de uma empresa de mineração.",
+   "corpo": "Sol",
+   "angulo_quimico": "Na totalidade dá para ver a cromosfera e as proeminências em tom rosado, cor que vem sobretudo da linha H-alfa do hidrogênio, em 656,3 nm, emitida quando o elétron cai do nível n=3 para o n=2. No eclipse anular o Sol nunca fica todo coberto, então ali só se olha com filtro solar certificado do começo ao fim.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Associated Press (via Phys.org)",
+     "url": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html"
+    },
+    {
+     "nome": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2026/02/17/ciencia-e-espaco/carnaval-de-2027-tera-eclipse-solar-com-anel-de-fogo-no-brasil/"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "azul-prussia-so-niquel-protons",
+   "categoria": "quimica",
+   "data": "2026-12-28",
+   "simbolo": "Ni",
+   "nome": "Azul de níquel",
+   "titulo": "Kyushu faz o 1º azul da Prússia só de níquel, e ele conduz prótons de sobra",
+   "resumo": "Uma equipe da Universidade de Kyushu, no Japão, liderada por Ryo Ohtani e Masaaki Ohba, conseguiu o que, nas palavras de Ohtani, estava 'fora de alcance havia mais de um século': um análogo de azul da Prússia (PBA) com níquel em todos os sítios metálicos da rede cúbica tridimensional, descrito no Angewandte Chemie (a universidade diz que o artigo saiu nesta segunda, 28; o registro do DOI marca domingo, 27). O truque foi misturar sulfato de níquel com cianeto de sódio ou de potássio a 373 K (100 °C), porque em água à temperatura ambiente níquel e cianeto formam outra coisa, um polímero de coordenação em camadas do tipo Hofmann. A rede cúbica se mantém mesmo com cerca de 29% das pontes de cianeto faltando, e dentro do cristal parte dos íons de níquel se liga a quatro cianetos num plano e parte a seis, em três dimensões. A versão com sódio chegou a uma condutividade de prótons de 1,90 × 10⁻² S/cm a 85 °C e 95% de umidade relativa, a maior já relatada para um PBA, o que os autores atribuem às pontes que faltam e à forte atração entre os íons de níquel e espécies ricas em elétrons; a aplicação de olho são eletrólitos sólidos para células a combustível.",
+   "angulo_quimico": "Níquel(II) é d⁸ e, com um ligante de campo forte como o cianeto ligado pelo carbono, prefere a geometria quadrada plana, como no [Ni(CN)₄]²⁻; por isso a química 'espontânea' dá camadas tipo Hofmann, e não a gaiola cúbica do azul da Prússia, em que cada metal precisa de seis vizinhos. Em PBAs, as vagas de cianeto costumam ser ocupadas por água ligada ao metal, e redes de água com ligações de hidrogênio assim favorecem o salto de prótons pelo mecanismo de Grotthuss.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org (Universidade de Kyushu)",
+     "url": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html"
+    },
+    {
+     "nome": "Angewandte Chemie (Wiley)",
+     "url": "https://doi.org/10.1002/anie.9724953"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "sinopec-poe-250-mil-t",
+   "categoria": "quimica",
+   "data": "2026-12-28",
+   "simbolo": "Po",
+   "nome": "POE Sinopec",
+   "titulo": "Sinopec liga mais duas fábricas de POE e chega a 250 mil t/ano do elastômero",
+   "resumo": "Segundo o jornal da própria Sinopec, que ouviu a assessoria da estatal nesta segunda (28), entraram em operação a segunda linha da fábrica de 100 mil t/ano de POE (elastômero de poliolefina) da Tianjin Petrochemical e a fábrica de 100 mil t/ano da Zhenhai Refining & Chemical, em Ningbo, ambas com processo, catalisador principal e todos os equipamentos chineses. Somando a unidade de demonstração de 50 mil t/ano de Maoming, ligada em 2025 depois de um piloto de mil toneladas em 2022, a capacidade da Sinopec chega a 250 mil t/ano, espalhada pelo norte, leste e sul da China, e a empresa diz que isso vai reduzir muito a dependência de importação. O catalisador é um metaloceno desenvolvido pelo Instituto de Pesquisa da Indústria Química de Pequim (BRICI), que a Sinopec descreve como de alta atividade e baixo custo e capaz de produzir POE de estruturas diferentes; o material vai para painéis solares e carros elétricos e, segundo a empresa, se processa bem e é fácil de reciclar. Para ter a escala: pelo Science and Technology Daily, em março, o consumo chinês de POE foi de 1,11 milhão de toneladas em 2025, com cerca de 76% importado.",
+   "angulo_quimico": "POE é, em geral, um copolímero de etileno com uma α-olefina (1-octeno ou 1-buteno) feito em solução com catalisadores de sítio único, como os metalocenos, que espalham o comonômero de forma uniforme pelas cadeias; as ramificações curtas atrapalham a cristalização do polietileno e deixam o material borrachudo. Nos módulos solares ele disputa com o EVA o papel de filme encapsulante, com a vantagem de não soltar ácido acético ao envelhecer.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Sinopec (China Petrochemical News)",
+     "url": "https://www.sinopecgroup.com/group/000/000/073/73842.shtml"
+    },
+    {
+     "nome": "chemXplore",
+     "url": "https://chemxplore.com/news/sinopec-poe-capacity-reaches-250000-tons"
+    },
+    {
+     "nome": "Science and Technology Daily",
+     "url": "https://www.stdaily.com/web/gdxw/2026-03/22/content_490370.html"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "alien-isolation-gratis-epic",
+   "categoria": "games",
+   "data": "2026-12-28",
+   "simbolo": "Ai",
+   "nome": "Alien: Isolation",
+   "titulo": "Alien: Isolation, terror espacial de 2014, está grátis na Epic até 13h desta terça",
+   "resumo": "O 13º jogo misterioso da promoção de fim de ano da Epic é Alien: Isolation, o terror em primeira pessoa da Creative Assembly lançado em 2014: liberou nesta segunda (28), às 13h de Brasília, e dá para resgatar e ficar com ele para sempre até as 13h desta terça (29). Você controla Amanda Ripley, presa numa estação espacial com um xenomorfo cuja IA se adapta às suas táticas e mata com um golpe só; dá para distraí-lo com alguns itens para ele se afastar por um tempo. Segundo o Notebookcheck, o jogo normalmente custa US$ 39,99, tem 92% de avaliações positivas em mais de 27 mil análises na Steam e 81 no Metacritic. Ele sai da vitrine pouco antes de a Epic revelar o 14º jogo misterioso.",
+   "angulo_quimico": "Na franquia Alien, o sangue do xenomorfo é um ácido que derrete metal. Na vida real, o mais perto disso é o ácido fluorídrico: fraco em termos de acidez, mas ataca até vidro, porque o flúor reage com a sílica e forma tetrafluoreto de silício.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Game Rant",
+     "url": "https://gamerant.com/epic-games-store-free-alien-isolation-dec-28/"
+    },
+    {
+     "nome": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Epic-Games-Store-drops-acclaimed-AAA-survival-horror-as-latest-mystery-free-game.1490206.0.html"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "hltv-top20-niko-15",
+   "categoria": "games",
+   "data": "2026-12-28",
+   "simbolo": "Nk",
+   "nome": "NiKo 15º",
+   "titulo": "NiKo, campeão do Major de Colônia, é o 15º do top 20 da HLTV",
+   "resumo": "A HLTV revelou nesta segunda (28) o 15º melhor jogador de CS2 de 2026: Nikola 'NiKo' Kovač, de 29 anos, da Falcons, que estende o próprio recorde com a 11ª aparição seguida no top 20 e vira só o segundo jogador a entrar na lista passados os 29 anos (o outro é o XANTARES). O ponto alto foi o Major de Colônia, o primeiro Major da carreira dele, vencido numa final contra a FURIA, com rating médio de 1,25 e o posto de 3º melhor do torneio; no ano ele ainda levou o MVP do BLAST Bounty Season 1 Finals e prêmios de EVP na PGL Cluj-Napoca e no próprio Major. O fim de temporada foi fraco (0,96 de rating no último evento), e em 2027 ele assume de vez como capitão e IGL da Falcons, que tirou o karrigan do time. O 14º colocado sai nesta terça (29).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "HLTV",
+     "url": "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15"
+    },
+    {
+     "nome": "HLTV (lista do top 20)",
+     "url": "https://www.hltv.org/players/top20/2026"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "pivdenmash-fabrica-foguetes-dnipro",
+   "categoria": "games",
+   "data": "2026-12-28",
+   "simbolo": "Pv",
+   "nome": "Pivdenmash",
+   "titulo": "Pivdenmash: terror sci-fi numa fábrica de foguetes ucraniana onde a física quebra",
+   "resumo": "O Yoneeka Studio anunciou nesta segunda (28) o P.I.V.D.E.N.M.A.S.H., thriller de ficção científica em primeira pessoa para PC, feito na Unreal Engine 5 e previsto para 2029 (data ainda provisória). Você é Ihor Sydorenko, engenheiro de um complexo de testes experimentais numa versão fictícia de uma fábrica de foguetes e naves de Dnipro, na Ucrânia: num teste com um 'objeto não identificado', a câmara magnética falha, as portas de emergência se fecham e vozes estranhas aparecem na estática do rádio. A partir daí é fugir por galpões de produção, dutos de ventilação e laboratórios subterrâneos de um lugar que 'não segue mais as leis da física', com descargas elétricas, espaço distorcido e criaturas, e vasculhar setores restritos e arquivos antigos para descobrir o que deu errado. Terá interface e legendas em inglês e ucraniano, e o site oficial diz que a página na Steam vem 'em breve'.",
+   "angulo_quimico": "Muitos mísseis e foguetes da era soviética usavam propelentes hipergólicos, como a dimetil-hidrazina assimétrica (UDMH) com tetróxido de nitrogênio: os dois pegam fogo sozinhos ao se encontrar, sem precisar de faísca, o que facilita religar motores.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "COGconnected",
+     "url": "https://cogconnected.com/2026/12/p-i-v-d-e-n-m-a-s-h-will-take-players-into-a-mysterious-spacecraft-facility-in-2029/"
+    },
+    {
+     "nome": "Simulation Daily",
+     "url": "https://simulationdaily.com/news/pivdenmash-sci-fi-thriller-announcement/"
+    },
+    {
+     "nome": "Site oficial",
+     "url": "https://www.pivdenmash.org/"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "glad-heartshot-brawler-steam",
+   "categoria": "games",
+   "data": "2026-12-28",
+   "simbolo": "Gl",
+   "nome": "GLAD",
+   "titulo": "Brasileiro GLAD, briga de gladiadores pequeninos, abre lista de desejos na Steam",
+   "resumo": "O estúdio indie brasileiro HeartShot Games anunciou nesta segunda (28) o GLAD, um brawler multiplayer em que gladiadores pequeninos lutam com duas armas ao mesmo tempo, e abriu a lista de desejos na Steam, ainda sem data de lançamento (a página da Steam também credita o estúdio Lokasta). Tem 3v3, todos contra todos, duelos 1v1 em melhor de três e o modo War Market, em que seis gladiadores defendem bases num mercado enquanto disputam ouro; quem é eliminado vai para a arquibancada e pode jogar armas, barris e bombas acesas na arena. Feito em Unity, ele junta jogadores de PC e iPhone nas mesmas salas, tem áudio completo em português e, segundo os desenvolvedores, toda a arte foi feita sem IA generativa; o playtest roda desde agosto.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Simulation Daily",
+     "url": "https://simulationdaily.com/news/brazilian-indie-studio-glad/"
+    },
+    {
+     "nome": "COGconnected",
+     "url": "https://cogconnected.com/2026/12/glad-opens-the-arena-for-wishlist-with-the-launch-of-its-steam-store-page/"
+    },
+    {
+     "nome": "Steam",
+     "url": "https://store.steampowered.com/app/3414660/GLAD/"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "megaspeed-acusada-singapura",
+   "categoria": "tecnologia",
+   "data": "2026-12-28",
+   "simbolo": "Mg",
+   "nome": "Megaspeed",
+   "titulo": "Singapura acusa a Megaspeed de repassar 576 servidores com chips da Nvidia",
+   "resumo": "A promotoria de Singapura apresentou nesta segunda (28) duas acusações contra a Megaspeed, empresa de computação em nuvem no centro do escândalo de desvio de chips da Nvidia para a China: entre janeiro e maio de 2024, ela teria conspirado com a Aperia International para transferir à Superphi servidores obtidos de forma criminosa. Segundo a ABC, da Austrália, são 576 servidores, 512 da Dell (US$ 142,8 milhões) e 64 da Asus (cerca de US$ 19 milhões), num total de US$ 161,8 milhões; as acusações usam a lei de confisco de lucros de crimes, e o caso volta à corte em 22 de fevereiro. É o primeiro processo criminal contra a Megaspeed em algum país, e a investigação já acusou cinco pessoas e sete empresas. Nos EUA, a empresa entrou na lista negra em novembro, e neste mês promotores indiciaram o empresário chinês Shuwei Shao por um esquema de mais de US$ 2,5 bilhões para desviar servidores para a Megaspeed e clientes na China; a Megaspeed nega ter autorizado Shao, e o advogado dela não comentou as acusações.",
+   "angulo_quimico": "O silício desses chips precisa de pureza de 'nove noves' (99,9999999%) ou mais: o quartzo vira silício metalúrgico num forno com carbono, e depois é purificado passando por triclorossilano, que é destilado e decomposto de volta em silício.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "ABC News (Austrália)",
+     "url": "https://www.abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
+    },
+    {
+     "nome": "Gizmodo",
+     "url": "https://gizmodo.com/singapore-becomes-the-first-country-to-file-criminal-charges-against-nvidia-partner-megaspeed-2000857069"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "china-mao-ning-contramedidas-chips",
+   "categoria": "tecnologia",
+   "data": "2026-12-28",
+   "simbolo": "Cn",
+   "nome": "China reage",
+   "titulo": "China promete 'contramedidas resolutas', e ações de chips caem com a lei de Trump",
+   "resumo": "No primeiro dia útil depois de Trump dizer que deixaria o pacote de controle de exportação de chips virar lei sem a assinatura dele, a porta-voz da chancelaria chinesa, Mao Ning, disse nesta segunda (28) que a medida se desvia seriamente do consenso entre Trump e Xi, acusou o Congresso americano de 'politizar e transformar em arma' questões de comércio e tecnologia e avisou que, se a lei for aplicada, a China vai responder com 'contramedidas resolutas', sem dizer quais. Segundo a Reuters, citada pelo Yahoo Finance, Pequim estuda ampliar as restrições à exportação de terras-raras, talvez até proibir tudo. No mercado, a Nvidia caía 1,67%, a US$ 139,46, no começo do pregão, segundo o Mugglehead (o The Crypto Basic falava em queda de cerca de 3% no pré-mercado), e em Seul a SK hynix fechou em baixa de 3,74% e a Samsung, de 2,72%; a Nvidia não respondeu aos pedidos de comentário. Pela AP, o texto vira lei em 1º de janeiro.",
+   "angulo_quimico": "Terras-raras são os 15 lantanídeos mais o escândio e o ítrio. O nome engana: não são tão raras assim, o difícil é separá-las, porque têm química quase idêntica; o neodímio, por exemplo, é a base dos ímãs permanentes de motores elétricos e discos rígidos.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "The National",
+     "url": "https://www.thenationalnews.com/future/technology/2026/12/28/china-chip-export-laws-trump-taiwan/"
+    },
+    {
+     "nome": "Global Times",
+     "url": "https://www.globaltimes.cn/page/202612/1377033.shtml"
+    },
+    {
+     "nome": "Mugglehead",
+     "url": "https://mugglehead.com/chip-stocks-trump-export-controls-bill-without-signature/"
+    },
+    {
+     "nome": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/trump-refused-sign-ai-chip-154635711.html"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "papercut-correcoes-sete-falhas",
+   "categoria": "tecnologia",
+   "data": "2026-12-28",
+   "simbolo": "Pp",
+   "nome": "PaperCut corrige",
+   "titulo": "PaperCut solta as correções: 7 falhas, 2 críticas, e ataques que encadeavam até 4",
+   "resumo": "Saíram nesta segunda (28), às 20h de Brasília, as versões 26.0.8 e 25.0.15 do PaperCut NG/MF, que corrigem sete falhas, duas delas críticas, com nota 9,2: uma deixa um invasor sem login executar código no servidor por desserialização Java, e a outra deixa alguém registrar um usuário cujo nome, depois de 'normalizado', vira o de um administrador e herda os poderes dele. Segundo a empresa, citada pelo The Hacker News, houve um pequeno número de ataques direcionados que encadeavam até quatro falhas para chegar à execução remota de código, e ela ainda não sabe qual combinação foi usada. Entre os créditos está a equipe de ameaças da Anthropic, que, segundo o aviso prévio da PaperCut, detectou a atividade e usou a IA da própria empresa para reproduzir os exploits em laboratório. A orientação é atualizar e depois procurar sinais de invasão em todos os servidores, até nos que não ficam expostos à internet, porque 'instalar a atualização sozinha não remedia um comprometimento que já existe'; quem está na versão 24 ou anterior não ganha correção e precisa migrar para a 26.0.8.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+    },
+    {
+     "nome": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "blackboard-volta-quase-todos",
+   "categoria": "tecnologia",
+   "data": "2026-12-28",
+   "simbolo": "Bb",
+   "nome": "Blackboard",
+   "titulo": "Blackboard volta para quase todo mundo; só as instituições invadidas seguem fora",
+   "resumo": "Nesta segunda (28), a Blackboard disse que todos os ambientes da plataforma de ensino foram restaurados, menos os de um pequeno grupo de clientes afetados pela invasão, que já foram avisados e ainda não têm data para voltar. Segundo o ITdaily, a porta de entrada foi um problema de configuração no login único (SSO), e a empresa pediu que os clientes façam o provedor de identidade assinar tanto a resposta quanto a asserção SAML e tornem obrigatória a autenticação em dois fatores. Dados podem ter sido vistos em um número limitado de instituições, mas a Blackboard não diz quantas nem que tipo de informação. Na Bélgica, a KU Leuven e a UHasselt voltaram na manhã de segunda, e a Universidade de Antuérpia liberou o acesso às 15h43 (hora local), depois dos próprios testes; o CASRAI chegou a relatar que ela tinha achado ao menos dez funções com defeito, e a associação da KU Leuven vai levar o caso à autoridade belga de proteção de dados.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "ITdaily",
+     "url": "https://itdaily.com/blogs/security/blackboard-learning-platform-offline-breach/"
+    },
+    {
+     "nome": "CASRAI",
+     "url": "https://casrai.org/news/blackboard-restored-except-breached-institutions-antwerp-tests-2026"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "ucr-mais-shows-2026-gibbons",
+   "categoria": "rock",
+   "data": "2026-12-28",
+   "simbolo": "Zz",
+   "nome": "Mais shows",
+   "titulo": "Billy Gibbons e o ZZ Top foram o rock clássico que mais fez shows em 2026: 139",
+   "resumo": "O Ultimate Classic Rock publicou nesta segunda (28) a conta de quem mais subiu ao palco em 2026 no rock clássico, e o campeão é Billy Gibbons, com 139 shows somando o ZZ Top e a carreira solo. Depois vêm Bryan Adams (129), David Byrne (112), o Journey (108), que fez a turnê de despedida Final Frontier, e o Mammoth, de Wolfgang Van Halen (103): cinco artistas passaram de 100 shows, contra dois no ano passado. Completam o top 10 o Foreigner (99), o Chicago (96), Bob Dylan (91), o Styx (88) e o Kansas (83); o Megadeth é o 11º, com 77. A contagem é do próprio site, que juntou os shows solo do Gibbons aos do ZZ Top.",
+   "ouvir": "'La Grange', do ZZ Top (do disco 'Tres Hombres', de 1973)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Ultimate Classic Rock",
+     "url": "https://ultimateclassicrock.com/rock-stars-most-concerts-2026/"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "roger-waters-ataque-cuba-reacao",
+   "categoria": "rock",
+   "data": "2026-12-28",
+   "simbolo": "Rw",
+   "nome": "Roger Waters",
+   "titulo": "Roger Waters e Shirley Manson condenam ataque dos EUA a Cuba; Morello também",
+   "resumo": "Depois que Trump anunciou, nesta segunda (28), ataques americanos a uma instalação militar e a um estaleiro naval no porto de Havana, que segundo ele fabricavam e testavam drones e mísseis, músicos do rock reagiram nas redes. Roger Waters, que vem ao Brasil para o festival da posse de Lula, em 5 de janeiro, publicou um vídeo em que fala 'com o povo dos Estados Unidos', pede 'deixem Cuba em paz', diz que cubanos e venezuelanos devem decidir o que acontece no próprio país e critica Jeff Bezos, Mark Zuckerberg e Elon Musk. Shirley Manson, do Garbage, lembrou a visita que fez a Havana em 2016 e escreveu que ficou 'enojada e de coração partido' com a notícia, e Tom Morello postou uma foto de Trump em tom de crítica, segundo a agência ANI. Do outro lado, o produtor Emilio Estefan comemorou: 'Que este seja o começo de um novo capítulo'.",
+   "ouvir": "'Wish You Were Here', do Pink Floyd",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "A Gazeta (Folhapress)",
+     "url": "https://www.agazeta.com.br/hz/tv-e-famosos/roger-waters-margareth-menezes-leticia-sabatella-e-outros-artistas-criticam-ataque-a-cuba-1226"
+    },
+    {
+     "nome": "Deccan Chronicle (ANI)",
+     "url": "https://www.deccanchronicle.com/entertainment/music/roger-waters-garbage-emilio-estefan-tom-morello-react-to-us-strike-on-cuba-2018295"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "eua-ataque-cuba-porto-havana",
+   "categoria": "mundo",
+   "data": "2026-12-28",
+   "simbolo": "Cu",
+   "nome": "Ataque a Cuba",
+   "titulo": "EUA bombardeiam o porto de Havana, e Cuba rompe relações diplomáticas",
+   "resumo": "Na madrugada desta segunda (28), os EUA bombardearam um estaleiro naval no porto de Havana: segundo a CBS, 'uma instalação militar e um estaleiro da Marinha' foram destruídos, e o governo diz que mirou um programa de drones e mísseis. Trump chamou a ação de 'sucesso completo', admitiu que a inteligência não indicava um ataque iminente ('alguma coisa teria acontecido em algum momento') e avisou que qualquer retaliação seria respondida 'com uma força que eles nunca viram' (CBS, France 24). Cuba diz que o alvo foi uma instalação do sistema empresarial das Forças Armadas no bairro de Casablanca, onde vivem mais de 6 mil pessoas, confirma um ferido e nega ter adquirido ou desenvolvido armas ofensivas; imagens de satélite da Planet Labs parecem mostrar danos no porto, mas ninguém confirmou de forma independente o que havia ali. Horas depois, o chanceler Bruno Rodríguez anunciou 'a ruptura de relações diplomáticas com os Estados Unidos', retomadas em 2015, disse que será fixado um prazo para a saída dos diplomatas americanos e anulou os acordos migratórios, a começar pelos voos de devolução de migrantes cubanos (La Tercera); o Conselho de Segurança da ONU se reúne nesta terça (29), a pedido de Rússia e China (France 24). No Congresso, Schumer disse que não houve justificativa e cobrou um briefing para todos os senadores, Mark Warner e Jim Himes disseram que nada indica uma ameaça iminente, e até republicanos como Mike Lee, John Curtis e Brian Fitzpatrick cobraram explicações, com Fitzpatrick falando em violação da Lei de Poderes de Guerra (CBS). Lá fora, o secretário-geral da ONU, França, México, China e Rússia criticaram o ataque, o Reino Unido disse que não pode apoiá-lo, e Colômbia e Argentina apoiaram.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+    },
+    {
+     "nome": "CBS News Miami",
+     "url": "https://www.cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions/"
+    },
+    {
+     "nome": "La Tercera",
+     "url": "https://www.latercera.com/mundo/noticia/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-el-ataque-contra-la-habana/"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law"
+    },
+    {
+     "nome": "France 24",
+     "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "putin-stubb-kh101-sem-querer",
+   "categoria": "mundo",
+   "data": "2026-12-28",
+   "simbolo": "Kh",
+   "nome": "Míssil na Finlândia",
+   "titulo": "Putin admite que míssil russo entrou na Finlândia 'sem querer', por falha técnica",
+   "resumo": "Depois de falar por telefone com o presidente finlandês, Alexander Stubb, nesta segunda (28), Putin confirmou que o míssil derrubado na Finlândia na semana passada era mesmo um Kh-101 russo e disse que ele entrou no país por uma 'falha técnica', num incidente 'não intencional'. Segundo a AP, ele contou que houve ordem para derrubar o míssil, mas 'nossos militares simplesmente não tiveram tempo', admitiu que um cargueiro An-124 russo cruzou o espaço aéreo finlandês por uns três minutos sobre o golfo da Finlândia, e disse que Moscou vai investigar o incidente do míssil. Stubb exigiu um relato completo e cooperação das autoridades russas, disse que forças russas tentaram abater o míssil sobre o lago Ladoga e falharam (segundo a agência finlandesa STT) e avisou que a Finlândia vai decidir em breve sobre novas medidas. Foi só a segunda conversa dos dois desde 2022; a primeira tinha sido em 27 de outubro (Kyiv Independent).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NBC News (AP)",
+     "url": "https://www.nbcnews.com/world/europe/putin-admits-russian-missile-crossed-finland-unintentional-incident-rcna616855"
+    },
+    {
+     "nome": "Kyiv Independent",
+     "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "ormuz-drone-minas-tres-alertas-28dez",
+   "categoria": "mundo",
+   "data": "2026-12-28",
+   "simbolo": "Hz",
+   "nome": "Ormuz",
+   "titulo": "EUA destroem drone que estaria minando Ormuz, e mais petroleiros são atingidos",
+   "resumo": "O Comando Central dos EUA disse que um avião americano destruiu nesta segunda (28), com munição de precisão, um drone naval da Guarda Revolucionária lançado da costa central do Irã e suspeito de tentar instalar minas no estreito (gCaptain). No mesmo dia, a agência britânica UKMTO relatou petroleiros atingidos por projéteis não identificados na saída de Ormuz, mas as contas divergem: a Arab News fala em dois navios perto de Omã, e o gCaptain em três alertas, com um tripulante ferido. O Irã repetiu que só negocia com Washington se acabarem as sanções e o bloqueio naval, enquanto os EUA oferecem conversa direta sem esses dois temas. Mesmo assim, o Brent fechou em queda de 0,7%, a US$ 90,15 (o ataque a Cuba só deu um empurrão breve no preço), e a reserva estratégica de petróleo dos EUA caiu a 255,7 milhões de barris, o menor nível desde o começo dos registros, em 1982.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "gCaptain",
+     "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/"
+    },
+    {
+     "nome": "Arab News",
+     "url": "https://www.arabnews.pk/business/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern-3011343"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "lula-carta-cs-onu-cuba-inaceitavel",
+   "categoria": "brasil",
+   "data": "2026-12-28",
+   "simbolo": "Lu",
+   "nome": "Lula e Cuba",
+   "titulo": "Lula chama de 'inaceitável' o ataque a Cuba em carta ao Conselho de Segurança",
+   "resumo": "Em carta aberta aos cinco membros permanentes do Conselho de Segurança da ONU, Lula chamou nesta segunda (28) de 'inaceitáveis' as ações militares dos EUA contra Cuba, disse que elas afrontam 'a preservação da América Latina e do Caribe como uma zona de paz' e que o caso é 'mais um exemplo de como as grandes potências distorcem a realidade para subordiná-la aos seus interesses', citando Iraque, Líbia, Ucrânia, Gaza e Irã (AFP, via Jornal de Brasília). Ele também chamou o embargo americano de 'ilegal', agravado agora por um 'bloqueio energético', e chamou de 'urgente' uma reunião do Conselho. Mais cedo, a nota do Itamaraty já tinha condenado 'nos mais veementes termos' os ataques, visto 'flagrante violação do direito internacional e da Carta das Nações Unidas' e pedido a 'imediata cessação das hostilidades' e o fim do bloqueio econômico. A oposição foi para o lado oposto: Nikolas Ferreira (PL-MG) postou 'O exército do Lula vai deixar Cuba na mão?', Carol De Toni (PL-SC) escreveu 'A liberdade está próxima!' (O Tempo) e Flávio Bolsonaro, derrotado por Lula no 2º turno, disse que os cubanos receberam a ação 'com muita alegria' (AFP).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Jornal de Brasília (AFP)",
+     "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/lula-classifica-como-inaceitaveis-as-acoes-militares-dos-eua-contra-cuba/"
+    },
+    {
+     "nome": "Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/republica/governo-lula-condena-ataques-dos-eua-a-cuba-e-cobra-fim-do-bloqueio-economico/"
+    },
+    {
+     "nome": "Folha BV",
+     "url": "https://www.folhabv.com.br/internacional/governo-lula-condena-ataque-dos-estados-unidos-a-cuba-e-cobra-fim-imediato-das-hostilidades/"
+    },
+    {
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/politica/governo/2026/12/28/ataque-dos-eua-a-cuba-divide-governo-lula-e-aliados-de-bolsonaro"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "nexus-lula-49-47-fim-mandato",
+   "categoria": "brasil",
+   "data": "2026-12-28",
+   "simbolo": "Nx",
+   "nome": "Pesquisa Nexus",
+   "titulo": "Lula fecha o 3º mandato com 49% de aprovação e 47% de desaprovação, diz Nexus",
+   "resumo": "Pesquisa Nexus divulgada nesta segunda (28), com 2.006 entrevistas presenciais feitas de 20 a 23 de dezembro e margem de 2,2 pontos, mostra o governo com 49% de aprovação e 47% de desaprovação, empate técnico e estável em relação a novembro. O 'ruim/péssimo' caiu de 43% para 38% e o 'regular' subiu de 19% para 24%, com o 'ótimo/bom' quase parado (37%, ante 38%). O humor é melhor em casa do que no país: 54% estão otimistas com o Brasil nos próximos quatro anos e 67% com a própria vida, mas 49% acham a economia ruim ou péssima. Violência e segurança lideram a lista de maiores problemas (21%), e custo de vida, corrupção e impostos empatam com 13%.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "O Povo",
+     "url": "https://www.opovo.com.br/noticias/politica/2026/12/28/nexus-terceiro-governo-lula-chega-a-reta-final-com-49-de-aprovacao-e-47-de-desaprovacao.html"
+    },
+    {
+     "nome": "ND+",
+     "url": "https://ndmais.com.br/politica/aprovacao-do-governo-lula-termina-mandato-dividida/"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "kassab-lula4-mais-amplo-judiciario",
+   "categoria": "brasil",
+   "data": "2026-12-28",
+   "simbolo": "Ks",
+   "nome": "Kassab",
+   "titulo": "Kassab diz que Lula 4 começa 'mais amplo' e quer fatiar a reforma do Judiciário",
+   "resumo": "Em entrevista à GloboNews nesta segunda (28), Gilberto Kassab, presidente do PSD e futuro ministro das Cidades, disse que 'o governo Lula 4 está começando mais amplo, do ponto de vista político', e citou como sinal o convite a Luiz Carlos Trabuco para a Fazenda, que mostraria prioridade para 'a responsabilidade fiscal, o controle de gastos' (Diário do Grande ABC). Ele contou que Lula ligou pessoalmente para convidá-lo, que Alckmin e o presidente do PT, Edinho Silva, também o procuraram, e que uma base maior daria 'uma tranquilidade maior para governar'. Kassab quer que o governo fatie a reforma do Judiciário e acelere partes dela, como idade mínima de 60 anos para a aposentadoria de juízes e quarentena antes de disputarem eleição ou advogarem. Para o comando do Congresso, vê Davi Alcolumbre como favorito no Senado, sem descartar Rogério Marinho e Tereza Cristina, e Hugo Motta como provável reeleito na Câmara, com apoio formal do PSD.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Diário do Grande ABC",
+     "url": "https://www.dgabc.com.br/Noticia/4376727/kassab-diz-que-convite-a-trabuco-e-ao-psd-mostra-que-novo-governo-lula-sera-mais-amplo"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "cuba-videos-falsos-ataque-2024",
+   "categoria": "misterios",
+   "data": "2026-12-28",
+   "simbolo": "Fk",
+   "nome": "Vídeos falsos",
+   "titulo": "Vídeos do 'bombardeio em Cuba' que viralizaram são de IA, de Israel e da Sérvia",
+   "resumo": "O ataque real da madrugada de segunda veio acompanhado de uma enxurrada de imagens falsas. A agência portuguesa Lusa mostrou que um vídeo viral de um caça sobrevoando o Capitólio de Havana e bombardeando o porto já circulava em julho, com mais de 2 milhões de visualizações, e tem 99,7% de chance de ter sido gerado ou manipulado por IA, segundo o detector Deploy Detect; a checadora espanhola Newtral achou uma 'explosão em Havana' com logo da BBC que é de uma fábrica de explosivos na Sérvia, no começo de dezembro, e uma 'multidão pedindo a Trump que liberte Cuba' feita com IA, com faixas que mudam de texto e rostos repetidos. Dias antes, já tinham rodado como 'aviões americanos sobre Cuba' um vídeo do ataque iraniano à base israelense de Nevatim, de outubro de 2024 (Animal Político), e 'sirenes antiaéreas' em Havana que eram de bombeiros atendendo o desabamento da fachada de um prédio abandonado na Habana Vieja (Newtral). No Brasil, a vereadora paulistana Zoe Martinez (PL), nascida em Cuba, postou no Instagram um vídeo de helicóptero atirando numa 'base militar em Havana' cujo nome pintado no muro é de uma base em Bayamo, desativada há décadas; ao Metrópoles, ela admitiu que o vídeo 'pode ter sido alterado'.",
+   "teoria": "A de que vídeos de caças sobre Havana, explosões, helicópteros de forças especiais e multidões pedindo intervenção mostram o ataque americano a Cuba e a reação dos cubanos.",
+   "fatos": "O ataque real foi um bombardeio a um estaleiro no porto de Havana, e os clipes checados por Lusa, Newtral e Animal Político são feitos com IA, anteriores ao ataque ou de outros países (Israel, Sérvia). Um comunicado que chamava os cubanos no exterior a 'defender a Revolução' foi desmentido pelo governo cubano, segundo a Newtral. Imagens novas que aparecerem merecem a mesma desconfiança até serem verificadas.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "DNoticias (Lusa Verifica)",
+     "url": "https://www.dnoticias.pt/2026/12/28/517685-e-falso-o-video-viral-do-bombardeamento-dos-eua-a-um-armazem-de-drones-em-cuba/"
+    },
+    {
+     "nome": "Newtral (explosão)",
+     "url": "https://www.newtral.es/ataque-eeuu-cuba-video/20261228/"
+    },
+    {
+     "nome": "Newtral (multidão com IA)",
+     "url": "https://www.newtral.es/manifestacion-cuba-ia-trump/20261228/"
+    },
+    {
+     "nome": "Newtral (sirenes)",
+     "url": "https://www.newtral.es/bulo-sirenas-antiaereas-la-habana-derrumbe/20261227/"
+    },
+    {
+     "nome": "Animal Político (via Yahoo)",
+     "url": "https://es-us.noticias.yahoo.com/video-muestra-ataque-estadounidense-cuba-070517266.html"
+    },
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/colunas/ramiro-brites/vereadora-cubana-de-sao-paulo-divulga-video-fake-de-ataque-dos-eua"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "cuba-wag-the-dog-epstein-el-sayed",
+   "categoria": "misterios",
+   "data": "2026-12-28",
+   "simbolo": "Wd",
+   "nome": "Mera Coincidência",
+   "titulo": "'Mera Coincidência'? Democratas dizem que ataque a Cuba serve para abafar Epstein",
+   "resumo": "Horas depois do bombardeio, a tese de que o ataque a Cuba é cortina de fumaça para os arquivos Epstein ganhou voz de políticos. O senador eleito por Michigan Abdul El-Sayed falou em operação 'Wag the Dog' (o filme de 1997 que no Brasil se chamou 'Mera Coincidência') e escreveu 'quantas vezes o mesmo homem pode abanar o cachorro?', e o deputado Dan Goldman postou 'o que diabos ele está escondendo nos arquivos Epstein??'. Eles ligam o timing à lei de transparência Epstein II, que o Congresso aprovou neste mês derrubando o veto de Trump e que deixa vítimas, procuradores estaduais e parlamentares processarem a Justiça por papéis retidos (Morning Honey, via AOL). El-Sayed, que vê o mesmo padrão em Venezuela e Irã, não apresentou prova da ligação, registrou a Michigan Public, com a AP.",
+   "teoria": "A de que Trump atacou Cuba para mudar de assunto, como faria sempre que os arquivos Epstein voltam ao noticiário, igual ao filme em que a Casa Branca inventa uma guerra para abafar um escândalo.",
+   "fatos": "Não há prova de ligação entre o ataque e os arquivos: o que existe são declarações de críticos de Trump e a coincidência de datas. A AP observa, por outro lado, que não está claro que Cuba tenha o programa de drones e mísseis descrito por Trump, nem que militares americanos tenham apontado ameaça cubana antes. Uma coisa não prova a outra.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Michigan Public (AP)",
+     "url": "https://www.michiganpublic.org/politics-government/2026-12-28/el-sayed-accuses-trump-administration-of-wag-the-dog-operation-in-cuba"
+    },
+    {
+     "nome": "AOL (Morning Honey)",
+     "url": "https://www.aol.com/articles/trump-faces-fresh-scrutiny-over-201533000.html"
+    }
+   ],
+   "adicionado_em": "2026-12-29"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-28",
-   "titulo": "Vega C tenta de novo lançar os seis satélites radar do IRIDE",
-   "descricao": "O voo VV31 sai de Kourou às 6h44 (mesmo horário de Brasília) com seis satélites radar Nimbus SAR do programa italiano IRIDE.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "Italpress",
-    "url": "https://www.italpress.com/il-28-dicembre-la-nuova-data-di-lancio-per-il-volo-vv31/"
-   }
-  },
-  {
-   "data": "2026-12-28",
-   "titulo": "Felipe VI abre as consultas para a investidura na Espanha",
-   "descricao": "O rei ouve os partidos em 28 e 29/12, com Feijóo por último, antes de indicar o candidato a premiê.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "elDiario.es",
-    "url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html"
-   }
-  },
-  {
-   "data": "2026-12-28",
-   "titulo": "Saem as correções da PaperCut para os zero-days",
-   "descricao": "Versões 26.0.8 e 25.0.15 do PaperCut NG/MF, às 23h UTC (20h de Brasília), para as falhas exploradas em ataques gerados por IA.",
-   "categoria": "tecnologia",
-   "fonte": {
-    "nome": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
-   }
-  },
-  {
-   "data": "2026-12-28",
-   "titulo": "Finlândia promete novidades sobre o míssil derrubado",
-   "descricao": "A Guarda de Fronteira disse que dá a próxima atualização da investigação na segunda (28), ou antes se surgir informação nova.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "Guarda de Fronteira da Finlândia (ePressi)",
-    "url": "https://www.epressi.com/tiedotteet/turvallisuus/the-finnish-border-guard-is-investigating-a-suspected-airspace-violation-of-23-december-2026.html"
-   }
-  },
   {
    "data": "2026-12-29",
    "titulo": "Caminhada espacial 104 liga a bomba nova da ISS",
@@ -21804,6 +22352,16 @@
    "fonte": {
     "nome": "Moncloa.com",
     "url": "https://www.moncloa.com/2026/12/27/ronda-consultas-felipe-vi-investidura-3494698"
+   }
+  },
+  {
+   "data": "2026-12-29",
+   "titulo": "Conselho de Segurança da ONU discute o ataque a Cuba",
+   "descricao": "Reunião de emergência às 10h de Nova York (12h em Brasília), pedida por Rússia e China.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "France 24",
+    "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
    }
   },
   {
@@ -21834,6 +22392,16 @@
    "fonte": {
     "nome": "Loudwire",
     "url": "https://loudwire.com/smashing-pumpkins-new-years-rockin-eve-2027-frank-iero/"
+   }
+  },
+  {
+   "data": "2027-01-01",
+   "titulo": "Pacote de chips vira lei sem a assinatura de Trump",
+   "descricao": "Pela AP, a Lei de Modernização dos Controles de Exportação, que proíbe vender chips Blackwell da Nvidia à China, passa a valer em 1º de janeiro (a Fox lembra que um 'veto de bolso' ainda é possível se o Congresso encerrar a sessão).",
+   "categoria": "tecnologia",
+   "fonte": {
+    "nome": "Scripps News (AP)",
+    "url": "https://www.scrippsnews.com/business/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him"
    }
   },
   {
@@ -21884,6 +22452,16 @@
    "fonte": {
     "nome": "Kyiv Independent",
     "url": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/"
+   }
+  },
+  {
+   "data": "2027-01-06",
+   "titulo": "Teste de abastecimento do foguete da Artemis III",
+   "descricao": "A NASA carrega hidrogênio e oxigênio líquidos no estágio central do SLS, na plataforma 39B, para testar os engates redesenhados; transmissão a partir das 9h de Brasília, com horário sujeito a mudança.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "NASA",
+    "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
    }
   },
   {
@@ -22047,6 +22625,16 @@
    }
   },
   {
+   "data": "2027-02-06",
+   "titulo": "Eclipse anular, o 'anel de fogo', cruza a América do Sul",
+   "descricao": "O anel passa por Chile, Argentina, Uruguai e uma faixa estreita do Sul do Brasil; no resto do país o eclipse é parcial (só olhe com filtro solar certificado).",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "Associated Press (via Phys.org)",
+    "url": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html"
+   }
+  },
+  {
    "data": "2027-02-10",
    "titulo": "Cometa Encke passa pelo periélio",
    "descricao": "O cometa 2P/Encke, que volta a cada 3,3 anos, chega ao ponto mais perto do Sol; pela Star Walk, no hemisfério sul dá para procurá-lo baixo a oeste depois do pôr do sol em janeiro e baixo a leste antes do amanhecer na segunda metade de fevereiro.",
@@ -22084,6 +22672,16 @@
    "fonte": {
     "nome": "Digital Trends",
     "url": "https://www.digitaltrends.com/gaming/netease-pulls-the-plug-on-destiny-rising-players-will-get-one-last-season-before-the-servers-go-dark-in-early-2027/"
+   }
+  },
+  {
+   "data": "2027-02-22",
+   "titulo": "Caso Megaspeed volta à Justiça de Singapura",
+   "descricao": "O processo contra a Megaspeed, acusada de repassar 576 servidores com chips da Nvidia, foi adiado para 22 de fevereiro.",
+   "categoria": "tecnologia",
+   "fonte": {
+    "nome": "ABC News (Austrália)",
+    "url": "https://www.abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558"
    }
   },
   {
@@ -23510,6 +24108,39 @@
    ],
    "certa": 0,
    "id": "ucrania-misseis-proprios-elektrodetal"
+  },
+  {
+   "pergunta": "No novo análogo de azul da Prússia da Universidade de Kyushu, que metal ocupa todos os sítios metálicos da rede cúbica?",
+   "opcoes": [
+    "Níquel",
+    "Ferro",
+    "Cobalto",
+    "Cobre"
+   ],
+   "certa": 0,
+   "id": "azul-prussia-so-niquel-protons"
+  },
+  {
+   "pergunta": "Quantos servidores com chips da Nvidia a Megaspeed é acusada, em Singapura, de ter repassado à Superphi?",
+   "opcoes": [
+    "576",
+    "64",
+    "1.000",
+    "2.500"
+   ],
+   "certa": 0,
+   "id": "megaspeed-acusada-singapura"
+  },
+  {
+   "pergunta": "O que Cuba anunciou horas depois do ataque americano ao porto de Havana?",
+   "opcoes": [
+    "O rompimento das relações diplomáticas com os EUA",
+    "Uma declaração formal de guerra aos EUA",
+    "A entrega de seus drones à ONU",
+    "A libertação de todos os presos políticos"
+   ],
+   "certa": 0,
+   "id": "eua-ataque-cuba-porto-havana"
   }
  ]
 }
