@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-29",
+ "atualizado_em": "2026-12-30",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-28"
+  "fim": "2026-12-29"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "vega-c-vv31-nimbus-em-orbita",
-  "azul-prussia-so-niquel-protons",
-  "hltv-top20-niko-15",
-  "megaspeed-acusada-singapura",
-  "eua-ataque-cuba-porto-havana",
-  "putin-stubb-kh101-sem-querer"
+  "eva104-laco-b-volta",
+  "ornl-polimero-transparente-opaco",
+  "google-roubo-codigo-modelos-ia",
+  "ceos-ia-depoimento-camara-9-fevereiro",
+  "danese-onu-cuba-ficcao-carta-conjunta",
+  "pnad-desemprego-5-0-menor-serie"
  ],
  "categorias": [
   {
@@ -22331,37 +22331,642 @@
     }
    ],
    "adicionado_em": "2026-12-29"
+  },
+  {
+   "id": "eva104-laco-b-volta",
+   "categoria": "espaco",
+   "data": "2026-12-29",
+   "simbolo": "Ev",
+   "nome": "Caminhada 104",
+   "titulo": "Caminhada 104 termina o conserto e o Laço B da ISS volta a funcionar",
+   "resumo": "Missão cumprida: Anil Menon, da NASA, e Joshua Kutryk, da agência espacial canadense, saíram da ISS às 9h06 de Brasília desta terça (29) e voltaram às 15h33, depois de 6h27 de caminhada. Eles ligaram as quatro linhas de fluido que faltavam na bomba reserva instalada no domingo, levaram a bomba quebrada para uma plataforma de armazenamento externa na treliça de bombordo e arrumaram a área de trabalho. Em seguida, o controle em solo ligou a bomba nova e, nas palavras da NASA, 'o Laço B de resfriamento está operando normalmente' (ele tinha parado sozinho no dia 21). Nos próximos dias as equipes vão religar os sistemas não essenciais e os experimentos desligados de propósito desde a pane; segundo a NASA, foi a 8ª caminhada de Menon, a 5ª de Kutryk e a 289ª dedicada à montagem e manutenção da estação.",
+   "corpo": "Terra",
+   "angulo_quimico": "Os laços externos da ISS circulam amônia, que recolhe o calor dos trocadores ligados aos circuitos internos de água e o despeja no espaço pelos radiadores. Com a bomba nova girando, os dois laços (A e B) voltam a dividir essa carga, e a estação deixa de depender de um só.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "NASA (blog da estação)",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/"
+    },
+    {
+     "nome": "NASA (início da caminhada)",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "skyfall-escudo-termico-cpica",
+   "categoria": "espaco",
+   "data": "2026-12-29",
+   "simbolo": "Sk",
+   "nome": "Escudo do SkyFall",
+   "titulo": "NASA fabrica o escudo térmico de 2,65 m da cápsula dos helicópteros de Marte",
+   "resumo": "O Centro Ames da NASA, no Vale do Silício, está fabricando, usinando e integrando o escudo térmico do SkyFall, a missão do JPL com a AeroVironment que leva três helicópteros numa cápsula até Marte e os solta ainda no ar, contou a NASA nesta terça (29). O aeroshell tem 2,65 m de diâmetro, mais de cinco vezes o maior escudo térmico que o Ames já tinha construído. A parte da frente, que encara o calor da entrada, é de C-PICA (ablador de carbono impregnado com resina fenólica, na versão 'conformável'), material do próprio Ames que, segundo a NASA, é mais barato e isola melhor que o do escudo do Perseverance e do Curiosity; a traseira usa MERINO, outro material da casa, proposto em 2023, que deve poupar umas quatro semanas e cerca de US$ 1 milhão. Os helicópteros, herdeiros do Ingenuity, vão procurar gelo no subsolo, colher dados da atmosfera e testar reconhecimento e mapeamento aéreo; a chegada a Marte está prevista para 2030.",
+   "corpo": "Marte",
+   "angulo_quimico": "PICA é um ablador: fibra de carbono impregnada de resina fenólica que, no calor da entrada, se decompõe (pirólise) e vira uma camada de carvão, enquanto os gases liberados carregam calor para longe da cápsula. O material se sacrifica aos poucos, e o que importa é que pouco calor chegue ao lado de dentro, daí a vantagem de um isolante mais eficiente.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASA Science (blog de Marte)",
+     "url": "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "starliner1-abastecimento-kennedy",
+   "categoria": "espaco",
+   "data": "2026-12-29",
+   "simbolo": "SL",
+   "nome": "Starliner-1",
+   "titulo": "Boeing começa a abastecer a Starliner-1, que tem lançamento marcado para 19/1",
+   "resumo": "A Boeing começou nesta semana vários dias de abastecimento da cápsula da missão Starliner-1, no prédio de processamento da empresa no Centro Espacial Kennedy, contou a NASA nesta terça (29). Primeiro a equipe purga o sistema de propulsão com nitrogênio; depois carrega monometil-hidrazina (combustível) e tetróxido de nitrogênio (oxidante) nos tanques dos módulos de tripulação e de serviço. Terminado isso, a nave vai num transportador até a plataforma e é içada ao topo do Atlas V; o lançamento, do Complexo 41 de Cabo Canaveral, está marcado para não antes de 19 de janeiro, às 16h35 de Brasília. É uma missão de avaliação de engenharia rumo à ISS, com testes que forçam de propósito a propulsão além de um voo normal para conferir as melhorias térmicas nos propulsores e as novas vedações do sistema de hélio feitas depois do voo de teste tripulado; a volta termina com pouso no oeste dos EUA.",
+   "angulo_quimico": "Monometil-hidrazina (CH₃NHNH₂) e tetróxido de nitrogênio (N₂O₄) são hipergólicos: pegam fogo sozinhos ao se tocar, sem sistema de ignição, e podem ficar guardados nos tanques por muito tempo. Por isso são a dupla clássica de naves que precisam ligar e desligar propulsores muitas vezes ao longo da missão.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "NASA (Commercial Crew)",
+     "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "ornl-polimero-transparente-opaco",
+   "categoria": "quimica",
+   "data": "2026-12-29",
+   "simbolo": "Bo",
+   "nome": "Polímero camaleão",
+   "titulo": "Polímero do ORNL fica turvo ao ser esticado e volta a ficar transparente",
+   "resumo": "O Laboratório Nacional de Oak Ridge (ORNL), nos EUA, divulgou nesta terça (29) um material que fica turvo quando esticado e clareia de novo quando solto, descrito na ACS Nano (o artigo saiu online em 25 de junho; o anúncio do laboratório é de agora). É um polímero com dois blocos rígidos nas pontas, em que um éster borônico está ligado a nanopartículas, e um bloco central elástico, sem partículas; nas interfaces polímero–nanopartícula convivem ligações covalentes fortes, que dão estabilidade, e ligações de hidrogênio dinâmicas, que se rompem e se refazem sob tensão. Esticado, as nanopartículas se alinham em microrrugas que espalham a luz; solto, as estruturas relaxam, as rugas somem e o material volta a ser transparente, por mais de 100 ciclos sem fadiga nem falha, segundo o ORNL. A equipe, liderada por Anisur Rahman, rodou simulações de dinâmica molecular com uns 250 mil átomos no supercomputador Frontier, pediu patente e cita como usos janelas que controlam luz e calor, garras de robótica mole, sensores de deformação e telas que escondem informação rapidamente.",
+   "angulo_quimico": "Transparência é ausência de espalhamento: com a superfície lisa e as partículas bem distribuídas, a luz passa reto; quando surgem rugas e interfaces em escala de mícrons, ela é desviada para todos os lados, como num vidro jateado. A dupla covalente + ligação de hidrogênio é a receita clássica de material adaptativo: a parte fixa guarda a forma e a parte reversível absorve a deformação e deixa o sistema voltar.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "ORNL",
+     "url": "https://www.ornl.gov/news/strain-turns-material-from-clear-to-cloudy-and-back-again/"
+    },
+    {
+     "nome": "ACS Nano",
+     "url": "https://doi.org/10.1021/acsnano.5c22664"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "jwst-cn-pah-ngc7027",
+   "categoria": "quimica",
+   "data": "2026-12-28",
+   "simbolo": "CN",
+   "nome": "CN-PAHs",
+   "titulo": "Webb vê provável sinal de PAHs com grupo ciano numa nebulosa planetária",
+   "resumo": "Uma equipe liderada por Vincent Esposito, da Universidade Chapman (EUA), com NASA Ames, o laboratório HFML-FELIX (Holanda), a Universidade do Mississippi, o MIT e o Centro de Astrofísica Harvard & Smithsonian, juntou laboratório e telescópio, contou a universidade nesta segunda (28). Na Nature Communications, eles descrevem as assinaturas no infravermelho dos estiramentos C≡N e C–D de hidrocarbonetos policíclicos aromáticos (PAHs) com grupo ciano (CN-PAHs) e deuterados (D-PAHs). Na Astronomy & Astrophysics (artigo de Boersma e colegas, online desde o dia 17), comparam isso com um espectro de 1 a 5,3 μm do NIRSpec, do Webb, da nebulosa planetária NGC 7027, a 'Inseto-Joia', e relatam o que seria a primeira detecção de CN-PAHs no infravermelho; o próprio título chama a detecção de 'plausível', e o texto da universidade, de provisória. 'Esses achados abrem uma nova janela para entender como moléculas complexas de carbono evoluem pelo universo', disse Esposito.",
+   "corpo": "NGC 7027",
+   "angulo_quimico": "O C≡N e o C–D vibram na mesma faixa estreita, perto de 4,4–4,6 μm, longe do C–H aromático (3,3 μm); o C–D cai ali porque o deutério tem o dobro da massa do hidrogênio e vibra mais devagar (efeito isotópico). Por isso medir as duas assinaturas em laboratório é essencial para não confundir uma com a outra no espectro do Webb.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Phys.org (Universidade Chapman)",
+     "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html"
+    },
+    {
+     "nome": "Astronomy & Astrophysics",
+     "url": "https://doi.org/10.1051/0004-6361/202663261"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "stm-co-escada-vibracional",
+   "categoria": "quimica",
+   "data": "2026-12-28",
+   "simbolo": "CO",
+   "nome": "Escada vibracional",
+   "titulo": "Ponta de microscópio faz o CO subir a 'escada' de vibração degrau por degrau",
+   "resumo": "Pesquisadores do Instituto de Ciência Molecular (IMS), no Japão (Tatsuto Mochizuki, Shota Takahashi, Atsunori Sakurai e Toshiki Sugimoto), usaram a ponta metálica de um microscópio de tunelamento (STM) para concentrar luz infravermelha média no vão minúsculo entre a ponta e a amostra, em estudo na Physical Review Letters (online no dia 23, divulgado nesta segunda, 28). A amostra era monóxido de carbono adsorvido numa superfície de platina Pt(111), e a leitura foi feita por espectroscopia de geração de soma de frequências amplificada pela ponta (TE-SFG). Com pulsos fracos só aparecia a transição 0→1 do estiramento C–O; aumentando a energia, surgiram em sequência as transições 1→2, 2→3 e 3→4, cada uma numa frequência um pouco mais baixa, sinal de que a molécula subia a 'escada' vibracional degrau por degrau, algo que, segundo os autores, nunca tinha sido visto em nanoescala com amplificação pela ponta. O salto de v=0 a v=4 equivale em energia a uns 10.000 K (é uma conversão, não a temperatura da amostra), e o grupo vê nisso um passo para controlar reações químicas com luz.",
+   "angulo_quimico": "Cada degrau fica em frequência mais baixa por causa da anarmonicidade: uma ligação real não é uma mola perfeita, e os níveis de vibração se aproximam à medida que se sobe rumo à dissociação (potencial de Morse). Bombear energia numa ligação específica até perto da quebra é o velho sonho da química seletiva por modo.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Phys.org (Institutos Nacionais de Ciências Naturais)",
+     "url": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html"
+    },
+    {
+     "nome": "Physical Review Letters",
+     "url": "https://doi.org/10.1103/26tr-1jdy"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "hltv-top20-heavygod-14",
+   "categoria": "games",
+   "data": "2026-12-29",
+   "simbolo": "Hg",
+   "nome": "HeavyGod 14º",
+   "titulo": "Israelense HeavyGod, da G2, estreia no top 20 da HLTV em 14º lugar",
+   "resumo": "A HLTV revelou nesta terça (29) o 14º melhor jogador de CS2 de 2026: o israelense Nikita 'HeavyGod' Martynenko, de 24 anos, da G2, que estreia na lista depois de ficar de fora por pouco em 2025. O argumento foi crescer nos jogos grandes: rating de 1,25 nos Majors e 1,09 contra times do top 5, com três prêmios de EVP no ano, dois deles em Majors (Colônia e Singapura). A G2 foi vice no FISSURE Playground 3 e terceira no Major de Singapura, vencendo a 1win numa inédita disputa de 3º lugar. O ponto fraco, segundo a própria HLTV, foram os playoffs: 1,06 em 27 mapas, empatado como o segundo pior número do top 20. No ritmo de um nome por dia, o 13º deve sair nesta quarta (30).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "HLTV",
+     "url": "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "survivalists-gratis-epic",
+   "categoria": "games",
+   "data": "2026-12-29",
+   "simbolo": "Sv",
+   "nome": "The Survivalists",
+   "titulo": "The Survivalists, da Team17, está grátis na Epic até as 13h desta quarta",
+   "resumo": "O 14º jogo misterioso da promoção de fim de ano da Epic é The Survivalists, da Team17, a mesma de The Escapists: liberou nesta terça (29), às 13h de Brasília, e dá para resgatar e ficar com ele para sempre até as 13h desta quarta (30). É um jogo de sobrevivência visto de cima, em pixel art, numa cadeia de ilhas geradas proceduralmente: você coleta recursos, constrói abrigo, faz ferramentas e explora templos labirínticos, sozinho ou com até três amigos online. O charme é domesticar os macacos da ilha, que aprendem imitando você e passam a cortar lenha e carregar material pelo acampamento. Lançado em 2020, tem 84% de avaliações positivas na Steam, segundo a PC Games alemã.",
+   "angulo_quimico": "Madeira, a base de qualquer acampamento de sobrevivência, é basicamente celulose (um polímero de glicose), hemicelulose e lignina. Na fogueira, primeiro ela sofre pirólise e solta gases inflamáveis, e são esses gases que queimam na chama.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "ComicBook",
+     "url": "https://comicbook.com/gaming/news/epic-games-store-launcher-pc-game-free-december-29-2026/"
+    },
+    {
+     "nome": "Gazette Games",
+     "url": "https://www.gazettegames.com/news/epic-games-store-the-survivalists-free-december-29-2026/"
+    },
+    {
+     "nome": "PC Games",
+     "url": "https://www.pcgames.de/Epic-Games-Store-Software-269112/News/New-free-game-The-Survivalists-1563506/"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "dark-heresy-adiado-fevereiro",
+   "categoria": "games",
+   "data": "2026-12-29",
+   "simbolo": "Dh",
+   "nome": "Dark Heresy",
+   "titulo": "Warhammer 40,000: Dark Heresy, RPG da Owlcat, é adiado para 25 de fevereiro",
+   "resumo": "A Owlcat Games adiou nesta terça (29) o Warhammer 40,000: Dark Heresy de 28 de janeiro para 25 de fevereiro de 2027, no PC, PS5 e Xbox Series; a versão de Switch 2 segue sem data. É o RPG de turno com visão isométrica que sucede o Rogue Trader (2023): você é um inquisidor investigando desaparecimentos, cultos e heresias no Setor Calixis, com sistema de cobertura refeito e companheiros com agenda própria. Na justificativa, o estúdio brincou que o setor está 'infestado de heresia e de problemas de polimento' que ainda precisam ser resolvidos, e disse querer o jogo pronto para o maior número possível de jogadores no primeiro dia. O beta fechado no PC foi esticado até 11 de fevereiro, e os pacotes de fundador, a partir de US$ 39,99, ficam à venda até 4 de fevereiro.",
+   "angulo_quimico": "Em Warhammer 40,000, os lança-chamas queimam 'promethium', um combustível fictício. O promécio de verdade é o elemento 61, uma terra-rara sem nenhum isótopo estável: quase não existe na natureza e é obtido em reatores nucleares.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Game Rant",
+     "url": "https://gamerant.com/warhammer-40k-dark-heresy-release-date-delayed/"
+    },
+    {
+     "nome": "Bleeding Cool",
+     "url": "https://bleedingcool.com/games/warhammer-40000-dark-heresy-delayed-until-february-25th/"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "gta-vi-natal-alinea-65-milhoes",
+   "categoria": "games",
+   "data": "2026-12-29",
+   "simbolo": "Gt",
+   "nome": "GTA VI",
+   "titulo": "Estimativa: GTA VI vendeu 2,5 milhões no Natal e já somaria 65,4 milhões",
+   "resumo": "Pelas estimativas da Alinea Analytics divulgadas nesta terça (29) por Rhys Elliott, chefe de análise de mercado da empresa, o GTA VI faturou US$ 203,9 milhões com 2,5 milhões de cópias no PlayStation e no Xbox entre 22 e 28 de dezembro, a semana do Natal. Os outros quatro do top 5 da semana (EA Sports FC 27, Madden NFL 27, NBA 2K27 e College Football 27) somaram US$ 56,5 milhões, ou seja, o GTA fez 3,6 vezes os quatro juntos; só no dia 26 teriam sido quase 1 milhão de cópias. Segundo o Tech4Gamers, o total já chega a 65,4 milhões de cópias e US$ 5,7 bilhões de receita bruta; no fim de novembro, a mesma Alinea falava em 53 milhões. São estimativas de uma consultoria, não números oficiais da Take-Two.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Tech4Gamers",
+     "url": "https://tech4gamers.com/gta-6-holiday-season"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "gta-vi-processo-boobie-ike",
+   "categoria": "games",
+   "data": "2026-12-29",
+   "simbolo": "Bi",
+   "nome": "Boobie Ike",
+   "titulo": "Ator processa a Rockstar e diz que o Boobie Ike do GTA VI tem a cara dele",
+   "resumo": "O ator George Anthony Richardson processou a Rockstar e a Take-Two num tribunal de Nova York, na semana passada, dizendo que o Boobie Ike, um dos personagens principais do GTA VI, usa a aparência dele sem o crédito e o pagamento devidos; o caso repercutiu nesta terça (29), com reportagem do Kotaku. Ele conta que tinha um contrato de 2022 para o jogo com trabalho de voz e escaneamento por câmeras, mas foi classificado como 'população local', a categoria das vozes de pedestres que passam por Leonida, quando deveria ter sido 'ator principal'. Segundo o processo, quando ele perguntou, a diretora de elenco respondeu que a imagem dele não estava sendo usada e que só a voz entraria no jogo. Mike Forbs, que dá voz ao Boobie Ike, ironizou no X: 'Este é o verdadeiro Boobie Ike'. Rockstar e Take-Two não comentaram, e nada foi provado ainda.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Kotaku",
+     "url": "https://kotaku.com/actor-sues-rockstar-games-claiming-his-likeness-was-used-for-a-main-character-in-gta-6-2001014446"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "google-roubo-codigo-modelos-ia",
+   "categoria": "tecnologia",
+   "data": "2026-12-29",
+   "simbolo": "Gg",
+   "nome": "Google invadido",
+   "titulo": "Google diz que hacker copiou o código de dois modelos de IA no Natal",
+   "resumo": "A Alphabet informou nesta terça (29), em comunicado à SEC (a CVM americana), que um invasor explorou uma vulnerabilidade envolvendo a credencial de um funcionário e entrou num ambiente de testes na nuvem onde ficavam modelos de IA do Google, nos dias 24 e 25 de dezembro. Ele levou cópias do código de versões de dois modelos de IA da empresa; segundo a empresa, não há sinal de adulteração, de participação de alguém de dentro nem de acesso a dados de clientes, usuários ou de treinamento, e nada indica que outros modelos, incluindo os da próxima geração ainda não lançados, tenham sido acessados. O acesso foi bloqueado, os produtos seguem funcionando normalmente e a polícia investiga; ninguém foi apontado como autor. Pela CNBC, as ações da Alphabet caíram 1,6% no dia, enquanto as de CrowdStrike e Palo Alto Networks, de cibersegurança, subiram cerca de 1,5%.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "CNBC",
+     "url": "https://cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+    },
+    {
+     "nome": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "ceos-ia-depoimento-camara-9-fevereiro",
+   "categoria": "tecnologia",
+   "data": "2026-12-29",
+   "simbolo": "Ce",
+   "nome": "CEOs depõem",
+   "titulo": "Musk, Altman, Zuckerberg, Amodei e Pichai vão depor juntos no Congresso",
+   "resumo": "O democrata Frank Pallone, que vai presidir a Comissão de Energia e Comércio da Câmara dos EUA, anunciou nesta terça (29) que os chefes da Anthropic (Dario Amodei), da Alphabet (Sundar Pichai), da Meta (Mark Zuckerberg), da OpenAI (Sam Altman) e da SpaceX (Elon Musk) vão depor juntos na comissão em 9 de fevereiro. 'O povo americano quer que o Congresso estabeleça as regras do jogo para a IA, e estamos prontos para entregar limites fortes e aplicáveis', disse Pallone. No mesmo dia, Bernie Sanders, que vai comandar a comissão de Saúde, Educação, Trabalho e Previdência do Senado, mandou carta aos cinco e também a Satya Nadella, da Microsoft, pedindo depoimento público em data a definir: 'sem controle, os sistemas avançados de IA que suas empresas desenvolvem podem destruir dezenas de milhões de empregos'. Os democratas, que ganharam as duas casas na eleição de 2026, assumem o Congresso em 3 de janeiro.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+    },
+    {
+     "nome": "UPI",
+     "url": "https://www.upi.com/Top_News/US/2026/12/29/5-ai-leaders-testify-congress/6651798567095/"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "nvidia-reuters-clientes-rivais-tpu",
+   "categoria": "tecnologia",
+   "data": "2026-12-29",
+   "simbolo": "Nv",
+   "nome": "Nvidia x rivais",
+   "titulo": "Reuters: clientes perdem o medo de largar a Nvidia, e o Google encosta",
+   "resumo": "Reportagem da Reuters publicada nesta terça (29) diz que o domínio da Nvidia está afrouxando: clientes que evitavam fabricantes rivais por medo de perder acesso aos chips da empresa agora consideram AMD e Google, e softwares assistidos por IA facilitam depender menos do CUDA, segundo três especialistas. Duas fontes disseram que o Google, que passou a vender seus chips de IA (as TPUs) fora dos próprios data centers, deve ter em 2027 volume de produção na TSMC parecido com o da Nvidia, e outra contou que a Meta topou alugar a maior parte da capacidade de TPUs de 2027 da Crux AI, parceria do Google com a Blackstone. Um executivo do setor chamou o efeito de 'terremoto', e Judson Althoff, da Microsoft, disse que a empresa não quer 'ficar refém de um único fornecedor'. A Nvidia, que ainda prevê alta de 75% na receita no próximo ano fiscal, não comentou o acordo da Meta; o texto liga a mudança também à crise de liderança de Jensen Huang e à pressão de parlamentares sobre o desvio de chips para a China.",
+   "angulo_quimico": "Os chips de ponta, de TPUs a GPUs, são gravados com luz ultravioleta extrema de 13,5 nm, que nasce quando um laser vaporiza gotículas de estanho e as transforma em plasma.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "BNN Bloomberg (Reuters)",
+     "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/"
+    },
+    {
+     "nome": "Global Banking & Finance (Reuters)",
+     "url": "https://www.globalbankingandfinance.com/nvidias-grip-ai-market-loosens-huangs-troubles-persist/"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "wyoming-emergencia-ataques-ia",
+   "categoria": "tecnologia",
+   "data": "2026-12-28",
+   "simbolo": "Wy",
+   "nome": "Wyoming",
+   "titulo": "Wyoming decreta emergência após ciberataques com IA e chama a Guarda Nacional",
+   "resumo": "O governador do Wyoming, Mark Gordon, decretou emergência na segunda (28) por causa de uma série de ciberataques contra sistemas do estado em dezembro: um deles atrasou pagamentos a fornecedores, e o do dia 25, por volta das 2h, levou dados pessoais de servidores e de cidadãos, em quantidade ainda desconhecida. O diretor de tecnologia do estado, Jeff Clines, disse que houve ajuda de IA, pela velocidade e sofisticação dos ataques; segundo o The Next Web, ele falou dos ataques dos dias 20 e 25, enquanto a ABC News cita só o de 25. O decreto põe a Guarda Nacional para trabalhar em cibersegurança (cinco membros começaram na segunda), cerca de seis pessoas da CISA, a agência federal de cibersegurança, ajudam, e não houve ransomware. Pelo The Next Web, é o quarto estado americano a declarar emergência cibernética neste mês, depois de Maryland, Missouri e Kansas.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard"
+    },
+    {
+     "nome": "ABC News (via Yahoo)",
+     "url": "https://www.yahoo.com/news/us/articles/wyoming-declares-state-emergency-string-190112572.html"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "suki-ewers-mazzy-star-morre",
+   "categoria": "rock",
+   "data": "2026-12-28",
+   "simbolo": "Mz",
+   "nome": "Suki Ewers",
+   "titulo": "Morre Suki Ewers, cofundadora do Mazzy Star, a banda de 'Fade Into You', aos 66",
+   "resumo": "Suki Ewers, tecladista, guitarrista e baixista que ajudou a fundar o Mazzy Star, morreu no domingo (27), aos 66 anos; a banda anunciou na segunda (28): 'Perdemos uma verdadeira artista. Ontem de manhã nos despedimos da incrivelmente talentosa Suki Ewers'. Ela entrou nos anos 1980 no Opal, a banda de David Roback que, com a chegada de Hope Sandoval aos vocais, virou o Mazzy Star do clássico alternativo 'Fade Into You' (1993), e estava na formação que voltou aos palcos nos anos 2010. Também liderou o Anemone nos anos 90 e lançou discos solo, o último deles, 'Strange Lullaby', em 2025.",
+   "ouvir": "She Hangs Brightly (1990), a estreia do Mazzy Star, com Suki Ewers na banda",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Complex",
+     "url": "https://www.complex.com/music/a/treyalston/suki-ewers-mazzy-star-death-66"
+    },
+    {
+     "nome": "Noise11",
+     "url": "https://www.noise11.com/news/suki-ewers-mazzy-star-dies-20261230"
+    },
+    {
+     "nome": "Vice",
+     "url": "https://www.vice.com/en/article/founding-member-of-90s-rock-band-behind-fade-into-you-dies-at-66/"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "burning-witches-kim-jennett",
+   "categoria": "rock",
+   "data": "2026-12-29",
+   "simbolo": "Bw",
+   "nome": "Burning Witches",
+   "titulo": "Burning Witches, o metal suíço só de mulheres, apresenta a nova vocalista",
+   "resumo": "As suíças do Burning Witches anunciaram nesta terça (29) a britânica Kim Jennett como nova vocalista. Ela substitui a holandesa Laura Guldemond, que saiu em outubro depois de sete anos e quatro discos, dizendo que 'não há ressentimentos'; nos últimos shows de 2026, quem cantou foi Jennifer Gruber, do Fireborn. 'Ela traz uma voz incrível, uma extensão vocal impressionante e seu poder enfeitiçante ao nosso coven', escreveu a banda, que promete 'mais notícias e magia musical em janeiro'. Kim, que segundo a Rádio Rock já cantou no The Voice UK em 2021 com uma versão pesada de 'Losing My Religion', do R.E.M., disse que mal pode esperar para botar pra quebrar com os fãs em 2027.",
+   "ouvir": "The Witch of the North (2021), da fase com Laura Guldemond",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Metal Anarchy",
+     "url": "https://metalanarchy.com/2026/12/29/burning-witches-recruit-kim-jennett-as-their-new-singer/"
+    },
+    {
+     "nome": "Rádio Rock",
+     "url": "https://www.radiorock.com.br/en/news/burning-witches-kim-jennett-new-singer"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "king-crimson-court-mix-1969-2018",
+   "categoria": "rock",
+   "data": "2026-12-29",
+   "simbolo": "Kc",
+   "nome": "King Crimson",
+   "titulo": "King Crimson mistura 1969 e 2018 numa nova 'The Court of the Crimson King'",
+   "resumo": "O King Crimson soltou nesta terça (29) uma nova mixagem de 'The Court of the Crimson King' que pega a voz de Greg Lake e a flauta de Ian McDonald da gravação original de 1969 e junta com uma apresentação ao vivo da formação de sete músicos de 2018, com Robert Fripp e Jakko Jakszyk nas guitarras, Mel Collins nos sopros, Tony Levin no baixo e três bateristas, entre eles Pat Mastelotto e Gavin Harrison. Faz parte da série 'Stormy Mondays', de tomadas alternativas, ensaios e improvisos garimpados por Alex 'Stormy' Mundy, e a faixa completa está para baixar no DGM Live, o site oficial da banda. Segundo a Consequence, Jakszyk contou em julho de 2025 que a banda trabalhava num disco de estúdio, sem novidades desde então. É a faixa-título do disco de estreia, tido como marco zero do rock progressivo, cujo baterista, Michael Giles, morreu em novembro.",
+   "ouvir": "In the Court of the Crimson King (1969)",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Consequence",
+     "url": "https://consequence.net/2026/12/king-crimson-the-court-of-the-crimson-king-2026-mix/"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "mastodon-troy-sanders-merch",
+   "categoria": "rock",
+   "data": "2026-12-28",
+   "simbolo": "Ms",
+   "nome": "Troy Sanders",
+   "titulo": "Troy Sanders, do Mastodon: 'o grosso do nosso sustento vem das camisetas'",
+   "resumo": "No podcast de Bob Lefsetz, repercutido pela Consequence na segunda (28), o baixista e vocalista do Mastodon, Troy Sanders, abriu as contas da banda: 'o grosso do nosso sustento vem do merchandising'. Segundo ele, o disco virou 'um panfleto' para levar gente ao show, e quem vai ao show compra camiseta; já o streaming paga 'uma fração de centavos' que não faz nem cócegas nas prestações da casa e do carro de cada um. A estabilidade financeira só veio depois de 'Crack the Skye' (2009), que permitiu aos integrantes comprar casas modestas perto de Atlanta, e no começo tudo era dividido em quatro partes iguais, de camiseta a bilheteria. A banda tem turnê pelo Reino Unido e pela Europa a partir de março e, em outubro de 2027, abre com o Alice in Chains os shows do Faith No More no Brasil.",
+   "ouvir": "Crack the Skye (2009)",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Consequence",
+     "url": "https://consequence.net/2026/12/mastodons-troy-sanders-breaks-down-band-finances/"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "cs-onu-cuba-sem-acao-waltz-guterres",
+   "categoria": "mundo",
+   "data": "2026-12-29",
+   "simbolo": "On",
+   "nome": "ONU e Cuba",
+   "titulo": "Na ONU, Waltz defende ataque a Cuba, fica isolado e o Conselho termina sem ação",
+   "resumo": "Na sessão de emergência desta terça (29), o embaixador americano Mike Waltz disse que Trump fez muito bem em dar a ordem ('damn right', nas palavras dele), mostrou mapas, gráficos e fotos do que seriam barcos-drone cubanos ('não são o tipo de coisa que se constrói para fins pacíficos'), afirmou sem apresentar prova que Cuba teve ajuda do Irã e avisou: 'Não vou receber lição de moral' (AP, via Philadelphia Inquirer; a AP não conseguiu confirmar as imagens). O embaixador cubano, Ernesto Soberón Guzmán, respondeu que Cuba 'não adquiriu nem desenvolveu armas ofensivas' para atacar os EUA, e Guterres, em fim de mandato, pediu que 'todos recuem de novas ações militares', no que disse ser provavelmente sua última fala no Conselho (CNN Brasil). China e Rússia condenaram o ataque, com o chinês Fu Cong chamando de 'totalmente sem fundamento' a acusação de espionagem chinesa na ilha; a embaixadora britânica disse não ter visto provas que justificassem a ação pelo direito internacional, a Dinamarca falou em 'precedente perigoso', e a exceção foi a Colômbia, cujo embaixador disse aos cubanos que 'o som da liberdade está chegando' (Storm Media, com AP). Como os EUA têm poder de veto, a reunião acabou sem nenhuma ação. Em Havana, mais de 24 horas depois do rompimento, os diplomatas dos dois países seguiam nas embaixadas, e Cuba ainda não tinha marcado prazo para a saída dos americanos (Inquirer).",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Philadelphia Inquirer (AP)",
+     "url": "https://www.inquirer.com/news/nation-world/us-cuba-attack-un-security-council-emergency-meeting-waltz-guzman-russia-20261229.html"
+    },
+    {
+     "nome": "Storm Media (AP)",
+     "url": "https://world.storm.mg/articles/1195762"
+    },
+    {
+     "nome": "MS NOW",
+     "url": "https://www.ms.now/liveblog/cuba-trump-rubio-strike-live-updates"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://cnnbrasil.com.br/blogs/priscila-yazbek/internacional/em-gesto-a-cuba-embaixador-do-brasil-fara-discurso-em-espanhol-na-onu"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "felipe-vi-propoe-feijoo-investidura",
+   "categoria": "mundo",
+   "data": "2026-12-29",
+   "simbolo": "Fj",
+   "nome": "Feijóo",
+   "titulo": "Rei propõe Feijóo para a investidura, mas a data do debate ainda diverge",
+   "resumo": "Terminada a rodada de consultas, o rei Felipe VI propôs nesta terça (29) Alberto Núñez Feijóo, do PP, como candidato a presidente do governo espanhol, e quem anunciou foi a presidenta do Congresso, Cayetana Álvarez de Toledo, que quer o debate 'o quanto antes' (Ceuta Actualidad). Feijóo aceitou: 'É uma honra, a maior que pode receber alguém que dedicou toda a vida ao serviço público' (Diario de Avisos). A conta fecha: o Vox, com 52 deputados, e o UPN anunciaram apoio, e PP, Vox e UPN somam 186 cadeiras, dez acima da maioria absoluta (El Independiente); Abascal diz que vota em Feijóo mesmo sem acordo de programa, mas ainda não está decidido se o Vox entra no governo. A data é que diverge: o elDiarioAR e o Diario de Avisos cravam o debate em 12 e 13 de janeiro, enquanto o El Independiente e o Ceuta Actualidad dizem que ainda não há data, só a vontade do PP de votar na semana de 11 de janeiro, antes do Conselho Europeu de 21 e 22. Do outro lado, a socialista Francina Armengol disse ao rei temer um governo 'retrógrado'.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "El Independiente",
+     "url": "https://www.elindependiente.com/espana/2026/12/29/felipe-vi-propone-a-feijoo-para-que-se-someta-al-debate-de-investidura-para-ser-presidente-del-gobierno/"
+    },
+    {
+     "nome": "Ceuta Actualidad",
+     "url": "https://www.ceutaactualidad.com/politica/rey-felipe-vi-felipe-vi-propone-alberto-nunez-feijoo-como-candidato-presidencia-gobierno/20261229181547292535.html"
+    },
+    {
+     "nome": "Diario de Avisos",
+     "url": "https://diariodeavisos.elespanol.com/2026/12/feijoo-investidura-11-15-enero-2027/"
+    },
+    {
+     "nome": "elDiarioAR",
+     "url": "https://www.eldiarioar.com/mundo/felipe-vi-propuso-feijoo-presidente-gobierno-espanol-investidura-sera-12-13-enero_1_13765095.html"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "zelensky-70-misseis-tregua-ano-novo",
+   "categoria": "mundo",
+   "data": "2026-12-29",
+   "simbolo": "Tr",
+   "nome": "Trégua",
+   "titulo": "Zelensky vê 70 mísseis prontos antes da trégua de Ano-Novo, que começa quarta",
+   "resumo": "Citando a inteligência ucraniana, Zelensky disse nesta terça (29) que a Rússia preparou cerca de 70 mísseis para um 'ataque maciço' contra cidades ucranianas antes da trégua de Ano-Novo e insistiu que 'a segunda fase do cessar-fogo precisa acontecer' (AFP, via Arab News). Pela AFP e pelo TheJournal.ie, a pausa de 48 horas começa às 21h01 GMT desta quarta (30), 18h01 em Brasília, e vai até o mesmo horário de sexta; a AP falava antes em 31/12 a 2/1, e o Kyiv Independent lista de 30/12 a 1º/1. Trump anunciou que 700 prisioneiros de cada lado, 1.400 no total, serão trocados em Belarus em 30 e 31 de dezembro e chamou de 'a MAIOR troca de prisioneiros desta guerra terrível', mas, como lembra o TheJournal.ie, a troca de meados de dezembro já tinha libertado mais de 2 mil pessoas em dois dias. Enquanto isso, Kyiv vive apagões rotativos de até 21 horas por dia, e a empresa de água da capital recomendou guardar pelo menos três dias de reserva por pessoa (AFP).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Arab News (AFP)",
+     "url": "https://www.arabnews.com/world/zelensky-warns-russia-planning-massive-pre-ceasefire-attack-3018216"
+    },
+    {
+     "nome": "TheJournal.ie",
+     "url": "https://www.thejournal.ie/zelenskyy-says-russia-is-planning-massive-strike-ahead-of-new-year-ceasefire-7270996-Dec2026/"
+    },
+    {
+     "nome": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "danese-onu-cuba-ficcao-carta-conjunta",
+   "categoria": "brasil",
+   "data": "2026-12-29",
+   "simbolo": "It",
+   "nome": "Brasil na ONU",
+   "titulo": "Na ONU, Brasil chama de 'ficção' a justificativa dos EUA para atacar Cuba",
+   "resumo": "Sem direito a voto, já que não está no Conselho de Segurança, o Brasil falou na reunião desta terça (29) pela voz do embaixador Sérgio Danese: 'A justificativa para a ação militar de ontem nos parece, no mínimo, uma ficção', e 'a alegação de um país de que se sente ameaçado não justifica uma agressão militar' (Agência Brasil). Ele lembrou que o Conselho já ouviu falsidades sobre ameaças, como a das armas de destruição em massa (o argumento usado para invadir o Iraque em 2003), disse que 'a prática repetida de atos ilegais não cria leis nem uma ordem estável', que intervenções militares 'evocam capítulos dolorosos' da história da região, e citou a carta de Lula contra a paralisia do Conselho. Segundo fontes ouvidas pela CNN Brasil, o plano era fazer o discurso em espanhol, como gesto a Havana. Na noite anterior, o Itamaraty divulgou uma carta conjunta com Canadá e México, vizinhos e grandes parceiros dos EUA, com 'um apelo à moderação, à redução das tensões e à abstenção de novas ações militares', defesa da soberania cubana, prioridade à proteção de civis e à ajuda humanitária e a oferta de facilitar o diálogo com apoio da ONU (CNN Brasil).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/justificativa-dos-eua-para-atacar-cuba-e-ficcao-diz-brasil-na-onu"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://cnnbrasil.com.br/blogs/priscila-yazbek/internacional/em-gesto-a-cuba-embaixador-do-brasil-fara-discurso-em-espanhol-na-onu"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/politica/brasil-mexico-e-canada-se-unem-em-apelo-por-moderacao-e-uso-da-diplomacia-apos-ataques-dos-eua-a-cuba/"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "pnad-desemprego-5-0-menor-serie",
+   "categoria": "brasil",
+   "data": "2026-12-29",
+   "simbolo": "Pn",
+   "nome": "Desemprego",
+   "titulo": "Desemprego cai a 5,0% no trimestre até novembro, o menor desde 2012",
+   "resumo": "O IBGE divulgou nesta terça (29) que o desemprego ficou em 5,0% no trimestre de setembro a novembro, abaixo dos 5,1% do trimestre até outubro, que já igualavam a mínima da série da PNAD Contínua, iniciada em 2012, e dos 5,2% do mesmo período de 2025 (O Povo, Vermelho). São 5,5 milhões de pessoas procurando trabalho, 279 mil a menos em três meses, e 103,8 milhões de ocupados, acima do recorde de 103,7 milhões do trimestre anterior, com 316 mil a mais no trimestre e 775 mil a mais em um ano. O rendimento médio real chegou a R$ 3.843, também recorde segundo o Vermelho, com alta de 2,8% em 12 meses, e a massa de renda somou R$ 394 bilhões (+3,5%). A subutilização caiu para 12,7%, ou 14,4 milhões de pessoas, igualmente o menor nível da série (Vermelho).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "O Povo",
+     "url": "https://www.opovo.com.br/noticias/economia/2026/12/29/taxa-de-desemprego-no-brasil-cai-a-50-no-trimestre-ate-novembro-mostra-ibge.html"
+    },
+    {
+     "nome": "Vermelho",
+     "url": "https://vermelho.org.br/2026/12/29/brasil-tem-menor-desemprego-da-historia-aponta-ibge/"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "sp-mirante-37-2-iguala-recorde-dezembro",
+   "categoria": "brasil",
+   "data": "2026-12-29",
+   "simbolo": "Ca",
+   "nome": "Calorão",
+   "titulo": "SP marca 37,2 °C no Mirante e iguala o recorde de dezembro; quarta pode ter 38 °C",
+   "resumo": "O Mirante de Santana, estação oficial do Inmet na zona norte de São Paulo, marcou 37,2 °C às 16h desta terça (29), igualando o recorde de dezembro, de 28/12/2025, e a maior marca do ano, a de Interlagos no dia 26; segundo a Climatempo, seis das dez maiores temperaturas de dezembro em 83 anos de medição são deste mês. Para esta quarta (30), a Climatempo prevê 38 °C: com 37,3 °C cai o recorde de dezembro, e com 38 °C seria a maior temperatura já medida no Mirante, acima dos 37,8 °C de 17/10/2014. O Inmet renovou na terça o aviso vermelho, o nível mais alto, para cerca de 1.940 municípios em GO, DF, SP e RJ e em partes de PI, MT, MS, BA e TO, válido até quarta (CartaCapital). Uma frente fria chega ao litoral paulista no dia 31 com pancadas à tarde, mas na capital a chance de chuva na virada é baixa, e a Climatempo vê a onda de calor durando pelo menos até 7 de janeiro.",
+   "angulo_quimico": "A temperatura oficial é a do ar à sombra, medida num abrigo ventilado entre 1,25 m e 2 m do chão, por norma da Organização Meteorológica Mundial; asfalto e telhado ao sol ficam muito mais quentes que o número do boletim.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Climatempo",
+     "url": "https://www.climatempo.com.br/noticia/calor/calor-pode-chegar-aos-38c-em-sao-paulo-nesta-quarta-e-ser-recorde-historico-para-dezembro-em-83-anos"
+    },
+    {
+     "nome": "CartaCapital",
+     "url": "https://www.cartacapital.com.br/sociedade/onda-de-calor-coloca-1-940-municipios-sob-alerta-vermelho-do-inmet/"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "cuba-cobalto-teoria-ataque-vulcan",
+   "categoria": "misterios",
+   "data": "2026-12-28",
+   "simbolo": "Co",
+   "nome": "Cobalto",
+   "titulo": "Cuba foi atacada pelo cobalto? A teoria tem números reais, mas não fecha",
+   "resumo": "Depois do bombardeio, ganhou força a tese de que o alvo de verdade seria o cobalto e o níquel de Cuba: a ex-deputada republicana Marjorie Taylor Greene já tinha escrito, no dia 24, sobre o níquel e o cobalto cubanos e a demanda da IA ('estamos numa corrida contra a China'), segundo o Maghreb Emergent. No X, posts ligaram o ataque a um empréstimo condicional de US$ 620 milhões do Pentágono à Vulcan Elements, fabricante de ímãs que recebeu investimento da 1789 Capital, onde Donald Trump Jr. é sócio (IBTimes UK). Os números de fundo são reais: pelo Serviço Geológico dos EUA, Cuba tem cerca de 500 mil toneladas de reservas de cobalto, a quinta maior do mundo, contra 70 mil dos EUA, que importam 79% do que consomem; a mina de Moa, sociedade com a canadense Sherritt, produziu 2.728 toneladas de cobalto em 2025, segundo a Newsweek (o Maghreb Emergent fala em cerca de 2 mil, num mundo de 310 mil). E há um investidor ligado a Trump no setor: a Gillon Capital, de Ray Washburne, ex-integrante do governo Trump, tem acordo preliminar para ficar com 55% da Sherritt.",
+   "angulo_quimico": "Cobalto (Z = 27) é metal de transição, vizinho do ferro e do níquel na tabela, e não terra rara (essas são os lantanídeos, mais escândio e ítrio); vai em cátodos de baterias de íon-lítio e em superligas de turbinas. E o enxofre liberado numa licença para Moa tem razão de ser: vira ácido sulfúrico, que dissolve sob pressão o minério laterítico para separar níquel e cobalto.",
+   "teoria": "A de que Trump bombardeou Cuba para pôr a mão nas reservas de cobalto e níquel, metais de bateria e da corrida da IA com a China, ou até para favorecer negócios ligados à família, como a Vulcan Elements.",
+   "fatos": "O comunicado de Trump não fala em cobalto, e o alvo foi um estaleiro em Havana, a uns 800 km de Moa, que está parada desde o fim de junho por causa das sanções (Maghreb Emergent). A Vulcan faz ímãs de terras raras, não minera cobalto, não tem ligação conhecida com Cuba, e os 'US$ 670 milhões' que circulam somam o empréstimo com um aporte de US$ 50 milhões do Departamento de Comércio (IBTimes UK). Especialistas ouvidos pela Newsweek dizem não ver prova de que os minérios motivaram o ataque e lembram que 'bombardeios em Havana não convertem minério em participação acionária'; o acordo da Gillon ainda não foi fechado, e nada público mostra que tenha pesado na decisão.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/trump-cuba-strikes-pentagon-loan-vulcan-elements-1841366"
+    },
+    {
+     "nome": "Newsweek",
+     "url": "https://newsweek.com/trump-cuba-attack-cobalt-nickel-reserves-12881657"
+    },
+    {
+     "nome": "Maghreb Emergent",
+     "url": "https://maghrebemergent.news/fr/petrole-a-caracas-cobalt-a-la-havane-trump-frappe-encore-un-pays-au-sous-sol-convoite/"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "epstein-mcgee-doj-60-dias-sullivan",
+   "categoria": "misterios",
+   "data": "2026-12-29",
+   "simbolo": "Ep",
+   "nome": "Epstein",
+   "titulo": "Justiça dos EUA pede 60 dias, e não 30, para responder a vítima de Epstein",
+   "resumo": "Nesta terça (29), o Departamento de Justiça dos EUA entrou com uma manifestação de sete páginas pedindo ao juiz Emmet Sullivan, em Washington, que negue o pedido de Lara Blume McGee, sobrevivente de Epstein, para encurtar de 60 para 30 dias o prazo de resposta do governo, o que anteciparia a resposta de 19 de fevereiro para 20 de janeiro (Law Commentary). O governo diz que o juiz pode dar prioridade ao caso sem cortar o prazo, lembra que a lei de acesso à informação (FOIA) fixa 30 dias mas a nova lei de Epstein não fixa nenhum, e cita as festas, dúvidas constitucionais e a coordenação com outros processos para evitar 'uma correria desnecessária' (IBTimes UK). McGee processou o governo em 17 de dezembro, dia em que o Congresso derrubou o veto de Trump à Lei de Transparência II, e acusa o departamento de ter publicado nomes e fotos de vítimas enquanto escondia os de quem ajudou Epstein e Ghislaine Maxwell; correm ainda ações de três sobreviventes em Nova York, que dizem ter tido dados pessoais expostos, e do procurador-geral de Oklahoma, que quer os arquivos sem tarjas. Ela tem até esta quarta (30) para responder, e Sullivan ainda não decidiu nada.",
+   "teoria": "A de que o governo Trump está enrolando de propósito para não soltar os nomes de gente poderosa que cercava Epstein; a própria McGee diz que liberar tudo vai testar se as autoridades 'podem ou vão continuar a proteger outras pessoas poderosas' (Raw Story).",
+   "fatos": "O que está em jogo agora é só o calendário: o governo não pediu para arquivar o caso e diz que já cumpriu a lei anterior, tendo liberado cerca de 3,5 milhões de páginas em janeiro. Numa carta de 24/12, o procurador-geral associado Stanley Woodward negou ter retido indevidamente milhões de páginas e disse que a busca inicial incluiu documentos sem relação com Epstein ou Maxwell. Quem aparece nos papéis ainda não divulgados ninguém sabe, e o juiz não decidiu nem o prazo nem se mais documentos devem sair.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Law Commentary",
+     "url": "https://www.lawcommentary.com/articles/doj-epstein-files-lawsuit-lara-blume-mcgee"
+    },
+    {
+     "nome": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/epstein-survivor-doj-files-lawsuit-response-deadline-1841792"
+    },
+    {
+     "nome": "Raw Story",
+     "url": "https://www.rawstory.com/jeffrey-epstein-2678873145/"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "tenea-templo-duas-entradas-ctonico",
+   "categoria": "misterios",
+   "data": "2026-12-28",
+   "simbolo": "Te",
+   "nome": "Templo de Tenea",
+   "titulo": "Grécia acha templo arcaico de duas entradas, tipo ligado a cultos do submundo",
+   "resumo": "O Ministério da Cultura da Grécia anunciou na segunda (28) os achados da temporada de 2026 na antiga Tenea, em Chiliomodi, na Coríntia, sob a direção da arqueóloga Elena Korka: pela primeira vez foi escavado um templo do período arcaico na região, no alto de Kastraki-Dafnias, perto de Stefani, a 766 metros de altitude, com vista para a planície de Tenea (Ta Nea). O prédio é retangular, de 16,85 m por 9,5 m, orientado de leste a oeste, com uma entrada dupla a leste, dividida por uma coluna dórica fora do eixo, e outra entrada simples ao sul, arranjo que o jornal chama de 'raro'. Dentro, uma camada de destruição tinha telhas coríntias e cerâmica dos períodos arcaico, clássico e helenístico, sinal de que o telhado foi consertado séculos depois da construção. A equipe, que escava Tenea desde 2013, quer ampliar a área em volta do templo em 2027 (Arkeonews).",
+   "angulo_quimico": "O Arkeonews fala em telhas de verniz negro, e esse preto grego não é tinta: é uma argila finíssima rica em ferro que, numa queima em três fases (oxidante, redutora e de novo oxidante), vira óxido de ferro preto e se sinteriza, enquanto o resto da peça volta ao vermelho.",
+   "teoria": "Templos com essa entrada dupla costumam ser associados a cultos ctônicos, de divindades do mundo subterrâneo, e a rituais de adivinhação (Ta Nea, Arkeonews), o que já faz o achado circular como um possível 'templo-oráculo do submundo'.",
+   "fatos": "A ligação vem só do tipo de planta: não há inscrição, e a divindade não foi identificada. Segundo o Arkeonews, que cita entrevista de Korka ao jornal Eleftheros Typos, as duas entradas podem ter servido para a luz natural iluminar partes diferentes do santuário nas cerimônias; templos parecidos no Peloponeso costumavam ser de Apolo, deus que, segundo Pausânias, os teneatas honravam acima de todos por se dizerem descendentes de prisioneiros troianos de Tênedos, mas Ártemis não está descartada.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Ta Nea",
+     "url": "https://tanea.gr/2026/12/28/greece/xiliomodi-korinthias-sto-fos-arxaikos-naos-kai-polyteles-romaiko-ktirio-ta-entyposiaka-eyrimata-ton-anaskafon"
+    },
+    {
+     "nome": "Arkeonews",
+     "url": "https://arkeonews.net/rare-archaic-temple-with-two-entrances-linked-to-underworld-cults-and-divination-discovered/"
+    }
+   ],
+   "adicionado_em": "2026-12-30"
   }
  ],
  "agenda": [
   {
-   "data": "2026-12-29",
-   "titulo": "Caminhada espacial 104 liga a bomba nova da ISS",
-   "descricao": "Menon e Kutryk saem às 9h30 de Brasília (transmissão a partir das 8h) para ligar as quatro linhas de amônia da bomba reserva do Laço B e levar a quebrada para o depósito definitivo.",
-   "categoria": "espaco",
-   "fonte": {
-    "nome": "NASA (blog da estação)",
-    "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
-   }
-  },
-  {
-   "data": "2026-12-29",
-   "titulo": "Feijóo fecha a rodada de consultas do rei na Espanha",
-   "descricao": "Depois de Abascal, às 10h, e de Francina Armengol, pela gestora do PSOE, às 11h, Feijóo é recebido por Felipe VI ao meio-dia; encerrada a rodada, o rei indica o candidato à investidura.",
+   "data": "2026-12-30",
+   "titulo": "Troca de 1.400 prisioneiros entre Ucrânia e Rússia em Belarus",
+   "descricao": "Segundo Trump, 700 presos de cada lado serão soltos em 30 e 31 de dezembro.",
    "categoria": "mundo",
    "fonte": {
-    "nome": "Moncloa.com",
-    "url": "https://www.moncloa.com/2026/12/27/ronda-consultas-felipe-vi-investidura-3494698"
-   }
-  },
-  {
-   "data": "2026-12-29",
-   "titulo": "Conselho de Segurança da ONU discute o ataque a Cuba",
-   "descricao": "Reunião de emergência às 10h de Nova York (12h em Brasília), pedida por Rússia e China.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "France 24",
-    "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+    "nome": "TheJournal.ie",
+    "url": "https://www.thejournal.ie/zelenskyy-says-russia-is-planning-massive-strike-ahead-of-new-year-ceasefire-7270996-Dec2026/"
    }
   },
   {
@@ -22375,9 +22980,9 @@
    }
   },
   {
-   "data": "2026-12-31",
+   "data": "2026-12-30",
    "titulo": "Começa a trégua de Ano-Novo na Ucrânia",
-   "descricao": "Segunda das três pausas de 48 horas confirmadas pelo Kremlin, de 31/12 a 2/1; a última vai de 6 a 8 de janeiro.",
+   "descricao": "Pausa de 48 horas a partir das 18h01 de Brasília desta quarta (30), segundo a AFP e o TheJournal.ie (a AP falava antes em 31/12 a 2/1); a última trégua é a do Natal ortodoxo, de 6 a 8 de janeiro.",
    "categoria": "mundo",
    "fonte": {
     "nome": "CBS News",
@@ -22555,6 +23160,16 @@
    }
   },
   {
+   "data": "2027-01-19",
+   "titulo": "Lançamento da Starliner-1 num Atlas V",
+   "descricao": "Missão de avaliação de engenharia da cápsula da Boeing rumo à ISS, não antes das 16h35 de Brasília, do Complexo 41 de Cabo Canaveral.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "NASA",
+    "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/"
+   }
+  },
+  {
    "data": "2027-01-20",
    "titulo": "Apresentação de gameplay de Marvel's Iron Man",
    "descricao": "A EA mostra combate, voo e customização do jogo do Motive, com transmissão no YouTube e no Disney+.",
@@ -22635,6 +23250,16 @@
    }
   },
   {
+   "data": "2027-02-09",
+   "titulo": "CEOs de IA depõem juntos na Câmara dos EUA",
+   "descricao": "Amodei, Pichai, Zuckerberg, Altman e Musk falam sobre segurança da IA na Comissão de Energia e Comércio.",
+   "categoria": "tecnologia",
+   "fonte": {
+    "nome": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+   }
+  },
+  {
    "data": "2027-02-10",
    "titulo": "Cometa Encke passa pelo periélio",
    "descricao": "O cometa 2P/Encke, que volta a cada 3,3 anos, chega ao ponto mais perto do Sol; pela Star Walk, no hemisfério sul dá para procurá-lo baixo a oeste depois do pôr do sol em janeiro e baixo a leste antes do amanhecer na segunda metade de fevereiro.",
@@ -22692,6 +23317,16 @@
    "fonte": {
     "nome": "Insider Gaming",
     "url": "https://insider-gaming.com/fable-to-have-a-playtime-of-15-20-hours/"
+   }
+  },
+  {
+   "data": "2027-02-25",
+   "titulo": "Sai Warhammer 40,000: Dark Heresy",
+   "descricao": "O RPG de turno da Owlcat chega ao PC, PS5 e Xbox Series depois de adiado de 28 de janeiro.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "Game Rant",
+    "url": "https://gamerant.com/warhammer-40k-dark-heresy-release-date-delayed/"
    }
   },
   {
@@ -24141,6 +24776,39 @@
    ],
    "certa": 0,
    "id": "eua-ataque-cuba-porto-havana"
+  },
+  {
+   "pergunta": "Que material vai na parte da frente do escudo térmico do SkyFall, a que encara o calor da entrada em Marte?",
+   "opcoes": [
+    "C-PICA",
+    "MERINO",
+    "Aerogel de sílica",
+    "Telhas de alumina"
+   ],
+   "certa": 0,
+   "id": "skyfall-escudo-termico-cpica"
+  },
+  {
+   "pergunta": "Em The Survivalists, grátis na Epic até esta quarta, quem aprende a fazer o trabalho do acampamento imitando você?",
+   "opcoes": [
+    "Macacos domesticados",
+    "Robôs de sucata",
+    "Pinguins",
+    "Zumbis"
+   ],
+   "certa": 0,
+   "id": "survivalists-gratis-epic"
+  },
+  {
+   "pergunta": "Qual metal de Cuba virou o centro da teoria de que o ataque americano não foi por causa de drones?",
+   "opcoes": [
+    "Cobalto",
+    "Lítio",
+    "Urânio",
+    "Ouro"
+   ],
+   "certa": 0,
+   "id": "cuba-cobalto-teoria-ataque-vulcan"
   }
  ]
 }
