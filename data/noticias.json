@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-30",
+ "atualizado_em": "2026-12-31",
  "periodo": {
   "inicio": "2026-10-28",
-  "fim": "2026-12-29"
+  "fim": "2026-12-30"
  },
  "lead": "Tudo que rolou desde 28 de outubro, separado por família: química, espaço, games, tecnologia, mistérios, rock, Brasil e mundo. Cada notícia tem link pra fonte original, pra você conferir.",
  "mensagem": "Montado pelo seu irmão pra você não ficar por fora de nada. Força aí: tem GTA VI, sonda nova em Mercúrio e muito rock te esperando aqui fora.",
  "metodo": "Como foi feito: cada notícia foi pesquisada na web e tem pelo menos uma fonte com link. Os resumos são em português e simplificam; se algo parecer estranho, clica na fonte e confere. A gente vai atualizando.",
  "resumo_ids": [
-  "eva104-laco-b-volta",
-  "ornl-polimero-transparente-opaco",
-  "google-roubo-codigo-modelos-ia",
-  "ceos-ia-depoimento-camara-9-fevereiro",
-  "danese-onu-cuba-ficcao-carta-conjunta",
-  "pnad-desemprego-5-0-menor-serie"
+  "lunarlink-spacex-605-satelites",
+  "marte-vida-milimetros-sal-pnas-nexus",
+  "springer-nature-volta-apos-ataque",
+  "the-who-disco-novo-vertigo",
+  "lula-21-ministros-41-pastas",
+  "tregua-ano-novo-troca-350"
  ],
  "categorias": [
   {
@@ -22956,19 +22956,615 @@
     }
    ],
    "adicionado_em": "2026-12-30"
+  },
+  {
+   "id": "lunarlink-spacex-605-satelites",
+   "categoria": "espaco",
+   "data": "2026-12-29",
+   "simbolo": "LL",
+   "nome": "Lunarlink",
+   "titulo": "SpaceX pede licença para a Lunarlink, uma 'Starlink da Lua' com 605 satélites",
+   "resumo": "A SpaceX revelou na terça (29) a Lunarlink, um dia depois de protocolar o pedido na FCC, a agência de telecomunicações dos EUA: até 605 satélites, sendo 288 em órbita da Lua para atender quem estiver na superfície e 317 espalhados entre a Terra e a Lua para falar com a Starship e outras naves no caminho. Segundo a NASASpaceFlight, os satélites lunares voariam entre 300 e 1.800 km de altitude; parte dos repetidores ficaria nos pontos de Lagrange Terra-Lua e até 48 em órbitas 'cicladoras' de nove dias, com o tráfego descendo por laser até a rede Starlink. Cada satélite teria 2.500 kg e vida útil de cinco anos, subiria de Starship e, além de internet, daria posicionamento tipo GPS e imagens quase em tempo real do solo lunar. O pedido não traz custo, velocidades nem datas de lançamento, e a NASA ainda não disse se vai usar a rede na Artemis.",
+   "corpo": "Lua",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "NASASpaceFlight",
+     "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/"
+    },
+    {
+     "nome": "Reuters (via Virginia Business)",
+     "url": "https://virginiabusiness.com/spacex-seeks-fcc-approval-for-605-satellite-lunarlink-moon-network/"
+    },
+    {
+     "nome": "InvestNews (Bloomberg)",
+     "url": "https://investnews.com.br/negocios/a-nova-de-elon-musk-lancar-satelites-de-comunicacao-em-volta-da-lua/"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "ussf494-adiada-spacex-139-voos-2026",
+   "categoria": "espaco",
+   "data": "2026-12-29",
+   "simbolo": "F9",
+   "nome": "USSF-494",
+   "titulo": "Tempo ruim joga a USSF-494 para 2027, e a SpaceX fecha o ano com 139 voos",
+   "resumo": "O Falcon 9 que levaria a USSF-494, mais um lote de satélites da rede de dados SDN Backbone da Força Espacial dos EUA, ficou no chão em Vandenberg na noite de terça (29): a SpaceX cancelou a tentativa por causa do tempo. As fontes divergem sobre a nova data: a Spaceflight Now fala em 3 de janeiro, às 22h20 de Brasília, enquanto o Space Launch Schedule, atualizado na quarta (30), mostra 8 de janeiro, às 20h02. Com o adiamento, segundo a Spaceflight Now, o último voo da SpaceX em 2026 ficou sendo o Starlink 15-21, do dia 26: foram 133 Falcon 9 e 139 voos orbitais no ano (com 3 Starships e 3 Falcon Heavy), abaixo do recorde de 165 em 2025. O site atribui a queda em boa parte à decisão da empresa de reduzir os Falcon 9 enquanto migra para a Starship; a NASASpaceFlight contava a USSF-494 como a 310ª e última tentativa de lançamento orbital do mundo em 2026.",
+   "angulo_quimico": "O Falcon 9 queima querosene de foguete (RP-1) com oxigênio líquido nos dois estágios, lembra a NASASpaceFlight.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/"
+    },
+    {
+     "nome": "Space Launch Schedule",
+     "url": "https://www.spacelaunchschedule.com/launch/falcon-9-block-5-ussf-494"
+    },
+    {
+     "nome": "KSBY",
+     "url": "https://www.ksby.com/news/launch-tracker/falcon-9-launch-scheduled-for-tuesday-from-vsfb"
+    },
+    {
+     "nome": "NASASpaceFlight",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "marte-vida-milimetros-sal-pnas-nexus",
+   "categoria": "espaco",
+   "data": "2026-12-29",
+   "simbolo": "Ma",
+   "nome": "Vida em Marte",
+   "titulo": "Vida em Marte hoje? Estaria 1 a 2 mm sob crostas de sal, quase sempre dormindo",
+   "resumo": "Num artigo de perspectiva publicado na terça (29) na PNAS Nexus, Dirk Schulze-Makuch (TU Berlin) e Kai Finster (Universidade de Aarhus) descrevem como seria um micróbio capaz de viver hoje perto da superfície de Marte, onde a temperatura vai de −150 °C a +25 °C. O retrato falado: ele moraria 1 ou 2 milímetros abaixo de uma crosta de sal translúcida que puxa vapor d'água do ar e ficaria ativo menos de 100 horas por ano marciano (estimativa feita para o local de pouso da Phoenix), dormente no resto do tempo. A dupla lista cinco estratégias — abrigo no subsolo ou em tubos de lava, longa dormência com surtos de atividade, água tirada do vapor por sais higroscópicos, tolerância a salmouras concentradas de clorato ou perclorato e, talvez, uma bioquímica diferente da nossa — e diz que seria preciso combinar várias, porque nenhum micróbio conhecido da Terra tem todas. É uma hipótese, não uma detecção: os alvos sugeridos para a busca são depósitos de sal, tubos de lava e o subsolo profundo.",
+   "corpo": "Marte",
+   "angulo_quimico": "O truque é a deliquescência: certos sais puxam vapor do ar até virar salmoura líquida, e o micróbio teria de aguentar o clorato e o perclorato dessas salmouras, que são oxidantes.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "PNAS Nexus",
+     "url": "https://academic.oup.com/pnasnexus/article/doi/10.1093/pnasnexus/pgag420/9286749"
+    },
+    {
+     "nome": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
+    },
+    {
+     "nome": "Phys.org",
+     "url": "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "artemis3-contagem-regressiva-tanque",
+   "categoria": "espaco",
+   "data": "2026-12-30",
+   "simbolo": "A3",
+   "nome": "Artemis III",
+   "titulo": "NASA detalha a contagem de 32h40 do teste de abastecimento da Artemis III",
+   "resumo": "A NASA publicou na quarta (30) o roteiro do teste de abastecimento do 'short stack' da Artemis III — o estágio central com os dois boosters, sem o espaçador e sem a Orion —, marcado para não antes de 6 de janeiro na plataforma 39B. O relógio começa em L-32h40min, a decisão de começar a encher os tanques sai em L-6h50min e a contagem terminal vai até T-30 s, quando o computador do estágio central assume; o corte proposital vem em T-29 s. Depois a equipe volta o relógio para T-10 min e pressuriza as conexões das linhas criogênicas de solo para avaliar um método que evita contaminação. O alvo principal são as conexões de desconexão rápida das linhas de hidrogênio e oxigênio líquidos, redesenhadas e fabricadas pela própria NASA: a ideia é medir se o vazamento fica dentro do limite antes do voo de cerca de 14 dias em órbita baixa com Randy Bresnik, Andre Douglas, Frank Rubio e Luca Parmitano.",
+   "angulo_quimico": "O H₂, a menor molécula que existe, é o propelente mais difícil de segurar sem vazamento, por isso as conexões das linhas de hidrogênio líquido são o centro do teste.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "NASA",
+     "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "nasa-tecido-aramida-oxigenio-37",
+   "categoria": "quimica",
+   "data": "2026-12-30",
+   "simbolo": "Ar",
+   "nome": "Aramida",
+   "titulo": "Tecido de aramida passa no teste de fogo da NASA em ar com 37% de oxigênio",
+   "resumo": "Um boletim técnico do centro de engenharia e segurança da NASA (NESC), publicado na quarta (30), relata o teste de um tecido de sarja cinza da espanhola Techs Santanderina feito com 93% de fibra Teijinconex tingida na massa, 5% de Twaron e 2% de fibra antiestática. No Teste 1 da norma NASA-STD-6001B, feito em White Sands a 8,2 psia (cerca de 0,56 atm), a concentração máxima de oxigênio que ele aguentou foi de 43% na montagem 'shielded-J' e de 37% com ignição pela borda, e por isso passou nas duas configurações a 37%. A NASA atribui o desempenho, melhor que o de tecidos comuns de meta-aramida, à fibra Teijinconex, e lembra que um tecido anterior de 100% Nomex teve dificuldade com oxigênio elevado. O recado é que o resultado ajuda a escolher materiais para peças de tecido, mas a peça final, com costuras, zíper e velcro, ainda precisa ser testada inteira.",
+   "angulo_quimico": "Teijinconex e Nomex são meta-aramidas, poliamidas aromáticas com anéis de benzeno ligados por grupos amida em posição meta; quanto mais O₂ no ar, mais fácil a chama se sustentar, por isso o teste procura o teto de oxigênio do tecido.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "NASA (NESC, TB 26-11)",
+     "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
+    },
+    {
+     "nome": "Teijin Aramid",
+     "url": "https://www.teijinaramid.com/en/products/teijinconexold"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "eni-brindisi-lfp-385-milhoes",
+   "categoria": "quimica",
+   "data": "2026-12-30",
+   "simbolo": "Li",
+   "nome": "Eni Brindisi",
+   "titulo": "Itália garante € 385 mi para a fábrica de baterias LFP da Eni em Brindisi",
+   "resumo": "A Eni anunciou na quarta (30) que a Invitalia, agência de desenvolvimento do governo italiano, confirmou € 385 milhões em incentivos para a gigafábrica da Eni Storage Systems em Brindisi: € 285,7 milhões a fundo perdido e € 99,3 milhões em empréstimos subsidiados do PNRR, o plano de recuperação do país. O projeto custa € 812 milhões (€ 756 milhões de investimento industrial e € 56 milhões de P&D) e vai fazer células, módulos e sistemas de armazenamento de energia (BESS), com cerca de 8 GWh de células por ano. Segundo a Eni, a química é fosfato de ferro-lítio (LFP), e a fábrica ocupa uma área do polo industrial da Versalis antes usada para guardar polímeros; numa segunda fase, o local também deve produzir o material ativo do catodo e reciclar baterias. A liberação do dinheiro ainda depende de condições a cumprir.",
+   "angulo_quimico": "No LFP o catodo é LiFePO₄, de estrutura olivina, sem níquel nem cobalto: guarda menos energia por quilo que os catodos de níquel, mas sai mais barato, troca que compensa em bateria estacionária.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Eni",
+     "url": "https://www.eni.com/en-IT/media/press-release/2026/12/eni-storage-systems.html"
+    },
+    {
+     "nome": "Eni (julho de 2026)",
+     "url": "https://www.eni.com/en-IT/media/press-release/2026/07/eni-storage-systems-breaks-ground-stationary-battery-manufacturing-plant-brindisi.html"
+    },
+    {
+     "nome": "chemXplore",
+     "url": "https://chemxplore.com/news/eni-storage-systems-brindisi-gigafactory"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "hltv-top20-makazze-13",
+   "categoria": "games",
+   "data": "2026-12-30",
+   "simbolo": "Mk",
+   "nome": "makazze 13º",
+   "titulo": "Kosovar makazze, da NAVI, é o 13º do top 20 da HLTV; o 12º deve sair hoje",
+   "resumo": "A HLTV revelou nesta quarta (30) o 13º melhor jogador de CS2 de 2026: o kosovar Drin 'makazze' Shaqiri, de 20 anos, da NAVI, que subiu do time júnior da organização. No ano, ele ganhou a ESL Pro League (temporada 23) com o primeiro MVP da carreira, rating de 1,40 e o título de primeiro kosovar a levar um MVP; venceu também a IEM Atlanta e chegou à final do Major de Singapura, perdida para a FURIA, onde levou um EVP. Os pontos fracos, segundo a própria HLTV: 0,99 de rating contra times do top 5, o segundo pior número da lista, e 0,96 no Major de Colônia, o único evento do ano abaixo de 1,00. No ritmo de um nome por dia, o 12º deve sair nesta quinta (31).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "HLTV",
+     "url": "https://www.hltv.org/news/46332/top-20-players-of-2026-makazze-13"
+    },
+    {
+     "nome": "pley.gg",
+     "url": "https://pley.gg/cs2/hltv-top-20-players-of-2026-every-name-as-it-is-revealed/"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "another-crabs-treasure-gratis-epic",
+   "categoria": "games",
+   "data": "2026-12-30",
+   "simbolo": "Ac",
+   "nome": "Another Crab's Treasure",
+   "titulo": "Another Crab's Treasure, o soulslike do caranguejo, está grátis na Epic até 13h",
+   "resumo": "O 15º jogo misterioso da promoção de fim de ano da Epic é Another Crab's Treasure, do estúdio Aggro Crab: liberou nesta quarta (30), às 13h de Brasília, e dá para resgatar e ficar com ele para sempre até as 13h desta quinta (31), quando entra o próximo. É um soulslike, aquele combate difícil à la Dark Souls, só que no fundo de um mar entupido de lixo: você é Kril, um ermitão que teve a concha tomada e, segundo a Notebookcheck, precisa juntar tesouros para comprá-la de volta. Dá para trocar entre mais de 50 conchas com habilidades diferentes e melhorar a arma com o lixo que os inimigos deixam, e tem mais plataforma do que o normal no gênero. Lançado em abril de 2024, tem média 78 no OpenCritic e Metascore 78 em 31 críticas; pela Notebookcheck, mais de 92% das avaliações na Steam são positivas.",
+   "angulo_quimico": "Conchas de caramujo, as casas emprestadas dos ermitões, são carbonato de cálcio (CaCO₃), em geral na forma de aragonita ou calcita. Pingue vinagre numa delas e ela solta bolhas de CO₂: é o ácido acético atacando o carbonato.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Game Rant",
+     "url": "https://gamerant.com/epic-games-store-free-mystery-game-december-30/"
+    },
+    {
+     "nome": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/15th-Epic-Games-Store-mystery-free-game-for-December-30-leaks-as-top-rated-soulslike-title.1491284.0.html"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "ps-plus-janeiro-2027-yotei-legends",
+   "categoria": "games",
+   "data": "2026-12-30",
+   "simbolo": "Pl",
+   "nome": "PS Plus",
+   "titulo": "PS Plus de janeiro tem 4 jogos, entre eles o multiplayer de Ghost of Yōtei",
+   "resumo": "A Sony anunciou nesta quarta (30) os jogos mensais da PS Plus de janeiro, que valem para todos os planos, inclusive o Essential: Ghost of Yōtei: Legends (PS5), Kena: Bridge of Spirits (PS5 e PS4), Party Animals (PS5) e Tails of Iron 2: Whiskers of Winter (PS5 e PS4). Atenção à pegadinha: Legends é só o modo multiplayer online, cooperativo, contra inimigos sobrenaturais, e não inclui a campanha do Ghost of Yōtei. Kena já tinha passado pelo catálogo dos planos mais caros, mas é a primeira vez que chega ao Essential, segundo o The Shortcut. Os jogos liberam em 5 de janeiro e, segundo a AllKeyShop, ficam disponíveis até 1º de fevereiro.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "The Shortcut",
+     "url": "https://www.theshortcut.com/p/ps-plus-january-2027-games"
+    },
+    {
+     "nome": "AllKeyShop",
+     "url": "https://www.allkeyshop.com/blog/ps-plus-essential-january-2027-ghost-of-yotei-legends-news-n/"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "franca-lecornu-onda-ciberataques-ia",
+   "categoria": "tecnologia",
+   "data": "2026-12-30",
+   "simbolo": "Fr",
+   "nome": "França sob ataque",
+   "titulo": "França vive onda 'sem precedentes' de ciberataques turbinados por IA, diz premiê",
+   "resumo": "O primeiro-ministro francês, Sébastien Lecornu, escreveu no X nesta quarta (30) que a França enfrenta 'uma onda de ciberataques de amplitude e intensidade sem precedentes' e que 'a inteligência artificial agora permite uma industrialização dos ataques', o que põe à prova a ciberdefesa do país e dos parceiros. Segundo a franceinfo, a lista de alvos em 2026 inclui Fnac Darty, Ikea, E. Leclerc, Suez, o PSG e a agência que processa multas de trânsito; o ataque mais recente atingiu os sites da Assembleia Nacional e das eleições legislativas, e o portal das carteiras de motorista foi suspenso por suspeita de invasão. Lecornu pediu que os franceses aceitem cortes preventivos de serviços digitais quando um ataque for detectado, prometeu fixar prioridades de cibersegurança para cada ministro já em janeiro e quer acelerar a troca para a criptografia pós-quântica. Ele também citou € 130 milhões do programa France 2030 para automatizar a detecção de ataques e a correção de falhas, com empresas como a Mistral; a franceinfo lembra que esse dinheiro não é novo.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "franceinfo",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-ampleur-et-une-intensite-sans-precedent-face-a-la-vague-de-cyberattaques-en-france-sebastien-lecornu-promet-d-accelerer-la-securisation-des-systemes-informatiques-existants-de-l-etat_8349866.html"
+    },
+    {
+     "nome": "20 Minutes/AFP (Yahoo)",
+     "url": "https://fr.news.yahoo.com/sport/cyberattaques-lecornu-veut-acc%C3%A9l%C3%A9rer-s%C3%A9curisation-162507448.html"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "china-resposta-gradual-lei-chips",
+   "categoria": "tecnologia",
+   "data": "2026-12-30",
+   "simbolo": "Cn",
+   "nome": "China x lei",
+   "titulo": "Assessores: China deve reagir aos poucos à lei de chips, começando com um aviso",
+   "resumo": "A lei americana que proíbe vender à China os chips de IA mais avançados começa a valer agora na virada do ano, sem a assinatura de Trump, e a pergunta é como Pequim reage. Segundo reportagem da Bloomberg desta quarta (30), resumida pelo The Next Web, assessores do governo chinês esperam passos pequenos e calibrados, com as armas pesadas guardadas: Wu Xinbo, que assessora a chancelaria, prevê que 'a China vai mandar algum aviso prévio aos EUA' quando a lei entrar em vigor. Entre as opções mais brandas estão mexer nas compras de produtos agrícolas americanos, medidas comerciais contra remédios dos EUA e limitar a exportação de ítrio, uma terra-rara; medidas duras só viriam se Washington aplicar a lei com rigor. A lei ainda pode impedir a holandesa ASML de dar manutenção às máquinas que já vendeu à China, e Holanda e Japão a criticaram. A data diverge: a CBS News fala em 1º de janeiro, e o TNW diz que a Bloomberg põe o início em 2 de janeiro.",
+   "angulo_quimico": "O ítrio (Y, número 39) é o 'Y' do YAG, a granada de ítrio e alumínio dos lasers e, dopada com cério, dos LEDs brancos. O óxido de ítrio (Y₂O₃) também reveste por dentro as câmaras de plasma onde os chips são gravados.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/china-retaliation-us-chip-law-early-warning-taiwan"
+    },
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "moore-threads-mtt-s180-96gb",
+   "categoria": "tecnologia",
+   "data": "2026-12-29",
+   "simbolo": "Mt",
+   "nome": "MTT S180",
+   "titulo": "Chinesa Moore Threads mostra placa de vídeo gamer com 96 GB de memória",
+   "resumo": "A Moore Threads, fabricante chinesa de GPUs, apresentou nesta terça (29), na sua conferência de desenvolvedores em Pequim, a MTT S180, placa de vídeo para jogos e IA local com 96 GB de memória, o triplo da RTX 5090 e seis vezes a RTX 5080 da Nvidia. No papel, ela encosta na RTX 5080: 57,6 teraflops (contra cerca de 56,3) e 920 GB/s de banda de memória (contra 960). A empresa também mostrou o MTAGR, rival do DLSS com geração de quadros, e diz que a placa roda qualquer jogo AAA, mas não publicou nenhum teste de desempenho em jogos, nem preço, consumo ou data de lançamento. O alerta do Hardware Busters: o 'sete vezes mais rápida' do slide compara com uma placa de 16 GB rodando um modelo de IA grande demais para ela, e a antecessora S80, de 2022, perdeu para uma GTX 1050 Ti em testes independentes, com a culpa nos drivers imaturos.",
+   "angulo_quimico": "Segundo a Digital Trends, a edição limitada leva 200 g de prata. Não é só luxo: a prata é o metal com a maior condutividade elétrica e térmica que existe, à frente até do cobre.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Hardware Busters",
+     "url": "https://hwbusters.com/news/moore-threads-mtt-s180-brings-96gb-and-rtx-5080-class-specs-but-no-price-and-no-game-benchmarks/"
+    },
+    {
+     "nome": "Digital Trends",
+     "url": "https://digitaltrends.com/computing/moore-threads-is-coming-for-nvidia-with-a-96gb-gpu-and-its-own-dlss-rival"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "springer-nature-volta-apos-ataque",
+   "categoria": "tecnologia",
+   "data": "2026-12-29",
+   "simbolo": "Sn",
+   "nome": "Springer Nature",
+   "titulo": "Nature e Springer voltam ao ar após 5 dias fora por incidente cibernético",
+   "resumo": "Depois de cinco dias fora do ar, o nature.com e o Springer Nature Link (o antigo SpringerLink) voltaram nesta terça (29): os artigos publicados podem ser lidos e baixados de novo, e a editora diz que retoma a publicação de papers novos nesta semana. Tudo tinha caído em 24 de dezembro, quando a Springer Nature achou sinais de um 'incidente de cibersegurança' e desligou por precaução vários sistemas, incluindo BMC, Palgrave e o Snapp, sistema de submissão e revisão usado por mais de mil revistas. O Snapp seguia fora horas depois do anúncio da volta, sem data prevista. A empresa não disse o que aconteceu, se alguém invadiu ou se dados foram levados; em 25/12 falou em 'nenhuma evidência' de que dados de clientes tenham sido afetados, e até 28/12, segundo o BleepingComputer citado pelo CASRAI, nenhum grupo de ransomware tinha reivindicado o ataque.",
+   "angulo_quimico": "O apagão pegou também revistas que todo estudante de química e engenharia química acaba citando, como Nature Chemistry e Nature Catalysis, ambas da Springer Nature.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "CASRAI",
+     "url": "https://casrai.org/news/springer-nature-access-restored-publishing-resumes-submissions-2026"
+    },
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+    },
+    {
+     "nome": "heise online",
+     "url": "https://www.heise.de/en/news/Nature-com-down-since-Christmas-Eve-as-publisher-reports-security-incident-11572260.html"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "the-who-disco-novo-vertigo",
+   "categoria": "rock",
+   "data": "2026-12-30",
+   "simbolo": "Wh",
+   "nome": "The Who",
+   "titulo": "The Who assinam com a Vertigo e começam o 1º disco de inéditas desde 2019",
+   "resumo": "Pete Townshend escreveu no Instagram nesta quarta (30): 'O The Who tem um contrato de gravação', com a Vertigo Records, para 'uma coleção de músicas' a ser entregue no fim da primavera de 2027 no hemisfério norte, lá por maio ou junho. Vai ser o 13º disco de estúdio da banda e o primeiro desde 'Who', de 2019. As gravações começaram nesta semana no estúdio caseiro do Townshend, com Mikey Rowe nos teclados e John Hogg no baixo, e 'por enquanto a bateria está sendo representada por um metrônomo'; a primeira faixa citada é 'Counting Bodies', uma peça de violão em que Rowe pôs sintetizadores e Hogg criou uma linha de baixo. Townshend brincou que está fazendo demos que o Roger Daltrey talvez recuse e disse estar 'velho demais para mudar o processo'. A Consequence trata como disco para a primavera, mas o post fala em entrega das músicas à gravadora e não dá data de lançamento.",
+   "ouvir": "'Baba O'Riley', do disco 'Who's Next' (1971)",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "Consequence",
+     "url": "https://consequence.net/2026/12/the-who-new-album/"
+    },
+    {
+     "nome": "Best Classic Bands",
+     "url": "https://bestclassicbands.com/pete-townshend-expect-studio-album-from-the-who-in-2027-12-30-26/"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "neil-young-canada-united-tour",
+   "categoria": "rock",
+   "data": "2026-12-30",
+   "simbolo": "Ny",
+   "nome": "Neil Young",
+   "titulo": "Neil Young, aos 81, estuda uma turnê por cidades pequenas do Canadá",
+   "resumo": "Neil Young publicou no Neil Young Archives, o site dele, que uma 'Canada United Tour' está 'em consideração', segundo a Consequence desta quarta (30). A ideia é rodar por cidades pequenas e médias do Canadá com a banda Chrome Hearts, no verão de 2027 ou no de 2028; ainda não há datas nem cidades. Aos 81 anos, o canadense de Ontário fez poucos shows em 2026, entre eles dois em parceria com Willie Nelson e uma apresentação no Farm Aid, e a última turnê completa foi em 2025, com a mesma Chrome Hearts.",
+   "ouvir": "'Rockin' in the Free World', de Neil Young",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Consequence",
+     "url": "https://consequence.net/2026/12/neil-young-plots-canada-united-tour/"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "patti-smith-year-of-horses-filme",
+   "categoria": "rock",
+   "data": "2026-12-30",
+   "simbolo": "Pa",
+   "nome": "Patti Smith",
+   "titulo": "Filme do show de 'Horses', da Patti Smith, com Flea, estreia em fevereiro",
+   "resumo": "A Magnolia Pictures vai lançar nos cinemas americanos em 12 de fevereiro 'Year of Horses', documentário de Steven Sebring, parceiro de longa data da Patti Smith, sobre a turnê em que ela tocou inteiro o disco 'Horses', informou a Consequence nesta quarta (30). O filme traz a apresentação completa no Wiltern Theater, em Los Angeles, em janeiro de 2026, com Lenny Kaye, Jay Dee Daugherty, Tony Shanahan, Jackson Smith e Jack Petruzzelli na banda. E tem convidado: o Flea, do Red Hot Chili Peppers, aparece em 'Dancing Barefoot', 'Because the Night' e 'People Have the Power'.",
+   "ouvir": "'Gloria', a faixa que abre 'Horses' (1975)",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "Consequence",
+     "url": "https://consequence.net/2026/12/patti-smith-year-of-horses-documentary-film/"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "archspire-turne-europa-custo",
+   "categoria": "rock",
+   "data": "2026-12-30",
+   "simbolo": "Ar",
+   "nome": "Archspire",
+   "titulo": "Archspire abre as contas: turnê pela Europa custou uns US$ 259 mil",
+   "resumo": "O guitarrista Dean Lamb, dos canadenses do Archspire (death metal técnico), destrinchou num vídeo as contas da turnê 'European Vacation', de 26 shows em 14 países, segundo o Lambgoat desta quarta (30): uns 375 mil dólares canadenses no total, cerca de US$ 259 mil, dos quais uns CA$ 152 mil só em camisetas, acessórios, vinis e CDs, CA$ 90 mil de equipe e CA$ 85 mil de viagens; o ônibus, de uns CA$ 100 mil, foi dividido com Crown Magnetar e The Zenith Passage. Ele não disse quanto a banda faturou, mas contou que foram quase 17 mil pessoas, contra pouco menos de 11 mil na turnê europeia de 2023, com recordes de ingressos e de merch, e que o show de Nijmegen, na Holanda, esgotou com três meses de antecedência. Lamb chamou o gasto de 'assustador', mas disse que ele ajudou a construir mercados e laços com fãs. É o outro lado do que o Troy Sanders, do Mastodon, disse dias atrás: no metal, quem segura as contas é a camiseta.",
+   "ouvir": "'Golden Mouth of Ruin', do Archspire",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Lambgoat",
+     "url": "https://lambgoat.com/news/56530/"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "tregua-ano-novo-troca-350",
+   "categoria": "mundo",
+   "data": "2026-12-30",
+   "simbolo": "Tr",
+   "nome": "Trégua",
+   "titulo": "Trégua de Ano-Novo começa na Ucrânia, e 350 presos de cada lado voltam para casa",
+   "resumo": "A trégua de 48 horas mediada pelos EUA entrou em vigor às 18h01 de Brasília desta quarta (30), segundo a AFP, e vai até a noite de 1º de janeiro; o Estado-Maior ucraniano diz que ela vale para todas as armas, todo o território e o Mar Negro (Observador). Horas antes, Zelensky disse que a Rússia lançou cerca de 350 drones e mais de 50 mísseis contra energia, aquecimento e água, deixando mais de 420 mil casas sem luz; em Kryvyi Rih, 223 mineiros ficaram presos no subsolo por horas por causa do apagão, e todos foram resgatados (CBS). Moscou, por sua vez, acusou Kiev de uma ofensiva com drones na região russa de Kursk. No mesmo dia, Ucrânia e Rússia trocaram 350 prisioneiros de guerra cada na fronteira com Belarus, a primeira metade da troca de 1.400; Trump disse ter falado com Putin e que o resto sai nesta quinta (31). As datas da próxima pausa, a do Natal ortodoxo, divergem: 5 a 7 de janeiro (ANSA/Terra), 6 a 7 (Observador) ou 6 a 8 (CBS).",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+    },
+    {
+     "nome": "O Tempo (AFP)",
+     "url": "https://www.otempo.com.br/mundo/2026/12/30/cessar-fogo-de-ano-novo-entre-ucrania-e-russia-entra-em-vigor"
+    },
+    {
+     "nome": "Observador",
+     "url": "https://observador.pt/2026/12/30/entra-em-vigor-2-a-tregua-do-periodo-natalicio-na-ucrania/"
+    },
+    {
+     "nome": "Terra (ANSA)",
+     "url": "https://www.terra.com.br/noticias/mundo/tregua-de-48-horas-de-ano-novo-entre-russia-e-ucrania-entra-em-vigor-apos-ataques,1a39a17e7ffdb8c35e298ce87a6f665cz3xk2wtk.html"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "casa-branca-war-powers-cuba",
+   "categoria": "mundo",
+   "data": "2026-12-30",
+   "simbolo": "Cu",
+   "nome": "Cuba",
+   "titulo": "Casa Branca notifica o Congresso sobre Cuba; Díaz-Canel diz que não vai se ajoelhar",
+   "resumo": "Nesta quarta (30), a Casa Branca mandou aos líderes do Congresso a notificação exigida pela Lei dos Poderes de Guerra, de 1973, sobre o ataque de 28/12 ao estaleiro naval de Havana: o texto diz que a ação respondeu a 'ameaças' dos sistemas de armas não tripulados do governo cubano, foi 'limitada, medida' e feita para minimizar vítimas civis, e que as forças dos EUA seguem posicionadas para defender Guantánamo e a embaixada em Havana se Cuba escalar (ABC News). Questionado numa entrevista coletiva na segunda sobre provas de uma ameaça iminente, Trump admitiu que não acharam uma declaração de que Cuba ia atacar, mas falou em 'uma indicação muito forte'. Em entrevista à Rádio Rebelde, Díaz-Canel disse que Cuba 'não vai se ajoelhar diante do império' e que o ataque aumentou a união dos cubanos. Os democratas, que assumem o Congresso em 3 de janeiro, querem usar a mesma lei para limitar novas ações militares na ilha.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "ABC News",
+     "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
+    },
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "trump-mar-a-lago-ira-novos-ataques",
+   "categoria": "mundo",
+   "data": "2026-12-30",
+   "simbolo": "Ir",
+   "nome": "Irã",
+   "titulo": "Trump reúne a cúpula em Mar-a-Lago para decidir se volta a atacar o Irã",
+   "resumo": "Trump se reuniu nesta quarta (30) em Mar-a-Lago com o vice JD Vance, o secretário de Estado Marco Rubio, o secretário de Defesa Pete Hegseth, o chefe do Estado-Maior Conjunto, general Dan Caine, e o diretor da CIA, John Ratcliffe, para discutir novos ataques ao Irã; segundo o site israelense Walla, as opções são um ataque grande, um rápido e limitado ou seguir só com a pressão econômica, de sanções e bloqueio dos portos iranianos (Times of Israel). Um funcionário americano disse à Axios que 'ele ainda não tomou uma decisão'; a montanha Pickaxe, que Trump já citou abertamente, aparece entre os alvos possíveis, e Israel pôs as Forças Armadas em alerta elevado. Enquanto isso, a Marinha iraniana disse que mais três petroleiros bateram em minas a leste de Ormuz entre a noite de terça e a madrugada de quarta, e a Guarda Revolucionária falou em outros dois, sem nomear navios (Defense Post); a partir da noite de quarta, o Exército do Irã falou em mais sete. Nada disso foi verificado de forma independente, e Washington vem chamando essas alegações de mentira.",
+   "angulo_quimico": "Enriquecer urânio é separar o U-235 do U-238, que só diferem em três nêutrons, girando gás hexafluoreto de urânio (UF6) em cascatas de centrífugas; por isso instalações assim vão para debaixo de montanhas. Não está confirmado se há enriquecimento na Pickaxe.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/israel-on-high-alert-as-trump-huddles-with-aides-on-whether-to-renew-iran-strikes/"
+    },
+    {
+     "nome": "Axios",
+     "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+    },
+    {
+     "nome": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+    },
+    {
+     "nome": "The Times of Israel (Reuters)",
+     "url": "https://www.timesofisrael.com/liveblog_entry/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-strait-of-hormuz/"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "feijoo-investidura-12-13-janeiro",
+   "categoria": "mundo",
+   "data": "2026-12-29",
+   "simbolo": "Es",
+   "nome": "Espanha",
+   "titulo": "Feijóo vai à investidura em 12 e 13 de janeiro, ainda sem pacto fechado com o Vox",
+   "resumo": "A presidenta do Congresso espanhol, Cayetana Álvarez de Toledo, marcou para 12 e 13 de janeiro o debate de investidura de Alberto Núñez Feijóo, depois de falar com ele e com os partidos que garantem seus votos, PP, Vox e UPN; Feijóo tinha pedido a semana de 11 a 15 e aceitou a data (EFE). 'A Espanha viveu tempo demais numa situação de interinidade', disse ela. Se for investido, Feijóo jura o cargo diante do rei na quinta, 14, na Zarzuela; Francina Armengol, que comanda o PSOE e vai responder a ele no debate, deve depois deixar o embate semanal com o novo governo para Patxi López (El Independiente, 30/12). O pacto de programa entre PP e Vox segue aberto, e Santiago Abascal ainda não diz se o Vox entra no governo: 'em função da força, do alcance' do acordo, 'tomaremos uma decisão' (Europa Press).",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "El Faro de Melilla (EFE)",
+     "url": "https://elfarodemelilla.es/el-debate-de-investidura-de-feijoo-sera-los-dias-12-y-13-de-enero/"
+    },
+    {
+     "nome": "El Independiente",
+     "url": "https://www.elindependiente.com/espana/2026/12/30/francina-armengol-delegar-patxi-lopez-sesiones-control-congreso-feijoo-tras-investidura/"
+    },
+    {
+     "nome": "Diario de Avisos (Europa Press)",
+     "url": "https://diariodeavisos.elespanol.com/2026/12/pp-vox-negociacion-pacto-gobierno-investidura-feijoo/"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "lula-21-ministros-41-pastas",
+   "categoria": "brasil",
+   "data": "2026-12-30",
+   "simbolo": "Mi",
+   "nome": "Ministério",
+   "titulo": "Lula anuncia mais 21 ministros e fecha a Esplanada do 4º mandato com 41 pastas",
+   "resumo": "Lula, que toma posse em 5 de janeiro, completou nesta quarta (30) o ministério do quarto mandato: são 41 pastas (Agência Brasil). Entre os nomes novos estão o advogado Marco Aurélio de Carvalho na Justiça, o governador do Piauí, Rafael Fonteles, na Educação, o ex-prefeito do Recife João Campos (PSB) em Ciência e Tecnologia, Jorge Viana no Meio Ambiente, Marcelo Freixo nos Direitos Humanos e o comandante do Exército, general Tomás Paiva, no GSI. Os aliados levaram pastas de peso: Renan Filho (MDB) nos Transportes, Jáder Filho (MDB) nas Comunicações, Aguinaldo Ribeiro (PP) na Indústria e Comércio, Domingos Neto (PSD) na Agricultura e Anderson Pomini, indicado pelo Republicanos, em Portos e Aeroportos. Pela lista completa da Agência Brasil, são 10 mulheres entre os 41 ministros. Detalhe: o título da agência fala em 21 nomes, mas o texto lista 20, contando Bruno Moretti (Planejamento) e Fernanda Machiavelli (Desenvolvimento Agrário), que continuam.",
+   "angulo_quimico": "É o ministério de João Campos que comanda o CNPq e a Finep, de onde sai boa parte das bolsas e do dinheiro de pesquisa do país, química incluída.",
+   "relevancia": 5,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa"
+    },
+    {
+     "nome": "Radioagência Nacional",
+     "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/lula-anuncia-equipe-de-41-ministros-para-o-quarto-mandato"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "sp-mirante-37-4-recorde-dezembro",
+   "categoria": "brasil",
+   "data": "2026-12-30",
+   "simbolo": "SP",
+   "nome": "Calor",
+   "titulo": "SP marca 37,4 °C e bate o recorde de dezembro, mas os 38 °C não vieram",
+   "resumo": "São Paulo registrou 37,4 °C nesta quarta (30), a maior temperatura da capital num mês de dezembro, segundo o Inmet, 0,2 °C acima do recorde anterior, os 37,2 °C de terça (29) (SBT News). Piranot e NC News atribuem a marca à estação do Mirante de Santana, na Zona Norte, que mede desde 1943; o SBT não diz a estação e usa a série do Inmet de 2000 a 2026, na qual o recorde absoluto é de 38,5 °C, em Interlagos, em novembro de 2023. Pela referência histórica do Mirante, o recorde absoluto segue sendo os 37,8 °C de 17/10/2014, e a previsão de 38 °C não se confirmou. A Climatempo prevê chance de pancadas nesta quinta (31), com máxima de até 37 °C, e onda de calor até pelo menos 7 de janeiro.",
+   "angulo_quimico": "O termômetro oficial fica à sombra, num abrigo ventilado a cerca de 1,5 m do chão: os 37,4 °C são do ar, não do asfalto, que ao sol esquenta bem mais porque absorve quase toda a luz e devolve a energia como calor.",
+   "relevancia": 4,
+   "fontes": [
+    {
+     "nome": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/sao-paulo-registra-37-4-c-e-bate-novo-recorde-de-calor"
+    },
+    {
+     "nome": "Piranot",
+     "url": "https://www.piranot.com.br/2026/12/30/noticias/meio-ambiente/sao-paulo-chega-37-4-c/"
+    },
+    {
+     "nome": "NC News",
+     "url": "https://ncnews.com.br/2026/12/30/sao-paulo-recorde-calor-374-graus/"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "igp-m-dezembro-0-43-6-73",
+   "categoria": "brasil",
+   "data": "2026-12-29",
+   "simbolo": "IG",
+   "nome": "IGP-M",
+   "titulo": "IGP-M sobe 0,43% em dezembro e fecha 2026 com alta de 6,73%, depois de deflação",
+   "resumo": "O índice da FGV, o famoso 'inflação do aluguel', desacelerou de 1,24% em novembro para 0,43% em dezembro e fechou 2026 com alta de 6,73%, depois de cair 1,05% em 2025 (Agência Brasil). Mesmo assim, veio acima do esperado: a pesquisa da Reuters apontava 0,38% (InfoMoney). Quem freou foram as matérias-primas brutas, como suínos, leite in natura e laranja, diz André Braz, do FGV Ibre; já o IPC, a parte do consumidor, acelerou de 0,39% para 0,74%, puxado por conta de luz, passagens aéreas e alguns alimentos. No ano, a maior pressão veio dos preços ao produtor.",
+   "relevancia": 2,
+   "fontes": [
+    {
+     "nome": "Folha de Pernambuco (Agência Brasil)",
+     "url": "https://www.folhape.com.br/economia/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673/532068/"
+    },
+    {
+     "nome": "InfoMoney (Reuters)",
+     "url": "https://infomoney.com.br/economia/igp-m-desacelera-menos-do-que-o-esperado-em-dezembro-e-acumula-alta-de-673-no-ano"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "jake-barber-washington-post-ficha",
+   "categoria": "misterios",
+   "data": "2026-12-29",
+   "simbolo": "JB",
+   "nome": "Jake Barber",
+   "titulo": "Ficha militar do assessor de OVNI de um deputado não bate com o que ele conta",
+   "resumo": "O Washington Post publicou nesta terça (29) um perfil de Jake Barber, contratado em novembro pelo deputado republicano Eric Burlison como 'assessor sênior para fenômenos anômalos não identificados'. Um porta-voz do Pentágono disse que o escritório de OVNIs (AARO) 'ainda não se reuniu com o sr. Barber na nova função', e o gabinete de Burlison avisa que ele 'não está dando entrevistas'. Burlison o defende: 'Avaliei o histórico e a ficha dele', disse, atribuindo as críticas a 'dor de cotovelo'.",
+   "angulo_quimico": "Levitação de verdade tem explicação conhecida, como o diamagnetismo, que já fez um sapo flutuar num ímã de uns 16 teslas; um teste sério mediria campos e forças com controles, em vez de só filmar o 'ovo' se mexendo.",
+   "teoria": "Barber disse ao jornalista Ross Coulthart ter visto 'um ovo, um ovo branco' do tamanho de um SUV grande e afirma que consegue 'fazer o ovo aparecer'. Num vídeo no X de Burlison, descreveu um 'Material Um' com blocos químicos 'diferentes de tudo neste planeta' e um 'Material Dois' que faria os ovos levitarem quando injetado em roedores e humanos. Diz ainda que o trabalho de mecânico na Força Aérea era 'fachada' e que participou da 'libertação do Kuwait'.",
+   "fatos": "A Força Aérea confirmou ao Post que ele foi mecânico de aeronaves, sem outra especialidade além de 'manutenção aeroespacial', e deixou a ativa em 2000 como senior airman numa unidade de transporte de carga. Ele se alistou em 1994, três anos depois da libertação do Kuwait, e depois disse ter servido lá no fim dos anos 1990; os papéis mostram contrato de seis anos, não os dez que ele cita. Até agora não apresentou nada que comprove os 'materiais', e um pesquisador lembrou ao jornal que ele prometeu 'prova inegável' em 12 meses e sumiu.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "The Washington Post",
+     "url": "https://www.washingtonpost.com/style/power/2026/12/29/if-truth-is-out-there-can-congressmans-new-ufo-adviser-find-it/"
+    },
+    {
+     "nome": "Yahoo News (republicação do Post)",
+     "url": "https://www.yahoo.com/news/politics/articles/truth-congressman-ufo-adviser-110000300.html"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
+  },
+  {
+   "id": "alexandria-necropole-cremacao-leitos",
+   "categoria": "misterios",
+   "data": "2026-12-29",
+   "simbolo": "Al",
+   "nome": "Alexandria",
+   "titulo": "Necrópole de Alexandria revela túmulos em forma de sofá e jarras com cinzas",
+   "resumo": "O Ministério de Turismo e Antiguidades do Egito anunciou na terça (29) os achados de uma missão egípcia num terreno da Receita do país, na necrópole ocidental da antiga Alexandria: túmulos dos períodos ptolomaico e romano, empilhados uns sobre os outros (The Archaeologist, Archaeology News). Há sarcófagos soltos e escavados na rocha, nichos (lóculos) para vários corpos e túmulos em forma de klinai, os sofás em que os gregos se reclinavam. Saíram ainda uma cabeça de estátua em mármore branco, cabeças de gesso de uma criança e de um homem, uma figura em faiança do deus Bes, uma esfinge com traços femininos e estatuetas de Harpócrates. A escavação continua para saber até onde vai o cemitério e em que ordem os túmulos foram usados.",
+   "angulo_quimico": "Faiança egípcia não é cerâmica de barro: é uma pasta de quartzo moído com um pouco de cal e sais alcalinos, como natrão ou cinza de planta, que na queima forma por cima um vidrado azul-esverdeado, cor que vem do cobre.",
+   "teoria": "O que intriga: a terra das múmias guardando gente cremada. Num dos túmulos havia quatro hídrias, jarras gregas de água com três alças, cheias de restos cremados, além de uma grande hídria de alabastro usada no enterro.",
+   "fatos": "A cremação 'não combinava' com a tradição egípcia, que buscava preservar o corpo, mas entre os gregos do Egito ela seguiu popular até o século III a.C., mesmo com eles adotando também o sepultamento e a mumificação (The Archaeologist). Não foram divulgadas inscrições nas hídrias, nem quantas pessoas estavam ali ou o século de cada túmulo; Hisham El-Leithy, do Conselho Supremo de Antiguidades, diz que o sítio ajuda a entender como os túmulos e os costumes funerários da cidade mudaram.",
+   "relevancia": 3,
+   "fontes": [
+    {
+     "nome": "The Archaeologist",
+     "url": "https://www.thearchaeologist.org/blog/alexandria-western-necropolis-ptolemaic-roman-tombs"
+    },
+    {
+     "nome": "Archaeology News",
+     "url": "https://archaeologymag.com/2026/12/couch-shaped-tombs-and-urns-alexandria-egypt/"
+    },
+    {
+     "nome": "Aventuras na História",
+     "url": "https://aventurasnahistoria.com.br/noticias/arqueologia/arqueologos-encontram-tumulos-em-forma-de-leito-em-cemiterio-de-alexandria.phtml"
+    }
+   ],
+   "adicionado_em": "2026-12-31"
   }
  ],
  "agenda": [
-  {
-   "data": "2026-12-30",
-   "titulo": "Troca de 1.400 prisioneiros entre Ucrânia e Rússia em Belarus",
-   "descricao": "Segundo Trump, 700 presos de cada lado serão soltos em 30 e 31 de dezembro.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "TheJournal.ie",
-    "url": "https://www.thejournal.ie/zelenskyy-says-russia-is-planning-massive-strike-ahead-of-new-year-ceasefire-7270996-Dec2026/"
-   }
-  },
   {
    "data": "2026-12-31",
    "titulo": "Fim do mandato da UNIFIL no Líbano",
@@ -22977,16 +23573,6 @@
    "fonte": {
     "nome": "Anadolu Agency",
     "url": "https://aa.com.tr/en/anadolu-post/morning-briefing-nov-22-2026/4133301"
-   }
-  },
-  {
-   "data": "2026-12-30",
-   "titulo": "Começa a trégua de Ano-Novo na Ucrânia",
-   "descricao": "Pausa de 48 horas a partir das 18h01 de Brasília desta quarta (30), segundo a AFP e o TheJournal.ie (a AP falava antes em 31/12 a 2/1); a última trégua é a do Natal ortodoxo, de 6 a 8 de janeiro.",
-   "categoria": "mundo",
-   "fonte": {
-    "nome": "CBS News",
-    "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
    }
   },
   {
@@ -23020,6 +23606,16 @@
    }
   },
   {
+   "data": "2027-01-02",
+   "titulo": "Falcon 9 abre os lançamentos orbitais de 2027",
+   "descricao": "Um Falcon 9 deve levar 27 satélites Starlink de Vandenberg às 14h38 de Brasília, no que a NASASpaceFlight aponta como a primeira tentativa orbital do ano.",
+   "categoria": "espaco",
+   "fonte": {
+    "nome": "NASASpaceFlight",
+    "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/"
+   }
+  },
+  {
    "data": "2027-01-03",
    "titulo": "Prazo de Booker para o conselho da Nvidia",
    "descricao": "Vence o prazo do senador Cory Booker para a Nvidia responder 17 perguntas sobre a volta de Jensen Huang, incluindo se o governo sugeriu que ele não seria processado.",
@@ -23047,6 +23643,16 @@
    "fonte": {
     "nome": "CartaCapital",
     "url": "https://www.cartacapital.com.br/politica/em-nova-carta-ao-povo-brasileiro-pt-diz-que-interesses-economicos-urnas/"
+   }
+  },
+  {
+   "data": "2027-01-05",
+   "titulo": "Liberam os jogos de janeiro da PS Plus",
+   "descricao": "Ghost of Yōtei: Legends, Kena, Party Animals e Tails of Iron 2 ficam disponíveis para todos os planos da PS Plus.",
+   "categoria": "games",
+   "fonte": {
+    "nome": "The Shortcut",
+    "url": "https://www.theshortcut.com/p/ps-plus-january-2027-games"
    }
   },
   {
@@ -23097,6 +23703,16 @@
    "fonte": {
     "nome": "HLTV",
     "url": "https://www.hltv.org/news/46291/top-20-players-of-2026-introduction"
+   }
+  },
+  {
+   "data": "2027-01-12",
+   "titulo": "Debate de investidura de Feijóo no Congresso espanhol",
+   "descricao": "Nos dias 12 e 13, Feijóo pede a confiança dos deputados com os votos garantidos de PP, Vox e UPN, ainda sem pacto de governo fechado com o Vox.",
+   "categoria": "mundo",
+   "fonte": {
+    "nome": "El Faro de Melilla (EFE)",
+    "url": "https://elfarodemelilla.es/el-debate-de-investidura-de-feijoo-sera-los-dias-12-y-13-de-enero/"
    }
   },
   {
@@ -23267,6 +23883,16 @@
    "fonte": {
     "nome": "Star Walk",
     "url": "https://starwalk.space/en/news/comet-encke"
+   }
+  },
+  {
+   "data": "2027-02-12",
+   "titulo": "'Year of Horses', filme do show da Patti Smith, estreia nos EUA",
+   "descricao": "Documentário de Steven Sebring com 'Horses' tocado na íntegra e participação do Flea chega aos cinemas americanos.",
+   "categoria": "rock",
+   "fonte": {
+    "nome": "Consequence",
+    "url": "https://consequence.net/2026/12/patti-smith-year-of-horses-documentary-film/"
    }
   },
   {
@@ -24809,6 +25435,39 @@
    ],
    "certa": 0,
    "id": "cuba-cobalto-teoria-ataque-vulcan"
+  },
+  {
+   "pergunta": "Segundo o artigo da PNAS Nexus, onde viveria um micróbio capaz de sobreviver hoje perto da superfície de Marte?",
+   "opcoes": [
+    "10 metros abaixo do gelo polar",
+    "Na atmosfera, a 30 km de altura",
+    "1 a 2 milímetros abaixo de uma crosta de sal",
+    "Dentro de rochas a 1 km de profundidade"
+   ],
+   "certa": 2,
+   "id": "marte-vida-milimetros-sal-pnas-nexus"
+  },
+  {
+   "pergunta": "Com qual gravadora o The Who assinaram para fazer o primeiro disco de inéditas desde 2019?",
+   "opcoes": [
+    "Vertigo",
+    "Polydor",
+    "Geffen",
+    "Track Records"
+   ],
+   "certa": 0,
+   "id": "the-who-disco-novo-vertigo"
+  },
+  {
+   "pergunta": "Quanto marcou o Mirante de Santana, em São Paulo, na quarta (30), batendo o recorde de dezembro?",
+   "opcoes": [
+    "37,2 °C",
+    "37,4 °C",
+    "37,8 °C",
+    "38,5 °C"
+   ],
+   "certa": 1,
+   "id": "sp-mirante-37-4-recorde-dezembro"
   }
  ]
 }
